@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28T02:57-05:00",
+ "generated": "2026-11-28T15:09-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 465
+   "count": 484
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 330
+   "count": 331
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -101,7 +101,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "Dièse Onze": {
@@ -130,9 +130,9 @@
   },
   "Bootlegger": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "tab": "music",
-   "last_count": 16,
+   "last_count": 17,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -141,7 +141,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "5 à Set": {
@@ -178,9 +178,9 @@
   },
   "Turbo Haüs": {
    "ok": true,
-   "count": 25,
+   "count": 42,
    "tab": "music",
-   "last_count": 25,
+   "last_count": 42,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -229,7 +229,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 71,
+   "zero_streak": 72,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -261,7 +261,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 24,
+   "zero_streak": 25,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -301,7 +301,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 61,
+   "zero_streak": 62,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -317,7 +317,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 56,
+   "zero_streak": 57,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -373,14 +373,14 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 71,
+   "zero_streak": 72,
    "zero_alerted": true
   },
   "Rave.ca": {
    "ok": true,
-   "count": 131,
+   "count": 134,
    "tab": "music",
-   "last_count": 131,
+   "last_count": 134,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -397,8 +397,8 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 7,
-   "zero_alerted": false
+   "zero_streak": 8,
+   "zero_alerted": true
   },
   "La Récré": {
    "ok": true,
@@ -413,7 +413,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "Trivia Nights": {
@@ -509,7 +509,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 61,
+   "zero_streak": 62,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -632,6 +632,30 @@
    "id": "6081c41ab7b66f190396",
    "about": "After having so much fun during our Crescendo event with our friends from rznce.events, we come back home to Red Room for our seasonal event.We call all...",
    "added": ""
+  },
+  {
+   "source": "Casa Obscura",
+   "title": "Synth Social -potluck -thématique -live Set",
+   "start": "2026-11-28T16:15:00-05:00",
+   "url": "https://www.rave.ca/en/event/57619/",
+   "end": null,
+   "location": "Casa Obscura, 4381 Papineau",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music",
+    "Food & Drink"
+   ],
+   "image": "",
+   "hood": "Plateau",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "3b5a968fe519aba0ad2e",
+   "about": "Jour de découverte, rencontre social mode apéro, full Synth! Perfo Live variées:\n\nsous la thématique gothique, juste avant le Hallmark christmas movie marathon..\n\nCe n'est pas un concert type, mais vous alternez entre les deux zones. Aussi,\n\nQ&A comment chaque artiste build his musique.. sur le comment y font.\n\nExplication de l'électroacoustique, theremin, glitch et comment une perfo synth\n\ngoth is done!",
+   "added": "2026-11-28"
   },
   {
    "source": "Dièse Onze",
@@ -769,21 +793,21 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "STREGONERIA + BLOODSTONE + WOODEN + BRAINDOWN + SLAMMED INTO RUINS",
+   "title": "Michael Jerome Browne & the Backbeat Boys (Michael Ball, Stephen Barry, John McColgan)",
    "start": "2026-11-28T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-11-29-stregoneria-bloodstone-wooden-braindown-slammed-into-ruins",
+   "url": "https://casadelpopolo.com/en/events/2026-11-29-michael-jerome-browne-the-backbeat-boys-michael-ball-stephen-barry-john-mccolgan",
    "end": null,
-   "location": "La Toscadura",
+   "location": "La Sala Rossa",
    "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
+   "free": false,
+   "price": "$23",
+   "price_lo": 23.33,
    "genres": [],
-   "image": "img/4a04129555fa16ad.webp",
-   "hood": "Plateau",
+   "image": "img/af5eccc25a9eb35b.webp",
+   "hood": "Mile End",
    "all_day": false,
    "tab": "music",
-   "id": "e88301d3fe7d38d97164",
+   "id": "7ac4150ea049cff2736e",
    "added": ""
   },
   {
@@ -826,21 +850,21 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Michael Jerome Browne & the Backbeat Boys (Michael Ball, Stephen Barry, John McColgan)",
+   "title": "STREGONERIA + BLOODSTONE + WOODEN + BRAINDOWN + SLAMMED INTO RUINS",
    "start": "2026-11-28T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-11-29-michael-jerome-browne-the-backbeat-boys-michael-ball-stephen-barry-john-mccolgan",
+   "url": "https://casadelpopolo.com/en/events/2026-11-29-stregoneria-bloodstone-wooden-braindown-slammed-into-ruins",
    "end": null,
-   "location": "La Sala Rossa",
+   "location": "La Toscadura",
    "kind": "",
-   "free": false,
-   "price": "$23",
-   "price_lo": 23.33,
+   "free": null,
+   "price": "",
+   "price_lo": null,
    "genres": [],
-   "image": "img/af5eccc25a9eb35b.webp",
-   "hood": "Mile End",
+   "image": "img/4a04129555fa16ad.webp",
+   "hood": "Plateau",
    "all_day": false,
    "tab": "music",
-   "id": "7ac4150ea049cff2736e",
+   "id": "e88301d3fe7d38d97164",
    "added": ""
   },
   {
@@ -1448,6 +1472,26 @@
    "added": ""
   },
   {
+   "source": "Proto Studio",
+   "title": "Crater",
+   "start": "2026-11-29T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57620/",
+   "end": "2026-11-29T22:00:00-05:00",
+   "location": "Proto Studio",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "b8042b3faea17f1d4e6b",
+   "about": "IF THE SUN NEVER RISES,\n\nCRUSHED UNDER THE WEIGHT,\n\nA GREEN FLASH PENETRATES,\n\nREVEALS -\n\nSHEDS -\n\nPERMEATING.\n\n[EN]\n\nCRATER is a 30-minute interdisciplinary live performance by Montréal-based artist Monsieurmadam, combining experimental electronic music, voice, live sound manipulation, and contemporary movement.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Hicus and Friends Live",
    "start": "2026-11-29T20:30:00-05:00",
@@ -1818,25 +1862,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Rachella Wred, Couvo & Kerri",
-   "start": "2026-12-02T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-03-rachella-wred-couva-kerri",
-   "end": null,
-   "location": "Casa del Popolo",
-   "kind": "",
-   "free": false,
-   "price": "$10",
-   "price_lo": 10.0,
-   "genres": [],
-   "image": "img/2929944046936883.webp",
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "adb35a995e3a8f44ff5c",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Dogtown, ft. Doodad",
    "start": "2026-12-02T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2026-12-03-dogtown-ft-doodad",
@@ -1852,6 +1877,25 @@
    "all_day": false,
    "tab": "music",
    "id": "8b1aff743f6ad8d03cfc",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Rachella Wred, Couvo & Kerri",
+   "start": "2026-12-02T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-03-rachella-wred-couva-kerri",
+   "end": null,
+   "location": "Casa del Popolo",
+   "kind": "",
+   "free": false,
+   "price": "$10",
+   "price_lo": 10.0,
+   "genres": [],
+   "image": "img/2929944046936883.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "adb35a995e3a8f44ff5c",
    "added": ""
   },
   {
@@ -3598,6 +3642,25 @@
   },
   {
    "source": "Casa del Popolo",
+   "title": "The Blogs + Bradford Barker + The Vauxhalls",
+   "start": "2026-12-07T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-08-the-blogs-bradford-barker-the-vauxhalls",
+   "end": null,
+   "location": "La Sotterenea",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/f5247ab0956c06d1.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "49c6ab53cd1bff1660aa",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
    "title": "Adiós, CASA! Luan Larobina x Zalam Kao",
    "start": "2026-12-07T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2026-12-08-adios-casa-luan-larobina-x-zalam-kao",
@@ -3632,25 +3695,6 @@
    "all_day": false,
    "tab": "music",
    "id": "92e1cbdcd446974b8a19",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
-   "title": "The Blogs + Bradford Barker + The Vauxhalls",
-   "start": "2026-12-07T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-08-the-blogs-bradford-barker-the-vauxhalls",
-   "end": null,
-   "location": "La Sotterenea",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/f5247ab0956c06d1.webp",
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "49c6ab53cd1bff1660aa",
    "added": ""
   },
   {
@@ -3800,6 +3844,25 @@
   },
   {
    "source": "Casa del Popolo",
+   "title": "Lucas Melo & Enzo Lord Mariano et Micha",
+   "start": "2026-12-09T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-10-lucas-melo-enzo-lord-mariano-et-micha",
+   "end": null,
+   "location": "P'tit Ours",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/2444648ba9b74ae5.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "9a56bb392a39060d6015",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
    "title": "C-IMPACT/DJ DONINI/HOT HOUSE",
    "start": "2026-12-09T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2026-12-10-c-impact-dj-donini-hot-house",
@@ -3818,25 +3881,6 @@
    "all_day": false,
    "tab": "music",
    "id": "3474bfc9a70c255a8fd4",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
-   "title": "Lucas Melo & Enzo Lord Mariano et Micha",
-   "start": "2026-12-09T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-10-lucas-melo-enzo-lord-mariano-et-micha",
-   "end": null,
-   "location": "P'tit Ours",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/2444648ba9b74ae5.webp",
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "9a56bb392a39060d6015",
    "added": ""
   },
   {
@@ -4014,25 +4058,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "i cant keep up i wont",
-   "start": "2026-12-10T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-11-i-cant-keep-up-i-wont",
-   "end": null,
-   "location": "P'tit Ours",
-   "kind": "",
-   "free": false,
-   "price": "$11",
-   "price_lo": 10.66,
-   "genres": [],
-   "image": "img/e1e2524c94a096b7.webp",
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "683630bb93cfe5b3a2d0",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "6flamencos / Entre mis manos",
    "start": "2026-12-10T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2026-12-11-6flamencos-entre-mis-manos",
@@ -4050,6 +4075,25 @@
    "all_day": false,
    "tab": "music",
    "id": "56f7aa0cde022bcb9f77",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "i cant keep up i wont",
+   "start": "2026-12-10T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-11-i-cant-keep-up-i-wont",
+   "end": null,
+   "location": "P'tit Ours",
+   "kind": "",
+   "free": false,
+   "price": "$11",
+   "price_lo": 10.66,
+   "genres": [],
+   "image": "img/e1e2524c94a096b7.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "683630bb93cfe5b3a2d0",
    "added": ""
   },
   {
@@ -4377,25 +4421,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Blue Skies Turn Black présente: LILY SEABIRD",
-   "start": "2026-12-11T20:30:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-12-blue-skies-turn-black-presente-lily-seabird",
-   "end": null,
-   "location": "Casa del Popolo",
-   "kind": "",
-   "free": false,
-   "price": "$22",
-   "price_lo": 21.74,
-   "genres": [],
-   "image": "img/a4b344461511e134.webp",
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "c92565bfa82134693121",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Sauf les drones @ ce qui nous traverse",
    "start": "2026-12-11T20:30:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2026-12-12-sauf-les-drones-ce-qui-nous-traverse",
@@ -4413,6 +4438,25 @@
    "all_day": false,
    "tab": "music",
    "id": "f51da97f066e4bd8b794",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Blue Skies Turn Black présente: LILY SEABIRD",
+   "start": "2026-12-11T20:30:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-12-blue-skies-turn-black-presente-lily-seabird",
+   "end": null,
+   "location": "Casa del Popolo",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 21.74,
+   "genres": [],
+   "image": "img/a4b344461511e134.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "c92565bfa82134693121",
    "added": ""
   },
   {
@@ -5203,7 +5247,7 @@
     "Electronic",
     "Holiday Season"
    ],
-   "image": "img/9ca1af266ff90a0a.webp",
+   "image": "img/cc991a66a4d2d62a.webp",
    "hood": "Petite-Patrie",
    "all_day": false,
    "tab": "music",
@@ -6193,6 +6237,28 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "NUROSA + 3% PURE + JANAYE FLOYD",
+   "start": "2026-12-18T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2026/12/18/nurosa--3-pure--janaye-floyd",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/474bbaeeb7401ca2.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "e3e53e1723ef85bafe08",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Exhibit A",
    "title": "DULF Fundraiser & Sagittarius Szn Birthday Soirée",
    "start": "2026-12-18T20:00:00-05:00",
@@ -6514,6 +6580,28 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Songwriters in the Round: Mark Desmarais + Annie Wilde + Steph & Friends + Franck Chevrier",
+   "start": "2026-12-19T14:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2026/12/19/songwriters-in-the-round-mark-desmarais--annie-wilde--steph--friends--franck-chevrier",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/e95827bee5a41297.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "cb4ea64b45004e1a7442",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Souper Stompin' Sing Along avec Lake of Stew",
    "start": "2026-12-19T19:00:00-05:00",
@@ -6597,6 +6685,28 @@
    "tab": "music",
    "id": "4ce5e84e2bc3500a045a",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "HVNAH + Paprika",
+   "start": "2026-12-19T20:30:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2026/12/19/hvnah--paprika",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/474bbaeeb7401ca2.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "fb7a4a60458f322a3d44",
+   "added": "2026-11-28"
   },
   {
    "source": "New City Gas",
@@ -7333,6 +7443,28 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Turbo Haüs",
+   "title": "THE BACKSTAGE",
+   "start": "2026-12-28",
+   "url": "https://turbohaus.ca/calendrier/2026/12/28/the-backstage",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a7c5c48986e57c1c.webp",
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "music",
+   "id": "8e3286ef333138c02e17",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Dièse Onze",
    "title": "Alex Bellegarde Jazz Latin Quartet",
    "start": "2026-12-28T19:00:00-05:00",
@@ -7460,6 +7592,29 @@
    "tab": "music",
    "id": "b46d9b7fded4f5db996e",
    "added": "2026-11-27"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "GROWVE : Édition Nouvel An // NYE Special edition",
+   "start": "2026-12-31T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2026/12/31/growve--dition-nouvel-an--nye-special-edition",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie",
+    "Holiday Season"
+   ],
+   "image": "img/dcc9c47018a67951.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "81aa87a72801bdeabc8d",
+   "added": "2026-11-28"
   },
   {
    "source": "New City Gas",
@@ -7723,6 +7878,50 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Otay:Onii + Hirs + Fed Ash",
+   "start": "2027-01-04T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/4/otayonii--hirs--fed-ash-",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/2fc208f109c5ba8d.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "26f2e2e1103ed92d8de8",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-01-05T19:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/5/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "3a4bde69cf2463a640d5",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Ryosuke Kiyasu [performance solo au snare drum]",
    "start": "2027-01-05T20:00:00-05:00",
@@ -7742,6 +7941,28 @@
    "tab": "music",
    "id": "9ab06919cb9c24eaa641",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-01-06T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/6/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "1693d5731e8ea8d72f71",
+   "added": "2026-11-28"
   },
   {
    "source": "Le Belmont",
@@ -7847,6 +8068,50 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "THE BACKSTAGE",
+   "start": "2027-01-11",
+   "url": "https://turbohaus.ca/calendrier/2027/1/11/the-backstage",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a7c5c48986e57c1c.webp",
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "music",
+   "id": "d4108f633ef830da969a",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-01-12T19:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/12/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "c18a0b07284b2a43fbb1",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Hirzer/Valdepeñas, Sara Rossy",
    "start": "2027-01-13T20:00:00-05:00",
@@ -7864,6 +8129,28 @@
    "tab": "music",
    "id": "454a6312f4d864c6ff8f",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-01-13T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/13/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "2185fe0b9dbfb76d195e",
+   "added": "2026-11-28"
   },
   {
    "source": "Igloofest",
@@ -8018,6 +8305,28 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Turbo Haüs",
+   "title": "THE BACKSTAGE",
+   "start": "2027-01-18",
+   "url": "https://turbohaus.ca/calendrier/2027/1/18/the-backstage",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a7c5c48986e57c1c.webp",
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "music",
+   "id": "ee69b77c725a89252361",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "good shows presents: @ avec Wendy Eisenberg",
    "start": "2027-01-18T19:30:00-05:00",
@@ -8035,6 +8344,50 @@
    "tab": "music",
    "id": "c60fb7349d5343b55db8",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-01-19T19:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/19/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "fb0f34fe1349c8c18565",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-01-20T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/20/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "7cc68f773419963428a2",
+   "added": "2026-11-28"
   },
   {
    "source": "Igloofest",
@@ -8167,6 +8520,28 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "THE BACKSTAGE",
+   "start": "2027-01-25",
+   "url": "https://turbohaus.ca/calendrier/2027/1/25/the-backstage",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a7c5c48986e57c1c.webp",
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "music",
+   "id": "0215ab93751c3fbf6d6f",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Newspeak",
    "title": "KatzPascale",
    "start": "2027-01-25T19:00:00-05:00",
@@ -8188,6 +8563,28 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-01-26T19:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/26/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "49ec0b5d6b6a063ee789",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Newspeak",
    "title": "Clarion",
    "start": "2027-01-26T19:00:00-05:00",
@@ -8207,6 +8604,28 @@
    "tab": "music",
    "id": "893b09dca49c77c58fea",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-01-27T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/27/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "752011e4d0da039ebfe8",
+   "added": "2026-11-28"
   },
   {
    "source": "Système",
@@ -8869,25 +9288,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Computer Science + Dear Evangeline + UZU + Cheap",
-   "start": "2027-02-13T21:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2027-02-14-computer-science-dear-evangeline-uzu-cheap",
-   "end": null,
-   "location": "La Toscadura",
-   "kind": "",
-   "free": false,
-   "price": "$15",
-   "price_lo": 15.0,
-   "genres": [],
-   "image": "img/dc965790bfd3ebe1.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "a1997697b63c118ace08",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Slash Need + GENRE IS DEATH + Johny Couteau",
    "start": "2027-02-13T21:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2027-02-14-slash-need-genre-is-death-johny-couteau",
@@ -8903,6 +9303,25 @@
    "all_day": false,
    "tab": "music",
    "id": "93baf2c43bd6d6bf83eb",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Computer Science + Dear Evangeline + UZU + Cheap",
+   "start": "2027-02-13T21:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-02-14-computer-science-dear-evangeline-uzu-cheap",
+   "end": null,
+   "location": "La Toscadura",
+   "kind": "",
+   "free": false,
+   "price": "$15",
+   "price_lo": 15.0,
+   "genres": [],
+   "image": "img/dc965790bfd3ebe1.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "music",
+   "id": "a1997697b63c118ace08",
    "added": "2026-11-26"
   },
   {
@@ -9572,25 +9991,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1",
-   "start": "2027-03-17T20:00:00-04:00",
-   "url": "https://casadelpopolo.com/en/events/2027-03-18-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1",
-   "end": null,
-   "location": "Casa del Popolo",
-   "kind": "",
-   "free": false,
-   "price": "$22",
-   "price_lo": 21.74,
-   "genres": [],
-   "image": "img/cc9273c860d12327.webp",
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "2bcc04f093f4b8219100",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Jon & Roy w/ Special Guests",
    "start": "2027-03-17T20:00:00-04:00",
    "url": "https://casadelpopolo.com/en/events/2027-03-18-jon-roy-w-special-guests",
@@ -9607,6 +10007,25 @@
    "tab": "music",
    "id": "9aa939946f150e088872",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1",
+   "start": "2027-03-17T20:00:00-04:00",
+   "url": "https://casadelpopolo.com/en/events/2027-03-18-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1",
+   "end": null,
+   "location": "Casa del Popolo",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 21.74,
+   "genres": [],
+   "image": "img/cc9273c860d12327.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "2bcc04f093f4b8219100",
+   "added": ""
   },
   {
    "source": "Théâtre Fairmount",
@@ -11011,6 +11430,28 @@
    "tab": "bars",
    "id": "99225e20e673c06839bc",
    "added": ""
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-11-29T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-11-30T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "d9115da7fccc04bb87ef",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -12430,28 +12871,6 @@
    "added": ""
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-04T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-05T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "91964c792088383393d5",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-04T21:00:00-05:00",
@@ -12739,6 +13158,28 @@
    "tab": "bars",
    "id": "684555be89e2e8b79a9c",
    "added": ""
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-06T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-07T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "0cabcd154efc4d6e9dba",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -14159,28 +14600,6 @@
    "added": ""
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-11T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-12T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "3d807e8741391dc467ec",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-11T21:00:00-05:00",
@@ -14467,6 +14886,28 @@
    "tab": "bars",
    "id": "2e71dc8eb85c439f48ff",
    "added": ""
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-13T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-14T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "5cb456ddda6a7b38f66c",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -15866,28 +16307,6 @@
    "added": ""
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-18T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-19T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "fa5974cce4e868a8a02a",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-18T21:00:00-05:00",
@@ -16109,6 +16528,28 @@
    "tab": "bars",
    "id": "af54c412f726d63bf739",
    "added": ""
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-20T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-21T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "ba688dad916d14b41b58",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -17398,28 +17839,6 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-25T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-26T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "9711cc65a8e8fb05ab7d",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-25T21:00:00-05:00",
@@ -17516,6 +17935,28 @@
    "id": "c093babc6586f7a18ae0",
    "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-27T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-28T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "66365a619bf13854bc02",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -27975,6 +28416,29 @@
   },
   {
    "source": "Maisons de la culture",
+   "title": "L'Étoile vagabonde - La Nef",
+   "start": "2026-11-29T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/letoile-vagabonde-la-nef-116259",
+   "end": "2026-11-29T15:00:00-05:00",
+   "location": "Maison de la culture Maisonneuve",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Theatre & Shows",
+    "Film"
+   ],
+   "image": "img/bd32f61f9b548c6f.webp",
+   "hood": "Hochelaga",
+   "all_day": false,
+   "tab": "city",
+   "id": "2287e963278c1ab9d008",
+   "about": "Dans ce conte hivernal, les musiciens tissent un univers sonore unique, où des mélodies envoûtantes et des rythmes entraînants prennent vie et font vibrer le cœur des enfants de tous âges. Un spectacle immersif conjuguant musique et conte, appuyé par la projection de paysages oniriques du Québec.",
+   "added": ""
+  },
+  {
+   "source": "Maisons de la culture",
    "title": "Bidule man - Théâtre à Tempo",
    "start": "2026-11-29T14:00:00-05:00",
    "url": "https://montreal.ca/evenements/bidule-man-theatre-tempo-114806",
@@ -27997,27 +28461,29 @@
    "added": ""
   },
   {
-   "source": "Maisons de la culture",
-   "title": "L'Étoile vagabonde - La Nef",
-   "start": "2026-11-29T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/letoile-vagabonde-la-nef-116259",
-   "end": "2026-11-29T15:00:00-05:00",
-   "location": "Maison de la culture Maisonneuve",
+   "source": "Other city venues",
+   "title": "SPIN - Sacré Tympan",
+   "start": "2026-11-29T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/spin-sacre-tympan-119151",
+   "end": "2026-11-29T16:00:00-05:00",
+   "location": "Centre Sanaaq",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Theatre & Shows",
-    "Film"
+    "Classical & Choral",
+    "Rock & Indie",
+    "Pop & Throwback",
+    "Theatre & Shows"
    ],
-   "image": "img/bd32f61f9b548c6f.webp",
-   "hood": "Hochelaga",
+   "image": "img/27174f84671e64c1.webp",
+   "hood": "Downtown",
    "all_day": false,
    "tab": "city",
-   "id": "2287e963278c1ab9d008",
-   "about": "Dans ce conte hivernal, les musiciens tissent un univers sonore unique, où des mélodies envoûtantes et des rythmes entraînants prennent vie et font vibrer le cœur des enfants de tous âges. Un spectacle immersif conjuguant musique et conte, appuyé par la projection de paysages oniriques du Québec.",
-   "added": ""
+   "id": "25a2a7f50c68eb708177",
+   "about": "Cette pièce de théâtre musical s'adressant aux jeunes de 9 à 12 ans est comme un opéra rock-pop éclaté. Tout est chanté. C’est musical, c’est ludique et aussi porteur d’une réflexion pertinente sur l’anxiété que peuvent vivre des jeunes (et aussi des adultes) à notre époque.",
+   "added": "2026-11-26"
   },
   {
    "source": "Other city venues",
@@ -28084,31 +28550,6 @@
    "id": "59e409415a534e06363b",
    "about": "« Beatlemania Big Band » revisite les classiques des Beatles en leur donnant la puissance et la sophistication d’un big band jazz.",
    "added": ""
-  },
-  {
-   "source": "Other city venues",
-   "title": "SPIN - Sacré Tympan",
-   "start": "2026-11-29T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/spin-sacre-tympan-119151",
-   "end": "2026-11-29T16:00:00-05:00",
-   "location": "Centre Sanaaq",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Classical & Choral",
-    "Rock & Indie",
-    "Pop & Throwback",
-    "Theatre & Shows"
-   ],
-   "image": "img/27174f84671e64c1.webp",
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "city",
-   "id": "25a2a7f50c68eb708177",
-   "about": "Cette pièce de théâtre musical s'adressant aux jeunes de 9 à 12 ans est comme un opéra rock-pop éclaté. Tout est chanté. C’est musical, c’est ludique et aussi porteur d’une réflexion pertinente sur l’anxiété que peuvent vivre des jeunes (et aussi des adultes) à notre époque.",
-   "added": "2026-11-26"
   },
   {
    "source": "Other city venues",
@@ -28243,6 +28684,30 @@
    "added": ""
   },
   {
+   "source": "Other city venues",
+   "title": "Origami des Fêtes",
+   "start": "2026-12-01T18:00:00-05:00",
+   "url": "https://montreal.ca/evenements/origami-des-fetes-118979",
+   "end": "2026-12-01T20:00:00-05:00",
+   "location": "Centre Sanaaq",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Holiday Season",
+    "Markets & Fairs",
+    "Art & Workshops"
+   ],
+   "image": "img/c077796121e86375.webp",
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "city",
+   "id": "c21a62c77580839cc962",
+   "about": "Atelier d’initiation à l’origami sur le thème de l’hiver et du temps des Fêtes. Exploration des techniques de pliage et création de bonhommes de neige, de sapins, de maisonnettes ou d’anges décoratifs.",
+   "added": "2026-11-26"
+  },
+  {
    "source": "Bibliothèques de Montréal",
    "title": "Création de zines - Exposition-dégustation",
    "start": "2026-12-01T18:00:00-05:00",
@@ -28289,28 +28754,24 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "Origami des Fêtes",
-   "start": "2026-12-01T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/origami-des-fetes-118979",
-   "end": "2026-12-01T20:00:00-05:00",
-   "location": "Centre Sanaaq",
+   "source": "Maisons de la culture",
+   "title": "Tehrani Drom",
+   "start": "2026-12-01T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/tehrani-drom-117892",
+   "end": "2026-12-01T20:45:00-05:00",
+   "location": "Maison de la culture Janine-Sutto",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
-   "genres": [
-    "Holiday Season",
-    "Markets & Fairs",
-    "Art & Workshops"
-   ],
-   "image": "img/c077796121e86375.webp",
-   "hood": "Downtown",
+   "genres": [],
+   "image": "img/ca36d9261554aa51.webp",
+   "hood": "Centre-Sud",
    "all_day": false,
    "tab": "city",
-   "id": "c21a62c77580839cc962",
-   "about": "Atelier d’initiation à l’origami sur le thème de l’hiver et du temps des Fêtes. Exploration des techniques de pliage et création de bonhommes de neige, de sapins, de maisonnettes ou d’anges décoratifs.",
-   "added": "2026-11-26"
+   "id": "780d2fbb9112055fea32",
+   "about": "Tehrani Drom , qui signifie « Voyage de/vers Téhéran », relie les communautés domani (peuple rom) de Syrie et de Perse, également connues en Iran sous les noms de Dom, Kauli (Kowli, Qawli) ou, selon les régions, sous d’autres appellations locales.",
+   "added": ""
   },
   {
    "source": "Maisons de la culture",
@@ -28332,26 +28793,6 @@
    "tab": "city",
    "id": "2d60c5c1326445559949",
    "about": "Le Ciné-Club du Plateau-Mont-Royal présente Juste une illusion la dernière comédie dramatique de Eric Toledano et Olivier Nakache, avec Camille Cottin et Louis Garrel.",
-   "added": ""
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "Tehrani Drom",
-   "start": "2026-12-01T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/tehrani-drom-117892",
-   "end": "2026-12-01T20:45:00-05:00",
-   "location": "Maison de la culture Janine-Sutto",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/ca36d9261554aa51.webp",
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "780d2fbb9112055fea32",
-   "about": "Tehrani Drom , qui signifie « Voyage de/vers Téhéran », relie les communautés domani (peuple rom) de Syrie et de Perse, également connues en Iran sous les noms de Dom, Kauli (Kowli, Qawli) ou, selon les régions, sous d’autres appellations locales.",
    "added": ""
   },
   {
@@ -29225,6 +29666,27 @@
    "added": ""
   },
   {
+   "source": "Other city venues",
+   "title": "Créer une courte bande dessinée",
+   "start": "2026-12-05T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/creer-une-courte-bande-dessinee-97096",
+   "end": "2026-12-05T16:00:00-05:00",
+   "location": "Benny Fab",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/0ae8994de84ef843.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "5bfee1863c8802565ab0",
+   "about": "Plongez dans l'univers de la bande dessinée!",
+   "added": "2026-11-26"
+  },
+  {
    "source": "Maisons de la culture",
    "title": "Archipel - L’Illusion, Théâtre de marionnettes",
    "start": "2026-12-05T15:00:00-05:00",
@@ -29245,27 +29707,6 @@
    "id": "8969c605090a09e68316",
    "about": "Venez voir une pièce de théâtre cosmique, qui vous emmènera à la découverte d'êtres fabuleux!",
    "added": ""
-  },
-  {
-   "source": "Other city venues",
-   "title": "Créer une courte bande dessinée",
-   "start": "2026-12-05T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/creer-une-courte-bande-dessinee-97096",
-   "end": "2026-12-05T16:00:00-05:00",
-   "location": "Benny Fab",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/0ae8994de84ef843.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "5bfee1863c8802565ab0",
-   "about": "Plongez dans l'univers de la bande dessinée!",
-   "added": "2026-11-26"
   },
   {
    "source": "Maisons de la culture",
@@ -29468,28 +29909,6 @@
    "added": "2026-11-26"
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Visite guidée de l'exposition Revoir et relire avec Mimi et Jeanne d'Ève K Tremblay",
-   "start": "2026-12-06T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/visite-guidee-de-lexposition-revoir-et-relire-avec-mimi-et-jeanne-deve-k-tremblay-119303",
-   "end": "2026-12-06T15:00:00-05:00",
-   "location": "Maison de la culture Claude-Léveillée",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/b91ef5929f5d66e0.webp",
-   "hood": "Villeray",
-   "all_day": false,
-   "tab": "city",
-   "id": "5e96d7625c31841e7ade",
-   "about": "Visite guidée de l'exposition en présence de l'artiste",
-   "added": ""
-  },
-  {
    "source": "Other city venues",
    "title": "Tous les matins d’Elinor - Elinor Frey",
    "start": "2026-12-06T14:00:00-05:00",
@@ -29508,6 +29927,28 @@
    "id": "11168fbb434aeda405d2",
    "about": "Seule sur scène, entourée d’instruments à cordes, Elinor Frey nous invite à découvrir leur personnalité distincte et leurs couleurs tout en relatant l’histoire de chacun d’eux.",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Bibliothèques de Montréal",
+   "title": "Club de lecture féministe (séance de décembre)",
+   "start": "2026-12-06T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/club-de-lecture-feministe-seance-de-decembre-120011",
+   "end": "2026-12-06T16:00:00-05:00",
+   "location": "Bibliothèque Père-Ambroise",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "img/ac7824c0b8bd5c30.webp",
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "ae1c1d4485712856e4b8",
+   "about": "Nouveau club de lecture sous le thème des imaginaires féminins et féministes ! Venez (re)découvrir des œuvres d'autrices à l'imagination débordante.",
+   "added": ""
   },
   {
    "source": "Maisons de la culture",
@@ -29533,25 +29974,25 @@
    "added": ""
   },
   {
-   "source": "Bibliothèques de Montréal",
-   "title": "Club de lecture féministe (séance de décembre)",
+   "source": "Maisons de la culture",
+   "title": "Visite guidée de l'exposition Revoir et relire avec Mimi et Jeanne d'Ève K Tremblay",
    "start": "2026-12-06T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/club-de-lecture-feministe-seance-de-decembre-120011",
-   "end": "2026-12-06T16:00:00-05:00",
-   "location": "Bibliothèque Père-Ambroise",
+   "url": "https://montreal.ca/evenements/visite-guidee-de-lexposition-revoir-et-relire-avec-mimi-et-jeanne-deve-k-tremblay-119303",
+   "end": "2026-12-06T15:00:00-05:00",
+   "location": "Maison de la culture Claude-Léveillée",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Talks & Quizzes"
+    "Art & Workshops"
    ],
-   "image": "img/ac7824c0b8bd5c30.webp",
-   "hood": "Centre-Sud",
+   "image": "img/b91ef5929f5d66e0.webp",
+   "hood": "Villeray",
    "all_day": false,
    "tab": "city",
-   "id": "ae1c1d4485712856e4b8",
-   "about": "Nouveau club de lecture sous le thème des imaginaires féminins et féministes ! Venez (re)découvrir des œuvres d'autrices à l'imagination débordante.",
+   "id": "5e96d7625c31841e7ade",
+   "about": "Visite guidée de l'exposition en présence de l'artiste",
    "added": ""
   },
   {
@@ -29681,28 +30122,6 @@
    "added": ""
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Plus fort que moi - Kirk Jones",
-   "start": "2026-12-07T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/plus-fort-que-moi-kirk-jones-115566",
-   "end": "2026-12-07T15:00:00-05:00",
-   "location": "L’Entrepôt - maison de la culture de Lachine",
-   "kind": "",
-   "free": false,
-   "price": "$6",
-   "price_lo": 6.5,
-   "genres": [
-    "Film"
-   ],
-   "image": "img/ed19f3fae0e8559f.webp",
-   "hood": "Lachine",
-   "all_day": false,
-   "tab": "city",
-   "id": "1f4554339f9fb0efccae",
-   "about": "Ce film britannique inspiré d'une histoire vraie raconte la vie de John Davidson atteint du syndrome de Gilles de la Tourette. De son adolescence à l'âge adulte, on suit entre rire et larme la vie de cet homme d'exception.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Other city venues",
    "title": "FAB-ZINES : Zine pop-up",
    "start": "2026-12-07T14:00:00-05:00",
@@ -29722,6 +30141,28 @@
    "tab": "city",
    "id": "d5372c20a9727722f90a",
    "about": "Activité gratuite de création de zines de la FabricARThèque.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Plus fort que moi - Kirk Jones",
+   "start": "2026-12-07T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/plus-fort-que-moi-kirk-jones-115566",
+   "end": "2026-12-07T15:00:00-05:00",
+   "location": "L’Entrepôt - maison de la culture de Lachine",
+   "kind": "",
+   "free": false,
+   "price": "$6",
+   "price_lo": 6.5,
+   "genres": [
+    "Film"
+   ],
+   "image": "img/ed19f3fae0e8559f.webp",
+   "hood": "Lachine",
+   "all_day": false,
+   "tab": "city",
+   "id": "1f4554339f9fb0efccae",
+   "about": "Ce film britannique inspiré d'une histoire vraie raconte la vie de John Davidson atteint du syndrome de Gilles de la Tourette. De son adolescence à l'âge adulte, on suit entre rire et larme la vie de cet homme d'exception.",
    "added": "2026-11-26"
   },
   {
@@ -29833,27 +30274,26 @@
    "added": ""
   },
   {
-   "source": "Bibliothèques de Montréal",
-   "title": "Rencontre avec Jimmy Suzan",
+   "source": "Other city venues",
+   "title": "Séance d'information avec Service Canada - l’Assurance-emploi (AE) et le Guichet-Emplois",
    "start": "2026-12-08T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/rencontre-avec-jimmy-suzan-114936",
-   "end": "2026-12-08T19:30:00-05:00",
-   "location": "Bibliothèque de Parc-Extension",
+   "url": "https://montreal.ca/evenements/seance-dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplois-118961",
+   "end": "2026-12-08T19:45:00-05:00",
+   "location": "Centre Sanaaq",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Talks & Quizzes",
     "Art & Workshops"
    ],
-   "image": "img/da56038e278dcbac.webp",
-   "hood": "Parc-Ex",
+   "image": "img/ab4fe9748c7096f9.webp",
+   "hood": "Downtown",
    "all_day": false,
    "tab": "city",
-   "id": "e771523b006807350535",
-   "about": "Venez à la rencontre de Jimmy Suzan, auteur et illustrateur de la bande dessinée Migrasyon !",
-   "added": ""
+   "id": "0b988f6569252d2ff1c3",
+   "about": "Une représentante de Service Canada présentera les bases de l’assurance-emploi puis vous accompagnera dans la création d’un compte Guichet-Emplois Plus afin de postuler à diverses offres d’emploi.",
+   "added": "2026-11-26"
   },
   {
    "source": "Bibliothèques de Montréal",
@@ -29878,26 +30318,27 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "Séance d'information avec Service Canada - l’Assurance-emploi (AE) et le Guichet-Emplois",
+   "source": "Bibliothèques de Montréal",
+   "title": "Rencontre avec Jimmy Suzan",
    "start": "2026-12-08T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/seance-dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplois-118961",
-   "end": "2026-12-08T19:45:00-05:00",
-   "location": "Centre Sanaaq",
+   "url": "https://montreal.ca/evenements/rencontre-avec-jimmy-suzan-114936",
+   "end": "2026-12-08T19:30:00-05:00",
+   "location": "Bibliothèque de Parc-Extension",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
+    "Talks & Quizzes",
     "Art & Workshops"
    ],
-   "image": "img/ab4fe9748c7096f9.webp",
-   "hood": "Downtown",
+   "image": "img/da56038e278dcbac.webp",
+   "hood": "Parc-Ex",
    "all_day": false,
    "tab": "city",
-   "id": "0b988f6569252d2ff1c3",
-   "about": "Une représentante de Service Canada présentera les bases de l’assurance-emploi puis vous accompagnera dans la création d’un compte Guichet-Emplois Plus afin de postuler à diverses offres d’emploi.",
-   "added": "2026-11-26"
+   "id": "e771523b006807350535",
+   "about": "Venez à la rencontre de Jimmy Suzan, auteur et illustrateur de la bande dessinée Migrasyon !",
+   "added": ""
   },
   {
    "source": "Other city venues",
@@ -30097,29 +30538,6 @@
    "added": ""
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Cabarets scientifiques - Itinérance au féminin",
-   "start": "2026-12-09T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/cabarets-scientifiques-itinerance-au-feminin-122330",
-   "end": "2026-12-09T21:00:00-05:00",
-   "location": "Maison de la culture Maisonneuve",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Theatre & Shows",
-    "Talks & Quizzes"
-   ],
-   "image": "img/e1dd324a766a19c6.webp",
-   "hood": "Hochelaga",
-   "all_day": false,
-   "tab": "city",
-   "id": "739872a939761956a528",
-   "about": "Ce cabaret scientifique, de Science pour tous, nous informe sur un sujet sensible et souvent invisible. Une occasion d'en apprendre davantage sur l'itinérance chez les femmes.",
-   "added": ""
-  },
-  {
    "source": "Other city venues",
    "title": "Schulich@Bon-Pasteur - Nelson Lee, Denise Djokic et Kyoko Hashimoto",
    "start": "2026-12-09T19:30:00-05:00",
@@ -30137,26 +30555,6 @@
    "id": "f822953fe288517c08ef",
    "about": "Plongez dans un voyage musical présenté par des membres du corps professoral de l’École de musique Schulich de l’Université McGill.",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "Alexandre Forest en rodage",
-   "start": "2026-12-09T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/alexandre-forest-en-rodage-114811",
-   "end": "2026-12-09T20:45:00-05:00",
-   "location": "Maison de la culture Mercier",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/4dd68ad727a2d855.webp",
-   "hood": "Mercier",
-   "all_day": false,
-   "tab": "city",
-   "id": "4bddbe9faa5511a22479",
-   "about": "Alexandre Forest présente le rodage de son premier one man show, un univers où l’autodérision et la finesse d’esprit se rencontrent pour transformer le quotidien en une source inépuisable de rires.",
-   "added": ""
   },
   {
    "source": "Other city venues",
@@ -30181,6 +30579,49 @@
    "id": "1475406c41ade8cc5ac6",
    "about": "Venez explorer comment l’artificialité façonne l’humanité contemporaine, en suivant 5 danseurs et danseuses, une machine, une chanteuse d’opéra et un DJ à travers 3 scènes fragmentées où la technologie gouverne corps et esprit.",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Alexandre Forest en rodage",
+   "start": "2026-12-09T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/alexandre-forest-en-rodage-114811",
+   "end": "2026-12-09T20:45:00-05:00",
+   "location": "Maison de la culture Mercier",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/4dd68ad727a2d855.webp",
+   "hood": "Mercier",
+   "all_day": false,
+   "tab": "city",
+   "id": "4bddbe9faa5511a22479",
+   "about": "Alexandre Forest présente le rodage de son premier one man show, un univers où l’autodérision et la finesse d’esprit se rencontrent pour transformer le quotidien en une source inépuisable de rires.",
+   "added": ""
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Cabarets scientifiques - Itinérance au féminin",
+   "start": "2026-12-09T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/cabarets-scientifiques-itinerance-au-feminin-122330",
+   "end": "2026-12-09T21:00:00-05:00",
+   "location": "Maison de la culture Maisonneuve",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Theatre & Shows",
+    "Talks & Quizzes"
+   ],
+   "image": "img/e1dd324a766a19c6.webp",
+   "hood": "Hochelaga",
+   "all_day": false,
+   "tab": "city",
+   "id": "739872a939761956a528",
+   "about": "Ce cabaret scientifique, de Science pour tous, nous informe sur un sujet sensible et souvent invisible. Une occasion d'en apprendre davantage sur l'itinérance chez les femmes.",
+   "added": ""
   },
   {
    "source": "Other city venues",
@@ -30791,26 +31232,26 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Le loup de Noël - Edgar Bori et Bon Débarras",
+   "source": "Other city venues",
+   "title": "Broderie au poinçon (Broderie Punchneedle)",
    "start": "2026-12-12T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/le-loup-de-noel-edgar-bori-et-bon-debarras-118278",
-   "end": "2026-12-12T14:00:00-05:00",
-   "location": "Quai 5160 – Maison de la culture de Verdun",
+   "url": "https://montreal.ca/evenements/broderie-au-poincon-broderie-punchneedle-117445",
+   "end": "2026-12-12T16:00:00-05:00",
+   "location": "carrefour angrignon",
    "kind": "",
-   "free": false,
-   "price": "$7",
-   "price_lo": 7.0,
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
    "genres": [
-    "Holiday Season",
-    "Theatre & Shows"
+    "Theatre & Shows",
+    "Art & Workshops"
    ],
-   "image": "img/8642e283846ac243.webp",
-   "hood": "Verdun",
+   "image": "img/62d2f5b538f7ee59.webp",
+   "hood": "LaSalle",
    "all_day": false,
    "tab": "city",
-   "id": "1bc75909517e8cba5706",
-   "about": "Sur scène, ce conte de Claude Aubry est raconté par Edgar Bori qui nous transporte dans un Québec d’antan où la messe de minuit et le réveillon étaient au cœur des célébrations.",
+   "id": "01d820b3012e4744860e",
+   "about": "Dans cet atelier d’introduction à la technique de broderie au poinçon, les participantes apprendront les techniques requises - du transfert de patron, de la coupe et la préparation des fibres, la technique du poinçon à la finition - pour compléter une pièce murale d’environ 10 x 12 cm.",
    "added": "2026-11-28"
   },
   {
@@ -30837,26 +31278,26 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Other city venues",
-   "title": "Broderie au poinçon (Broderie Punchneedle)",
+   "source": "Maisons de la culture",
+   "title": "Le loup de Noël - Edgar Bori et Bon Débarras",
    "start": "2026-12-12T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/broderie-au-poincon-broderie-punchneedle-117445",
-   "end": "2026-12-12T16:00:00-05:00",
-   "location": "carrefour angrignon",
+   "url": "https://montreal.ca/evenements/le-loup-de-noel-edgar-bori-et-bon-debarras-118278",
+   "end": "2026-12-12T14:00:00-05:00",
+   "location": "Quai 5160 – Maison de la culture de Verdun",
    "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
+   "free": false,
+   "price": "$7",
+   "price_lo": 7.0,
    "genres": [
-    "Theatre & Shows",
-    "Art & Workshops"
+    "Holiday Season",
+    "Theatre & Shows"
    ],
-   "image": "img/62d2f5b538f7ee59.webp",
-   "hood": "LaSalle",
+   "image": "img/8642e283846ac243.webp",
+   "hood": "Verdun",
    "all_day": false,
    "tab": "city",
-   "id": "01d820b3012e4744860e",
-   "about": "Dans cet atelier d’introduction à la technique de broderie au poinçon, les participantes apprendront les techniques requises - du transfert de patron, de la coupe et la préparation des fibres, la technique du poinçon à la finition - pour compléter une pièce murale d’environ 10 x 12 cm.",
+   "id": "1bc75909517e8cba5706",
+   "about": "Sur scène, ce conte de Claude Aubry est raconté par Edgar Bori qui nous transporte dans un Québec d’antan où la messe de minuit et le réveillon étaient au cœur des célébrations.",
    "added": "2026-11-28"
   },
   {
@@ -30927,28 +31368,6 @@
   },
   {
    "source": "Maisons de la culture",
-   "title": "Lux Hodie - Le Chœur Karen Young",
-   "start": "2026-12-12T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/lux-hodie-le-choeur-karen-young-115201",
-   "end": "2026-12-12T16:15:00-05:00",
-   "location": "Maison de la culture Notre-Dame-de-Grâce – Monkland",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Classical & Choral"
-   ],
-   "image": "img/ac0f689bf034731e.webp",
-   "hood": "NDG",
-   "all_day": false,
-   "tab": "city",
-   "id": "92aae5e21f1a9d306ea0",
-   "about": "Karen Young nous fait le grand honneur d’inviter sa fille, Coral Egan, ainsi que la soprano Angèle Trudeau, la mezzo-soprano Rebecca Bain, les altos Linda Morrison et Annie Poulain, la harpiste Éveline Grégoire-Rousseau et le contrebassiste Normand Guilbeault.",
-   "added": "2026-11-28"
-  },
-  {
-   "source": "Maisons de la culture",
    "title": "La Magie de Noël - Julien Bauby et Jérôme Cattari (complet / sold out)",
    "start": "2026-12-12T15:00:00-05:00",
    "url": "https://montreal.ca/evenements/la-magie-de-noel-julien-bauby-et-jerome-cattari-108341",
@@ -30967,6 +31386,28 @@
    "tab": "city",
    "id": "d6c71685acfec9956a85",
    "about": "Le Père Noël et son inséparable lutin, Bourrasque, seront à L'Entrepôt, le 12 décembre prochain! Ne manquez pas l'occasion de les rencontrer en famille, en plus c'est gratuit!",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Lux Hodie - Le Chœur Karen Young",
+   "start": "2026-12-12T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/lux-hodie-le-choeur-karen-young-115201",
+   "end": "2026-12-12T16:15:00-05:00",
+   "location": "Maison de la culture Notre-Dame-de-Grâce – Monkland",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Classical & Choral"
+   ],
+   "image": "img/ac0f689bf034731e.webp",
+   "hood": "NDG",
+   "all_day": false,
+   "tab": "city",
+   "id": "92aae5e21f1a9d306ea0",
+   "about": "Karen Young nous fait le grand honneur d’inviter sa fille, Coral Egan, ainsi que la soprano Angèle Trudeau, la mezzo-soprano Rebecca Bain, les altos Linda Morrison et Annie Poulain, la harpiste Éveline Grégoire-Rousseau et le contrebassiste Normand Guilbeault.",
    "added": "2026-11-28"
   },
   {
@@ -31148,28 +31589,6 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "Carnet V01 : atelier de dessin et de collage inspirés d'enluminure du Moyen-Âge (complet / sold out)",
-   "start": "2026-11-28T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/carnet-v01-atelier-de-dessin-et-de-collage-inspires-denluminure-du-moyen-age-116614",
-   "end": "2026-11-28T16:00:00-05:00",
-   "location": "Centre communautaire Elgar",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/263c6b9f35e1aadf.webp",
-   "hood": "Nuns' Island",
-   "all_day": false,
-   "tab": "classes",
-   "id": "ed4e5aace2b69783bfb5",
-   "about": "L'artiste Anouk Looten propose un atelier de dessin et de collage inspiré des enluminures médiévales, pour susciter la créativité dans le cadre de Carnet V01.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Bibliothèques de Montréal",
    "title": "Atelier d'écriture de lettres au père Noël",
    "start": "2026-11-28T14:00:00-05:00",
@@ -31191,6 +31610,28 @@
    "id": "70921de423e5d26a156c",
    "about": "Dans une ambiance festive, venez écrire une lettre au père Noël à la bibliothèque!",
    "added": ""
+  },
+  {
+   "source": "Other city venues",
+   "title": "Carnet V01 : atelier de dessin et de collage inspirés d'enluminure du Moyen-Âge (complet / sold out)",
+   "start": "2026-11-28T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/carnet-v01-atelier-de-dessin-et-de-collage-inspires-denluminure-du-moyen-age-116614",
+   "end": "2026-11-28T16:00:00-05:00",
+   "location": "Centre communautaire Elgar",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/263c6b9f35e1aadf.webp",
+   "hood": "Nuns' Island",
+   "all_day": false,
+   "tab": "classes",
+   "id": "ed4e5aace2b69783bfb5",
+   "about": "L'artiste Anouk Looten propose un atelier de dessin et de collage inspiré des enluminures médiévales, pour susciter la créativité dans le cadre de Carnet V01.",
+   "added": "2026-11-26"
   },
   {
    "source": "Ateliers & Saveurs",
