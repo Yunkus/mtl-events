@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28T15:09-05:00",
+ "generated": "2026-11-28T17:58-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 484
+   "count": 477
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 331
+   "count": 332
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -24,12 +24,12 @@
   "museums": {
    "title": "Montreal Exhibitions",
    "feed": "museums.ics",
-   "count": 71
+   "count": 70
   },
   "classical": {
    "title": "Montreal Traditional",
    "feed": "classical.ics",
-   "count": 325
+   "count": 326
   },
   "city": {
    "title": "Montreal City",
@@ -44,7 +44,7 @@
   "movies": {
    "title": "Montreal Film",
    "feed": "movies.ics",
-   "count": 304
+   "count": 330
   }
  },
  "sources": {
@@ -101,7 +101,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 2,
+   "zero_streak": 3,
    "zero_alerted": false
   },
   "Dièse Onze": {
@@ -114,9 +114,9 @@
   },
   "Bistro à Jojo": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "tab": "music",
-   "last_count": 36,
+   "last_count": 37,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -141,7 +141,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 2,
+   "zero_streak": 3,
    "zero_alerted": false
   },
   "5 à Set": {
@@ -229,7 +229,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -261,7 +261,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 25,
+   "zero_streak": 26,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -301,7 +301,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 62,
+   "zero_streak": 63,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -317,7 +317,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 57,
+   "zero_streak": 58,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -337,12 +337,12 @@
    "zero_alerted": false
   },
   "Ateliers & Saveurs": {
-   "ok": true,
-   "count": 23,
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.ateliersetsaveurs.com/agenda/cours-de-cuisine",
    "tab": "classes",
+   "kept": 23,
    "last_count": 23,
-   "zero_streak": 0,
-   "zero_alerted": false
+   "fail_streak": 1
   },
   "StereoBar": {
    "ok": true,
@@ -362,10 +362,10 @@
   },
   "New City Gas": {
    "ok": true,
-   "count": 8,
+   "count": 0,
    "tab": "music",
    "last_count": 8,
-   "zero_streak": 0,
+   "zero_streak": 1,
    "zero_alerted": false
   },
   "Eastern Bloc": {
@@ -373,7 +373,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -397,7 +397,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 8,
+   "zero_streak": 9,
    "zero_alerted": true
   },
   "La Récré": {
@@ -413,7 +413,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 2,
+   "zero_streak": 3,
    "zero_alerted": false
   },
   "Trivia Nights": {
@@ -509,14 +509,14 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 62,
+   "zero_streak": 63,
    "zero_alerted": true
   },
   "Montreal Art Center": {
    "ok": true,
-   "count": 14,
+   "count": 12,
    "tab": "museums",
-   "last_count": 14,
+   "last_count": 12,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -530,9 +530,9 @@
   },
   "Salle Bourgie": {
    "ok": true,
-   "count": 82,
+   "count": 83,
    "tab": "classical",
-   "last_count": 82,
+   "last_count": 83,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -565,6 +565,14 @@
    "count": 35,
    "tab": "movies",
    "last_count": 35,
+   "zero_streak": 0,
+   "zero_alerted": false
+  },
+  "Cinémathèque québécoise": {
+   "ok": true,
+   "count": 27,
+   "tab": "movies",
+   "last_count": 27,
    "zero_streak": 0,
    "zero_alerted": false
   }
@@ -979,27 +987,6 @@
    "added": ""
   },
   {
-   "source": "New City Gas",
-   "title": "[DSTRKT] LAYTON GIORDANI",
-   "start": "2026-11-28T21:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/layton-giordani-202728/",
-   "end": "2026-11-29T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/77ee957751401a9c.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "e566e1a63a4c154fcc24",
-   "added": "2026-11-27"
-  },
-  {
    "source": "Esc",
    "title": "Church Of AlpaKa 3.0 - Techno, Psy",
    "start": "2026-11-28T21:00:00-05:00",
@@ -1213,6 +1200,29 @@
    "id": "85e6291da999506d1a1f",
    "about": "🩸⚰VAMPIRE DISKO ⚰🩸\n\nLimited advance tickets at\n\nbuytickets.at\n\nFor one November evening, Montreal descends into darkness as \"vampyres\" (don't worry, vampires aren't real...or are they?), goths, and nocturnal misfits gather on the dance floor for ...\n\n⚰† *VAMPIRE DISKO* †⚰…",
    "added": "2026-11-27"
+  },
+  {
+   "source": "New City Gas",
+   "title": "[DSTRKT] Layton Giordani",
+   "start": "2026-11-28T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/56664/",
+   "end": "2026-11-29T03:00:00-05:00",
+   "location": "New City Gas",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "",
+   "hood": "Griffintown",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "23d95af2d57e3e8b3ea9",
+   "about": "clubs",
+   "added": "2026-11-28"
   },
   {
    "source": "Bistro à Jojo",
@@ -6709,27 +6719,6 @@
    "added": "2026-11-28"
   },
   {
-   "source": "New City Gas",
-   "title": "DJ PAULY D",
-   "start": "2026-12-19T21:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/dj-pauly-d-216008/",
-   "end": "2026-12-20T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/751be238c2b8de4d.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "3212a7ff0599f3789e2f",
-   "added": "2026-11-27"
-  },
-  {
    "source": "Brutopia",
    "title": "Le Cypher X",
    "start": "2026-12-19T22:00:00-05:00",
@@ -7510,27 +7499,6 @@
    "added": "2026-11-26"
   },
   {
-   "source": "New City Gas",
-   "title": "Josh Baker, Jay Pryor",
-   "start": "2026-12-29T22:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/josh-baker-jay-pryor-211074/",
-   "end": "2026-12-30T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/ba55dfb1c75d90f3.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "dcb37b00f347abef4844",
-   "added": "2026-11-27"
-  },
-  {
    "source": "Le Red Room",
    "title": "Down2Techno",
    "start": "2026-12-30",
@@ -7615,48 +7583,6 @@
    "tab": "music",
    "id": "81aa87a72801bdeabc8d",
    "added": "2026-11-28"
-  },
-  {
-   "source": "New City Gas",
-   "title": "NYE 2027: Bakermat, Vandelux (DJ set)",
-   "start": "2026-12-31T21:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/bakermat-vandelux-dj-set-214225/",
-   "end": "2027-01-01T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/905013781b4e8fc9.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "9093d0621d0f2e51cc47",
-   "added": "2026-11-27"
-  },
-  {
-   "source": "New City Gas",
-   "title": "PAUZA, Paskal Daze, Mezz | NYE 2027",
-   "start": "2026-12-31T21:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/pauza-214314/",
-   "end": "2027-01-01T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/8111e898c1d4fdb1.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "d331956490315be88dd5",
-   "added": "2026-11-27"
   },
   {
    "source": "SAT",
@@ -9346,27 +9272,6 @@
    "added": ""
   },
   {
-   "source": "New City Gas",
-   "title": "TWINSICK",
-   "start": "2027-02-13T22:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/twinsick-206983/",
-   "end": "2027-02-14T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/1a28d38b1aa0b48d.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "2dc247f8b4acb2e2aa99",
-   "added": "2026-11-27"
-  },
-  {
    "source": "Quai des Brumes",
    "title": "ST-VALENTIN – Joe Evil Piano Show avec Vincent Peake + Steve & Ginie Jackson (Soirée Candle Punk)",
    "start": "2027-02-14T21:00:00-05:00",
@@ -9639,27 +9544,6 @@
    "tab": "music",
    "id": "ac3c3a390ffbaea7b7ee",
    "added": ""
-  },
-  {
-   "source": "New City Gas",
-   "title": "ELY OAKS",
-   "start": "2027-02-27T22:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/ely-oaks-207891/",
-   "end": "2027-02-28T03:00:00-05:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/2eb5aeed7f07683f.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "0bc63f97026ea3699a0e",
-   "added": "2026-11-27"
   },
   {
    "source": "Newspeak",
@@ -9945,27 +9829,6 @@
    "tab": "music",
    "id": "595b3e87cd0075e03783",
    "added": ""
-  },
-  {
-   "source": "New City Gas",
-   "title": "D.O.D",
-   "start": "2027-03-13T22:00:00-05:00",
-   "url": "https://newcitygas.com/en/event/d-o-d-211258/",
-   "end": "2027-03-14T03:00:00-04:00",
-   "location": "New City Gas, 950 rue Ottawa",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/7857851c4d042210.webp",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "music",
-   "id": "994417a4178055745341",
-   "added": "2026-11-27"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -16402,6 +16265,28 @@
    "added": ""
   },
   {
+   "source": "Bistro à Jojo",
+   "title": "Caleb Taylor",
+   "start": "2026-12-19T17:00:00-05:00",
+   "url": "",
+   "end": "2026-12-19T21:00:00-05:00",
+   "location": "Bistro à Jojo, 1627 rue St-Denis",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "bars",
+   "id": "de2481dbea28f224f52e",
+   "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Bootlegger",
    "title": "Friday & Saturday DJ Nights",
    "start": "2026-12-19T21:00:00-05:00",
@@ -20366,25 +20251,6 @@
    "added": ""
   },
   {
-   "source": "Montreal Art Center",
-   "title": "Emerging Artists Exhibition",
-   "start": "2026-11-14",
-   "url": "https://www.montrealartcenter.com/our-events",
-   "end": "2026-11-28",
-   "location": "Montreal Art Center, 1844 rue William",
-   "kind": "exhibition",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "",
-   "hood": "Griffintown",
-   "all_day": true,
-   "tab": "museums",
-   "id": "684acfa632d07ee5b7f3",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Musées Montréal",
    "title": "Anne Kahane: Structures",
    "start": "2026-11-19",
@@ -24092,6 +23958,28 @@
    "id": "3fcf8cee86d1d796af90",
    "about": "Concert presented at Salle Wilfrid-Pelletier in February 2027. Reserve your tickets on the Place des Arts official website!",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Salle Bourgie",
+   "title": "Master Class - Mireille Lebel voice",
+   "start": "2027-02-15T11:00:00-05:00",
+   "url": "https://www.mbam.qc.ca/en/activities/master-class-mireille-lebel-voice-1/",
+   "end": null,
+   "location": "Bourgie Hall, 1339 rue Sherbrooke O",
+   "kind": "",
+   "free": false,
+   "price": "$10",
+   "price_lo": 10.0,
+   "genres": [
+    "Choral & Vocal"
+   ],
+   "image": "img/d66167d25a40f180.webp",
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "30b7d5b64817297a3a5d",
+   "about": "The renowned soprano Mireille Lebel shares her expertise and coaches advanced students in a public masterclass for voice. A great opportunity to witness how a high-level musical education unfolds and to approach the chamber music repertoire in a different way. The ticket is for attending the master class only. Participants will be selected by Bourgie Hall.",
+   "added": "2026-11-28"
   },
   {
    "source": "McGill Schulich",
@@ -28416,29 +28304,6 @@
   },
   {
    "source": "Maisons de la culture",
-   "title": "L'Étoile vagabonde - La Nef",
-   "start": "2026-11-29T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/letoile-vagabonde-la-nef-116259",
-   "end": "2026-11-29T15:00:00-05:00",
-   "location": "Maison de la culture Maisonneuve",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Theatre & Shows",
-    "Film"
-   ],
-   "image": "img/bd32f61f9b548c6f.webp",
-   "hood": "Hochelaga",
-   "all_day": false,
-   "tab": "city",
-   "id": "2287e963278c1ab9d008",
-   "about": "Dans ce conte hivernal, les musiciens tissent un univers sonore unique, où des mélodies envoûtantes et des rythmes entraînants prennent vie et font vibrer le cœur des enfants de tous âges. Un spectacle immersif conjuguant musique et conte, appuyé par la projection de paysages oniriques du Québec.",
-   "added": ""
-  },
-  {
-   "source": "Maisons de la culture",
    "title": "Bidule man - Théâtre à Tempo",
    "start": "2026-11-29T14:00:00-05:00",
    "url": "https://montreal.ca/evenements/bidule-man-theatre-tempo-114806",
@@ -28461,29 +28326,27 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "SPIN - Sacré Tympan",
-   "start": "2026-11-29T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/spin-sacre-tympan-119151",
-   "end": "2026-11-29T16:00:00-05:00",
-   "location": "Centre Sanaaq",
+   "source": "Maisons de la culture",
+   "title": "L'Étoile vagabonde - La Nef",
+   "start": "2026-11-29T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/letoile-vagabonde-la-nef-116259",
+   "end": "2026-11-29T15:00:00-05:00",
+   "location": "Maison de la culture Maisonneuve",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Classical & Choral",
-    "Rock & Indie",
-    "Pop & Throwback",
-    "Theatre & Shows"
+    "Theatre & Shows",
+    "Film"
    ],
-   "image": "img/27174f84671e64c1.webp",
-   "hood": "Downtown",
+   "image": "img/bd32f61f9b548c6f.webp",
+   "hood": "Hochelaga",
    "all_day": false,
    "tab": "city",
-   "id": "25a2a7f50c68eb708177",
-   "about": "Cette pièce de théâtre musical s'adressant aux jeunes de 9 à 12 ans est comme un opéra rock-pop éclaté. Tout est chanté. C’est musical, c’est ludique et aussi porteur d’une réflexion pertinente sur l’anxiété que peuvent vivre des jeunes (et aussi des adultes) à notre époque.",
-   "added": "2026-11-26"
+   "id": "2287e963278c1ab9d008",
+   "about": "Dans ce conte hivernal, les musiciens tissent un univers sonore unique, où des mélodies envoûtantes et des rythmes entraînants prennent vie et font vibrer le cœur des enfants de tous âges. Un spectacle immersif conjuguant musique et conte, appuyé par la projection de paysages oniriques du Québec.",
+   "added": ""
   },
   {
    "source": "Other city venues",
@@ -28550,6 +28413,31 @@
    "id": "59e409415a534e06363b",
    "about": "« Beatlemania Big Band » revisite les classiques des Beatles en leur donnant la puissance et la sophistication d’un big band jazz.",
    "added": ""
+  },
+  {
+   "source": "Other city venues",
+   "title": "SPIN - Sacré Tympan",
+   "start": "2026-11-29T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/spin-sacre-tympan-119151",
+   "end": "2026-11-29T16:00:00-05:00",
+   "location": "Centre Sanaaq",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Classical & Choral",
+    "Rock & Indie",
+    "Pop & Throwback",
+    "Theatre & Shows"
+   ],
+   "image": "img/27174f84671e64c1.webp",
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "city",
+   "id": "25a2a7f50c68eb708177",
+   "about": "Cette pièce de théâtre musical s'adressant aux jeunes de 9 à 12 ans est comme un opéra rock-pop éclaté. Tout est chanté. C’est musical, c’est ludique et aussi porteur d’une réflexion pertinente sur l’anxiété que peuvent vivre des jeunes (et aussi des adultes) à notre époque.",
+   "added": "2026-11-26"
   },
   {
    "source": "Other city venues",
@@ -28972,28 +28860,6 @@
   },
   {
    "source": "Other city venues",
-   "title": "MUJER - Flavia Garcia et José Maria Gianelli",
-   "start": "2026-12-02T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/mujer-flavia-garcia-et-jose-maria-gianelli-119150",
-   "end": "2026-12-02T21:00:00-05:00",
-   "location": "Centre Sanaaq",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Talks & Quizzes"
-   ],
-   "image": "img/40229feb7592c012.webp",
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "city",
-   "id": "c57e826106fa18c384c6",
-   "about": "Flavia Garcia, poète, autrice-compositrice-interprète, et José Maria Gianelli, pianiste et auteur-compositeur, proposent un spectacle musical qui revisite les rythmes du folklore argentin, mêlés aux accents du tango, de la milonga, du candombe.",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Other city venues",
    "title": "La guitare de Schubert et Paganini - Ensemble l'Atelier Romantique",
    "start": "2026-12-02T19:30:00-05:00",
    "url": "https://montreal.ca/evenements/la-guitare-de-schubert-et-paganini-ensemble-latelier-romantique-116954",
@@ -29013,6 +28879,28 @@
    "tab": "city",
    "id": "8d382a2be73744aa8f93",
    "about": "Ne manquez pas cette chance de découvrir la guitare sous un nouveau jour.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Other city venues",
+   "title": "MUJER - Flavia Garcia et José Maria Gianelli",
+   "start": "2026-12-02T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/mujer-flavia-garcia-et-jose-maria-gianelli-119150",
+   "end": "2026-12-02T21:00:00-05:00",
+   "location": "Centre Sanaaq",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "img/40229feb7592c012.webp",
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "city",
+   "id": "c57e826106fa18c384c6",
+   "about": "Flavia Garcia, poète, autrice-compositrice-interprète, et José Maria Gianelli, pianiste et auteur-compositeur, proposent un spectacle musical qui revisite les rythmes du folklore argentin, mêlés aux accents du tango, de la milonga, du candombe.",
    "added": "2026-11-26"
   },
   {
@@ -29101,27 +28989,6 @@
    "added": "2026-11-26"
   },
   {
-   "source": "Other city venues",
-   "title": "Marie Denise Pelletier - Noël, parle‑moi",
-   "start": "2026-12-03T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/marie-denise-pelletier-noel-parle-moi-119285",
-   "end": null,
-   "location": "Salle de spectacle de l’église Jean XXIII",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Holiday Season"
-   ],
-   "image": "img/736881ef640e4b21.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "1f4e51d5791c7dcb5222",
-   "about": "Depuis la parution de son album Noël, Parle-moi en 2005, Marie Denise Pelletier a instauré une véritable tradition.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Maisons de la culture",
    "title": "La ferme ou comment nourrir un futur intelligent ATSA",
    "start": "2026-12-03T19:30:00-05:00",
@@ -29144,6 +29011,27 @@
    "id": "fe4f58e00ec86e33fb91",
    "about": "La FERME ou comment nourrir un futur intelligent est une pièce de théâtre documentaire qui dénonce avec humour et poésie les impacts non choisis de l'intelligence artificielle dans nos vies. Public : 14 ans et +",
    "added": ""
+  },
+  {
+   "source": "Other city venues",
+   "title": "Marie Denise Pelletier - Noël, parle‑moi",
+   "start": "2026-12-03T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/marie-denise-pelletier-noel-parle-moi-119285",
+   "end": null,
+   "location": "Salle de spectacle de l’église Jean XXIII",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Holiday Season"
+   ],
+   "image": "img/736881ef640e4b21.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "1f4e51d5791c7dcb5222",
+   "about": "Depuis la parution de son album Noël, Parle-moi en 2005, Marie Denise Pelletier a instauré une véritable tradition.",
+   "added": "2026-11-26"
   },
   {
    "source": "Maisons de la culture",
@@ -29414,6 +29302,29 @@
    "added": ""
   },
   {
+   "source": "Bibliothèques de Montréal",
+   "title": "Le thé : Conférence et dégustation",
+   "start": "2026-12-05T10:30:00-05:00",
+   "url": "https://montreal.ca/evenements/le-conference-et-degustation-113315",
+   "end": "2026-12-05T12:00:00-05:00",
+   "location": "Bibliothèque de Parc-Extension",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes",
+    "Food & Drink"
+   ],
+   "image": "img/6269536e4a6a2342.webp",
+   "hood": "Parc-Ex",
+   "all_day": false,
+   "tab": "city",
+   "id": "07b141bd2d6d160d33a4",
+   "about": "Vous voulez tout savoir sur le thé ?",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Other city venues",
    "title": "Introduction à la machine à coudre",
    "start": "2026-12-05T10:30:00-05:00",
@@ -29582,25 +29493,6 @@
   },
   {
    "source": "Other city venues",
-   "title": "Rencontre informelle avec Hervé Mbelo",
-   "start": "2026-12-05T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/rencontre-informelle-avec-herve-mbelo-120851",
-   "end": "2026-12-05T17:00:00-05:00",
-   "location": "Galerie d’Outremont",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/3791545ac470025c.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "d43992aa4d0ec6969293",
-   "about": "Rencontrez Hervé Mbelo à la Galerie d’Outremont pour échanger autour de sa démarche artistique.",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Other city venues",
    "title": "Étoile vagabonde - Compagnie musicale La Nef",
    "start": "2026-12-05T14:00:00-05:00",
    "url": "https://montreal.ca/evenements/etoile-vagabonde-compagnie-musicale-la-nef-119149",
@@ -29619,6 +29511,25 @@
    "tab": "city",
    "id": "bf8463243dcad9cb9d4d",
    "about": "Assistez en famille à un conte musical pour enfants avec vidéo pour les enfants de 4 à 9 ans, dans lequel Gabriel est guidé par une étoile mystérieuse et se lance dans une aventure fantastique à travers la prairie et les forêts enneigées.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Other city venues",
+   "title": "Rencontre informelle avec Hervé Mbelo",
+   "start": "2026-12-05T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/rencontre-informelle-avec-herve-mbelo-120851",
+   "end": "2026-12-05T17:00:00-05:00",
+   "location": "Galerie d’Outremont",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/3791545ac470025c.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "d43992aa4d0ec6969293",
+   "about": "Rencontrez Hervé Mbelo à la Galerie d’Outremont pour échanger autour de sa démarche artistique.",
    "added": "2026-11-26"
   },
   {
@@ -29666,6 +29577,29 @@
    "added": ""
   },
   {
+   "source": "Maisons de la culture",
+   "title": "18.015 - Nouena Danse",
+   "start": "2026-12-05T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/18015-nouena-danse-117462",
+   "end": "2026-12-05T16:15:00-05:00",
+   "location": "Maison de la culture Janine-Sutto",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Pop & Throwback",
+    "Dance"
+   ],
+   "image": "img/1abfecb4f7857f77.webp",
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "3fc85464ec2c113adb3c",
+   "about": "Entre danse, installation et expérience humaine, 18.015 – la masse molaire de l’eau – est un hommage à l’interconnexion du vivant.",
+   "added": ""
+  },
+  {
    "source": "Other city venues",
    "title": "Créer une courte bande dessinée",
    "start": "2026-12-05T15:00:00-05:00",
@@ -29706,29 +29640,6 @@
    "tab": "city",
    "id": "8969c605090a09e68316",
    "about": "Venez voir une pièce de théâtre cosmique, qui vous emmènera à la découverte d'êtres fabuleux!",
-   "added": ""
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "18.015 - Nouena Danse",
-   "start": "2026-12-05T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/18015-nouena-danse-117462",
-   "end": "2026-12-05T16:15:00-05:00",
-   "location": "Maison de la culture Janine-Sutto",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Pop & Throwback",
-    "Dance"
-   ],
-   "image": "img/1abfecb4f7857f77.webp",
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "3fc85464ec2c113adb3c",
-   "about": "Entre danse, installation et expérience humaine, 18.015 – la masse molaire de l’eau – est un hommage à l’interconnexion du vivant.",
    "added": ""
   },
   {
@@ -29867,29 +29778,6 @@
   },
   {
    "source": "Other city venues",
-   "title": "Fabrication de couronnes des fêtes",
-   "start": "2026-12-06T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/fabrication-de-couronnes-des-fetes-120546",
-   "end": "2026-12-06T16:00:00-05:00",
-   "location": "Place des Montréalaises",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Holiday Season",
-    "Markets & Fairs"
-   ],
-   "image": "img/24b6dcd0ea23b581.webp",
-   "hood": "Quartier des spectacles",
-   "all_day": false,
-   "tab": "city",
-   "id": "87b1f61acaaba1a8f458",
-   "about": "Et si cette année vous réalisiez votre propre couronne du temps des fêtes ?",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Other city venues",
    "title": "Des semis à l’assiette",
    "start": "2026-12-06T13:00:00-05:00",
    "url": "https://montreal.ca/evenements/des-semis-lassiette-120677",
@@ -29910,45 +29798,26 @@
   },
   {
    "source": "Other city venues",
-   "title": "Tous les matins d’Elinor - Elinor Frey",
-   "start": "2026-12-06T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/tous-les-matins-delinor-elinor-frey-118447",
-   "end": "2026-12-06T15:15:00-05:00",
-   "location": "Centre des loisirs de Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/56dd3aaab4c76f9d.webp",
-   "hood": "Saint-Laurent",
-   "all_day": false,
-   "tab": "city",
-   "id": "11168fbb434aeda405d2",
-   "about": "Seule sur scène, entourée d’instruments à cordes, Elinor Frey nous invite à découvrir leur personnalité distincte et leurs couleurs tout en relatant l’histoire de chacun d’eux.",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Bibliothèques de Montréal",
-   "title": "Club de lecture féministe (séance de décembre)",
-   "start": "2026-12-06T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/club-de-lecture-feministe-seance-de-decembre-120011",
+   "title": "Fabrication de couronnes des fêtes",
+   "start": "2026-12-06T13:00:00-05:00",
+   "url": "https://montreal.ca/evenements/fabrication-de-couronnes-des-fetes-120546",
    "end": "2026-12-06T16:00:00-05:00",
-   "location": "Bibliothèque Père-Ambroise",
+   "location": "Place des Montréalaises",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Talks & Quizzes"
+    "Holiday Season",
+    "Markets & Fairs"
    ],
-   "image": "img/ac7824c0b8bd5c30.webp",
-   "hood": "Centre-Sud",
+   "image": "img/24b6dcd0ea23b581.webp",
+   "hood": "Quartier des spectacles",
    "all_day": false,
    "tab": "city",
-   "id": "ae1c1d4485712856e4b8",
-   "about": "Nouveau club de lecture sous le thème des imaginaires féminins et féministes ! Venez (re)découvrir des œuvres d'autrices à l'imagination débordante.",
-   "added": ""
+   "id": "87b1f61acaaba1a8f458",
+   "about": "Et si cette année vous réalisiez votre propre couronne du temps des fêtes ?",
+   "added": "2026-11-26"
   },
   {
    "source": "Maisons de la culture",
@@ -29993,6 +29862,48 @@
    "tab": "city",
    "id": "5e96d7625c31841e7ade",
    "about": "Visite guidée de l'exposition en présence de l'artiste",
+   "added": ""
+  },
+  {
+   "source": "Other city venues",
+   "title": "Tous les matins d’Elinor - Elinor Frey",
+   "start": "2026-12-06T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/tous-les-matins-delinor-elinor-frey-118447",
+   "end": "2026-12-06T15:15:00-05:00",
+   "location": "Centre des loisirs de Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/56dd3aaab4c76f9d.webp",
+   "hood": "Saint-Laurent",
+   "all_day": false,
+   "tab": "city",
+   "id": "11168fbb434aeda405d2",
+   "about": "Seule sur scène, entourée d’instruments à cordes, Elinor Frey nous invite à découvrir leur personnalité distincte et leurs couleurs tout en relatant l’histoire de chacun d’eux.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Bibliothèques de Montréal",
+   "title": "Club de lecture féministe (séance de décembre)",
+   "start": "2026-12-06T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/club-de-lecture-feministe-seance-de-decembre-120011",
+   "end": "2026-12-06T16:00:00-05:00",
+   "location": "Bibliothèque Père-Ambroise",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "img/ac7824c0b8bd5c30.webp",
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "ae1c1d4485712856e4b8",
+   "about": "Nouveau club de lecture sous le thème des imaginaires féminins et féministes ! Venez (re)découvrir des œuvres d'autrices à l'imagination débordante.",
    "added": ""
   },
   {
@@ -30122,28 +30033,6 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "FAB-ZINES : Zine pop-up",
-   "start": "2026-12-07T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/fab-zines-zine-pop-119677",
-   "end": "2026-12-07T16:00:00-05:00",
-   "location": "FabricARThèque du Vieux-Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Pop & Throwback",
-    "Art & Workshops"
-   ],
-   "image": "img/776e49a4d8638758.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "d5372c20a9727722f90a",
-   "about": "Activité gratuite de création de zines de la FabricARThèque.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Maisons de la culture",
    "title": "Plus fort que moi - Kirk Jones",
    "start": "2026-12-07T14:00:00-05:00",
@@ -30163,6 +30052,28 @@
    "tab": "city",
    "id": "1f4554339f9fb0efccae",
    "about": "Ce film britannique inspiré d'une histoire vraie raconte la vie de John Davidson atteint du syndrome de Gilles de la Tourette. De son adolescence à l'âge adulte, on suit entre rire et larme la vie de cet homme d'exception.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Other city venues",
+   "title": "FAB-ZINES : Zine pop-up",
+   "start": "2026-12-07T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/fab-zines-zine-pop-119677",
+   "end": "2026-12-07T16:00:00-05:00",
+   "location": "FabricARThèque du Vieux-Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Pop & Throwback",
+    "Art & Workshops"
+   ],
+   "image": "img/776e49a4d8638758.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "d5372c20a9727722f90a",
+   "about": "Activité gratuite de création de zines de la FabricARThèque.",
    "added": "2026-11-26"
   },
   {
@@ -30274,26 +30185,27 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "Séance d'information avec Service Canada - l’Assurance-emploi (AE) et le Guichet-Emplois",
+   "source": "Bibliothèques de Montréal",
+   "title": "Rencontre avec Jimmy Suzan",
    "start": "2026-12-08T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/seance-dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplois-118961",
-   "end": "2026-12-08T19:45:00-05:00",
-   "location": "Centre Sanaaq",
+   "url": "https://montreal.ca/evenements/rencontre-avec-jimmy-suzan-114936",
+   "end": "2026-12-08T19:30:00-05:00",
+   "location": "Bibliothèque de Parc-Extension",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
+    "Talks & Quizzes",
     "Art & Workshops"
    ],
-   "image": "img/ab4fe9748c7096f9.webp",
-   "hood": "Downtown",
+   "image": "img/da56038e278dcbac.webp",
+   "hood": "Parc-Ex",
    "all_day": false,
    "tab": "city",
-   "id": "0b988f6569252d2ff1c3",
-   "about": "Une représentante de Service Canada présentera les bases de l’assurance-emploi puis vous accompagnera dans la création d’un compte Guichet-Emplois Plus afin de postuler à diverses offres d’emploi.",
-   "added": "2026-11-26"
+   "id": "e771523b006807350535",
+   "about": "Venez à la rencontre de Jimmy Suzan, auteur et illustrateur de la bande dessinée Migrasyon !",
+   "added": ""
   },
   {
    "source": "Bibliothèques de Montréal",
@@ -30318,48 +30230,25 @@
    "added": ""
   },
   {
-   "source": "Bibliothèques de Montréal",
-   "title": "Rencontre avec Jimmy Suzan",
-   "start": "2026-12-08T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/rencontre-avec-jimmy-suzan-114936",
-   "end": "2026-12-08T19:30:00-05:00",
-   "location": "Bibliothèque de Parc-Extension",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Talks & Quizzes",
-    "Art & Workshops"
-   ],
-   "image": "img/da56038e278dcbac.webp",
-   "hood": "Parc-Ex",
-   "all_day": false,
-   "tab": "city",
-   "id": "e771523b006807350535",
-   "about": "Venez à la rencontre de Jimmy Suzan, auteur et illustrateur de la bande dessinée Migrasyon !",
-   "added": ""
-  },
-  {
    "source": "Other city venues",
-   "title": "Ciné‑Rencontres Wapikoni – Voix autochtones en courts métrages",
-   "start": "2026-12-08T18:30:00-05:00",
-   "url": "https://montreal.ca/evenements/cine-rencontres-wapikoni-voix-autochtones-en-courts-metrages-119420",
-   "end": "2026-12-08T20:00:00-05:00",
+   "title": "Séance d'information avec Service Canada - l’Assurance-emploi (AE) et le Guichet-Emplois",
+   "start": "2026-12-08T18:00:00-05:00",
+   "url": "https://montreal.ca/evenements/seance-dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplois-118961",
+   "end": "2026-12-08T19:45:00-05:00",
    "location": "Centre Sanaaq",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Film"
+    "Art & Workshops"
    ],
-   "image": "img/a999f7d4473ff6fc.webp",
+   "image": "img/ab4fe9748c7096f9.webp",
    "hood": "Downtown",
    "all_day": false,
    "tab": "city",
-   "id": "2cea172c7f4b5aaa9d77",
-   "about": "Projections mettant en valeur les récits autochtones contemporains et le travail de cinéastes émergent(e)s.",
+   "id": "0b988f6569252d2ff1c3",
+   "about": "Une représentante de Service Canada présentera les bases de l’assurance-emploi puis vous accompagnera dans la création d’un compte Guichet-Emplois Plus afin de postuler à diverses offres d’emploi.",
    "added": "2026-11-26"
   },
   {
@@ -30538,6 +30427,29 @@
    "added": ""
   },
   {
+   "source": "Maisons de la culture",
+   "title": "Cabarets scientifiques - Itinérance au féminin",
+   "start": "2026-12-09T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/cabarets-scientifiques-itinerance-au-feminin-122330",
+   "end": "2026-12-09T21:00:00-05:00",
+   "location": "Maison de la culture Maisonneuve",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Theatre & Shows",
+    "Talks & Quizzes"
+   ],
+   "image": "img/e1dd324a766a19c6.webp",
+   "hood": "Hochelaga",
+   "all_day": false,
+   "tab": "city",
+   "id": "739872a939761956a528",
+   "about": "Ce cabaret scientifique, de Science pour tous, nous informe sur un sujet sensible et souvent invisible. Une occasion d'en apprendre davantage sur l'itinérance chez les femmes.",
+   "added": ""
+  },
+  {
    "source": "Other city venues",
    "title": "Schulich@Bon-Pasteur - Nelson Lee, Denise Djokic et Kyoko Hashimoto",
    "start": "2026-12-09T19:30:00-05:00",
@@ -30555,6 +30467,26 @@
    "id": "f822953fe288517c08ef",
    "about": "Plongez dans un voyage musical présenté par des membres du corps professoral de l’École de musique Schulich de l’Université McGill.",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Alexandre Forest en rodage",
+   "start": "2026-12-09T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/alexandre-forest-en-rodage-114811",
+   "end": "2026-12-09T20:45:00-05:00",
+   "location": "Maison de la culture Mercier",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/4dd68ad727a2d855.webp",
+   "hood": "Mercier",
+   "all_day": false,
+   "tab": "city",
+   "id": "4bddbe9faa5511a22479",
+   "about": "Alexandre Forest présente le rodage de son premier one man show, un univers où l’autodérision et la finesse d’esprit se rencontrent pour transformer le quotidien en une source inépuisable de rires.",
+   "added": ""
   },
   {
    "source": "Other city venues",
@@ -30579,49 +30511,6 @@
    "id": "1475406c41ade8cc5ac6",
    "about": "Venez explorer comment l’artificialité façonne l’humanité contemporaine, en suivant 5 danseurs et danseuses, une machine, une chanteuse d’opéra et un DJ à travers 3 scènes fragmentées où la technologie gouverne corps et esprit.",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "Alexandre Forest en rodage",
-   "start": "2026-12-09T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/alexandre-forest-en-rodage-114811",
-   "end": "2026-12-09T20:45:00-05:00",
-   "location": "Maison de la culture Mercier",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/4dd68ad727a2d855.webp",
-   "hood": "Mercier",
-   "all_day": false,
-   "tab": "city",
-   "id": "4bddbe9faa5511a22479",
-   "about": "Alexandre Forest présente le rodage de son premier one man show, un univers où l’autodérision et la finesse d’esprit se rencontrent pour transformer le quotidien en une source inépuisable de rires.",
-   "added": ""
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "Cabarets scientifiques - Itinérance au féminin",
-   "start": "2026-12-09T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/cabarets-scientifiques-itinerance-au-feminin-122330",
-   "end": "2026-12-09T21:00:00-05:00",
-   "location": "Maison de la culture Maisonneuve",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Theatre & Shows",
-    "Talks & Quizzes"
-   ],
-   "image": "img/e1dd324a766a19c6.webp",
-   "hood": "Hochelaga",
-   "all_day": false,
-   "tab": "city",
-   "id": "739872a939761956a528",
-   "about": "Ce cabaret scientifique, de Science pour tous, nous informe sur un sujet sensible et souvent invisible. Une occasion d'en apprendre davantage sur l'itinérance chez les femmes.",
-   "added": ""
   },
   {
    "source": "Other city venues",
@@ -31232,26 +31121,26 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Other city venues",
-   "title": "Broderie au poinçon (Broderie Punchneedle)",
+   "source": "Maisons de la culture",
+   "title": "Le loup de Noël - Edgar Bori et Bon Débarras",
    "start": "2026-12-12T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/broderie-au-poincon-broderie-punchneedle-117445",
-   "end": "2026-12-12T16:00:00-05:00",
-   "location": "carrefour angrignon",
+   "url": "https://montreal.ca/evenements/le-loup-de-noel-edgar-bori-et-bon-debarras-118278",
+   "end": "2026-12-12T14:00:00-05:00",
+   "location": "Quai 5160 – Maison de la culture de Verdun",
    "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
+   "free": false,
+   "price": "$7",
+   "price_lo": 7.0,
    "genres": [
-    "Theatre & Shows",
-    "Art & Workshops"
+    "Holiday Season",
+    "Theatre & Shows"
    ],
-   "image": "img/62d2f5b538f7ee59.webp",
-   "hood": "LaSalle",
+   "image": "img/8642e283846ac243.webp",
+   "hood": "Verdun",
    "all_day": false,
    "tab": "city",
-   "id": "01d820b3012e4744860e",
-   "about": "Dans cet atelier d’introduction à la technique de broderie au poinçon, les participantes apprendront les techniques requises - du transfert de patron, de la coupe et la préparation des fibres, la technique du poinçon à la finition - pour compléter une pièce murale d’environ 10 x 12 cm.",
+   "id": "1bc75909517e8cba5706",
+   "about": "Sur scène, ce conte de Claude Aubry est raconté par Edgar Bori qui nous transporte dans un Québec d’antan où la messe de minuit et le réveillon étaient au cœur des célébrations.",
    "added": "2026-11-28"
   },
   {
@@ -31278,26 +31167,26 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Le loup de Noël - Edgar Bori et Bon Débarras",
+   "source": "Other city venues",
+   "title": "Broderie au poinçon (Broderie Punchneedle)",
    "start": "2026-12-12T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/le-loup-de-noel-edgar-bori-et-bon-debarras-118278",
-   "end": "2026-12-12T14:00:00-05:00",
-   "location": "Quai 5160 – Maison de la culture de Verdun",
+   "url": "https://montreal.ca/evenements/broderie-au-poincon-broderie-punchneedle-117445",
+   "end": "2026-12-12T16:00:00-05:00",
+   "location": "carrefour angrignon",
    "kind": "",
-   "free": false,
-   "price": "$7",
-   "price_lo": 7.0,
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
    "genres": [
-    "Holiday Season",
-    "Theatre & Shows"
+    "Theatre & Shows",
+    "Art & Workshops"
    ],
-   "image": "img/8642e283846ac243.webp",
-   "hood": "Verdun",
+   "image": "img/62d2f5b538f7ee59.webp",
+   "hood": "LaSalle",
    "all_day": false,
    "tab": "city",
-   "id": "1bc75909517e8cba5706",
-   "about": "Sur scène, ce conte de Claude Aubry est raconté par Edgar Bori qui nous transporte dans un Québec d’antan où la messe de minuit et le réveillon étaient au cœur des célébrations.",
+   "id": "01d820b3012e4744860e",
+   "about": "Dans cet atelier d’introduction à la technique de broderie au poinçon, les participantes apprendront les techniques requises - du transfert de patron, de la coupe et la préparation des fibres, la technique du poinçon à la finition - pour compléter une pièce murale d’environ 10 x 12 cm.",
    "added": "2026-11-28"
   },
   {
@@ -31368,28 +31257,6 @@
   },
   {
    "source": "Maisons de la culture",
-   "title": "La Magie de Noël - Julien Bauby et Jérôme Cattari (complet / sold out)",
-   "start": "2026-12-12T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/la-magie-de-noel-julien-bauby-et-jerome-cattari-108341",
-   "end": "2026-12-12T16:00:00-05:00",
-   "location": "L’Entrepôt - maison de la culture de Lachine",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Holiday Season"
-   ],
-   "image": "img/4d9d6164fda4713d.webp",
-   "hood": "Lachine",
-   "all_day": false,
-   "tab": "city",
-   "id": "d6c71685acfec9956a85",
-   "about": "Le Père Noël et son inséparable lutin, Bourrasque, seront à L'Entrepôt, le 12 décembre prochain! Ne manquez pas l'occasion de les rencontrer en famille, en plus c'est gratuit!",
-   "added": "2026-11-28"
-  },
-  {
-   "source": "Maisons de la culture",
    "title": "Lux Hodie - Le Chœur Karen Young",
    "start": "2026-12-12T15:00:00-05:00",
    "url": "https://montreal.ca/evenements/lux-hodie-le-choeur-karen-young-115201",
@@ -31408,6 +31275,28 @@
    "tab": "city",
    "id": "92aae5e21f1a9d306ea0",
    "about": "Karen Young nous fait le grand honneur d’inviter sa fille, Coral Egan, ainsi que la soprano Angèle Trudeau, la mezzo-soprano Rebecca Bain, les altos Linda Morrison et Annie Poulain, la harpiste Éveline Grégoire-Rousseau et le contrebassiste Normand Guilbeault.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "La Magie de Noël - Julien Bauby et Jérôme Cattari (complet / sold out)",
+   "start": "2026-12-12T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/la-magie-de-noel-julien-bauby-et-jerome-cattari-108341",
+   "end": "2026-12-12T16:00:00-05:00",
+   "location": "L’Entrepôt - maison de la culture de Lachine",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Holiday Season"
+   ],
+   "image": "img/4d9d6164fda4713d.webp",
+   "hood": "Lachine",
+   "all_day": false,
+   "tab": "city",
+   "id": "d6c71685acfec9956a85",
+   "about": "Le Père Noël et son inséparable lutin, Bourrasque, seront à L'Entrepôt, le 12 décembre prochain! Ne manquez pas l'occasion de les rencontrer en famille, en plus c'est gratuit!",
    "added": "2026-11-28"
   },
   {
@@ -31589,6 +31478,28 @@
    "added": ""
   },
   {
+   "source": "Other city venues",
+   "title": "Carnet V01 : atelier de dessin et de collage inspirés d'enluminure du Moyen-Âge (complet / sold out)",
+   "start": "2026-11-28T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/carnet-v01-atelier-de-dessin-et-de-collage-inspires-denluminure-du-moyen-age-116614",
+   "end": "2026-11-28T16:00:00-05:00",
+   "location": "Centre communautaire Elgar",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/263c6b9f35e1aadf.webp",
+   "hood": "Nuns' Island",
+   "all_day": false,
+   "tab": "classes",
+   "id": "ed4e5aace2b69783bfb5",
+   "about": "L'artiste Anouk Looten propose un atelier de dessin et de collage inspiré des enluminures médiévales, pour susciter la créativité dans le cadre de Carnet V01.",
+   "added": "2026-11-26"
+  },
+  {
    "source": "Bibliothèques de Montréal",
    "title": "Atelier d'écriture de lettres au père Noël",
    "start": "2026-11-28T14:00:00-05:00",
@@ -31610,28 +31521,6 @@
    "id": "70921de423e5d26a156c",
    "about": "Dans une ambiance festive, venez écrire une lettre au père Noël à la bibliothèque!",
    "added": ""
-  },
-  {
-   "source": "Other city venues",
-   "title": "Carnet V01 : atelier de dessin et de collage inspirés d'enluminure du Moyen-Âge (complet / sold out)",
-   "start": "2026-11-28T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/carnet-v01-atelier-de-dessin-et-de-collage-inspires-denluminure-du-moyen-age-116614",
-   "end": "2026-11-28T16:00:00-05:00",
-   "location": "Centre communautaire Elgar",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/263c6b9f35e1aadf.webp",
-   "hood": "Nuns' Island",
-   "all_day": false,
-   "tab": "classes",
-   "id": "ed4e5aace2b69783bfb5",
-   "about": "L'artiste Anouk Looten propose un atelier de dessin et de collage inspiré des enluminures médiévales, pour susciter la créativité dans le cadre de Carnet V01.",
-   "added": "2026-11-26"
   },
   {
    "source": "Ateliers & Saveurs",
@@ -32889,25 +32778,6 @@
    "id": "b519aef1e42738c34a8e",
    "about": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de la Silicon Valley Elizabeth Holmes invite une équipe de tournage sceptique à documenter chacun de ses faits et gestes. Ce qui commence comme un portrait intime d’une criminelle énigmatique se transforme en un voyage vertigineux de trois ans au cœur de l’abîme.",
    "added": ""
-  },
-  {
-   "source": "Montreal Art Center",
-   "title": "Clueless",
-   "start": "2026-11-28T15:00:00-05:00",
-   "url": "https://www.montrealartcenter.com/our-events",
-   "end": "2026-11-28T17:40:00-05:00",
-   "location": "Montreal Art Center, 1844 rue William",
-   "kind": "Screening",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "",
-   "hood": "Griffintown",
-   "all_day": false,
-   "tab": "movies",
-   "id": "24c4081dc29cb07b5d9e",
-   "added": "2026-11-26"
   },
   {
    "source": "Cinéma du Parc",
@@ -34650,6 +34520,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-11-30T14:30:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-11-30T16:51:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "88c5bc77a26b98292b9e",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Beaubien",
    "title": "VILLENEUVE: L'ASCENSION... (VOF)",
    "start": "2026-11-30T14:40:00-05:00",
@@ -34850,6 +34740,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "In Waves",
+   "start": "2026-11-30T17:30:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/in-waves/",
+   "end": "2026-11-30T19:01:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/ef2796de07ab217b.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "c1ae81efec3d1d12460f",
+   "about": "Amid the sun-filled surf culture of SoCal, two lovestruck teens face a tragic twist of fate, but find strength in friends and the ocean.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma du Parc",
    "title": "LA BOLA NEGRA (VOSTF)",
    "start": "2026-11-30T18:00:00-05:00",
@@ -34868,6 +34778,26 @@
    "id": "c71b2af682f2c2f545e1",
    "about": "*Prix de la mise en scène (ex æquo) - Festival de Cannes 2026.*Prix du public (meilleur film) - TIFF 2026.*Représentant de l'Espagne - Oscars 2027.Espagne, trois époques distinctes. En 1932, un jeune héritier, soupçonné d’homosexualité, est exclu du cercle fermé d’un casino huppé. En 1937, un soldat phalangiste s’éprend d’un prisonnier républicain au charme ravageur.",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "The German People",
+   "start": "2026-11-30T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/the-german-people/",
+   "end": "2026-11-30T20:12:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/ff04c26d69c54e47.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "692e84702f5126909dc0",
+   "about": "On the night of February 19, 2020, a racist shot and killed nine young people in Hanau because he did not consider them German. This tragedy has plunged their families into mourning and driven the survivors to fight not only for the victims, but also for truth and justice. For four years, director Marcin Wierzchowski followed their tireless efforts to ensure these events are not forgotten.",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Beaubien",
@@ -35030,6 +34960,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-11-30T19:30:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-11-30T21:51:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "67ca7e33538b6f8bffe7",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Beaubien",
    "title": "LES RAYONS ET LES OMBRES (VOF)",
    "start": "2026-11-30T20:00:00-05:00",
@@ -35068,6 +35018,26 @@
    "id": "b5173b51f7d660d790b7",
    "about": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de la Silicon Valley Elizabeth Holmes invite une équipe de tournage sceptique à documenter chacun de ses faits et gestes. Ce qui commence comme un portrait intime d’une criminelle énigmatique se transforme en un voyage vertigineux de trois ans au cœur de l’abîme.",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Europa",
+   "start": "2026-11-30T20:45:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/europa/",
+   "end": "2026-11-30T22:36:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/843357265ec3d4d3.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "3453631b0d6d1ff2027e",
+   "about": "In October 1945, a young American man whose father was German decides to travel to Europe to help rebuild the continent. With the help of an uncle, he finds a job as a sleeper car attendant. This takes him through a devastated, starving country.",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Beaubien",
@@ -35470,6 +35440,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-12-01T14:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-12-01T16:21:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "6f3950fa856eb6aa4fd0",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Beaubien",
    "title": "HANTÉE (VOF)",
    "start": "2026-12-01T14:10:00-05:00",
@@ -35688,6 +35678,86 @@
    "id": "f81652944c82523bc672",
    "about": "Lorsque Gil rencontre Jacques, leur amour est évident. Mais l’intensité des débuts laisse place à une relation où elle se sent de plus en plus enfermée, jusqu’à en perdre ses repères. Jacques la rassure : si elle pense bien, il ne lui arrivera que du bien. Peu à peu, Gil comprend le contrôle qu’il exerce sur sa vie…",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-12-01T17:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-12-01T19:21:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "ef43b54a5ec622ea4a69",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Fire!",
+   "start": "2026-12-01T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/fire/",
+   "end": "2026-12-01T19:27:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/4f8139145274226d.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "610a9a2f311223623b7f",
+   "about": "An unemployed bricklayer, stressed out, shoots at a statue of the Virgin Mary during a procession. He then barricades himself in his home with his family. The police try to persuade him to surrender.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "In Waves",
+   "start": "2026-12-01T20:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/in-waves/",
+   "end": "2026-12-01T21:31:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/ef2796de07ab217b.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "28aac03dba5eafc21d96",
+   "about": "Amid the sun-filled surf culture of SoCal, two lovestruck teens face a tragic twist of fate, but find strength in friends and the ocean.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Three Billboards Outside Ebbing, Missouri",
+   "start": "2026-12-01T20:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/three-billboards-outside-ebbing-missouri/",
+   "end": "2026-12-01T21:55:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/e8f43e5bfa465d8c.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "2c13f65a0acd226144be",
+   "about": "Looking to break the deadlock in the investigation into her daughter's death, Mildred Hayes posts a controversial message on the three huge billboards at the entrance to town.",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Moderne",
@@ -36010,6 +36080,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-12-02T15:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-12-02T17:21:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "a230335cd11d20db7ccd",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma du Parc",
    "title": "VOUS POUVEZ TOUT VOIR (VOASTF)",
    "start": "2026-12-02T15:10:00-05:00",
@@ -36148,6 +36238,46 @@
    "id": "f83c8582f596bc63a3ef",
    "about": "*Prix de la mise en scène (ex æquo) - Festival de Cannes 2026.*Prix du public (meilleur film) - TIFF 2026.*Représentant de l'Espagne - Oscars 2027.Espagne, trois époques distinctes. En 1932, un jeune héritier, soupçonné d’homosexualité, est exclu du cercle fermé d’un casino huppé. En 1937, un soldat phalangiste s’éprend d’un prisonnier républicain au charme ravageur.",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "In Waves",
+   "start": "2026-12-02T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/in-waves/",
+   "end": "2026-12-02T19:31:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/ef2796de07ab217b.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "8cc92a72b92edf19a0fa",
+   "about": "Amid the sun-filled surf culture of SoCal, two lovestruck teens face a tragic twist of fate, but find strength in friends and the ocean.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Toys in the Attic",
+   "start": "2026-12-02T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/toys-in-the-attic/",
+   "end": "2026-12-02T19:30:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/3ba4737f80bbe79a.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "1391bc166163d9216e59",
+   "about": "In an attic full of discarded junk, a pretty doll called Buttercup lives in an old trunk together with her friends, the marionette Prince Charming, lazy Teddy Bear and the plasticine creature Schubert. When Buttercup is snatched and taken off to the Land of Evil, her pals set out to rescue her.",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma du Parc",
@@ -36308,6 +36438,46 @@
    "id": "b1eda8e8528409023711",
    "about": "Lorsque Gil rencontre Jacques, leur amour est évident. Mais l’intensité des débuts laisse place à une relation où elle se sent de plus en plus enfermée, jusqu’à en perdre ses repères. Jacques la rassure : si elle pense bien, il ne lui arrivera que du bien. Peu à peu, Gil comprend le contrôle qu’il exerce sur sa vie…",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-12-02T20:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-12-02T22:21:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "d4ef8e12563f2d5ba357",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Adua and Her Friends",
+   "start": "2026-12-02T20:15:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/adua-and-her-friends/",
+   "end": "2026-12-02T22:19:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/faef741f7edc1b45.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "2bdbed4b797b28e91e11",
+   "about": "Adua works with three of her friends at a brothel. When a law forces them to close their business, they join forces and buy a country house to open a restaurant there. Nothing will be easy for these four women as they seek emancipation.",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Beaubien",
@@ -36750,6 +36920,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-12-03T14:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-12-03T16:21:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "3f683a12072f52b8d167",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Beaubien",
    "title": "AUTOFICTION (VOSTF)",
    "start": "2026-12-03T14:50:00-05:00",
@@ -36930,6 +37120,26 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "In Waves",
+   "start": "2026-12-03T17:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/in-waves/",
+   "end": "2026-12-03T18:31:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/ef2796de07ab217b.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "91375dddb252915d1f5a",
+   "about": "Amid the sun-filled surf culture of SoCal, two lovestruck teens face a tragic twist of fate, but find strength in friends and the ocean.",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Beaubien",
    "title": "MURMURES (SD)",
    "start": "2026-12-03T17:15:00-05:00",
@@ -37007,6 +37217,25 @@
    "id": "bd13ff7a8220da2b542e",
    "about": "CINÉ-HISTOIRE*Palme d'or au Festival de Cannes 1993.Formés depuis l’enfance à l’art de l’opéra de Pékin, deux amis occupent désormais le haut de l'affiche. L’un étant secrètement amoureux de l’autre, leur amitié et leur carrière sont fragilisés dans un pays bousculé par la révolution culturelle.Le film sera présenté par Frédéric Charbonneau, professeur au département des littératures de langue française de…",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "The Marshes of Death",
+   "start": "2026-12-03T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/the-marshes-of-death/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/edd35e867bdb46bd.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "35510fb8979f2db3387d",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Beaubien",
@@ -37147,6 +37376,26 @@
    "id": "fae0adb2cb55ecaa7fba",
    "about": "FESTIVAL DU FILM BRÉSILIEN DE MONTRÉAL - FILM D'OUVERTUREUn garçon de 11 ans rêve de devenir footballeur, mais se heurte aux préjugés à cause de sa personnalité délicate. Vivant avec sa grand-mère malade, il tente de la protéger à tout prix pour ne pas avoir à aller vivre chez son père intolérant.*Film choisi par le Brésil pour le représenter aux Oscars*Lauréat de l'Ours de cristal et du Grand Prix du jury…",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Minotaur",
+   "start": "2026-12-03T19:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/minotaur/",
+   "end": "2026-12-03T21:21:00-05:00",
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/5684bfe3ff3efce0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "e3794da21fca6d1ba005",
+   "about": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Beaubien",
@@ -37409,6 +37658,25 @@
    "added": ""
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "The Doll",
+   "start": "2026-12-04T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/the-doll/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/dbd281fef07d9a88.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "b323d60f25760916c9ff",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Moderne",
    "title": "Marie Madeleine (VOSTA)",
    "start": "2026-12-04T18:15:00-05:00",
@@ -37447,6 +37715,25 @@
    "id": "d2a3f185778bb62d773d",
    "about": "FESTIVAL DU FILM BRÉSILIEN DE MONTRÉALMurilo, jeune musicien en deuil, entame une relation avec Marlene, une infirmière prisonnière d’une liaison avec un trafiquant. Leur trajectoire croise celles de Luciana, une policière mue par un désir de vengeance, et d’Ivan, un avocat aux intentions troubles. Cinq existences que tout semble opposer s’engagent sur un chemin sans retour.",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Marche à l'ombre",
+   "start": "2026-12-04T19:45:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/marche-a-lombre/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/e0d1a1a3bdd76204.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "aadacb26685d89b58396",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma Moderne",
@@ -37727,6 +38014,25 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Small Soldiers",
+   "start": "2026-12-05T18:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/small-soldiers/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/3cadf3365c0b7e76.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "201187815b5a09c3eeac",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma Moderne",
    "title": "Alice Doesn’t Live Here Anymore (VOA)",
    "start": "2026-12-05T18:30:00-05:00",
@@ -37785,6 +38091,25 @@
    "id": "33c99f21c7ce03c9cdf9",
    "about": "Présenté par Morning Gory Productions en partenariat avec Carolyn’s Community.Non seulement Batman doit affronter le Pingouin, monstre doté d'une intelligence à toute épreuve qui sème la terreur, mais, plus difficile encore, il doit faire face à la séduction de deux super-femmes, la douce Selina Kyle et la féline Catwoman qui va lui donner bien du fil a retordre.",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Ugly, Dirty and Bad",
+   "start": "2026-12-05T20:30:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/ugly-dirty-and-bad/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/f54a606eee23d8e9.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "ec18bef9fe499e2ad0f9",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma du Parc",
@@ -37887,6 +38212,25 @@
    "added": "2026-11-27"
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Toy Story",
+   "start": "2026-12-06T15:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/toy-story/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/586ddd8723a8cc7e.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "ea4d2fb56a27683994f1",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma du Musée",
    "title": "MINOTAUR (VOSTA)",
    "start": "2026-12-06T16:25:00-05:00",
@@ -37925,6 +38269,25 @@
    "id": "774d643d909bb05d2a7d",
    "about": "FESTIVAL DU FILM BRÉSILIEN DE MONTRÉALÀ partir de la tournée d’adieu de Milton Nascimento, le film dresse le portrait de l’un des plus grands artistes brésiliens de tous les temps.Avec des images tournées à Lisbonne, Venise, Londres, Los Angeles, New York, Ouro Preto, Belo Horizonte, Rio de Janeiro, et des témoignages de grands artistes tels que Quincy Jones, Wayne Shorter, Herbie Hancock, Paul Simon, Spike Lee,…",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "The Visitor",
+   "start": "2026-12-06T17:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/the-visitor/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/2cc3292c612803c0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "b0bb8cc2d01d2f5ba498",
+   "added": "2026-11-28"
   },
   {
    "source": "Cinéma du Parc",
@@ -38286,6 +38649,25 @@
    "added": "2026-11-28"
   },
   {
+   "source": "Cinémathèque québécoise",
+   "title": "Escondites (Cachettes)",
+   "start": "2026-12-11T19:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/escondites-cachettes/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/7d7480da12d586a0.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "1bbb9119358f8f95d3ea",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Cinéma du Parc",
    "title": "REX: A DINOSAUR'S STORY (VOSTA)",
    "start": "2026-12-11T21:00:00-05:00",
@@ -38482,6 +38864,25 @@
    "id": "f36aca094aab9959ffd6",
    "about": "L’état de démence avancée d’une femme âgée érode sa capacité à exprimer son monde intérieur.",
    "added": ""
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Baggage",
+   "start": "2026-12-16T19:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/baggage/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/0396b32215913aeb.webp",
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "00d63db68f3ac87d8308",
+   "added": "2026-11-28"
   },
   {
    "source": "Montreal Art Center",
