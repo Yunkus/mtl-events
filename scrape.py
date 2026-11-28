@@ -2204,6 +2204,59 @@ def cinema_moderne() -> list[Ev]:
     return out
 
 
+CQ_WHEN = re.compile(r"([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\s+at\s+(\d{1,2}):(\d{2})")
+
+
+def cinematheque() -> list[Ev]:
+    """Cinémathèque québécoise: every film card on /en/program/ (this week) and /en/cinema/ (all current films)
+    opens a tickets modal listing its showtimes; each film page adds the running time and a synopsis."""
+    base = "https://www.cinematheque.qc.ca"
+    shows, films = {}, {}
+    for path in ("/en/program/", "/en/cinema/"):
+        s = soup(base + path)
+        cards = {}
+        for card in s.select("article.js-card-projection"):
+            btn = card.select_one("[data-change-state-click-target*='modal-tickets-']")
+            a = card.select_one("a[href^='/en/cinema/']")
+            if btn and a:
+                mid = re.search(r"modal-tickets-(\d+)", btn["data-change-state-click-target"]).group(1)
+                img = card.select_one("img[src]")
+                cards[mid] = (a["href"], img["src"] if img else "")
+        for modal in s.select(".js-struct-modal[data-id^='modal-tickets-']"):
+            mid = modal["data-id"].rsplit("-", 1)[1]
+            if mid not in cards:
+                continue
+            href, img = cards[mid]
+            head = modal.select_one(".font-weight-medium")
+            films.setdefault(href, {"title": clean(head.get_text(" ")) if head else "", "image": img})
+            for a in modal.select("a[href*='perfix=']"):
+                m = CQ_WHEN.search(clean(a.get_text(" ")))
+                if not m or m.group(1).lower() not in EN_MONTHS:
+                    continue
+                start = datetime(int(m.group(3)), EN_MONTHS[m.group(1).lower()], int(m.group(2)),
+                                 int(m.group(4)), int(m.group(5)), tzinfo=TZ)
+                shows[re.search(r"perfix=(\d+)", a["href"]).group(1)] = (href, start, a["href"])
+    for href, f in films.items():
+        try:
+            page = soup(base + href)
+        except Exception:
+            continue
+        meta = page.select_one("meta[name=description]")
+        f["desc"] = clean(meta["content"]) if meta and meta.get("content") else ""
+        dur = re.search(r"Duration\s+(\d{2,3})\s*min", page.get_text(" "))
+        f["minutes"] = int(dur.group(1)) if dur else 0
+    out = []
+    for href, start, ticket in shows.values():
+        f = films[href]
+        if not f["title"]:
+            continue
+        end = start + timedelta(minutes=f["minutes"]) if f.get("minutes") else None
+        image = base + f["image"] if f["image"].startswith("/") else f["image"]
+        out.append(Ev("Cinémathèque québécoise", f["title"], start, base + href, end,
+                      "Cinémathèque québécoise, 335 boul. de Maisonneuve Est", image=image, desc=f.get("desc", "")))
+    return out
+
+
 EVENT_SOURCES = {
     "SAT": sat,
     "Favourite Library": favourite_library,
@@ -2580,7 +2633,8 @@ SOURCE_GROUPS = [
     # concert halls and the opera: their own tab, with kinds of concert instead of genres
     ({"Opéra de Montréal": opera_de_montreal, "Salle Bourgie": salle_bourgie, "McGill Schulich": mcgill_schulich,
       "Place des Arts": place_des_arts}, lambda e: "classical", lambda name: "classical"),
-    ({"Cinéma Cinéma": cinema_cinema, "Cinéma Moderne": cinema_moderne}, lambda e: "movies", lambda name: "movies"),
+    ({"Cinéma Cinéma": cinema_cinema, "Cinéma Moderne": cinema_moderne,
+      "Cinémathèque québécoise": cinematheque}, lambda e: "movies", lambda name: "movies"),
 ]
 # calendar.ics (the original feed) keeps carrying both event tabs, so existing subscriptions don't change
 COMBINED = ("Montreal Events", "calendar.ics", {"music", "other"})
@@ -2895,6 +2949,7 @@ VENUE_COORDS: dict[str, tuple[float, float]] = {
     "Cinéma du Parc": (45.51046, -73.57500),        # 3575 av. du Parc
     "Cinéma du Musée": (45.49869, -73.58002),       # 1379A Sherbrooke O
     "Cinéma Moderne": (45.52340, -73.59390),        # 5150 Saint-Laurent
+    "Cinémathèque québécoise": (45.51490, -73.56240),  # 335 de Maisonneuve E
     "Place des Festivals": (45.50744, -73.56737),
     "Maison symphonique": (45.50843, -73.56732),   # Place des Arts halls
     "Salle Wilfrid-Pelletier": (45.50829, -73.56636), "Théâtre Maisonneuve": (45.50832, -73.56584),

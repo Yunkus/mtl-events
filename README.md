@@ -208,6 +208,7 @@ Each event in the venue list below goes to **Music** unless:
 |---|---|
 | Cinéma Beaubien, Cinéma du Parc, Cinéma du Musée | cinemacinema.ca `/fr/horaire?date=…`, next 14 days |
 | Cinéma Moderne | `/horaire` month calendar, this month and next |
+| Cinémathèque québécoise | tickets modals on `/en/program/` and `/en/cinema/` (about 2–3 weeks ahead); running time and synopsis from each film page |
 
 The movies feed has every showtime (several hundred). Subscribe to it only if you want that in your calendar.
 
