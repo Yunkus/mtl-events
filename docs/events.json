@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29T02:34-05:00",
+ "generated": "2026-11-29T15:36-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 453
+   "count": 451
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 331
+   "count": 330
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -44,7 +44,7 @@
   "movies": {
    "title": "Montreal Film",
    "feed": "movies.ics",
-   "count": 289
+   "count": 291
   }
  },
  "sources": {
@@ -101,7 +101,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Dièse Onze": {
@@ -130,9 +130,9 @@
   },
   "Bootlegger": {
    "ok": true,
-   "count": 16,
+   "count": 15,
    "tab": "music",
-   "last_count": 16,
+   "last_count": 15,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -141,7 +141,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "5 à Set": {
@@ -229,7 +229,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 74,
+   "zero_streak": 75,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -261,7 +261,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 27,
+   "zero_streak": 28,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -274,9 +274,9 @@
   },
   "Quai des Brumes": {
    "ok": true,
-   "count": 5,
+   "count": 3,
    "tab": "music",
-   "last_count": 5,
+   "last_count": 3,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -301,7 +301,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 64,
+   "zero_streak": 65,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -317,7 +317,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 59,
+   "zero_streak": 60,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -373,7 +373,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 74,
+   "zero_streak": 75,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -389,7 +389,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "Brasserie Beaubien": {
@@ -397,7 +397,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 10,
+   "zero_streak": 11,
    "zero_alerted": true
   },
   "La Récré": {
@@ -413,7 +413,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Trivia Nights": {
@@ -501,7 +501,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "Espace Transmission (site)": {
@@ -509,7 +509,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 64,
+   "zero_streak": 65,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -562,9 +562,9 @@
   },
   "Cinéma Moderne": {
    "ok": true,
-   "count": 32,
+   "count": 34,
    "tab": "movies",
-   "last_count": 32,
+   "last_count": 34,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -638,25 +638,6 @@
    "id": "1b33733a8a6f76055b25",
    "about": "mu and Chez.Kito.Kat present EAVESDROP\n\nwe invite you to come do some horizontal listening at Breakglass Studios, lay down to 4 vinyl sets, somewhere between ambient (whatever that means), downtempo, post folk, dub, who knows what else…\n\nBring books, arts and crafts projects, pillows, come enjoy the visuals, the tea and sweet treats we'll have prepared and listen to four special sets:…",
    "added": "2026-11-27"
-  },
-  {
-   "source": "Quai des Brumes",
-   "title": "5@7 Myriam Gendron",
-   "start": "2026-11-29T17:00:00-05:00",
-   "url": "https://lepointdevente.com/billets/myriamtriste?lang=fr",
-   "end": null,
-   "location": "Quai des Brumes, 4481 Saint-Denis",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/b61503b7a3f2adc6.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "ddac11c74df917bc557f",
-   "added": ""
   },
   {
    "source": "Casa del Popolo",
@@ -850,26 +831,6 @@
    "id": "d3426582c54b375cc812",
    "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Quai des Brumes",
-   "title": "Tarikuna",
-   "start": "2026-11-29T21:00:00-05:00",
-   "url": "https://thepointofsale.com/tickets/bz4261129002",
-   "end": null,
-   "location": "Quai des Brumes, 4481 Saint-Denis",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/5092dda7ced66386.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "c05859d471a3d8a17c29",
-   "about": "On veut vous inviter à nous joindre au notre premier concert de l'année à danser et célébrer la culture amérindienne de l'Amérique du Sud. Sera une soirée phénoménal avec beaucoup de danse et musique, on vous attend au QUAI DES BRUMES.Ici un peu de notre musique: est un groupe de musique basé à Montréal, composé de musiciens originaires de Bolivie, du Pérou et de l'Équateur.",
-   "added": ""
   },
   {
    "source": "Bistro à Jojo",
@@ -10688,28 +10649,6 @@
    "added": ""
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-11-29T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-11-30T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "d9115da7fccc04bb87ef",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-28"
-  },
-  {
    "source": "Brutopia",
    "title": "Open Mic With FUZION",
    "start": "2026-11-29T22:00:00-05:00",
@@ -11363,8 +11302,8 @@
    "location": "Bootlegger Cocktail Bar & Cuisine Montréal",
    "kind": "",
    "free": false,
-   "price": "$14–20",
-   "price_lo": 13.77,
+   "price": "$8–20",
+   "price_lo": 7.73,
    "genres": [
     "Comedy"
    ],
@@ -12127,6 +12066,28 @@
    "added": ""
   },
   {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-04T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-05T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "91964c792088383393d5",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-29"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-04T21:00:00-05:00",
@@ -12414,28 +12375,6 @@
    "tab": "bars",
    "id": "684555be89e2e8b79a9c",
    "added": ""
-  },
-  {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-06T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-07T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "0cabcd154efc4d6e9dba",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -13856,6 +13795,28 @@
    "added": ""
   },
   {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-11T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-12T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "3d807e8741391dc467ec",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-29"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-11T21:00:00-05:00",
@@ -14142,28 +14103,6 @@
    "tab": "bars",
    "id": "2e71dc8eb85c439f48ff",
    "added": ""
-  },
-  {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-13T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-14T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "5cb456ddda6a7b38f66c",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -15563,6 +15502,28 @@
    "added": ""
   },
   {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-18T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-19T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "fa5974cce4e868a8a02a",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-29"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-18T21:00:00-05:00",
@@ -15806,28 +15767,6 @@
    "tab": "bars",
    "id": "af54c412f726d63bf739",
    "added": ""
-  },
-  {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-20T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-21T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "ba688dad916d14b41b58",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -17117,6 +17056,28 @@
    "added": "2026-11-28"
   },
   {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-25T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-26T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "bars",
+   "id": "9711cc65a8e8fb05ab7d",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-11-29"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-25T21:00:00-05:00",
@@ -17232,28 +17193,6 @@
    "id": "c093babc6586f7a18ae0",
    "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-27T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-28T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "bars",
-   "id": "66365a619bf13854bc02",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-28"
   },
   {
    "source": "Brutopia",
@@ -27647,26 +27586,6 @@
   },
   {
    "source": "Maisons de la culture",
-   "title": "Tehrani Drom",
-   "start": "2026-12-01T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/tehrani-drom-117892",
-   "end": "2026-12-01T20:45:00-05:00",
-   "location": "Maison de la culture Janine-Sutto",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/ca36d9261554aa51.webp",
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "780d2fbb9112055fea32",
-   "about": "Tehrani Drom , qui signifie « Voyage de/vers Téhéran », relie les communautés domani (peuple rom) de Syrie et de Perse, également connues en Iran sous les noms de Dom, Kauli (Kowli, Qawli) ou, selon les régions, sous d’autres appellations locales.",
-   "added": ""
-  },
-  {
-   "source": "Maisons de la culture",
    "title": "Juste une illusion de Eric Toledano et Olivier Nakache - Ciné-Club du Plateau-Mont-Royal",
    "start": "2026-12-01T19:30:00-05:00",
    "url": "https://montreal.ca/evenements/juste-une-illusion-de-eric-toledano-et-olivier-nakache-cine-club-du-plateau-mont-royal-119481",
@@ -27685,6 +27604,26 @@
    "tab": "city",
    "id": "2d60c5c1326445559949",
    "about": "Le Ciné-Club du Plateau-Mont-Royal présente Juste une illusion la dernière comédie dramatique de Eric Toledano et Olivier Nakache, avec Camille Cottin et Louis Garrel.",
+   "added": ""
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Tehrani Drom",
+   "start": "2026-12-01T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/tehrani-drom-117892",
+   "end": "2026-12-01T20:45:00-05:00",
+   "location": "Maison de la culture Janine-Sutto",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/ca36d9261554aa51.webp",
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "780d2fbb9112055fea32",
+   "about": "Tehrani Drom , qui signifie « Voyage de/vers Téhéran », relie les communautés domani (peuple rom) de Syrie et de Perse, également connues en Iran sous les noms de Dom, Kauli (Kowli, Qawli) ou, selon les régions, sous d’autres appellations locales.",
    "added": ""
   },
   {
@@ -27864,6 +27803,28 @@
   },
   {
    "source": "Other city venues",
+   "title": "MUJER - Flavia Garcia et José Maria Gianelli",
+   "start": "2026-12-02T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/mujer-flavia-garcia-et-jose-maria-gianelli-119150",
+   "end": "2026-12-02T21:00:00-05:00",
+   "location": "Centre Sanaaq",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "img/40229feb7592c012.webp",
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "city",
+   "id": "c57e826106fa18c384c6",
+   "about": "Flavia Garcia, poète, autrice-compositrice-interprète, et José Maria Gianelli, pianiste et auteur-compositeur, proposent un spectacle musical qui revisite les rythmes du folklore argentin, mêlés aux accents du tango, de la milonga, du candombe.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Other city venues",
    "title": "La guitare de Schubert et Paganini - Ensemble l'Atelier Romantique",
    "start": "2026-12-02T19:30:00-05:00",
    "url": "https://montreal.ca/evenements/la-guitare-de-schubert-et-paganini-ensemble-latelier-romantique-116954",
@@ -27883,28 +27844,6 @@
    "tab": "city",
    "id": "8d382a2be73744aa8f93",
    "about": "Ne manquez pas cette chance de découvrir la guitare sous un nouveau jour.",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Other city venues",
-   "title": "MUJER - Flavia Garcia et José Maria Gianelli",
-   "start": "2026-12-02T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/mujer-flavia-garcia-et-jose-maria-gianelli-119150",
-   "end": "2026-12-02T21:00:00-05:00",
-   "location": "Centre Sanaaq",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Talks & Quizzes"
-   ],
-   "image": "img/40229feb7592c012.webp",
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "city",
-   "id": "c57e826106fa18c384c6",
-   "about": "Flavia Garcia, poète, autrice-compositrice-interprète, et José Maria Gianelli, pianiste et auteur-compositeur, proposent un spectacle musical qui revisite les rythmes du folklore argentin, mêlés aux accents du tango, de la milonga, du candombe.",
    "added": "2026-11-26"
   },
   {
@@ -28497,25 +28436,6 @@
   },
   {
    "source": "Other city venues",
-   "title": "Rencontre informelle avec Hervé Mbelo",
-   "start": "2026-12-05T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/rencontre-informelle-avec-herve-mbelo-120851",
-   "end": "2026-12-05T17:00:00-05:00",
-   "location": "Galerie d’Outremont",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/3791545ac470025c.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "d43992aa4d0ec6969293",
-   "about": "Rencontrez Hervé Mbelo à la Galerie d’Outremont pour échanger autour de sa démarche artistique.",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "Other city venues",
    "title": "Étoile vagabonde - Compagnie musicale La Nef",
    "start": "2026-12-05T14:00:00-05:00",
    "url": "https://montreal.ca/evenements/etoile-vagabonde-compagnie-musicale-la-nef-119149",
@@ -28534,6 +28454,25 @@
    "tab": "city",
    "id": "bf8463243dcad9cb9d4d",
    "about": "Assistez en famille à un conte musical pour enfants avec vidéo pour les enfants de 4 à 9 ans, dans lequel Gabriel est guidé par une étoile mystérieuse et se lance dans une aventure fantastique à travers la prairie et les forêts enneigées.",
+   "added": "2026-11-26"
+  },
+  {
+   "source": "Other city venues",
+   "title": "Rencontre informelle avec Hervé Mbelo",
+   "start": "2026-12-05T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/rencontre-informelle-avec-herve-mbelo-120851",
+   "end": "2026-12-05T17:00:00-05:00",
+   "location": "Galerie d’Outremont",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/3791545ac470025c.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "d43992aa4d0ec6969293",
+   "about": "Rencontrez Hervé Mbelo à la Galerie d’Outremont pour échanger autour de sa démarche artistique.",
    "added": "2026-11-26"
   },
   {
@@ -28581,6 +28520,29 @@
    "added": ""
   },
   {
+   "source": "Maisons de la culture",
+   "title": "18.015 - Nouena Danse",
+   "start": "2026-12-05T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/18015-nouena-danse-117462",
+   "end": "2026-12-05T16:15:00-05:00",
+   "location": "Maison de la culture Janine-Sutto",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Pop & Throwback",
+    "Dance"
+   ],
+   "image": "img/1abfecb4f7857f77.webp",
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "3fc85464ec2c113adb3c",
+   "about": "Entre danse, installation et expérience humaine, 18.015 – la masse molaire de l’eau – est un hommage à l’interconnexion du vivant.",
+   "added": ""
+  },
+  {
    "source": "Other city venues",
    "title": "Créer une courte bande dessinée",
    "start": "2026-12-05T15:00:00-05:00",
@@ -28621,29 +28583,6 @@
    "tab": "city",
    "id": "8969c605090a09e68316",
    "about": "Venez voir une pièce de théâtre cosmique, qui vous emmènera à la découverte d'êtres fabuleux!",
-   "added": ""
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "18.015 - Nouena Danse",
-   "start": "2026-12-05T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/18015-nouena-danse-117462",
-   "end": "2026-12-05T16:15:00-05:00",
-   "location": "Maison de la culture Janine-Sutto",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Pop & Throwback",
-    "Dance"
-   ],
-   "image": "img/1abfecb4f7857f77.webp",
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "3fc85464ec2c113adb3c",
-   "about": "Entre danse, installation et expérience humaine, 18.015 – la masse molaire de l’eau – est un hommage à l’interconnexion du vivant.",
    "added": ""
   },
   {
@@ -29189,26 +29128,27 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "Séance d'information avec Service Canada - l’Assurance-emploi (AE) et le Guichet-Emplois",
+   "source": "Bibliothèques de Montréal",
+   "title": "Rencontre avec Jimmy Suzan",
    "start": "2026-12-08T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/seance-dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplois-118961",
-   "end": "2026-12-08T19:45:00-05:00",
-   "location": "Centre Sanaaq",
+   "url": "https://montreal.ca/evenements/rencontre-avec-jimmy-suzan-114936",
+   "end": "2026-12-08T19:30:00-05:00",
+   "location": "Bibliothèque de Parc-Extension",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
+    "Talks & Quizzes",
     "Art & Workshops"
    ],
-   "image": "img/ab4fe9748c7096f9.webp",
-   "hood": "Downtown",
+   "image": "img/da56038e278dcbac.webp",
+   "hood": "Parc-Ex",
    "all_day": false,
    "tab": "city",
-   "id": "0b988f6569252d2ff1c3",
-   "about": "Une représentante de Service Canada présentera les bases de l’assurance-emploi puis vous accompagnera dans la création d’un compte Guichet-Emplois Plus afin de postuler à diverses offres d’emploi.",
-   "added": "2026-11-26"
+   "id": "e771523b006807350535",
+   "about": "Venez à la rencontre de Jimmy Suzan, auteur et illustrateur de la bande dessinée Migrasyon !",
+   "added": ""
   },
   {
    "source": "Bibliothèques de Montréal",
@@ -29233,27 +29173,26 @@
    "added": ""
   },
   {
-   "source": "Bibliothèques de Montréal",
-   "title": "Rencontre avec Jimmy Suzan",
+   "source": "Other city venues",
+   "title": "Séance d'information avec Service Canada - l’Assurance-emploi (AE) et le Guichet-Emplois",
    "start": "2026-12-08T18:00:00-05:00",
-   "url": "https://montreal.ca/evenements/rencontre-avec-jimmy-suzan-114936",
-   "end": "2026-12-08T19:30:00-05:00",
-   "location": "Bibliothèque de Parc-Extension",
+   "url": "https://montreal.ca/evenements/seance-dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplois-118961",
+   "end": "2026-12-08T19:45:00-05:00",
+   "location": "Centre Sanaaq",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
    "genres": [
-    "Talks & Quizzes",
     "Art & Workshops"
    ],
-   "image": "img/da56038e278dcbac.webp",
-   "hood": "Parc-Ex",
+   "image": "img/ab4fe9748c7096f9.webp",
+   "hood": "Downtown",
    "all_day": false,
    "tab": "city",
-   "id": "e771523b006807350535",
-   "about": "Venez à la rencontre de Jimmy Suzan, auteur et illustrateur de la bande dessinée Migrasyon !",
-   "added": ""
+   "id": "0b988f6569252d2ff1c3",
+   "about": "Une représentante de Service Canada présentera les bases de l’assurance-emploi puis vous accompagnera dans la création d’un compte Guichet-Emplois Plus afin de postuler à diverses offres d’emploi.",
+   "added": "2026-11-26"
   },
   {
    "source": "Other city venues",
@@ -29453,29 +29392,6 @@
    "added": ""
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Cabarets scientifiques - Itinérance au féminin",
-   "start": "2026-12-09T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/cabarets-scientifiques-itinerance-au-feminin-122330",
-   "end": "2026-12-09T21:00:00-05:00",
-   "location": "Maison de la culture Maisonneuve",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Theatre & Shows",
-    "Talks & Quizzes"
-   ],
-   "image": "img/e1dd324a766a19c6.webp",
-   "hood": "Hochelaga",
-   "all_day": false,
-   "tab": "city",
-   "id": "739872a939761956a528",
-   "about": "Ce cabaret scientifique, de Science pour tous, nous informe sur un sujet sensible et souvent invisible. Une occasion d'en apprendre davantage sur l'itinérance chez les femmes.",
-   "added": ""
-  },
-  {
    "source": "Other city venues",
    "title": "Schulich@Bon-Pasteur - Nelson Lee, Denise Djokic et Kyoko Hashimoto",
    "start": "2026-12-09T19:30:00-05:00",
@@ -29493,26 +29409,6 @@
    "id": "f822953fe288517c08ef",
    "about": "Plongez dans un voyage musical présenté par des membres du corps professoral de l’École de musique Schulich de l’Université McGill.",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "Alexandre Forest en rodage",
-   "start": "2026-12-09T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/alexandre-forest-en-rodage-114811",
-   "end": "2026-12-09T20:45:00-05:00",
-   "location": "Maison de la culture Mercier",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/4dd68ad727a2d855.webp",
-   "hood": "Mercier",
-   "all_day": false,
-   "tab": "city",
-   "id": "4bddbe9faa5511a22479",
-   "about": "Alexandre Forest présente le rodage de son premier one man show, un univers où l’autodérision et la finesse d’esprit se rencontrent pour transformer le quotidien en une source inépuisable de rires.",
-   "added": ""
   },
   {
    "source": "Other city venues",
@@ -29537,6 +29433,49 @@
    "id": "1475406c41ade8cc5ac6",
    "about": "Venez explorer comment l’artificialité façonne l’humanité contemporaine, en suivant 5 danseurs et danseuses, une machine, une chanteuse d’opéra et un DJ à travers 3 scènes fragmentées où la technologie gouverne corps et esprit.",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Alexandre Forest en rodage",
+   "start": "2026-12-09T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/alexandre-forest-en-rodage-114811",
+   "end": "2026-12-09T20:45:00-05:00",
+   "location": "Maison de la culture Mercier",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/4dd68ad727a2d855.webp",
+   "hood": "Mercier",
+   "all_day": false,
+   "tab": "city",
+   "id": "4bddbe9faa5511a22479",
+   "about": "Alexandre Forest présente le rodage de son premier one man show, un univers où l’autodérision et la finesse d’esprit se rencontrent pour transformer le quotidien en une source inépuisable de rires.",
+   "added": ""
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Cabarets scientifiques - Itinérance au féminin",
+   "start": "2026-12-09T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/cabarets-scientifiques-itinerance-au-feminin-122330",
+   "end": "2026-12-09T21:00:00-05:00",
+   "location": "Maison de la culture Maisonneuve",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Theatre & Shows",
+    "Talks & Quizzes"
+   ],
+   "image": "img/e1dd324a766a19c6.webp",
+   "hood": "Hochelaga",
+   "all_day": false,
+   "tab": "city",
+   "id": "739872a939761956a528",
+   "about": "Ce cabaret scientifique, de Science pour tous, nous informe sur un sujet sensible et souvent invisible. Une occasion d'en apprendre davantage sur l'itinérance chez les femmes.",
+   "added": ""
   },
   {
    "source": "Other city venues",
@@ -30147,29 +30086,6 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Maisons de la culture",
-   "title": "Le loup de Noël - Edgar Bori et Bon Débarras",
-   "start": "2026-12-12T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/le-loup-de-noel-edgar-bori-et-bon-debarras-118278",
-   "end": "2026-12-12T14:00:00-05:00",
-   "location": "Quai 5160 – Maison de la culture de Verdun",
-   "kind": "",
-   "free": false,
-   "price": "$7",
-   "price_lo": 7.0,
-   "genres": [
-    "Holiday Season",
-    "Theatre & Shows"
-   ],
-   "image": "img/8642e283846ac243.webp",
-   "hood": "Verdun",
-   "all_day": false,
-   "tab": "city",
-   "id": "1bc75909517e8cba5706",
-   "about": "Sur scène, ce conte de Claude Aubry est raconté par Edgar Bori qui nous transporte dans un Québec d’antan où la messe de minuit et le réveillon étaient au cœur des célébrations.",
-   "added": "2026-11-28"
-  },
-  {
    "source": "Other city venues",
    "title": "Marché de Noël artisanal et écoresponsable",
    "start": "2026-12-12T13:00:00-05:00",
@@ -30190,6 +30106,29 @@
    "tab": "city",
    "id": "c4734a72335fb869a2cf",
    "about": "Venez vous mettre dans l’ambiance des fêtes à la Maison Robert-Bélanger.",
+   "added": "2026-11-28"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Le loup de Noël - Edgar Bori et Bon Débarras",
+   "start": "2026-12-12T13:00:00-05:00",
+   "url": "https://montreal.ca/evenements/le-loup-de-noel-edgar-bori-et-bon-debarras-118278",
+   "end": "2026-12-12T14:00:00-05:00",
+   "location": "Quai 5160 – Maison de la culture de Verdun",
+   "kind": "",
+   "free": false,
+   "price": "$7",
+   "price_lo": 7.0,
+   "genres": [
+    "Holiday Season",
+    "Theatre & Shows"
+   ],
+   "image": "img/8642e283846ac243.webp",
+   "hood": "Verdun",
+   "all_day": false,
+   "tab": "city",
+   "id": "1bc75909517e8cba5706",
+   "about": "Sur scène, ce conte de Claude Aubry est raconté par Edgar Bori qui nous transporte dans un Québec d’antan où la messe de minuit et le réveillon étaient au cœur des célébrations.",
    "added": "2026-11-28"
   },
   {
@@ -30216,6 +30155,27 @@
    "added": "2026-11-28"
   },
   {
+   "source": "Other city venues",
+   "title": "Mlle Bottine - Yan Lanouette Turgeon",
+   "start": "2026-12-12T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/mlle-bottine-yan-lanouette-turgeon-109478",
+   "end": "2026-12-12T15:30:00-05:00",
+   "location": "Centre culturel et communautaire Henri-Lemieux",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Classical & Choral"
+   ],
+   "image": "img/202ee7fd9a037d1f.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "411ca05cd090d6ee906c",
+   "about": "Simone doit habiter chez son oncle Philippe après le décès de sa grand-mère. Habituée à la campagne, elle apporte en secret sa moufette Bottine. Mais Philippe, un compositeur d’opéra solitaire en panne d’inspiration, est déjà en retard pour livrer sa nouvelle œuvre... Réussiront-ils à s’apprivoiser?",
+   "added": "2026-11-28"
+  },
+  {
    "source": "Bibliothèques de Montréal",
    "title": "Après-midi cinéma",
    "start": "2026-12-12T14:00:00-05:00",
@@ -30236,27 +30196,6 @@
    "tab": "city",
    "id": "8f5da13809e2dd16c3f1",
    "about": "Un après-midi cinéma en famille, pour petits et grands ! Pop-corn inclus !",
-   "added": "2026-11-28"
-  },
-  {
-   "source": "Other city venues",
-   "title": "Mlle Bottine - Yan Lanouette Turgeon",
-   "start": "2026-12-12T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/mlle-bottine-yan-lanouette-turgeon-109478",
-   "end": "2026-12-12T15:30:00-05:00",
-   "location": "Centre culturel et communautaire Henri-Lemieux",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Classical & Choral"
-   ],
-   "image": "img/202ee7fd9a037d1f.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "411ca05cd090d6ee906c",
-   "about": "Simone doit habiter chez son oncle Philippe après le décès de sa grand-mère. Habituée à la campagne, elle apporte en secret sa moufette Bottine. Mais Philippe, un compositeur d’opéra solitaire en panne d’inspiration, est déjà en retard pour livrer sa nouvelle œuvre... Réussiront-ils à s’apprivoiser?",
    "added": "2026-11-28"
   },
   {
@@ -30480,73 +30419,6 @@
    "added": "2026-11-29"
   },
   {
-   "source": "Bibliothèques de Montréal",
-   "title": "Projection-discussion : La richesse des ordures",
-   "start": "2026-12-13T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/projection-discussion-la-richesse-des-ordures-115120",
-   "end": "2026-12-13T16:00:00-05:00",
-   "location": "Bibliothèque Père-Ambroise",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Film"
-   ],
-   "image": "img/789b5da35f111dd6.webp",
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "727af3ce6195a64c6e58",
-   "about": "Projection du nouveau documentaire La richesse des ordures de Dominic Simard, suivie d'un échange en présence du réalisateur.",
-   "added": "2026-11-29"
-  },
-  {
-   "source": "Other city venues",
-   "title": "Création d’un livre pop-up",
-   "start": "2026-12-13T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/creation-dun-livre-pop-118943",
-   "end": "2026-12-13T16:00:00-05:00",
-   "location": "Centre Sanaaq",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Pop & Throwback",
-    "Art & Workshops"
-   ],
-   "image": "img/aa38f1b520aa3f33.webp",
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "city",
-   "id": "ece996dd3e0556884c9e",
-   "about": "Découvre de l'art de la confection des livres pop-up par l'exploration de quelques mécanismes simples d'ingénierie du papier. Crée un petit livre personnalisé intégrant tes propres textes et illustrations.",
-   "added": "2026-11-29"
-  },
-  {
-   "source": "Bibliothèques de Montréal",
-   "title": "Ruche de zines : archives et poésie",
-   "start": "2026-12-13T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/ruche-de-zines-archives-et-poesie-117926",
-   "end": "2026-12-13T16:00:00-05:00",
-   "location": "Bibliothèque de Rosemont",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/2d68f386a96fd6cf.webp",
-   "hood": "Rosemont",
-   "all_day": false,
-   "tab": "city",
-   "id": "4a256f95bddbade76575",
-   "about": "Laissez libre cours à votre créativité lors de cet atelier gratuit offert aux adultes par la bibliothèque de Rosemont.",
-   "added": "2026-11-29"
-  },
-  {
    "source": "Maisons de la culture",
    "title": "Canzona Furioso - Théâtre de l'Œil",
    "start": "2026-12-13T14:00:00-05:00",
@@ -30630,6 +30502,73 @@
    "tab": "city",
    "id": "47f5ac58d278f9bab003",
    "about": "Ce rendez-vous musical pour les enfants laisse place aux chansons mélodieuses, aux histoires et aux échanges dans cette confrérie de lutins.",
+   "added": "2026-11-29"
+  },
+  {
+   "source": "Bibliothèques de Montréal",
+   "title": "Projection-discussion : La richesse des ordures",
+   "start": "2026-12-13T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/projection-discussion-la-richesse-des-ordures-115120",
+   "end": "2026-12-13T16:00:00-05:00",
+   "location": "Bibliothèque Père-Ambroise",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Film"
+   ],
+   "image": "img/789b5da35f111dd6.webp",
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "727af3ce6195a64c6e58",
+   "about": "Projection du nouveau documentaire La richesse des ordures de Dominic Simard, suivie d'un échange en présence du réalisateur.",
+   "added": "2026-11-29"
+  },
+  {
+   "source": "Other city venues",
+   "title": "Création d’un livre pop-up",
+   "start": "2026-12-13T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/creation-dun-livre-pop-118943",
+   "end": "2026-12-13T16:00:00-05:00",
+   "location": "Centre Sanaaq",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Pop & Throwback",
+    "Art & Workshops"
+   ],
+   "image": "img/aa38f1b520aa3f33.webp",
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "city",
+   "id": "ece996dd3e0556884c9e",
+   "about": "Découvre de l'art de la confection des livres pop-up par l'exploration de quelques mécanismes simples d'ingénierie du papier. Crée un petit livre personnalisé intégrant tes propres textes et illustrations.",
+   "added": "2026-11-29"
+  },
+  {
+   "source": "Bibliothèques de Montréal",
+   "title": "Ruche de zines : archives et poésie",
+   "start": "2026-12-13T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/ruche-de-zines-archives-et-poesie-117926",
+   "end": "2026-12-13T16:00:00-05:00",
+   "location": "Bibliothèque de Rosemont",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/2d68f386a96fd6cf.webp",
+   "hood": "Rosemont",
+   "all_day": false,
+   "tab": "city",
+   "id": "4a256f95bddbade76575",
+   "about": "Laissez libre cours à votre créativité lors de cet atelier gratuit offert aux adultes par la bibliothèque de Rosemont.",
    "added": "2026-11-29"
   },
   {
@@ -35589,7 +35528,7 @@
    "title": "The Marshes of Death",
    "start": "2026-12-03T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-marshes-of-death/",
-   "end": null,
+   "end": "2026-12-03T21:02:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -35601,6 +35540,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "35510fb8979f2db3387d",
+   "about": "The Forbidden Cinematheque is the great parallel history of cinema. The history of exploitation cinema, seduction, ecstatic frenzy, and the unbridled audacity of a pop culture that dares to do anything. It’s also an opportunity to regularly get together and dive into the Cinémathèque québécoise’s archives in search of hidden gems and a wide variety of cinematic delights.",
    "added": "2026-11-28"
   },
   {
@@ -36028,7 +35968,7 @@
    "title": "The Doll",
    "start": "2026-12-04T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-doll/",
-   "end": null,
+   "end": "2026-12-04T19:06:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -36088,7 +36028,7 @@
    "title": "Marche à l'ombre",
    "start": "2026-12-04T19:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marche-a-lombre/",
-   "end": null,
+   "end": "2026-12-04T21:10:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -36100,6 +36040,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "aadacb26685d89b58396",
+   "about": "Two struggling artists, desperate to make a name for themselves, arrive in Paris with forty francs in their pockets. One problem after another ensues...",
    "added": "2026-11-28"
   },
   {
@@ -37290,6 +37231,46 @@
    "id": "f36aca094aab9959ffd6",
    "about": "L’état de démence avancée d’une femme âgée érode sa capacité à exprimer son monde intérieur.",
    "added": ""
+  },
+  {
+   "source": "Cinéma Moderne",
+   "title": "Nausicaä of the Valley of the Wind (VOSTA)",
+   "start": "2026-12-13T18:30:00-05:00",
+   "url": "https://www.cinemamoderne.com/films/details/nausicaa-of-the-valley-of-the-wind/",
+   "end": "2026-12-13T20:27:00-05:00",
+   "location": "Cinéma Moderne",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/2b170f84bc556639.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "movies",
+   "id": "109550567c830ac82832",
+   "about": "Sur une Terre ravagée par la folie des hommes durant les « sept jours de feu », une poignée d’humains a réussi à survivre dans une vallée protégée par le vent.",
+   "added": "2026-11-29"
+  },
+  {
+   "source": "Cinéma Moderne",
+   "title": "Chronovisor (VOA)",
+   "start": "2026-12-13T21:00:00-05:00",
+   "url": "https://www.cinemamoderne.com/films/details/chronovisor/",
+   "end": "2026-12-13T22:40:00-05:00",
+   "location": "Cinéma Moderne",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/1103ea8c1f6dd7cf.webp",
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "movies",
+   "id": "327ac1c6ed82a359f9ed",
+   "about": "À New York, la brillante philosophe Béatrice Courte se terre dans les grandes bibliothèques, absorbée par ses recherches sur le cerveau.",
+   "added": "2026-11-29"
   },
   {
    "source": "Cinémathèque québécoise",
