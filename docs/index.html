@@ -96,7 +96,7 @@
   .tab .n { font: 400 13px/1 var(--sans); margin-left: 4px; opacity: .8; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
   .chips:empty { display: none; }
-  /* venue chips: filled with a dark-amber edge when shown, faint outline when hidden */
+  /* venue chips: filled with a dark-amber edge when picked (then only picked ones show), faint outline otherwise */
   .chip { border: 1px solid var(--black-line); background: transparent; color: var(--muted); border-radius: 999px; padding: 4px 10px;
           font: inherit; font-size: 13px; cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--chip); border-color: var(--amber-dark); color: var(--text); }
@@ -275,16 +275,13 @@
     .picks { margin-top: 14px; }
   }
 
-  /* ---- phones: filters fold into one button */
-  .filterbtn { display: none; }
-  @media (max-width: 640px) {
-    .filterbtn { display: flex; width: 100%; justify-content: space-between; align-items: center; margin: 14px 0 0;
-                 background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
-                 padding: 10px 12px; font: inherit; font-size: 14px; cursor: pointer; }
-    .filterbtn .on { color: var(--amber); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: 10px; }
-    .chips:not(.open) .chiprow { display: none; }
-    .chips:not(.open) { margin: 6px 0 0; }
-  }
+  /* ---- filters fold into one button (closed until tapped); it lists what's switched on */
+  .filterbtn { display: flex; width: 100%; justify-content: space-between; align-items: center; margin: 14px 0 0;
+               background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
+               padding: 10px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  .filterbtn .on { color: var(--amber); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: 10px; }
+  .chips:not(.open) .chiprow { display: none; }
+  .chips:not(.open) { margin: 6px 0 0; }
 
   /* ---- List / Map toggle and the map view */
   .searchrow { display: flex; gap: 8px; align-items: center; margin: 12px 0 4px; }
@@ -296,7 +293,7 @@
   .seg button[aria-pressed="true"] { background: var(--amber); color: var(--black); }
   #mapwrap { margin-top: 14px; }
   #mapwrap[hidden] { display: none; }
-  #map { height: min(68vh, 640px); min-height: 340px; border-radius: 12px; border: 1px solid var(--line); background: #111;
+  #map { height: min(68vh, 640px); min-height: 340px; border-radius: 12px; border: 1px solid var(--amber-dark); background: #111;
          isolation: isolate; z-index: 0; }   /* keeps Leaflet's own layers under the page's bars and dialogs */
   .mapnote { color: var(--muted); font-size: 13px; margin-top: 8px; }
   .pin { display: grid; place-items: center; border-radius: 50%; background: var(--amber); color: var(--black);
@@ -416,7 +413,11 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
 };
-let hidden = new Set(store.get("hiddenSources", []));
+// Venue / Bar-type chips pick what to show: per tab, the ticked chips' events only, or everything when none is ticked
+let only = store.get("onlyChips", {});
+if (typeof only !== "object" || Array.isArray(only) || !only) only = {};
+const onlyIn = t => only[t] || [];
+const chipOk = e => { const o = onlyIn(e.tab); return !o.length || o.includes(chipOf(e)); };
 // Museums & Galleries: which shows ("now" | "soon" | "events") and which kinds of place (museum / gallery)
 let museumView = { events: "events", exhibitions: "now" }[store.get("museumView", "now")] || store.get("museumView", "now");
 let placeKinds = new Set(store.get("placeKinds", ["museum", "gallery"]));
@@ -662,7 +663,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   }
   function chipRow(...kids) { const r = el("div", "chiprow"); r.append(...kids.filter(Boolean)); return r; }
 
-  // On phones the filters fold into one button; it lists what's switched on.
+  // The filters fold into one button, closed until tapped; it lists what's switched on.
   function filterSummary() {
     const on = [];
     if (picksOnly) on.push("Selected");
@@ -671,9 +672,8 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     if (slot !== "any") on.push(slot === "late" ? "Late night" : "Early shows");
     if (price !== "any") on.push(price === "free" ? "Free" : "Under $20");
     genreSel.forEach(g => on.push(g));
-    const off = tab === "bars" ? BAR_TYPES.filter(n => hidden.has(n)).length : [...hidden].filter(n => srcTab(n) === tab).length;
-    const what = tab === "bars" ? "type" : "venue";
-    if (off && EVENT_TABS.includes(tab)) on.push(`${off} ${what}${off > 1 ? "s" : ""} hidden`);
+    const sel = onlyIn(tab), what = tab === "bars" ? "type" : "venue";
+    if (sel.length && EVENT_TABS.includes(tab)) on.push(sel.length <= 2 ? sel.join(", ") : `${sel.length} ${what}s`);
     $("filteron").textContent = on.join(" · ");
   }
   $("filterbtn").onclick = () => {
@@ -689,7 +689,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       const n = tabBtns[id].querySelector(".n"); if (!n) continue;
       const inT = events.filter(e => e.tab === id);
       n.textContent = inT.filter(e => matches(e, term) && passes(e, inT, st) && (!picksOnly || picked.has(e.id))
-                                       && (!EVENT_TABS.includes(id) || picksOnly || !hidden.has(chipOf(e)))).length;
+                                       && (!EVENT_TABS.includes(id) || picksOnly || chipOk(e))).length;
     }
   }
 
@@ -702,7 +702,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     const redo = () => { buildChips(); render(); };
     // Counts follow everything else that's active: search, Selected, shown venues and the other filters.
     const term = $("q").value.trim().toLowerCase();
-    const venueOn = e => tab === "date" || tab === "museums" || picksOnly || !hidden.has(chipOf(e));
+    const venueOn = e => tab === "date" || tab === "museums" || picksOnly || chipOk(e);
     const base = inTab.filter(e => matches(e, term) && (!picksOnly || picked.has(e.id)));
     let pool = base.filter(venueOn);
     if (tab === "museums")   // the quick-filter counts follow the current view and the Museums / Galleries toggles
@@ -797,9 +797,14 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       const n = counts[name] || 0;
       const b = el("button", "chip" + (s && !s.ok && !s.kept ? " bad" : "") + (n === 0 ? " zero" : ""));
       b.append(name, el("span", "n", n));
-      b.title = s && !s.ok ? (s.kept ? "Couldn't be checked at the last update, so these are its earlier listings. Click to show/hide" : s.error) : "Click to show/hide";
-      b.setAttribute("aria-pressed", String(!hidden.has(name)));
-      b.onclick = () => { hidden.has(name) ? hidden.delete(name) : hidden.add(name); store.set("hiddenSources", [...hidden]); redo(); };
+      b.title = s && !s.ok ? (s.kept ? "Couldn't be checked at the last update, so these are its earlier listings. Show only this (pick more to add them)" : s.error) : "Show only this (pick more to add them)";
+      b.setAttribute("aria-pressed", String(onlyIn(tab).includes(name)));
+      b.onclick = () => {
+        const sel = onlyIn(tab);
+        only[tab] = sel.includes(name) ? sel.filter(n => n !== name) : [...sel, name];
+        if (!only[tab].length) delete only[tab];
+        store.set("onlyChips", only); redo();
+      };
       add(b);
     });
   }
@@ -904,7 +909,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       if (museumView !== "events") return renderExhibitions(list, shown.filter(e => e.kind === "exhibition"), museumView);
       shown = shown.filter(e => e.kind !== "exhibition");
     } else if (!picksOnly) {
-      shown = shown.filter(e => !hidden.has(chipOf(e)));
+      shown = shown.filter(chipOk);
     }
     if (!shown.length) { list.innerHTML = `<p class="empty">${picksOnly ? "Nothing selected in this tab yet." : "Nothing matches."}</p>`; return; }
     // "Tonight's picks": big cards on top of Music & Dance and Other Events when no filter or search is on
@@ -1022,7 +1027,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       if (museumView === "events") return shown.filter(e => e.kind !== "exhibition");
       return shown.filter(e => e.kind === "exhibition" && (museumView === "now" ? e.start <= today : e.start > today));
     }
-    return picksOnly ? shown : shown.filter(e => !hidden.has(chipOf(e)));
+    return picksOnly ? shown : shown.filter(chipOk);
   }
   // Leaflet (cdnjs, pinned version + integrity hash) is only fetched the first time the map is opened
   const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
@@ -1096,7 +1101,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     // frame the pins when the map opens and when the tab or a filter changes; typing a search or opening a pin's
     // list keeps where the visitor is looking
     const fitKey = JSON.stringify([tab, tab === "date" ? dayPick : "", when, slot, price, fresh, picksOnly, [...genreSel],
-                                   tab === "museums" ? [museumView, ...placeKinds] : [...hidden]]);
+                                   tab === "museums" ? [museumView, ...placeKinds] : onlyIn(tab)]);
     if (bounds.length && fittedFor !== fitKey) {
       fittedFor = fitKey;
       map.fitBounds(bounds, { padding: [30, 30], maxZoom: 15 });
