@@ -4,8 +4,8 @@ Scrapes upcoming events from a list of Montreal venues every 6 hours and publish
 
 - `docs/index.html` – a filterable web page
 - one calendar feed per tab, to subscribe to in Google / Apple / Outlook Calendar:
-  `music.ics` (Music & Dance), `other.ics` (Other Events), `bars.ics` (Bar Nights), `city.ics` (City Events), `museums.ics`, `movies.ics`.
-  `calendar.ics` is the original feed and still has Music & Dance and Other Events together.
+  `music.ics` (Music), `other.ics` (Socials), `bars.ics` (Bar), `city.ics` (City), `classical.ics` (Traditional), `oysters.ics` (Oysters), `museums.ics` (Exhibitions), `classes.ics` (Classes), `movies.ics` (Film).
+  `calendar.ics` is the original feed and still has Music and Socials together.
 
 On the page you can also tick individual events (tap showtimes for movies). The bar at the bottom then
 downloads just those as a `.ics` file (opens in Apple Calendar / Outlook, or import into Google Calendar),
@@ -18,7 +18,7 @@ Laugh It Off, Universe), "GRATUIT // FREE" (Turbo Haüs), a museum page whose pr
 "free of charge", or a title that says free / gratuit. Paid events show their price when the source has it.
 Le Red Room, Le Belmont, Favourite Library and the cinemas don't publish prices in a readable form.
 
-## Cleanup, genres and filters
+## Cleanup, neighbourhoods and filters
 
 Every source goes through a cleanup step (`clean_events` in `scrape.py`):
 
@@ -31,7 +31,8 @@ Every source goes through a cleanup step (`clean_events` in `scrape.py`):
 - dates that can't be right are dropped (a show more than 18 months out, or ending before it starts).
   Long-running exhibitions keep their real opening date (the Planétarium's *Aurorae* has run since 2015).
 
-Genres (`GENRES` in `scrape.py`) come from keywords in the title and, for Théâtre Fairmount and Bar Le Ritz, the
+Genres (`GENRES` in `scrape.py`) aren't shown any more, but they still feed the search box, the Tonight cards and the
+no-image art. They come from keywords in the title and, for Théâtre Fairmount and Bar Le Ritz, the
 show description; Resident Advisor's own genre tags; who presents the show (`PRESENTER_GENRES`: Extensive Enterprise
 → Metal, Blue Skies Turn Black → Rock & Indie…); and, only for venues that book one kind of night, a venue default
 (`VENUE_GENRES`: Stereo, New City Gas and the other clubs → Electronic, Turbo Haüs → Punk and Rock). Live-band rooms
@@ -39,17 +40,65 @@ show description; Resident Advisor's own genre tags; who presents the show (`PRE
 than guessed.
 
 Stand-up shows billed under a name only are caught by the presenter (Outback, Juste pour rire…), comedy words in
-the description, or `COMEDIANS` in `scrape.py` (add a name there if one lands in Music & Dance).
+the description, or `COMEDIANS` in `scrape.py` (add a name there if one lands in Music).
 
-In Museums & Galleries, the views are On now / Coming up / Events, and Museums vs Galleries can be
+In Exhibitions, the views are On now / Coming up / Events, and Museums vs Galleries can be
 switched separately (Musées Montréal counts as museums; the rest are galleries and art centres).
 
 On the page: Tonight, This weekend, Early shows / Late night (10 pm+), Free / Under $20 (events with no
-known price stay listed, marked "price unknown"), and a Genre row on Music & Dance, Other Events and By Date. Every count follows the other active filters
-and the search box, so a combination with no results shows 0 before you tap it. Venues with nothing upcoming
+known price stay listed, marked "price unknown"), and an **Area** row on every tab: the neighbourhoods with events
+there, the 8 biggest, the rest behind "More". Each event also shows its neighbourhood. Every count, including
+the counts on the tabs, follows the other active filters and the search box, so a combination with no results
+shows 0 before you tap it. Venues with nothing upcoming
 get no button.
 
+## Oysters tab
+
+Discounted oyster nights, by hand in `OYSTER_DEALS` in `scrape.py`: place, address, days, hours, price per
+oyster, conditions, and where the deal was confirmed. Only deals confirmed by the place itself or a 2026 source
+are listed (checked 2026-11-26); each repeats for the next 3 weeks. Deals change with the season and supply
+(an Atlantic oyster parasite pushed prices up in 2026), so re-check them every few months.
+
+## Neighbourhoods
+
+Each event's venue gets coordinates (`place_events` in `scrape.py`): fixed ones for the main venues
+(`VENUE_COORDS`), everything else looked up once on OpenStreetMap (at most 1 request a second, remembered in
+`docs/geo_cache.json`). The point is then placed in the City of Montreal's 91 "quartiers de référence en habitation"
+(`data/quartiers.json`, from donnees.montreal.ca, CC BY 4.0) and given the name people use (`HOOD_NAMES`: Saint-Louis
+→ Plateau, Montagne → Downtown, Saint-Édouard → Little Italy…). The Quartier Latin and the Village share one city
+quartier, split at Saint-Hubert; Griffintown and Little Burgundy likewise. Places outside Montreal proper are named
+by town (Westmount, Outremont…), the West Island towns together. An event whose place can't be found has no
+neighbourhood and only shows when no Area is ticked.
+
+## Classes tab
+
+Ateliers & Saveurs (cooking, cocktail, wine classes), and any class or workshop from the Socials, Music and City
+sources (`CLASS_TITLES`: "atelier de…", "cours de…", "workshop", "masterclass"; not "Class of 91", a band).
+
+## Traditional tab
+
+Concert halls and the opera, with kinds of concert (`CLASSICAL_TYPES`: Orchestral, Chamber Music, Opera, Choral &
+Vocal, Solo & Recitals, Early Music, Contemporary, Film in Concert, Jazz, Family, Holiday Season) instead of genres:
+
+- **Opéra de Montréal**: the season page (`/en/programs`) and each production's page (every performance with its
+  time, the hall, the lowest price). School shows and postponed productions are left out.
+- **Salle Bourgie**: the Bourgie Hall concert list (`mbam.qc.ca/en/bourgie-hall/?page=N`) and each concert's page
+  (date and time, general-public price, description). Talks are left out.
+- **McGill Schulich**: the School of Music calendar page (`mcgill.ca/music/events/calendar`), which holds the whole
+  season in one page. Talks, colloquia, masterclasses and auditions are left out; student recitals and class
+  concerts are marked free. Only that one page is read: McGill's other listings and event pages sit behind a bot
+  check when asked for many at once, so these events have no picture or description.
+- **Place des Arts**: every event page in the site's sitemap. Each page has its discipline in a small data block;
+  only classical music and opera are kept (not classical ballet), and Festival de Lanaudière concerts outside
+  Montreal are dropped. This is how the **OSM** and the **Orchestre Métropolitain** come in (osm.ca itself has a
+  bot check). Pages are read at most once a day and remembered in `docs/pda_cache.json`.
+
+The same performance from two of these (an Opéra production also sold by Place des Arts) is listed once, from the
+organizer (`dedupe_concerts`, order in `CLASSICAL_PRIORITY`).
+
 ## Alerts
+
+Room names are tidied through `ROOM_NAMES` in `scrape.py` (raw value → one clean name, e.g. "Casa Del Popolo" → "Casa del Popolo", "ESC, H2X 2T3" → "ESC, 2023 boul. Saint-Laurent", "SAT – SAT Space" → "SAT"); add a line when a new spelling shows up.
 
 A source empty for 8 updates in a row (2 days) also opens an issue once, unless it's in `QUIET_OK` in
 `scrape.py` (sources checked by hand and known to be quiet, like McCord After Hours between dates).
@@ -62,22 +111,32 @@ Bloc, L'Escogriffe, Le Marché Vintage) don't trigger it.
 
 - **Images**: taken from each source's own data where it has one (RA flyers, Squarespace, Eventbrite, Luma,
   Universe, museums, montreal.ca, cinema posters, Casa del Popolo cards), otherwise from the event page's share
-  image (`og:image`). Page lookups are remembered in `docs/image_cache.json`, at most 120 new pages per update.
-  Smaller copies are requested where the source's image service allows it.
-- **Detail panel**: tapping an event shows its image, time, place, price, genres and a short description, with
-  Tickets, Map, Add to calendar, Share and "Listen" (YouTube / Spotify / Bandcamp search for the first act).
+  image (`og:image`). Page lookups are remembered in `docs/image_cache.json`, at most 250 new pages per update.
+  The update then downloads each image once and saves a 480 px wide WebP copy in `docs/img/` (about 20 KB each),
+  so the page never depends on a venue's server; copies nothing uses any more are deleted. Images that can't be
+  downloaded keep their original address and are retried after 3 days (`docs/img/failed.json`).
+- **No image**: events without one (or whose image fails to load) get amber-on-black art with the venue's name;
+  the pattern is chosen by genre, so all the techno nights match.
+- **Detail panel**: tapping an event shows its image, time, place, price, neighbourhood and a short description (the
+  source's own text, RA's event text, or the event page's `og:description`; site-wide taglines and text that only
+  repeats the title are skipped), with Tickets, Map, Add to calendar, Share and "Listen": one row per act on the
+  bill (split at +, /, w/, with, x, &, b2b and commas; "presents", tour and album-launch wording dropped), each
+  with YouTube / Spotify / Bandcamp searches.
   Shared links look like `…/mtl-events/#e/<id>`.
-- **Tonight**: up to 4 picture cards on top of Music & Dance and Other Events. Favoured: `EDITOR_PICKS` in
+- **Tonight**: up to 4 picture cards on top of Music, Socials and City. Favoured: `EDITOR_PICKS` in
   `scrape.py` (title fragments; those events also get an "Editor's pick" badge), then newly listed events.
 - **New**: `docs/first_seen.json` keeps the day each event first appeared; the page marks anything added since
   your previous visit, and a "New" filter shows only those.
-- **App**: `manifest.webmanifest` + `sw.js` make it installable (Add to Home Screen) and usable offline.
+- **Phones**: the header is compact (Subscribe is one button with a menu, the tabs are one row that scrolls
+  sideways and the filters fold into one button), so Tonight shows without scrolling.
+- **App**: `manifest.webmanifest` + `sw.js` make it installable (Add to Home Screen) and usable offline,
+  including the images seen recently.
   Link previews use `og-image.jpg`.
 - Past events are hidden by the visitor's own clock, not the time of the last update.
 
-## Music & Dance vs Other Events
+## Music vs Socials
 
-Each event in the venue list below goes to **Music & Dance** unless:
+Each event in the venue list below goes to **Music** unless:
 
 - its source is in `OTHER_SOURCES` in `scrape.py` (MTL Cookbook Club, Soft Studio Days, Favourite Library, MBAM La Buvette, McCord After Hours,
   Le Marché Vintage, 5 à Set), or
@@ -86,7 +145,7 @@ Each event in the venue list below goes to **Music & Dance** unless:
 
 "Closed" and "private event" placeholders are dropped.
 
-## Sources (Music & Dance and Other Events tabs)
+## Sources (Music and Socials tabs)
 
 | Venue | How it's fetched |
 |---|---|
@@ -96,6 +155,8 @@ Each event in the venue list below goes to **Music & Dance** unless:
 | Le Red Room | /evenements page (dates only, no times) |
 | Vino Disco | Resident Advisor promoter 133188 (what their site embeds) |
 | Bar Datcha | Resident Advisor venue 94451 |
+| Barbossa | Resident Advisor venue 179148 (its own site is a Facebook page; Fever lists no events). Few nights are posted at a time, so it is in `QUIET_OK`. |
+| LATEX. | latexrave.com sells tickets through Ticket Tailor: the organizer's box office (tickettailor.com/events/slataprod) and each event page's schema.org data (times, venue, ticket prices, flyer). The `tickettailor()` reader works for any Ticket Tailor organizer. In `QUIET_OK` (nothing listed between editions). |
 | 5 à Set | Eventbrite organizer page |
 | Le Marché Vintage | Eventbrite organizer page (vintage pop-up markets) |
 | Stereo | Resident Advisor venue 828 (Tixr blocks automated access) |
@@ -110,14 +171,24 @@ Each event in the venue list below goes to **Music & Dance** unless:
 | Système | Resident Advisor venue 201918 (what systememtl.com links to) |
 | New City Gas | newcitygas.com/en/events, then each event page's schema.org data (times). No prices: the pages show a placeholder and Tixr blocks automated access. |
 | Eastern Bloc | Resident Advisor venue 147287 (parties, Sight+Sound). It mostly announces on Instagram, which can't be read automatically. |
-| L'Escogriffe | Resident Advisor venue 124247 (its own site is a Facebook page; lists shows on RA only occasionally) |
+| L'Escogriffe | Live Nation venue page (schema.org data for the shows Live Nation / evenko sell there) plus RA venue 124247 for the odd club night (same show from both is merged). Its own site is a Facebook page; Songkick lists more of its shows but refuses requests from GitHub's servers, so it isn't used. In `QUIET_OK`. |
+| Dièse Onze | dieseonze.com calendar page (plain http only): every show with time, line-up (as the description) and cover |
+| Bistro à Jojo | the bar's public Google Calendar (what its site's calendar widget shows), next 3 weeks; 5 pm acoustic sets marked free (tips), as the bar says. `google_calendar()` works for any venue with a public Google Calendar. The free 5 pm sets are listed in Bar (`FREE_TO_BARS`); the evening bands stay in Music. |
+| Brutopia | brutopia.net/entertainment: one act a night as "Friday Nov 27" + name (no year; the weekday must match the guessed year). Every show at 10 pm, no cover (the site says so), so all marked free. Sunday open mic and Monday trivia go to the Bar tab, bands to Music. "Fermé / Closed" nights skipped. |
+| Rave.ca | Each night is listed under its venue (Exhibit A, Breakglass Studio…), not "Rave.ca"; only secret-location parties keep that name. rave.ca/en/calendar/<year>/<month>/<day>/ with **today's date put in the address on every run** (that page lists about a month of nights from that day). Montreal listings only; off-island venues skipped. Each event page (time, address, description, price) is read once and remembered for 3 days in `docs/rave_cache.json`. Most of its nights are already on the site from the venues' own sources, so `dedupe_aggregator()` drops a Rave.ca listing when another source has the same night: same venue starting within 2 hours (or sharing a title word), the same street number, or two title words in common. What's left is venues with no source of their own (Breakglass, Exhibit A, Error 403, Cabaret Berlin, NWHR…). |
+| Bootlegger | barbootlegger.com/event (WP Event Manager): weekly series with a date range (jazz Wednesdays and Sundays, DJs Fridays & Saturdays, free entry); each series page's schema.org data gives the first night, repeated weekly to the range's end. Its Tuesday stand-up is Laugh It Off's and already comes from Laugh It Off's site, so it's skipped here. The free DJ nights are listed in Bar (`FREE_TO_BARS`); the jazz nights stay in Music. |
+| Igloofest 2027 | by hand (`IGLOOFEST_2027` in `scrape.py`): all 12 nights, Jan 14 – Feb 6, line-up by stage with set times from igloofest.ca, GA from $49 + tax |
 | Ausgang Plaza | Resident Advisor venue 158331 |
 | Quai des Brumes | quaidesbrumes.ca/calendrier (Modern Events Calendar list; year from each entry's CSS class) |
 | StereoBar | Resident Advisor venue 138829 (its Tixr page blocks automated access) |
 | Sans Soleil | Resident Advisor venue 203475 (its own site is an Instagram page) |
 | Blue Room | Resident Advisor venue 290582 (its own site is an Instagram page) |
+| White Wall Studio | Resident Advisor venue 270118 (4532 av. Laval; ambient / experimental release parties, about one a month) |
+| Brasserie Beaubien | Resident Advisor venue 98180 (73 rue Beaubien E; a DJ night every few months, none listed since May 2026, so it's in `QUIET_OK`) |
+| La Récré | Resident Advisor venue 280806 (5860 De Lorimier) |
+| Union Française | Resident Advisor venue 141219 (429 Viger E) |
 
-### Museums & Galleries tab (`docs/museums.ics`)
+### Exhibitions tab (`docs/museums.ics`)
 
 | Source | How it's fetched |
 |---|---|
@@ -126,36 +197,38 @@ Each event in the venue list below goes to **Music & Dance** unless:
 | Occurrence | occurrence.ca: exhibition dates from their titles ('06.11.-12.12.2026'); events from the date in their text |
 | Fais-moi l'art | faismoilart.org/en-cours: 'Du 4 au 19 décembre 2026' blocks → exhibitions, 'Vernissage le …' → events |
 | FOIL (Finer Objects in Life) | homepage events list (date + title per row, time from each row's detail panel) |
-| Espace Transmission | espacetransmission.ca/événements ('14.11.24. …' entries; currently only past ones) and, for its parties, Resident Advisor venue 235410 (Music & Dance) |
-| MBAM (La Buvette) — Other Events tab | each date has its own page in the MBAM sitemap (`/activities/la-buvette-DD-MM-YY/`); date from its schema.org data, time / length / price from its text. `mbam_series()` can follow other series. |
-| McCord After Hours — Other Events tab | the page's "Next event" spot; nothing is listed until it shows a date (now: "Stay tuned!") |
-| Montreal Art Center | montrealartcenter.com/our-events (Wix events). Film screenings go to the Movies tab; exhibitions and events here. |
+| Espace Transmission | espacetransmission.ca/événements ('14.11.24. …' entries; currently only past ones) and, for its parties, Resident Advisor venue 235410 (Music) |
+| MBAM (La Buvette) — Socials tab | each date has its own page (`/activities/la-buvette-DD-MM-YY/`), found through the museum's calendar pages (`/en/calendar/?page=N`; the sitemap took ~50 s and stopped listing them); date from its schema.org data, time / length / price from its text. `mbam_series()` can follow other series. |
+| McCord After Hours — Socials tab | the page's "Next event" spot; nothing is listed until it shows a date (now: "Stay tuned!") |
+| Montreal Art Center | montrealartcenter.com/our-events (Wix events). Film screenings go to the Film tab; exhibitions and events here. |
 
-### Movies tab (`docs/movies.ics`)
+### Film tab (`docs/movies.ics`)
 
 | Source | How it's fetched |
 |---|---|
 | Cinéma Beaubien, Cinéma du Parc, Cinéma du Musée | cinemacinema.ca `/fr/horaire?date=…`, next 14 days |
 | Cinéma Moderne | `/horaire` month calendar, this month and next |
+| Cinémathèque québécoise | tickets modals on `/en/program/` and `/en/cinema/` (about 2–3 weeks ahead); running time and synopsis from each film page |
 
 The movies feed has every showtime (several hundred). Subscribe to it only if you want that in your calendar.
 
-### Bar Nights tab (`docs/bars.ics`)
+### Bar tab (`docs/bars.ics`)
 
 | Source | How it's fetched |
 |---|---|
 | Trivia Nights, Comedy Open Mics, Karaoke Nights | badslava.com Montreal listings (trivia, comedy open mics, karaoke). The site shows one week; nights its detail page marks "Weekly" are repeated for 4 weeks. No links, since these are bar nights. Free/price comes from the detail page's "Event Cost". |
+| Trivia Nights (more bars) | trivianearme.net/montreal: about 30 weekly bar quizzes, repeated for 4 weeks, with the venue's note (rounds, team size, entry fee) as the description. A bar already listed by badslava or by hand on the same night is skipped (matched by street address), so Honey Martin keeps its 9:30 start. Left out: quizzes held every other week (the listing doesn't say which weeks) and bars off the island (Laval, Saint-Hubert). |
 | Laugh It Off | the site's own events feed (comedy shows in bars, via Eventbrite), next 60 days only |
 | Added by hand | `WEEKLY_BY_HAND` in `scrape.py`: weekly nights with no website (Tuesday trivia at Honey Martin, 9:30 PM, free). Add a line there to add another. |
 | Added by hand (one-off) | `ONE_OFF_BY_HAND` in `scrape.py`: single events from organizers whose pages can't be read automatically (e.g. Heures ouvrables on Instagram / Zeffy). The tab follows the source name; past dates drop off. |
-| Ville de Montréal — **City Events tab** (`docs/city.ics`) | montreal.ca/evenements, next 14 days, everything put on by the City: every Maison de la culture event; adult cultural library events (talks, author meetings, readings, concerts, screenings; no storytime, homework help, chess…); and shows, concerts, talks, workshops and park events at other city venues (cultural and community centres, halls, parks). Left out: council meetings, fitness classes, conversation groups, kids'/teen activities, postponed events. Sold-out shows are marked. (biblio.montreal.ca itself sits behind a bot check.) |
-| Marchés publics — Other Events | marchespublics-mtl.com events: each weekend range ('4 - 6 décembre 2026') is one multi-day entry; toddler workshops skipped |
-| Ateliers & Saveurs — Other Events | the public agenda pages (cooking, cocktail, wine): Montreal branches, next 14 days, classes with places left. Their JSON feed answers 403, so it isn't used. |
-| Holiday markets — Other Events | `SEASONAL_BY_HAND` in `scrape.py` (Grand Marché de Noël, Village de Noël at Atwater; dates from mtl.org). Multi-day entries show under "Ongoing". |
+| Ville de Montréal — **City tab** (`docs/city.ics`) | montreal.ca/evenements, next 14 days, everything put on by the City: every Maison de la culture event; adult cultural library events (talks, author meetings, readings, concerts, screenings; no storytime, homework help, chess…); and shows, concerts, talks, workshops and park events at other city venues (cultural and community centres, halls, parks). Left out: council meetings, fitness classes, conversation groups, kids'/teen activities, postponed events. Sold-out shows are marked. (biblio.montreal.ca itself sits behind a bot check.) |
+| Marchés publics — Socials | marchespublics-mtl.com events: each weekend range ('4 - 6 décembre 2026') is one multi-day entry; toddler workshops skipped |
+| Ateliers & Saveurs — Classes | the public agenda pages (cooking, cocktail, wine): Montreal branches, next 14 days, classes with places left. Their JSON feed answers 403, so it isn't used. |
+| Holiday markets — City | `SEASONAL_BY_HAND` in `scrape.py` (Grand Marché de Noël, Village de Noël at Atwater; dates from mtl.org). Multi-day entries show under "Ongoing". |
 
 **Not included: Jeudis du MAC** (macm.org sits behind Cloudflare's bot check), **Heures ouvrables** (Linktree refuses requests from GitHub's servers), **Vidéographe** (its program loads from a data service that refuses automated requests), **Supersystème** (a graphic design studio's portfolio, not a venue), **Aire Commune.** Its site has no dated events, and its Tixr page blocks automated access.
 
-If a site changes its layout, that one source fails and the others keep working. The web page shows the broken one crossed out.
+If a site can't be read (a layout change, a timeout, "too many requests"), that one source fails and the others keep working. Its listings from the last good update stay up (`previous_listings()` in `scrape.py`), so nothing disappears until a successful read no longer shows it; past events still drop off by date. The web page only crosses a failed source out when it has nothing kept from before.
 
 ## One-time setup (GitHub, free)
 

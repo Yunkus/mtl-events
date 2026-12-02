@@ -54,7 +54,10 @@
   .wrap { max-width: 860px; margin: 0 auto; padding: 8px 16px 96px; }
   .band { background: var(--band); color: var(--band-text); border-bottom: 2px solid var(--amber-dark); }
   .band .in { max-width: 860px; margin: 0 auto; padding: 24px 16px 0; }
-  header { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; }
+  /* logo + wordmark on the left, Subscribe on the right: always one row (the wordmark shrinks to make room) */
+  header { display: flex; flex-wrap: nowrap; gap: 12px; align-items: center; justify-content: space-between; }
+  header .brand { flex: 1; }
+  header .sub { flex: none; }
   h1 { margin: 0; font: 400 32px/1.15 var(--serif); letter-spacing: -0.01em; }
   /* logo at the top: a transparent image, so it sits straight on the header */
   .brand { display: flex; align-items: center; gap: 16px; min-width: 0; }
@@ -120,7 +123,7 @@
             background: var(--surface); color: var(--text); font: inherit; }
   .day { margin-top: 28px; }
   .day h2 { font: 700 15px/1.3 var(--serif); letter-spacing: .01em; color: var(--muted);
-            margin: 0 0 8px; position: sticky; top: 0; background: var(--bg); padding: 6px 0; z-index: 1; }
+            margin: 0 0 8px; padding: 6px 0; }   /* sits straight on the page, no box behind it */
   .ev { display: grid; grid-template-columns: 26px 64px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); align-items: start; }
   .ev.wide { grid-template-columns: 26px 110px 1fr; }
   .ev.movie { grid-template-columns: 1fr; }
@@ -208,6 +211,70 @@
   .dclose { position: absolute; top: 10px; right: 10px; z-index: 2; background: rgba(0,0,0,.7); color: var(--text);
             border: 1px solid var(--line); border-radius: 999px; width: 34px; height: 34px; font-size: 18px; cursor: pointer; }
 
+  /* ---- no image (or it failed to load): amber-on-black art, picked by genre, with the venue's name */
+  .art { position: relative; overflow: hidden; display: flex; align-items: flex-end; color: var(--cloud);
+         font-family: var(--sans); line-height: 1.05; letter-spacing: .02em; text-transform: uppercase; background: var(--art); }
+  .art span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+              text-shadow: 0 1px 6px rgba(0, 0, 0, .7); overflow-wrap: anywhere; }
+  .thumb.art { padding: 5px; font-size: 10px; }
+  .card .art { position: absolute; inset: 0; align-items: flex-start; padding: 14px; font-size: 22px; }
+  .card .art span { -webkit-line-clamp: 4; }
+  .dhero.art { height: 150px; padding: 18px; font-size: 28px; align-items: flex-end; }
+  .a0 { --art: linear-gradient(135deg, #c46a00, #0b0b0b 72%); }
+  .a1 { --art: radial-gradient(circle at 18% 18%, #ffb000 0, #c46a00 22%, #0b0b0b 72%); }
+  .a2 { --art: repeating-linear-gradient(45deg, rgba(255, 176, 0, .10) 0 6px, transparent 6px 14px), linear-gradient(160deg, #c46a00, #0b0b0b 80%); }
+  .a3 { --art: radial-gradient(circle at 85% 100%, #ffb000, #c46a00 28%, #0b0b0b 70%); }
+  .a4 { --art: conic-gradient(from 200deg at 72% 28%, #0b0b0b, #c46a00 25%, #ffb000 32%, #0b0b0b 60%); }
+  .a5 { --art: linear-gradient(0deg, #0b0b0b 25%, #c46a00 85%, #ffb000); }
+  .a6 { --art: repeating-radial-gradient(circle at 0 0, rgba(255, 176, 0, .13) 0 3px, transparent 3px 11px), linear-gradient(200deg, #c46a00, #0b0b0b 70%); }
+  .a7 { --art: linear-gradient(110deg, #0b0b0b 40%, #c46a00 40% 44%, #0b0b0b 44% 52%, #ffb000 52% 54%, #0b0b0b 54%); }
+
+  /* ---- Listen: one chip per artist on the bill */
+  .dlisten { display: grid; gap: 6px; margin-top: 14px; font-size: 13px; color: var(--muted); }
+  .artist { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .artist b { color: var(--text); font-weight: 600; margin-right: 2px; }
+  .dlisten a { color: var(--amber); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; font-size: 12px; }
+  .dlisten a:hover { border-color: var(--amber); }
+  .chip.more { border-style: dashed; }
+
+  /* ---- Subscribe: one button that opens a menu */
+  .sub { position: relative; }
+  .sub summary { list-style: none; } .sub summary::-webkit-details-marker { display: none; }
+  .sub .menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; display: grid; gap: 4px; min-width: 240px;
+               background: var(--surface); border: 1px solid var(--amber-dark); border-radius: 10px; padding: 6px;
+               box-shadow: 0 10px 30px rgba(0, 0, 0, .6); }
+  .band .sub .menu .btn { border: 0; text-align: left; padding: 9px 10px; font-size: 14px; }
+  .band .sub .menu .btn:hover { background: rgba(255, 176, 0, .1); }
+  .sub .menu small { display: block; color: var(--muted); font-size: 12px; padding: 4px 10px 2px; white-space: normal; }
+
+  /* ---- tabs: all visible, no sideways scrolling. Full names on wide screens (wrapping if needed),
+     short names below 860px, and a 5 × 2 grid with the count under each name below 700px */
+  .tabs { flex-wrap: wrap; gap: 2px; }
+  .tab { flex: none; padding-left: 5px; padding-right: 5px; }
+  .tab .ls { display: none; }
+  @media (max-width: 860px) { .tab .lf { display: none; } .tab .ls { display: inline; } }
+  @media (max-width: 700px) {
+    .tabs { margin-top: 10px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
+    .tab { padding: 6px 2px 5px; font-size: 13px; text-align: center; border-radius: 8px; display: flex; flex-direction: column;
+           align-items: center; gap: 2px; min-width: 0; }
+    .tab .n { margin: 0; font-size: 11px; }
+    .tab[aria-selected="true"] { box-shadow: inset 0 0 0 1px var(--amber-dark), inset 0 2px 0 var(--amber); }
+  }
+
+  /* ---- phones: compact header so tonight's events show without scrolling */
+  @media (max-width: 640px) {
+    .band .in { padding-top: 12px; }
+    header { flex-wrap: nowrap; align-items: center; gap: 10px; }
+    .brand { gap: 10px; flex: 1; }
+    .logo { height: 46px; margin: 0; }
+    .wordmark { margin-bottom: 4px; }
+    .meta { font-size: 12px; }
+    .band .meta { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .sub { flex: none; }
+    .search { margin-top: 8px; }
+    .picks { margin-top: 14px; }
+  }
+
   /* ---- phones: filters fold into one button */
   .filterbtn { display: none; }
   @media (max-width: 640px) {
@@ -222,6 +289,7 @@
   /* ---- List / Map toggle and the map view */
   .searchrow { display: flex; gap: 8px; align-items: center; margin: 12px 0 4px; }
   .searchrow .search { margin: 0; flex: 1; min-width: 0; }
+  @media (max-width: 640px) { .searchrow { margin-top: 8px; } }
   .seg { display: inline-flex; border: 1px solid var(--amber-dark); border-radius: 8px; overflow: hidden; flex: none; }
   .seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px; padding: 8px 14px; cursor: pointer; }
   .seg button + button { border-left: 1px solid var(--amber-dark); }
@@ -263,15 +331,19 @@
     <div class="brand">
       <img class="logo" src="logo.webp?v=3" alt="Site logo" width="203" height="208">
       <div>
-        <h1 id="title"><img class="wordmark" src="wordmark.webp?v=4" alt="Go Out Montreal" width="2000" height="139"></h1>
+        <h1 id="title"><img class="wordmark" src="wordmark.webp?v=5" alt="Go Out Montreal" width="2000" height="139"></h1>
         <div class="meta" id="meta">Loading…</div>
       </div>
     </div>
-    <div class="sub" title="Subscribe to every event in this tab. The feed updates automatically.">
-      <a class="btn primary" id="gcal" target="_blank" rel="noopener">Subscribe in Google Calendar</a>
-      <a class="btn" id="webcal">Apple / Outlook</a>
-      <button class="btn" id="copy">Copy feed URL</button>
-    </div>
+    <details class="sub" id="sub">
+      <summary class="btn primary">Subscribe</summary>
+      <div class="menu">
+        <small id="subnote">Every event in this tab, in your calendar. It updates by itself.</small>
+        <a class="btn" id="gcal" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn" id="webcal">Apple / Outlook</a>
+        <button class="btn" id="copy">Copy feed URL</button>
+      </div>
+    </details>
   </header>
   <nav class="tabs" id="tabs" role="tablist"></nav>
 </div></div>
@@ -314,23 +386,28 @@
 </dialog>
 <div class="toast" id="toast">Copied</div>
 <script>
-const TAB_LABEL = { music: "Music & Dance", other: "Other Events", bars: "Bar Nights", city: "City Events",
-                    museums: "Museums & Galleries", movies: "Movies",
-                    date: "By Date" };
-const PLACEHOLDER = { music: "Search artists, titles, rooms…", other: "Search events, venues…",
-                      bars: "Search bars, streets…", city: "Search shows, libraries, boroughs…", museums: "Search exhibitions, museums, galleries…", movies: "Search films, cinemas…",
+const TAB_LABEL = { music: "Music", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
+                    classical: "Traditional", city: "City", classes: "Classes", movies: "Film", date: "By Date" };
+const TAB_SHORT = { music: "Music", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
+                    classical: "Traditional", city: "City", classes: "Classes", movies: "Film", date: "By Date" };   // narrow screens
+const PLACEHOLDER = { music: "Search artists, titles, rooms…", classical: "Search composers, performers, halls…", other: "Search events, venues…",
+                      bars: "Search bars, streets…", city: "Search shows, libraries, boroughs…", oysters: "Search restaurants, streets…", museums: "Search exhibitions, museums, galleries…", movies: "Search films, cinemas…",
+                      classes: "Search cooking, writing, dance…",
                       date: "Search this day…" };
 // "By Date" view: everything on one day, in this order of types
 const DAY_GROUPS = [
-  ["Music & Dance", e => e.tab === "music"],
-  ["Other Events", e => e.tab === "other"],
-  ["Bar Nights", e => e.tab === "bars"],
-  ["City Events", e => e.tab === "city"],
-  ["Museum events", e => e.tab === "museums" && e.kind !== "exhibition"],
+  ["Music", e => e.tab === "music"],
+  ["Socials", e => e.tab === "other"],
+  ["Bar", e => e.tab === "bars"],
+  ["Oyster deals", e => e.tab === "oysters"],
+  ["Exhibition events", e => e.tab === "museums" && e.kind !== "exhibition"],
   ["Exhibitions on view", e => e.tab === "museums" && e.kind === "exhibition"],
-  ["Movies", e => e.tab === "movies"],
+  ["Traditional", e => e.tab === "classical"],
+  ["City", e => e.tab === "city"],
+  ["Classes", e => e.tab === "classes"],
+  ["Film", e => e.tab === "movies"],
 ];
-const EVENT_TABS = ["music", "other", "bars", "city"];   // tabs filtered by venue chips
+const EVENT_TABS = ["music", "classical", "other", "bars", "city", "classes", "oysters"];   // tabs filtered by venue chips
 const $ = id => document.getElementById(id);
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -343,10 +420,11 @@ let placeKinds = new Set(store.get("placeKinds", ["museum", "gallery"]));
 const MUSEUM_SOURCES = new Set(["Musées Montréal", "MBAM", "McCord Museum"]);   // everything else in that tab is a gallery / art centre
 const placeKind = e => (MUSEUM_SOURCES.has(e.source) ? "museum" : "gallery");
 // quick filters: price ("any" | "free" | "under20"), when ("any" | "tonight" | "weekend"),
-// start time ("any" | "early" | "late"), genres (any of the ticked ones)
+// start time ("any" | "early" | "late"), neighbourhoods (any of the ticked ones)
 let price = store.get("priceFilter", store.get("freeOnly", false) ? "free" : "any");
 let when = "any", slot = "any", fresh = false;   // fresh: only "New since your last visit"
-let genreSel = new Set();
+let genreSel = new Set();   // ticked neighbourhoods
+const hoodOf = e => (e.hood ? [e.hood] : []);
 let picksOnly = false;
 let picked = new Set(store.get("picked", []));
 let view = store.get("view", "list") === "map" ? "map" : "list";   // "list" | "map"
@@ -435,7 +513,8 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   const srcTab = n => (sources[n] && sources[n].tab) || "events";
   const gen = new Date(data.generated).toLocaleString("en-CA", { dateStyle: "medium", timeStyle: "short" });
 
-  const tabIds = Object.keys(tabsInfo);
+  const order = Object.keys(TAB_LABEL);   // page order follows TAB_LABEL, whatever order the data lists
+  const tabIds = Object.keys(tabsInfo).sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
   const allTabs = [...tabIds, "date"];
   // "#events" is the old single Events tab; "#date/2026-12-05" opens By Date on that day
   const fix = t => (t === "events" ? "music" : t.startsWith("date") ? "date" : t);
@@ -449,13 +528,17 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   const tabBtns = {};
   for (const id of allTabs) {
     const b = el("button", "tab"); b.setAttribute("role", "tab");
-    b.append(TAB_LABEL[id] || id);
-    if (id !== "date") b.appendChild(el("span", "n", events.filter(e => e.tab === id).length));
+    b.append(el("span", "lf", TAB_LABEL[id] || id),
+             el("span", "ls", TAB_SHORT[id] || TAB_LABEL[id] || id));
+    if (id !== "date") b.appendChild(el("span", "n", ""));
     b.onclick = () => select(id);
     tabsEl.appendChild(b); tabBtns[id] = b;
   }
   const feedUrl = () => new URL((tabsInfo[tab] || tabsInfo[tabIds[0]]).feed, location.href).href;
   $("copy").onclick = async () => { try { await navigator.clipboard.writeText(feedUrl()); } catch (e) {} toast("Feed URL copied"); };
+  // the Subscribe menu closes after a choice, or a tap anywhere else
+  $("sub").querySelectorAll(".menu .btn").forEach(b => b.addEventListener("click", () => setTimeout(() => $("sub").open = false, 50)));
+  document.addEventListener("click", ev => { if ($("sub").open && !ev.target.closest("#sub")) $("sub").open = false; });
   $("q").oninput = () => { buildChips(); render(); };   // counts follow the search too
 
   // ---------- picks
@@ -491,7 +574,11 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     tab = id; store.set("tab", id);
     for (const [k, b] of Object.entries(tabBtns)) b.setAttribute("aria-selected", String(k === id));
     $("q").placeholder = PLACEHOLDER[id] || "Search…";
-    document.querySelector(".sub").style.display = id === "date" ? "none" : "";   // no feed for a single day
+    $("sub").style.display = id === "date" ? "none" : "";   // no feed for a single day
+    $("sub").open = false;
+    if (id === "classical" || id === "oysters") slot = "any";   // no Early / Late buttons there to switch it off
+    if (id !== "date") genreSel.forEach(g => { if (!events.some(e => e.tab === id && e.hood === g)) genreSel.delete(g); });   // an area with nothing in this tab would hide everything
+    $("subnote").textContent = `Every event in ${TAB_LABEL[id] || "this tab"}, in your calendar. It updates by itself.`;
     if (id === "date") { setDay(dayPick); return; }
     history.replaceState(null, "", "#" + id);
     const info = tabsInfo[id];
@@ -499,10 +586,12 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     const url = feedUrl();
     $("webcal").href = url.replace(/^https?:/, "webcal:");
     $("gcal").href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(url.replace(/^https?:/, "webcal:"));
-    const bad = Object.keys(sources).filter(n => srcTab(n) === id && !sources[n].ok);
+    const bad = Object.keys(sources).filter(n => srcTab(n) === id && !sources[n].ok && !sources[n].kept);
     $("meta").textContent = `${events.filter(e => e.tab === id).length} upcoming · updated ${gen}` +
       (bad.length ? ` · not updating: ${bad.join(", ")}` : "");
-    $("hint").textContent = id === "movies" ? "Tap showtimes to select them." : "Tick events to add just those to your calendar.";
+    $("hint").textContent = id === "movies" ? "Tap showtimes to select them."
+      : id === "oysters" ? "Price per oyster. Each deal was confirmed on Nov 26, 2026 (tap one to see where). They change with the season and supply, so call ahead."
+      : "Tick events to add just those to your calendar.";
     buildChips(); render();
   }
 
@@ -549,7 +638,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   })();
   const priceKnown = e => e.free || e.price_lo != null;
   const hasPrices = list => list.some(priceKnown);
-  const genreTabs = ["music", "other", "city", "date"];
+  let genresOpen = false;
   // Current filter settings; counts pass overrides to ask "how many if this button were on?"
   const cur = () => ({ when, slot, price, genres: genreSel, fresh });
   function passes(e, list, st = cur()) {
@@ -558,11 +647,11 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     if (st.when === "weekend" && ![...weekendKeys].some(k => onDay(e, k))) return false;
     if (st.slot === "late" && !isLate(e)) return false;
     if (st.slot === "early" && !isEarly(e)) return false;
-    if (st.price !== "any" && hasPrices(list) && priceKnown(e)) {   // unknown prices stay visible, marked as such
+    if (st.price !== "any" && e.tab !== "oysters" && hasPrices(list) && priceKnown(e)) {   // unknown prices stay visible, marked as such; oyster prices are per oyster
       if (st.price === "free" && !e.free) return false;
       if (st.price === "under20" && !(e.free || e.price_lo < 20)) return false;
     }
-    if (st.genres.size && genreTabs.includes(tab) && !(e.genres || []).some(g => st.genres.has(g))) return false;
+    if (st.genres.size && !st.genres.has(e.hood)) return false;
     return true;
   }
   function opt(label, on, n, onclick, cls = "") {
@@ -588,9 +677,22 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     $("filterbtn").setAttribute("aria-expanded", String(open));
   };
 
+  // Tab counts follow the active quick filters and search too (Tonight, This weekend, Free…)
+  function tabCounts() {
+    const term = $("q").value.trim().toLowerCase();
+    const st = { ...cur(), genres: new Set() };
+    for (const id of tabIds) {
+      const n = tabBtns[id].querySelector(".n"); if (!n) continue;
+      const inT = events.filter(e => e.tab === id);
+      n.textContent = inT.filter(e => matches(e, term) && passes(e, inT, st) && (!picksOnly || picked.has(e.id))
+                                       && (!EVENT_TABS.includes(id) || picksOnly || !hidden.has(e.source))).length;
+    }
+  }
+
   function buildChips() {
     const chips = $("chips"); chips.innerHTML = "";
     filterSummary();
+    tabCounts();
     if (tab === "date") buildDateBar(chips);
     const inTab = events.filter(e => (tab === "date" ? onDay(e, dayPick) : e.tab === tab));
     const redo = () => { buildChips(); render(); };
@@ -613,12 +715,12 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
         opt("This weekend", when === "weekend", cnt({ when: "weekend" }), () => { when = when === "weekend" ? "any" : "weekend"; redo(); }));
     }
     const exhibitionView = tab === "museums" && museumView !== "events";   // shows have no start time or price
-    if (!exhibitionView && inTab.some(e => !e.all_day)) {
+    if (!exhibitionView && tab !== "oysters" && tab !== "classical" && inTab.some(e => !e.all_day)) {   // concerts are all evening shows
       row1.append(el("span", "sep"),
         opt("Early shows", slot === "early", cnt({ slot: "early" }), () => { slot = slot === "early" ? "any" : "early"; redo(); }),
         opt("Late night 10 pm+", slot === "late", cnt({ slot: "late" }), () => { slot = slot === "late" ? "any" : "late"; redo(); }));
     }
-    if (!exhibitionView && hasPrices(inTab)) {
+    if (!exhibitionView && hasPrices(inTab) && tab !== "oysters") {   // oyster prices are per oyster
       const setPrice = v => () => { price = price === v ? "any" : v; store.set("priceFilter", price); redo(); };
       // price counts are the events known to match (unknown prices stay listed but aren't counted)
       row1.append(el("span", "sep"),
@@ -627,16 +729,23 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
             setPrice("under20"), "free-chip"));
     }
     chips.appendChild(row1);
-    if (genreTabs.includes(tab)) {
-      const all = new Set(inTab.flatMap(e => e.genres || []));
+    {   // Area: the neighbourhoods with events here, the 8 biggest (plus any switched on); the rest behind "More"
+      const all = new Set(inTab.flatMap(hoodOf));
       const counts = {};
-      all.forEach(g => counts[g] = cnt({ genres: new Set() }, e => (e.genres || []).includes(g)));
-      const names = [...all].filter(g => counts[g] || genreSel.has(g));
-      if (names.length) {
-        const order = data.genres || [...all];   // the scraper's genre order
-        const row = chipRow(el("span", "rowlabel", "Genre"));
-        names.sort((a, b) => order.indexOf(a) - order.indexOf(b)).forEach(g => row.appendChild(
+      all.forEach(g => counts[g] = cnt({ genres: new Set() }, e => e.hood === g));
+      const names = [...all].filter(g => counts[g] || genreSel.has(g)).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
+      if (names.length > 1 || genreSel.size) {
+        const top = new Set(names.slice(0, 8));
+        const shownG = names.filter(g => genresOpen || top.has(g) || genreSel.has(g));
+        const row = chipRow(el("span", "rowlabel", "Area"));
+        shownG.forEach(g => row.appendChild(
           opt(g, genreSel.has(g), counts[g], () => { genreSel.has(g) ? genreSel.delete(g) : genreSel.add(g); redo(); }, "genre")));
+        const rest = names.length - shownG.length;
+        if (rest > 0 || genresOpen && names.length > 8) {
+          const m = el("button", "chip more", genresOpen ? "Fewer" : `More (${rest})`);
+          m.onclick = () => { genresOpen = !genresOpen; redo(); };
+          row.appendChild(m);
+        }
         chips.appendChild(row);
       }
     }
@@ -670,16 +779,16 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     const counts = {};
     base.filter(e => passes(e, inTab)).forEach(e => counts[e.source] = (counts[e.source] || 0) + 1);
     // chips = venues with events in this tab (not ones with nothing upcoming: "Boiler Room 0" looks broken),
-    // plus sources that failed, shown crossed out
+    // plus sources that failed and have nothing kept from before, shown crossed out
     const names = new Set(inTab.map(e => e.source));
     Object.keys(sources).forEach(n => { if (srcTab(n) === tab && !sources[n].ok) names.add(n); });
     if (names.size < 2) { venues.remove(); return; }
     [...names].sort().forEach(name => {
       const s = sources[name];
       const n = counts[name] || 0;
-      const b = el("button", "chip" + (s && !s.ok ? " bad" : "") + (n === 0 ? " zero" : ""));
+      const b = el("button", "chip" + (s && !s.ok && !s.kept ? " bad" : "") + (n === 0 ? " zero" : ""));
       b.append(name, el("span", "n", n));
-      b.title = s && !s.ok ? s.error : "Click to show/hide";
+      b.title = s && !s.ok ? (s.kept ? "Couldn't be checked at the last update, so these are its earlier listings. Click to show/hide" : s.error) : "Click to show/hide";
       b.setAttribute("aria-pressed", String(!hidden.has(name)));
       b.onclick = () => { hidden.has(name) ? hidden.delete(name) : hidden.add(name); store.set("hiddenSources", [...hidden]); redo(); };
       add(b);
@@ -687,7 +796,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   }
 
   function matches(e, term) {
-    return !term || (e.title + " " + e.location + " " + e.source + " " + (e.kind || "") + (e.free ? " free gratuit" : ""))
+    return !term || (e.title + " " + e.location + " " + e.source + " " + (e.kind || "") + " " + (e.hood || "") + " " + (e.genres || []).join(" ") + (e.free ? " free gratuit" : ""))
       .toLowerCase().includes(term);
   }
 
@@ -709,12 +818,22 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     if (e.pick) frag.appendChild(el("span", "badge pick", "EDITOR'S PICK"));
     return frag;
   }
-  function thumb(e) {
-    if (!e.image) return el("div", "thumb none");
-    const i = el("img", "thumb"); i.loading = "lazy"; i.decoding = "async"; i.alt = ""; i.referrerPolicy = "no-referrer";
-    i.src = e.image; i.onerror = () => i.replaceWith(el("div", "thumb none"));
+  // Art for events without a picture: one of 8 amber-on-black patterns, chosen by the event's first genre
+  // (so all the techno nights match), with the venue's name on it.
+  function art(e, cls) {
+    const key = (e.genres && e.genres[0]) || e.kind || e.tab || "";
+    let h = 0; for (const ch of key) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const d = el("div", `${cls} art a${h % 8}`); d.setAttribute("aria-hidden", "true");
+    d.appendChild(el("span", null, e.tab === "museums" && e.location ? e.location : e.source));
+    return d;
+  }
+  function picture(e, cls, onfail) {
+    if (!e.image) return art(e, cls);
+    const i = el("img", cls); i.loading = "lazy"; i.decoding = "async"; i.alt = ""; i.referrerPolicy = "no-referrer";
+    i.src = e.image; i.onerror = () => i.replaceWith(art(e, cls));
     return i;
   }
+  const thumb = e => picture(e, "thumb");
   const plain = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   // "Casa del Popolo · Casa Del Popolo": skip the location when it only repeats the venue
   const sameish = (a, b) => { const x = plain(a), y = plain(b); return !x || !y || x === y || x.startsWith(y) || y.startsWith(x); };
@@ -759,7 +878,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     if (!e.free && e.price) w.append(" · " + e.price);
     else if (!e.free && price !== "any" && e.tab !== "museums") w.appendChild(el("span", "unknown", " · price unknown"));
     body.appendChild(w);
-    if (e.genres && e.genres.length) body.appendChild(el("div", "tags", e.genres.join(" · ")));
+    if (e.hood) body.appendChild(el("div", "tags", e.hood));
     row.append(body, thumb(e)); openable(row, e); sec.appendChild(row);
   }
 
@@ -789,16 +908,16 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
                          + (e.free || e.price_lo != null ? 1 : 0) + (e.genres && e.genres.length ? .5 : 0)
                          + (SHOWY.some(x => g(e).has(x)) ? 1.5 : 0)                          // a night out…
                          - (g(e).has("Civic & Community") ? 4 : 0) - (g(e).has("Talks & Quizzes") ? 1 : 0)   // …not a meeting
-                         - (/sold out|complet\b/i.test(e.title) ? 5 : 0);                                        // nor a sold-out one
-      const tonight = shown.filter(e => e.key === today && e.image && e.kind !== "exhibition")
+                         - (/sold out|complet\b/i.test(e.title) ? 5 : 0)                                         // nor a sold-out one
+                         - (e.image ? 0 : 1.5);                                                                  // pictures look best here
+      const tonight = shown.filter(e => e.key === today && e.kind !== "exhibition")
                            .sort((a, b) => score(b) - score(a) || a.d - b.d).slice(0, 4);
       if (tonight.length >= 2) {
         const sec = el("section", "picks"); sec.appendChild(el("h2", null, "Tonight"));
         const grid = el("div", "cards");
         for (const e of tonight) {
           const c = el("div", "card"); c.tabIndex = 0; c.setAttribute("role", "button");
-          const img = el("img"); img.src = e.image; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
-          img.onerror = () => img.remove();
+          const img = picture(e, "");
           const ov = el("div", "ov");
           const t = el("div", "ct", e.title);
           if (e.pick) t.appendChild(el("span", "badge pick", "PICK"));
@@ -840,7 +959,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     for (const [label, test] of DAY_GROUPS) {
       const items = shown.filter(test);
       if (!items.length) continue;
-      const count = label === "Movies" ? new Set(items.map(e => e.source + "|" + e.title)).size + " films" : items.length;
+      const count = label === "Film" ? new Set(items.map(e => e.source + "|" + e.title)).size + " films" : items.length;
       const sec = el("section", "day group"); sec.appendChild(el("h2", null, `${label} · ${count}`));
       const groups = new Map();
       for (const e of items) addRow(e, sec, groups);
@@ -978,7 +1097,8 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   function placePopup(evs, names) {
     const box = el("div", "mpop");
     box.appendChild(el("h4", null, names.slice(0, 2).join(" / ") + (names.length > 2 ? " +" : "")));
-    box.appendChild(el("div", "msub", `${evs.length} event${evs.length === 1 ? "" : "s"}`));
+    const hood = evs.find(e => e.hood)?.hood;   // the area, as in the Area filter ("Mile End")
+    box.appendChild(el("div", "msub", `${hood ? hood + " · " : ""}${evs.length} event${evs.length === 1 ? "" : "s"}`));
     const sorted = [...evs].sort((a, b) => (a.kind === "exhibition") - (b.kind === "exhibition") || a.d - b.d);
     const rows = new Map();
     for (const e of sorted) {
@@ -1024,20 +1144,32 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   $("vmap").setAttribute("aria-pressed", String(view === "map"));
 
   // ---------- detail panel
-  // First act on a bill, for the "Listen" links: drop "X presents:", then cut at +, /, b2b, w/, " - ", " x "…
-  function firstArtist(title) {
-    let t = title.replace(/^.*?\b(?:pr[ée]sente?s?|invites?|presents)\s*:?\s*/i, "");
-    if (/:/.test(t) && t.split(":")[1].trim()) t = t.split(":").slice(1).join(":");
-    t = t.split(/\s+(?:\+|\/|&|b2b|b3b|w\/|with|avec|feat\.?|ft\.?|x|-|–|—|•|\|)\s+|,|\(|\[/i)[0];
-    return t.replace(/\b(all night long|live|dj set|album release|lancement)\b/gi, "").trim();
+  // Everyone on a bill, for the "Listen" chips: "KILLED + OBELISK + AMRISTIX" -> ["KILLED", "OBELISK", "AMRISTIX"].
+  // Drops "X presents:", tour / album-launch wording and bracketed notes, then splits at +, /, w/, with, x, &, b2b, commas.
+  const NOT_ARTIST = /^(?:and )?(?:special )?guests?$|^(?:and )?friends$|^(?:and )?more$|^tba$|^tbc$|^many more$|^dj$|^djs$|^live$|^residents?$/i;
+  function artists(title) {
+    let t = title.replace(/\((?:complet|sold out)[^)]*\)/gi, "")
+                 .replace(/^.*?\b(?:pr[ée]sente?n?t?s?|presents|invites?)\b\s*:?\s*/i, "");
+    if (/:/.test(t) && t.split(":").slice(1).join(":").trim()) t = t.split(":").slice(1).join(":");   // "Series name: the acts"
+    t = t.replace(/[([][^)\]]*[)\]]/g, " ")   // (UK), [live], (album release)…
+         .replace(/\b(?:album|ep|single|record|disc|vinyl)\s+(?:launch|release)(?:\s+(?:show|party))?\b/gi, " ")
+         .replace(/\b(?:lancement(?:\s+d[eu']\s*(?:l'album|album|disque|ep))?|release show|launch party|record release)\b/gi, " ")
+         .replace(/\b(?:[\w'’-]+\s+)?(?:world |north american |canadian |fall |winter |spring |summer |farewell |reunion )?tour(?:n[ée]e)?(?:\s+\d{4})?\b/gi, " ")
+         .replace(/\b(?:all night long|dj set|live set|en concert|in concert|live|tribute(?: to)?|hommage [àa]|a tribute)\b/gi, " ")
+         .replace(/\s#\d+\b/g, " ");   // "Laylit #154"
+    // "and" splits acts only on a "with" bill ("… with Danny Pretzel and Moma"), never "X and the Y"
+    const and = /\b(?:with|avec|w\/)\s/i.test(t) ? "|and(?! the\\b)|et(?! les?\\b)" : "";
+    const parts = t.split(new RegExp(String.raw`\s+(?:\+|\/|&|b2b|b3b|w\/|with|avec|feat\.?|ft\.?|x|vs\.?|-|–|—|•|\|${and})\s+|\s*[+,;•|]\s*|\s+w\/|\s+\/\s*`, "i"));
+    const seen = new Set();
+    return parts.map(p => p.replace(/^[\s:–—-]+|[\s:–—-]+$/g, "").replace(/\s{2,}/g, " "))
+                .filter(p => p.length > 1 && p.length < 48 && !NOT_ARTIST.test(p) && !/^\d+$/.test(p)
+                             && !seen.has(p.toLowerCase()) && seen.add(p.toLowerCase()))
+                .slice(0, 8);
   }
   const MUSICISH = new Set(["music", "bars"]);
   function openDetail(e) {
     const box = $("dcontent"); box.innerHTML = "";
-    if (e.image) {
-      const img = el("img", "dhero"); img.src = e.image; img.alt = ""; img.referrerPolicy = "no-referrer";
-      img.onerror = () => img.remove(); box.appendChild(img);
-    }
+    box.appendChild(picture(e, "dhero"));
     const b = el("div", "dbody");
     const h = el("h3", null, e.title);
     if (e.free) h.appendChild(el("span", "free", "FREE"));
@@ -1058,9 +1190,9 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       line("When", when);
     }
     line("Where", [e.source, e.location && !sameish(e.location, e.source) ? e.location : ""].filter(Boolean).join(" · "));
-    line("Price", e.free ? "Free" : e.price || "Not listed");
-    if (e.genres && e.genres.length) line("Genre", e.genres.join(" · "));
-    else if (e.kind && e.kind !== "exhibition") line("Type", e.kind);
+    line("Price", e.free ? "Free" : e.price);   // no line at all when there's no price
+    if (e.hood) line("Area", e.hood);
+    if (e.kind && e.kind !== "exhibition") line("Type", e.kind);
     b.appendChild(meta);
     if (e.about) b.appendChild(el("div", "dabout", e.about));
     if (e.tab === "movies") {   // the film's other showtimes that day at that cinema
@@ -1101,13 +1233,17 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     acts.appendChild(sel);
     b.appendChild(acts);
     if (MUSICISH.has(e.tab) && !/trivia|karaok|comedy|open mic|quiz/i.test(e.title)) {
-      const who = firstArtist(e.title);
-      if (who.length > 1) {
-        const l = el("div", "dlisten"); l.append("Listen: " + who + " ");
-        const q = encodeURIComponent(who);
-        l.append(link("https://www.youtube.com/results?search_query=" + q, null, "YouTube"),
-                 link("https://open.spotify.com/search/" + q, null, "Spotify"),
-                 link("https://bandcamp.com/search?q=" + q, null, "Bandcamp"));
+      const who = artists(e.title);
+      if (who.length) {
+        const l = el("div", "dlisten"); l.appendChild(el("div", "rowlabel", "Listen"));
+        for (const name of who) {
+          const q = encodeURIComponent(name);
+          const r = el("div", "artist"); r.appendChild(el("b", null, name));
+          r.append(link("https://www.youtube.com/results?search_query=" + q, null, "YouTube"),
+                   link("https://open.spotify.com/search/" + q, null, "Spotify"),
+                   link("https://bandcamp.com/search?q=" + q, null, "Bandcamp"));
+          l.appendChild(r);
+        }
         b.appendChild(l);
       }
     }

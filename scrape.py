@@ -53,8 +53,11 @@ class Ev:
     genres: list[str] = field(default_factory=list)   # e.g. ["Techno", "Electronic"]
     blurb: str = ""                      # short description from the venue (used for tags; not published)
     image: str = ""                      # flyer / poster / photo URL, when the source has one
-    lat: float | None = None             # where it is, for the map (see place_events)
+    desc: str = ""                       # the event's own description, for the detail panel only (not used for tags)
+    lat: float | None = None             # where it is (see place_events)
     lng: float | None = None
+    hood: str = ""                       # neighbourhood (see neighbourhood())
+    via: str = ""                        # a listings site it came from (Rave.ca), when `source` is the venue itself
 
     @property
     def all_day(self) -> bool:
@@ -155,7 +158,7 @@ def ra_query(query: str) -> dict:
     return data["data"]
 
 
-RA_FIELDS = "id title startTime endTime contentUrl cost venue { name } genres { name } images { filename type }"
+RA_FIELDS = "id title content startTime endTime contentUrl cost venue { name } genres { name } images { filename type }"
 
 
 def ra_events(kind: str, ra_id: str, source: str) -> list[Ev]:
@@ -168,6 +171,7 @@ def ra_events(kind: str, ra_id: str, source: str) -> list[Ev]:
         ev.genres = genres_in(" ".join(g["name"] for g in e.get("genres") or []))   # RA's own tags, when set
         ev.image = next((i["filename"] for i in e.get("images") or [] if i.get("type") == "FLYERFRONT"),
                         (e.get("images") or [{}])[0].get("filename", "") if e.get("images") else "")
+        ev.desc = e.get("content") or ""
         out.append(priced(ev, *price_from_text(e.get("cost") or "")))
     return out
 
@@ -406,9 +410,18 @@ def montreal_art_center() -> list[Ev]:
 
 def mbam_series(slug_prefix: str, source: str = "MBAM") -> list[Ev]:
     """Montreal Museum of Fine Arts: each date of a series has its own page (/en/activities/la-buvette-03-12-26/),
-    listed in the English sitemap. Date from the page's schema.org Event, time and price from its text."""
-    sm = get("https://www.mbam.qc.ca/en/sitemap-xml/").text
-    urls = [u for u in re.findall(r"<loc>([^<]+)</loc>", sm) if f"/activities/{slug_prefix}" in u]
+    linked from the museum's calendar (/en/calendar/?page=N, a second or less per page). Date from the page's
+    schema.org Event, time and price from its text. (The sitemap used before takes ~50 s to build and no longer
+    lists these pages.)"""
+    urls, seen_pages = [], set()
+    for n in range(1, 13):
+        html = get(f"https://www.mbam.qc.ca/en/calendar/?page={n}").text
+        found = re.findall(r'href="(?:https://www\.mbam\.qc\.ca)?(/en/activities/[^"#?]+)"', html)
+        if not found or frozenset(found) in seen_pages:   # past the last page (some sites repeat the last one)
+            break
+        seen_pages.add(frozenset(found))
+        urls += ["https://www.mbam.qc.ca" + u for u in found if u.startswith(f"/en/activities/{slug_prefix}")]
+    urls = list(dict.fromkeys(urls))
     out = []
     for u in urls:
         try:
@@ -439,6 +452,297 @@ def mbam_series(slug_prefix: str, source: str = "MBAM") -> list[Ev]:
         price = re.search(r"\$\s?(\d+(?:\.\d{2})?)", text)
         out.append(priced(ev, None, float(price.group(1))) if price else ev)
     return out
+
+
+# ------------------------------------------------------ classical & opera
+MONTH_RX = r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+
+
+def clock(s: str) -> time | None:
+    """'7:30 p.m.', '07:30 pm', '19h30', '14:00' -> time."""
+    m = re.search(r"(\d{1,2})(?::|\s?h\s?)(\d{2})?\s*([ap])?\.?\s*m?\b", s or "", re.I)
+    if not m:
+        return None
+    h, mi = int(m.group(1)), int(m.group(2) or 0)
+    if m.group(3) and m.group(3).lower() == "p" and h < 12:
+        h += 12
+    if m.group(3) and m.group(3).lower() == "a" and h == 12:
+        h = 0
+    return time(h, mi) if h < 24 and mi < 60 else None
+
+
+def salle_bourgie() -> list[Ev]:
+    """Bourgie Hall (the Museum of Fine Arts' concert hall): its concert list (/en/bourgie-hall/?page=N) links each
+    concert's page; the page has the date(s) and time ('Thursday December 10, 2026 at 07:30 pm'), the prices
+    ('General public: $75') and a schema.org description. Talks are left out."""
+    from concurrent.futures import ThreadPoolExecutor
+    cards, seen = {}, set()
+    for n in range(1, 9):
+        s = soup(f"https://www.mbam.qc.ca/en/bourgie-hall/?page={n}")
+        found = 0
+        for a in s.find_all("a", href=re.compile(r"^/en/activities/")):
+            u = "https://www.mbam.qc.ca" + a["href"].split("?")[0]
+            if u in seen:
+                continue
+            seen.add(u)
+            found += 1
+            series = a.find(string=re.compile(r"^\s*●"))
+            cards[u] = clean(series).lstrip("● ") if series else ""
+        if not found:
+            break
+
+    def read(item):
+        u, series = item
+        if re.search(r"conference|talk|lecture|causerie", series, re.I):
+            return []
+        try:
+            s = soup(u)
+        except requests.RequestException:
+            return []
+        ld = {}
+        for sc in s.find_all("script", type="application/ld+json"):
+            try:
+                d = json.loads(sc.string or "", strict=False)
+            except ValueError:
+                continue
+            if isinstance(d, dict) and d.get("@type") == "Event":
+                ld = d
+        for t in s(["script", "style"]):
+            t.decompose()
+        text = clean(s.get_text(" "))
+        title = clean(ld.get("name") or (s.find("h1").get_text(" ") if s.find("h1") else ""))
+        if not title:
+            return []
+        when = dict.fromkeys(re.findall(MONTH_RX + r"\s+(\d{1,2}),\s+(\d{4})\s+at\s+(\d{1,2}:\d{2}\s*[ap]m)", text, re.I))
+        public = re.search(r"General public:\s*\$\s?(\d+(?:\.\d{2})?)", text)
+        amounts = [float(x) for x in re.findall(r"\$\s?(\d+(?:\.\d{2})?)", text[:3000])]
+        out = []
+        for mo, dy, yr, hm in when:
+            ev = Ev("Salle Bourgie", title, local(date(int(yr), EN_MONTHS[mo.lower()], int(dy)), clock(hm)), u,
+                    location="Bourgie Hall, 1339 rue Sherbrooke O")
+            ev.blurb = series
+            ev.desc = clean(ld.get("description") or "")
+            ev.image = ld.get("image") or ""
+            if public:
+                priced(ev, None, float(public.group(1)))
+            elif amounts:
+                priced(ev, None, min(amounts), max(amounts))
+            elif re.search(r"\bfree\b", text[:3000], re.I):
+                priced(ev, True)
+            out.append(ev)
+        return out
+
+    with ThreadPoolExecutor(6) as pool:
+        return [e for evs in pool.map(read, cards.items()) for e in evs]
+
+
+MCGILL_SKIP = re.compile(r"colloqui|lecture|master ?class|workshop|audition|conference|symposium|seminar|info session|"
+                         r"open house|\btalk\b|panel|webinar|deadline|convocation|orientation|meeting|lunch & learn", re.I)
+
+
+def mcgill_schulich() -> list[Ev]:
+    """McGill's Schulich School of Music: its calendar page holds the whole season in one page (title, start and end
+    of each event). Talks, colloquia, masterclasses and auditions are left out. Student recitals and class
+    concerts are free. (Only this one page is read: the site's other listings sit behind a bot check.)"""
+    s = soup("https://www.mcgill.ca/music/events/calendar")
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/music/channels/event/"), attrs={"start": True}):
+        title = clean(a.get("title") or "")
+        if not title or MCGILL_SKIP.search(title):
+            continue
+        try:
+            start = datetime.strptime(a["start"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
+            end = datetime.strptime(a["end"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ) if a.get("end") else None
+        except ValueError:
+            continue
+        url = "https://www.mcgill.ca" + a["href"]
+        if (url, start) in seen:
+            continue
+        seen.add((url, start))
+        ev = Ev("McGill Schulich", title, start, url, end if end and end > start else None,
+                "Schulich School of Music, McGill (555 rue Sherbrooke O)")
+        if re.search(r"recital|class concert|studio class|ensembles?$", title, re.I):
+            priced(ev, True)
+        out.append(ev)
+    return out
+
+
+def opera_de_montreal() -> list[Ev]:
+    """Opéra de Montréal: the season page lists each production; its page has every performance
+    ('May 1, 2027 - 19h30'), the hall ('Venue: …') and the lowest price ('Starting at $39').
+    School shows and postponed productions are left out."""
+    base = "https://operademontreal.com"
+    s = soup(base + "/en/programs")
+    prods = {}
+    for card in s.select("article.events__card"):
+        a = card.find("a", href=re.compile(r"/en/programs/"))
+        if not a or "spectacles-scolaires" in " ".join(card.get("class", [])):
+            continue
+        if re.search(r"postponed|report[ée]", card.get_text(" "), re.I):
+            continue
+        style = card.select_one(".events__card-style")
+        place = card.select_one(".events__card-place")
+        prods[a["href"].strip()] = (clean(style.get_text(" ")) if style else "", clean(place.get_text(" ")) if place else "")
+    out = []
+    for u, (style, card_place) in prods.items():
+        try:
+            p = soup(u)
+        except requests.RequestException:
+            continue
+        og = p.find("meta", property="og:image")
+        h1 = p.find("h1")
+        for t in p(["script", "style", "nav", "header", "footer"]):
+            t.decompose()
+        text = clean(p.get_text(" "))
+        title = clean(h1.get_text(" ")) if h1 else u.rstrip("/").rsplit("/", 1)[-1].replace("-", " ").title()
+        venue = re.search(r"Venue:\s*(.+?)\s+(?:Language|Audio|Season|Starting|Opera style|$)", text)
+        price = re.search(r"Starting at \$\s?(\d+)", text)
+        about = next((clean(x.get_text(" ")) for x in p.find_all("p") if len(clean(x.get_text(" "))) > 120), "")
+        for mo, dy, yr, hh, mm in dict.fromkeys(re.findall(MONTH_RX + r"\s+(\d{1,2}),\s+(\d{4})\s*-\s*(\d{1,2})h(\d{2})", text)):
+            ev = Ev("Opéra de Montréal", title, local(date(int(yr), EN_MONTHS[mo.lower()], int(dy)), time(int(hh), int(mm))),
+                    u, location=clean(venue.group(1)) if venue else card_place)
+            ev.blurb = f"opera {style}"
+            ev.desc = about
+            ev.image = og["content"] if og and og.get("content") else ""
+            out.append(priced(ev, None, float(price.group(1))) if price else ev)
+    return out
+
+
+PDA_CACHE = OUT / "pda_cache.json"   # Place des Arts event page -> what it says; each page is read at most once a day
+PDA_AWAY = re.compile(r"Fernand-Lindsay|Joliette|Mascouche|Lanaudi|Matha|M[ée]lanie|Alphonse|Ambroise|"
+                      r"Jean-Pierre Ferland|Ar[ôo]mes et saveurs|Grand D[ée]rangement|CRAPO", re.I)
+PDA_KEEP = re.compile(r"classical music|op[ée]ra|lyrique", re.I)   # not "Classical Ballet"
+
+
+def place_des_arts() -> list[Ev]:
+    """Place des Arts (OSM, Orchestre Métropolitain, Opéra, chamber festivals…): every event page is in the site's
+    sitemap; each page carries its discipline ('Classical Music', 'Romantic Opera'…), hall and producer in a small
+    data block, and lists its performances with time and price. Only classical music and opera are kept.
+    Pages are read at most once a day (remembered in docs/pda_cache.json)."""
+    from concurrent.futures import ThreadPoolExecutor
+    try:
+        cache = json.loads(PDA_CACHE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    today = datetime.now(TZ).date()
+    recent = (today - timedelta(days=150)).isoformat()
+    index = get("https://www.placedesarts.com/sitemap.xml").text
+    pages = []
+    for sm in re.findall(r"<loc>([^<]*section-event[^<]*)</loc>", index):
+        xml = get(sm).text
+        for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
+            en = re.search(r'hreflang="en-ca" href="([^"]+)"', block)
+            mod = re.search(r"<lastmod>([^<]+)", block)
+            if en and mod and mod.group(1)[:10] >= recent:
+                pages.append(en.group(1))
+    pages = list(dict.fromkeys(pages))
+
+    def read(u):
+        try:
+            s = BeautifulSoup(get(u).content, "html.parser")
+        except requests.RequestException:
+            return u, None
+        gtm = {}
+        tag = s.find("script", id="eventGTM")
+        if tag:
+            try:
+                gtm = json.loads(tag.string or "{}")
+            except ValueError:
+                pass
+        info = {"day": today.isoformat(), "discipline": " • ".join(gtm.get("eventDiscipline") or []),
+                "sub": " • ".join(gtm.get("eventSubCategory") or [])}
+        if not PDA_KEEP.search(info["discipline"] + " " + info["sub"]):
+            return u, info
+        og_img = s.find("meta", property="og:image")
+        og_desc = s.find("meta", property="og:description")
+        perfs = []
+        for p in s.select("div.sb-performance"):
+            d = p.select_one(".sb-performance__date")
+            h = p.select_one(".hour")
+            pr = p.select_one(".sb-performance__price")
+            perfs.append([clean(d.get_text(" ")) if d else "", clean(h.get_text(" ")) if h else "",
+                          clean(pr.get_text(" ")) if pr else "", bool(p.find(attrs={"data-tag": "sold_out"}))])
+        info.update(title=clean(gtm.get("eventName") or ""), place=", ".join(gtm.get("eventPlace") or []),
+                    producer=clean(gtm.get("eventProducer") or ""), perfs=perfs,
+                    image=og_img["content"] if og_img and og_img.get("content") else "",
+                    desc=clean(og_desc["content"]) if og_desc and og_desc.get("content") else "")
+        return u, info
+
+    todo = [u for u in pages if (cache.get(u) or {}).get("day") != today.isoformat()]
+    with ThreadPoolExecutor(8) as pool:
+        for u, info in pool.map(read, todo):
+            if info is not None:
+                cache[u] = info
+    PDA_CACHE.write_text(json.dumps({u: cache[u] for u in pages if u in cache}, ensure_ascii=False, indent=0),
+                         encoding="utf-8")
+    out = []
+    for u in pages:
+        info = cache.get(u) or {}
+        if not info.get("perfs") or not info.get("title"):
+            continue
+        place = info.get("place") or ""
+        if PDA_AWAY.search(place):   # Festival de Lanaudière and other concerts outside Montreal
+            continue
+        if place and "place des arts" not in place.lower() and place in (
+                "Maison symphonique", "Salle Wilfrid-Pelletier", "Théâtre Maisonneuve", "Cinquième Salle",
+                "Salle Claude-Léveillée", "Théâtre Jean-Duceppe", "Piano Nobile"):
+            place += ", Place des Arts"
+        for day, hour, price, sold_out in info["perfs"]:
+            m = re.search(MONTH_RX + r"\s+(\d{1,2}),\s+(\d{4})", day)
+            if not m:
+                continue
+            d = date(int(m.group(3)), EN_MONTHS[m.group(1).lower()], int(m.group(2)))
+            ev = Ev("Place des Arts", info["title"], local(d, clock(hour)), u, location=place.replace("Salle Bourgie", "Bourgie Hall"))
+            ev.blurb = f"{info.get('discipline', '')} • {info.get('sub', '')} • {info.get('producer', '')}"
+            ev.desc = info.get("desc") or ""
+            ev.image = info.get("image") or ""
+            out.append(priced(ev, *price_from_text(price)) if price else ev)
+    return out
+
+
+CLASSICAL_PRIORITY = ["Opéra de Montréal", "Salle Bourgie", "McGill Schulich", "Place des Arts"]
+
+
+def dedupe_concerts(events: list[Ev]) -> list[Ev]:
+    """The same performance from two sources (an Opéra production also sold by Place des Arts, a festival concert
+    at Bourgie Hall): same day, starting within 90 minutes, sharing a word of the title. The organizer's own
+    listing is kept (CLASSICAL_PRIORITY order)."""
+    rank = {s: i for i, s in enumerate(CLASSICAL_PRIORITY)}
+    kept: list[Ev] = []
+    for e in sorted(events, key=lambda e: rank.get(e.source, 99)):
+        words = {w for w in plain_text(e.title).split() if len(w) > 3}
+        if isinstance(e.start, datetime) and any(
+                o.source != e.source and isinstance(o.start, datetime) and abs(o.start - e.start) <= timedelta(minutes=90)
+                and words & set(plain_text(o.title).split()) for o in kept):
+            continue
+        kept.append(e)
+    return kept
+
+
+# Kinds of classical concert (the "Type" row in Classical & Opera), from the title and the source's own category
+CLASSICAL_TYPES = [
+    ("Opera", r"op[ée]ra|operetta|op[ée]rette|\bbuffa\b|zarzuela|lyrique"),
+    ("Orchestral", r"orchestr|symphon|philharm|sinfonia|concerto|\bosm\b|\bnagano\b"),
+    ("Chamber Music", r"chamber|de chambre|quartet|quatuor|\btrio\b|quintet|sonata|sonate|\bduo\b|strings"),
+    ("Choral & Vocal", r"choir|choral|ch(?:oe|œ)ur|chorale|\bvoice\b|\bvoix\b|lieder|\blied\b|song interpretation|"
+                       r"soprano|mezzo|tenor|ténor|baritone|baryton|countertenor|messiah|oratorio|cantat|spirituals|vocal"),
+    ("Solo & Recitals", r"\b(?:violin|viola|cello|bassoon|flute|clarinet|oboe|horn|trumpet|trombone|tuba|harp|saxophone)\b.*"
+                        r"\bclass concert|\bpiano|\borgan\b|\borgue\b|guitar|guitare|harpsichord|clavecin|claviers|r[ée]cital|recital"),
+    ("Early Music", r"baroque|early music|musique ancienne|\bviols?\b|cappella antica|renaissance|\bbach\b|handel|"
+                    r"haendel|vivaldi|seicento|violons du roy|monteverdi|purcell"),
+    ("Contemporary", r"contemporary|contemporain|new music|musique nouvelle|d'aujourd'hui|electroacoust|cirmmt|"
+                     r"composition|premi[eè]re|cr[ée]ation"),
+    ("Film in Concert", r"film soundtrack|animation|live[- ]to[- ]film|cin[ée][- ]?concert"),
+    ("Jazz", r"jazz|\bswing\b|big band|buena vista"),
+    ("Family", r"young audiences|famil|jeune public|\bkids\b|enfants|peter and the wolf"),
+    ("Holiday Season", r"no[eë]l|christmas|holiday|f[êe]tes|messiah|nutcracker"),
+]
+_CLASSICAL_RX = [(g, re.compile(p, re.I)) for g, p in CLASSICAL_TYPES]
+
+
+def classical_types(e: Ev) -> list[str]:
+    text = f"{e.title} {e.blurb}"
+    return [g for g, rx in _CLASSICAL_RX if rx.search(text)]
 
 
 def mccord_after_hours() -> list[Ev]:
@@ -541,8 +845,23 @@ def newspeak() -> list[Ev]:
                     f"https://www.universe.com/events/{slug}",
                     iso(e["end_time"]) if e.get("end_time") else None, lst.get("venue_name") or "Newspeak")
             ev.image = lst.get("image_url_500") or lst.get("image_url") or ""
+            ev.desc = universe_about(lst)
             out.append(priced(ev, *universe_rates(d)))
     return out
+
+
+UNIVERSE_BOILERPLATE = re.compile(r"^(portes|doors|spectacle|show|d[ée]but|start)\s*:|^\d+\+$|rembours|refund|presale|pr[ée]vente|"
+                                  r"sign ?up|laylo|^billets|^tickets|pr[ée]sente(nt)?$|presents?$|^ages?\b", re.I)
+
+
+def universe_about(lst: dict) -> str:
+    """A Universe listing's description without the door times, age limit, refund policy and presale links
+    (often that's all there is: then nothing)."""
+    title = plain_text(lst.get("title") or "")
+    lines = [clean(x) for x in (lst.get("description") or "").splitlines()]
+    keep = [x for x in lines if x and not UNIVERSE_BOILERPLATE.search(x) and plain_text(x) != title]
+    text = "\n".join(keep)
+    return text if len(text) > 60 else ""
 
 
 def universe_rates(d: dict) -> tuple[bool | None, float | None, float | None]:
@@ -734,6 +1053,521 @@ def badslava(path: str, source: str, default_type: str, weeks: int = 4) -> list[
     return out
 
 
+def tickettailor(org: str, source: str) -> list[Ev]:
+    """An organizer's Ticket Tailor box office (tickettailor.com/events/<org>): each listed event's page has a
+    schema.org Event with start/end, venue, every ticket price, flyer and the start of the description."""
+    box = f"https://www.tickettailor.com/events/{org}"
+    links = dict.fromkeys(urljoin_(box, a["href"]) for a in soup(box).find_all("a", href=re.compile(rf"/events/{org}/\d+")))
+    out = []
+    for url in links:
+        page = BeautifulSoup(get(url).content, "html.parser")
+        for sc in page.find_all("script", type="application/ld+json"):
+            try:
+                data = json.loads(sc.string or "")
+            except ValueError:
+                continue
+            for d in data.get("@graph", [data]) if isinstance(data, dict) else data:
+                if d.get("@type") != "Event" or "Cancelled" in d.get("eventStatus", ""):
+                    continue
+                place = d.get("location") or {}
+                addr = place.get("address") or {}
+                where = ", ".join(x for x in dict.fromkeys(
+                    [place.get("name", ""), addr.get("streetAddress", ""), addr.get("postalCode", "")]) if x)
+                ev = Ev(source, clean(d["name"]), iso(d["startDate"]), url,
+                        iso(d["endDate"]) if d.get("endDate") else None, where)
+                ev.image = (d.get("image") or [""])[0] if isinstance(d.get("image"), list) else d.get("image") or ""
+                ev.desc = clean(d.get("description", ""))
+                if len(ev.desc) >= 140 and not ev.desc.endswith((".", "!", "?")):   # Ticket Tailor cuts it short
+                    ev.desc = ev.desc.rsplit(" ", 1)[0] + "…"
+                prices = [float(o["price"]) for o in d.get("offers") or [] if o.get("price") is not None]
+                out.append(priced(ev, prices == [0], min(prices), max(prices)) if prices else ev)
+    return out
+
+
+def dieseonze() -> list[Ev]:
+    """Dièse Onze (jazz club, 4115-A St-Denis): its calendar page lists every show with date anchor, time,
+    line-up and cover. The site only answers over plain http."""
+    url = "http://www.dieseonze.com/calendrier.php?l=fr"
+    s = BeautifulSoup(get(url).content, "html.parser")
+    out = []
+    for tr in s.select("#table_whole_calendar tr"):
+        a = tr.find("a", attrs={"name": re.compile(r"^\d{4}-\d{2}-\d{2}$")})
+        tds = tr.find_all("td", recursive=False)
+        if not a or len(tds) < 2 or not tds[1].find("b"):
+            continue
+        title = clean(tds[1].find("b").get_text(" "))
+        if re.search(r"ferm[ée]|closed|d[ée]tails? [àa] venir$", title, re.I) or title.upper() == "SPECTACLE JAZZ":
+            continue
+        m = re.search(r"(\d{1,2})h(\d{2})", tds[0].get_text())
+        t = time(int(m.group(1)), int(m.group(2))) if m else None
+        body = tds[1].find("span") or tds[1]
+        lines = [clean(p.get_text(" ")) for p in body.find_all("p")] or [clean(body.get_text(" "))]
+        lines = [x for x in lines if x]
+        prices = [float(x) for x in re.findall(r"(\d{1,3})\s*\$", tds[1].get_text(" "))]
+        ev = Ev("Dièse Onze", tidy_case(title), local(date.fromisoformat(a["name"]), t),
+                f"{url}#{a['name']}", location="Dièse Onze, 4115-A rue St-Denis")
+        # the line-up ("Coral Egan - voix · Dan Thouin - piano") and set times, without the booking boilerplate
+        ev.desc = "\n".join(x for x in lines if not re.search(r"r[ée]servation|ouverture des portes|\$", x, re.I))
+        out.append(priced(ev, None, min(prices), max(prices)) if prices else ev)
+    return out
+
+
+def bistro_a_jojo() -> list[Ev]:
+    """Bistro à Jojo (blues bar, 1627 St-Denis), live music 7 nights: its public Google Calendar. The early sets
+    (5 pm, solo/duo acoustic) are free with a tip jar, says the bar; evening bands have no price listed."""
+    out = google_calendar("bistroajojo.montreal@gmail.com", "Bistro à Jojo", "Bistro à Jojo, 1627 rue St-Denis",
+                          days=21)   # two or three sets a night: three weeks is plenty
+    for e in out:
+        if e.start.hour < 20:
+            priced(e, True)
+            e.desc = e.desc or "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome."
+    return out
+
+
+def brutopia() -> list[Ev]:
+    """Brutopia (brewpub, 1219 Crescent): brutopia.net/entertainment lists one act a night as "Friday Nov 27" + name,
+    no year. Shows start at 10 pm ("SHOWTIME 10PM NIGHTLY") and there's no cover charge (the home page says so).
+    Sunday open mic and Monday trivia go to the Bar tab, the bands to Music."""
+    s = soup("https://www.brutopia.net/entertainment")
+    loc = "Brutopia, 1219 rue Crescent"
+    out, seen = [], set()
+    for col in s.select("div.dmRespCol"):
+        h = col.find("h4")
+        if not h:
+            continue
+        head = clean(h.get_text(" "))
+        m = re.match(r"(?i)(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?\s+([a-z]{3})[a-z]*\.?\s*(\d{1,2})$", head)
+        mo = next((i for name, i in EN_MONTHS.items() if m and name.startswith(m.group(2).lower())), None)
+        if not mo:
+            continue
+        day = int(m.group(3))
+        d = date(guess_year(mo, day), mo, day)
+        if d.strftime("%a").lower() != m.group(1).lower()[:3]:   # the weekday must match, or the year guess is off
+            continue
+        h.decompose()
+        title = clean(col.get_text(" ").replace("�", " ")).strip(" ;!")
+        title = re.sub(r"(?i)\bopen mike\b", "Open Mic", re.sub(r"\s+;\s*", ", ", title))
+        if not title or re.search(r"(?i)ferm[ée]|closed", title) or d in seen:
+            continue
+        seen.add(d)
+        trivia = re.search(r"(?i)trivia|monday madness", title)
+        if trivia:
+            title = re.sub(r"(?i)^happy hour\s+", "", title)
+            if "trivia" not in title.lower():   # some weeks just say "Monday Madness with The Green Phantom"
+                title = title.replace("Madness", "Madness Trivia", 1)
+            title = re.sub(r"(?i)\s+with the\s*$", "", title)   # "…Trivia with The" (name cut off on the page)
+        ev = Ev("Brutopia", title[:140], datetime.combine(d, time(22, 0), TZ), "https://www.brutopia.net/entertainment",
+                None, loc, "Trivia" if trivia else "")
+        out.append(priced(ev, True))
+    return out
+
+
+RAVE_CACHE = OUT / "rave_cache.json"   # rave.ca event id -> what its page says; each page re-read at most every 3 days
+RAVE_WHEN = re.compile(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4}) @ (\d{1,2}):(\d{2})([ap]m)")
+
+
+def rave_ca(budget: int = 150) -> list[Ev]:
+    """Rave.ca's events calendar. Its page for a date (/en/calendar/2026/november/27/) lists about a month of nights
+    from that day, so today's date is put in the address on every run. Montreal listings only. Each event's own page
+    gives the time ("Fri Nov 27, 2026 @ 7:30pm till …"), the address and the description; those are read once and
+    remembered in docs/rave_cache.json. Nights another source already lists are dropped later (dedupe_aggregator)."""
+    from concurrent.futures import ThreadPoolExecutor
+    today = datetime.now(TZ).date()
+    base = "https://www.rave.ca/en"
+    s = soup(f"{base}/calendar/{today.year}/{today.strftime('%B').lower()}/{today.day}/")
+    day, city, rows = None, "", []
+    head = re.compile(r"^[A-Z][a-z]+day, ([A-Z][a-z]+) (\d{1,2}) (\d{4})$")
+    for node in s.descendants:
+        if isinstance(node, str):
+            t = clean(node)
+            m = head.match(t)
+            if m:
+                day = date(int(m.group(3)), EN_MONTHS[m.group(1).lower()], int(m.group(2)))
+            elif t.startswith("Canada, ") or t.startswith("USA, ") or t == "A Planet Called Earth":
+                city = t
+            continue
+        if node.name != "a" or not re.search(r"/en/event/\d+/", node.get("href", "")) or not day:
+            continue
+        if city != "Canada, Quebec, Montreal" or day < today:
+            continue
+        tr = node.find_parent("tr")
+        venue = tr.find("a", href=re.compile(r"/locations_info/")) if tr else None
+        span = node.find("span")
+        rows.append((day, clean(node.get_text(" ")), node["href"], clean(venue.get_text(" ")) if venue else "",
+                     (span.get("class") or [""])[0].replace("events_", "") if span else ""))
+
+    try:
+        cache = json.loads(RAVE_CACHE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    eid = lambda url: re.search(r"/event/(\d+)/", url).group(1)
+    stale = lambda i: i not in cache or (today - date.fromisoformat(cache[i]["day"])).days >= 3
+    todo = list(dict.fromkeys(eid(r[2]) for r in rows if stale(eid(r[2]))))[:budget]
+
+    def read(i):
+        try:
+            p = BeautifulSoup(get(f"{base}/event/{i}/").content, "html.parser")
+        except Exception:
+            return i, None
+        for x in p(["script", "style"]):
+            x.decompose()
+        lines = [clean(x) for x in p.get_text("\n").split("\n") if clean(x)]
+        def after(label, stop):
+            if label not in lines:
+                return []
+            k = lines.index(label) + 1
+            out = []
+            while k < len(lines) and lines[k] not in stop:
+                out.append(lines[k]); k += 1
+            return out
+        when = " ".join(after("Time:", {"Location:", "Description:"}))
+        loc = " ".join(after("Location:", {"Description:", "Added:"})).replace(" ,", ",")
+        desc = "\n".join(after("Description:", {"Added:", "Updates:"}))
+        return i, {"day": today.isoformat(), "when": when, "location": loc, "desc": desc}
+    with ThreadPoolExecutor(4) as pool:
+        for i, info in pool.map(read, todo):
+            if info:
+                cache[i] = info
+    live = {eid(r[2]) for r in rows}
+    cache = {i: v for i, v in cache.items() if i in live}
+    RAVE_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+
+    def stamp(m):
+        h = int(m.group(4)) % 12 + (12 if m.group(6) == "pm" else 0)
+        return datetime(int(m.group(3)), {k[:3]: v for k, v in EN_MONTHS.items()}[m.group(1).lower()], int(m.group(2)), h, int(m.group(5)), tzinfo=TZ)
+    out, seen = [], set()
+    for day, title, url, venue, cat in rows:
+        info = cache.get(eid(url), {})
+        times = [stamp(m) for m in RAVE_WHEN.finditer(info.get("when", ""))]
+        start = times[0] if times and times[0].date() == day else day
+        end = times[1] if len(times) > 1 and isinstance(start, datetime) and times[1] > start else None
+        if (url, day) in seen or re.fullmatch(r"(?i)[a-z]+day", title):   # a few listings are titled just "Saturday"
+            continue
+        seen.add((url, day))
+        title = re.sub(r"\s*,\s*,+", ",", title).strip(" ,")
+        loc = info.get("location") or venue
+        loc = re.split(r"\s+(?:\+?1\s*)?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}|\s+\[|\s+\S+@", loc)[0].strip(" ,")   # no phone / email
+        if re.search(r"//|#\d{1,2}[a-z]{3}\d", loc):   # "Friday #27nov26 // 11h-6h // TBA": address secret until the day
+            loc = venue or "Location TBA"
+        elif re.match(r"(?i)TBA\b", loc):
+            loc = re.sub(r"(?i)^TBA\s*-\s*", "", loc) if re.search(r"\d", loc) else "Location TBA"
+        town = re.search(r",\s*([^,\d]+?),\s*(?:QC|Qu[ée]bec)\b", loc)
+        if town and not re.match(r"(?i)montr[ée]al", town.group(1).strip()):   # off-island (Sainte-Thérèse, Laval…)
+            continue
+        # listed under its venue ("Breakglass Studio"), not the listings site; via= keeps track of where it came from
+        name = venue.title() if venue.islower() else venue
+        ev = Ev(name or "Rave.ca", title[:140], start, url, end, loc, "",
+                blurb=cat, desc=info.get("desc", ""), via="Rave.ca")
+        desc = info.get("desc", "")
+        amounts = [float(a or b) for a, b in re.findall(r"\$\s*(\d+(?:\.\d\d)?)|(\d+(?:[.,]\d\d)?)\s*\$", desc.replace(",", "."))]
+        amounts = [a for a in amounts if 0 < a < 500]
+        if amounts:
+            ev = priced(ev, False, min(amounts), max(amounts))
+        elif re.search(r"(?i)\bfree\b|gratuit|no cover", desc + " " + title):
+            ev = priced(ev, True)
+        out.append(ev)
+    return out
+
+
+def dedupe_aggregator(by_tab: dict[str, list[Ev]], source: str = "Rave.ca") -> None:
+    """Drop an aggregator's listing when another source already has that night, on the same day:
+    - same venue (one name contains the other as whole words: "Datcha" / "Bar Datcha", but not "Stereo" / "StereoBar")
+      and either starting within 2 hours or sharing a title word; or
+    - the same street number in the address (the place goes by another name: "Esc" = 2023 Saint-Laurent); or
+    - two or more distinctive title words in common."""
+    common = {"with", "presents", "present", "presente", "live", "night", "nights", "party", "release", "launch",
+              "invites", "avec", "band", "album", "sound", "session", "sessions", "dance", "house", "club", "atelier",
+              "cafe", "friends", "debut", "rave", "black", "music", "musique", "soiree", "show", "christmas", "noel"}
+    def words(x):
+        return {w for w in _plain(plain_text(x)).split() if len(w) > 3 and w not in FILLER_WORDS and w not in common}
+    aliases = {"societe des arts technologiques": "sat", "systeme mtl": "systeme", "stereo bar": "stereobar"}
+    def name(x):
+        n = " ".join(_plain(plain_text(x.split(",")[0])).split())
+        return " " + aliases.get(n, n) + " "
+    def number(x):
+        m = re.search(r"\b(\d{2,5})\s*[a-z]?\s*,?\s*(?:rue|av|ave|avenue|boul|blvd|boulevard|st|chemin)?\b", x.split(",", 1)[-1] if "," in x else "", re.I)
+        return m.group(1) if m else ""
+    def day(e):
+        return e.start.date() if isinstance(e.start, datetime) else e.start
+    def near(a, b):
+        return not (isinstance(a.start, datetime) and isinstance(b.start, datetime)) or abs(a.start - b.start) <= timedelta(hours=2)
+    others: dict[date, list[Ev]] = {}
+    for evs in by_tab.values():
+        for o in evs:
+            if (o.via or o.source) != source:
+                others.setdefault(day(o), []).append(o)
+    def same(e, o):
+        v, tw = name(e.location), words(e.title)
+        shared = tw & words(o.title)
+        if len(shared) >= 2:
+            return True
+        names = [name(o.source), name(o.location)]
+        if any(n == v or min(len(n), len(v)) >= 6 and (n in v or v in n) for n in names) and (near(e, o) or shared):
+            return True
+        num = number(e.location)
+        return bool(num) and re.search(rf"(?<!\d){num}(?!\d)", o.location or "") is not None and near(e, o)
+    for tab, evs in by_tab.items():
+        by_tab[tab] = [e for e in evs if (e.via or e.source) != source or not any(same(e, o) for o in others.get(day(e), []))]
+
+
+def livenation_venue(venue: str, source: str, location: str) -> list[Ev]:
+    """A venue's Live Nation page (livenation.com/venue/<id>/<name>-events): a schema.org event per show Live Nation
+    or evenko sells there. (Songkick has more, but refuses requests from GitHub's servers.)"""
+    s = BeautifulSoup(get(f"https://www.livenation.com/venue/{venue}").content, "html.parser")
+    out = []
+    for sc in s.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(sc.string or "")
+        except ValueError:
+            continue
+        for d in data if isinstance(data, list) else [data]:
+            if "Event" not in str(d.get("@type")) or re.search(r"Cancelled|Postponed", d.get("eventStatus", "")):
+                continue
+            ev = Ev(source, clean(d["name"]), iso(d["startDate"]), d.get("url", ""), location=location)
+            img = d.get("image")
+            ev.image = img[0] if isinstance(img, list) and img else img if isinstance(img, str) else ""
+            desc = clean(d.get("description", ""))
+            ev.desc = desc if says_more(desc, ev) else ""   # usually just "Islandman Wednesday, March 10…"
+            offers = d.get("offers") or []
+            prices = [float(o["price"]) for o in (offers if isinstance(offers, list) else [offers])
+                      if str(o.get("price", "")).replace(".", "", 1).isdigit()]
+            out.append(priced(ev, None, min(prices), max(prices)) if prices else ev)
+    return out
+
+
+def bootlegger() -> list[Ev]:
+    """Bootlegger (cocktail bar, 3481 St-Laurent; WP Event Manager): weekly series ("Groovy Jazz Wednesday",
+    "Friday & Saturday DJ Nights", "Sunday Live Jazz…") listed with a date range. Each series page's schema.org
+    Event gives the first night (time, end, description, picture); it's repeated weekly to the range's last day,
+    on both days for "Friday & Saturday". The Tuesday comedy is Laugh It Off's, already read from its own site."""
+    base = "https://barbootlegger.com/event/"
+    s = soup(base)
+    out = []
+    for card in s.select("a.wpem-event-action-url[href]"):
+        url = card["href"]
+        text = clean(card.get_text(" "))
+        if re.search(r"comed|humou?r|stand.?up", text + url, re.I):
+            continue
+        rng = re.findall(r"(\d{4}-\d{2}-\d{2}) @ (\d{1,2}:\d{2} [AP]M)", text)
+        if not rng:
+            continue
+        last = date.fromisoformat(rng[-1][0])
+        page = BeautifulSoup(get(url).content, "html.parser")
+        ld = None
+        for sc in page.find_all("script", type="application/ld+json"):
+            try:
+                d = json.loads(sc.string or "")
+            except ValueError:
+                continue
+            for x in d.get("@graph", [d]) if isinstance(d, dict) else d:
+                if x.get("@type") == "Event" and x.get("startDate"):
+                    ld = x
+        if not ld:
+            continue
+        first, end = iso(ld["startDate"]), iso(ld["endDate"]) if ld.get("endDate") else None
+        length = (end - first) if end and end > first else timedelta(hours=3)
+        title = clean(ld["name"])
+        offsets_title = title
+        # "Groovy Jazz Wednesday — Jazz is back at the Bootlegger" -> "Groovy Jazz Wednesday"
+        title = re.sub(r"\s+at (?:the )?Bootlegger.*$", "", re.split(r"\s+[—–]\s+", title)[0], flags=re.I)
+        offsets = [0, 1] if re.search(r"friday\s*(?:&|and|et)\s*saturday|vendredi\s*(?:&|et)\s*samedi", title, re.I) else [0]
+        title = offsets_title if not title else title
+        desc = clean(ld.get("description", ""))
+        img = ld.get("image")
+        img = (img[0] if isinstance(img, list) and img else img.get("url") if isinstance(img, dict) else img) or ""
+        day = first
+        while day.date() <= last:
+            for k in offsets:
+                start = day + timedelta(days=k)
+                if start.date() <= last + timedelta(days=k):
+                    ev = Ev("Bootlegger", title, start, url, start + length,
+                            "Bootlegger, 3481 boul. Saint-Laurent")
+                    ev.desc, ev.image = desc, img if isinstance(img, str) else ""
+                    out.append(priced(ev, True) if FREE_TEXT.search(desc) else ev)
+            day += timedelta(weeks=1)
+    return out
+
+
+def tidy_case(title: str) -> str:
+    """'CORAL EGAN TRIO' -> 'Coral Egan Trio' (titles typed in capitals); mixed-case titles are left alone."""
+    if title != title.upper():
+        return title
+    small = {"de", "du", "des", "la", "le", "les", "et", "à", "au", "avec", "and", "the", "of", "with", "joue", "invite"}
+    words = title.lower().split()
+    return " ".join(w if i and w in small else w.upper() if len(w) <= 2 and w.isalpha() else w[:1].upper() + w[1:]
+                    for i, w in enumerate(words))
+
+
+def google_calendar(calendar_id: str, source: str, location: str, days: int = 35,
+                    skip: str = r"^(?:[àa] venir|tba|tbd|ferm[ée]|closed)\b") -> list[Ev]:
+    """A venue's public Google Calendar (its iCal feed): one-off events plus weekly/daily repeats for the next
+    `days` days. Changed or cancelled single dates of a repeat are respected."""
+    from urllib.parse import quote
+    from icalendar import Calendar as ICal
+    from dateutil.rrule import rrulestr
+    feed = f"https://calendar.google.com/calendar/ical/{quote(calendar_id)}/public/basic.ics"
+    cal = ICal.from_ical(get(feed).content)
+    now = datetime.now(TZ)
+    until = now + timedelta(days=days)
+    overridden = set()   # (uid, original start) of single dates that were moved or edited
+    for v in cal.walk("VEVENT"):
+        if v.get("recurrence-id"):
+            rid = v.decoded("recurrence-id")
+            overridden.add((str(v.get("uid")), rid if isinstance(rid, datetime) else rid))
+    out = []
+
+    def add(v, start, end):
+        title = clean(str(v.get("summary") or "")).strip(" -–")
+        if not title or re.search(skip, title, re.I) or str(v.get("status", "")).upper() == "CANCELLED":
+            return
+        ev = Ev(source, title, start.astimezone(TZ) if isinstance(start, datetime) else start, "",
+                end.astimezone(TZ) if isinstance(end, datetime) else None, location)
+        ev.desc = clean(str(v.get("description") or ""))
+        out.append(ev)
+
+    for v in cal.walk("VEVENT"):
+        start = v.decoded("dtstart")
+        end = v.decoded("dtend") if v.get("dtend") else None
+        if not isinstance(start, datetime):
+            continue   # all-day notes ("vacances", "fermé")
+        length = (end - start) if end else timedelta(hours=2)
+        if v.get("rrule"):
+            rule = rrulestr(v.get("rrule").to_ical().decode(), dtstart=start)
+            exdates = set()
+            for ex in (v.get("exdate") if isinstance(v.get("exdate"), list) else [v.get("exdate")] if v.get("exdate") else []):
+                exdates |= {d.dt for d in ex.dts}
+            for occ in rule.between(now - length, until, inc=True):
+                if occ in exdates or (str(v.get("uid")), occ) in overridden:
+                    continue
+                add(v, occ, occ + length)
+        elif now - length <= start <= until:
+            add(v, start, end)
+    return out
+
+
+def urljoin_(base: str, href: str) -> str:
+    from urllib.parse import urljoin
+    return urljoin(base, href)
+
+
+TNM_DAYS = {d: i for i, d in enumerate(["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"])}
+# short names for listings whose name is a whole sentence
+TNM_NAMES = {"le vieux/ the old dublin pub & resturant": "The Old Dublin Pub",
+             "origine brass / 4 origines - microbrasserie & restaurant": "Origine Brass (4 Origines, Dorval)",
+             "4 origines - microbrasserie / pointe-st-charles": "4 Origines (Pointe-St-Charles)",
+             "mckibbins irish pub": "McKibbin's (St-Laurent)"}
+TNM_SKIP_TOWNS = re.compile(r"\b(Laval|Saint-Hubert|Longueuil|Brossard)\b", re.I)   # off the island
+
+
+def trivianearme(weeks: int = 4) -> list[Ev]:
+    """trivianearme.net/montreal: weekly bar trivia (venue, day, time, often the price). Fills in the bars badslava
+    doesn't list; the same bar on the same night from badslava or WEEKLY_BY_HAND wins (see dedupe_bar_nights).
+    Nights held every other week are left out: the listing doesn't say which weeks."""
+    s = BeautifulSoup(get("https://trivianearme.net/montreal").content, "html.parser")
+    today = datetime.now(TZ).date()
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"^/montreal/venues/")):
+        h3 = a.find("h3")
+        if not h3 or a["href"] in seen:
+            continue
+        seen.add(a["href"])
+        card = a.find_parent("div", class_="bg-surface")
+        if not card:
+            continue
+        name = clean(h3.get_text())
+        lines = [clean(x) for x in card.stripped_strings]
+        lines = lines[lines.index(name) + 1:] if name in lines else lines
+        addr = next((x for x in lines if re.match(r"\d+\s", x)), "")
+        if not addr or TNM_SKIP_TOWNS.search(addr):
+            continue
+        slots = [re.fullmatch(r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) at (\d{1,2}:\d{2} [AP]M)", x)
+                 for x in lines]
+        notes = [x for x in lines if x != addr and len(x) > 25 and not x.startswith("+")]
+        desc = max(notes, key=len, default="")   # the venue's note: "Trivia every Monday at 7:30 PM. $5 per person…"
+        if re.search(r"every other|bi-?weekly|every (?:second|2nd)|toutes les deux", desc, re.I):
+            continue
+        name = TNM_NAMES.get(name.lower()) or re.split(r"\s+[-/|]\s+", name)[0]
+        street = re.sub(r",?\s*(Montr[ée]al|Pointe-Claire|Dorval)?,?\s*(Quebec|QC)\b.*$", "", addr).strip(" ,")
+        town = (re.search(r"(Pointe-Claire|Dorval)", addr) or [None])[0] or "Montreal"
+        loc = f"{name}, {street} {town} QC"
+        # an entry fee ("$5 per person", "($3 entry)"), not a prize ("$50 bar tab prize"), times or phone numbers
+        fee = re.search(r"\$\s?(\d+(?:\.\d\d)?)\s*(?:per\b|/|entry|cover|each|pp\b|par\b)|(?:entry|cover|cost)\D{0,12}\$\s?(\d+)",
+                        desc, re.I)
+        free, lo = (False, float(fee.group(1) or fee.group(2))) if fee else \
+            (True, 0.0) if re.search(r"\bfree\b|\bgratuite?\b", desc, re.I) else (None, None)
+        for m in filter(None, slots):
+            t = datetime.strptime(m.group(2), "%I:%M %p").time()
+            first = today + timedelta(days=(TNM_DAYS[m.group(1).lower()] - today.weekday()) % 7)
+            for w in range(weeks):
+                ev = Ev("Trivia Nights", f"Trivia Night at {name}", local(first + timedelta(weeks=w), t), "",
+                        location=loc)
+                ev.desc = desc if not desc.startswith("http") else ""
+                out.append(priced(ev, free, lo))
+    return out
+
+
+# Raw room / place names from the sources -> one clean name. Matched on the whole location (case-insensitive);
+# add a line when a new spelling shows up.
+ROOM_NAMES = {
+    "casa del popolo": "Casa del Popolo",
+    "sala resto": "La Sala Rossa",            # the Sala Rossa's restaurant room
+    "sat – other": "SAT",
+    "sat – sat space": "SAT",                 # the main hall; "SAT" alone means the same building
+    "sat – satosphere": "SAT – Satosphère",
+    "esc, h2x 2t3": "2023 boul. Saint-Laurent",   # LATEX.'s venue; the organizer calls it just "ESC"
+    "esc": "2023 boul. Saint-Laurent",
+    "2000 av. northcliffe, montréal, qc h4a 3k5, canada": "Soft Studio Days, 2000 av. Northcliffe #216",
+    "soft studio days, 2000 av. northcliffe #216, montréal, qc h4a 3k5, canada": "Soft Studio Days, 2000 av. Northcliffe #216",
+    "montréal": "", "montreal": "",   # says nothing: the whole site is Montreal
+}
+
+
+def tidy_rooms(events: list[Ev]) -> None:
+    for e in events:
+        key = clean(e.location).lower()
+        if key in ROOM_NAMES:
+            e.location = ROOM_NAMES[key]
+        else:   # strip a trailing ", Montréal, QC H2X 1Y1, Canada" that some sources add
+            e.location = re.sub(r",\s*Montr[ée]al(?:,\s*(?:QC|Qu[ée]bec))?(?:\s+H\d\w\s?\d\w\d)?(?:,\s*Canada)?\s*$", "",
+                                clean(e.location))
+
+
+TWO_READERS = {"L'Escogriffe"}   # venues read from two places (Live Nation + RA)
+
+
+def merge_repeats(events: list[Ev]) -> list[Ev]:
+    """The same show from two readers of one venue (L'Escogriffe on Songkick and RA): same chip, same day,
+    starting within 2 hours, sharing a word of the title. The first reader's copy is kept."""
+    out = []
+    for e in events:
+        if e.source in TWO_READERS and isinstance(e.start, datetime) and any(
+                o.source == e.source and isinstance(o.start, datetime) and abs(o.start - e.start) <= timedelta(hours=2)
+                and set(plain_text(o.title).split()) & {w for w in plain_text(e.title).split() if len(w) > 3}
+                for o in out[-60:]):
+            continue
+        out.append(e)
+    return out
+
+
+def dedupe_bar_nights(events: list[Ev]) -> list[Ev]:
+    """The same bar's trivia (or karaoke…) on the same night from two sources: keep the first one listed.
+    Bars are matched by street number + a word of the street name ("5752 Av de Monkland" = "5752 Monkland Ave"),
+    since bar names are spelled differently from site to site."""
+    out, seen = [], []
+    for e in events:
+        m = re.search(r",\s*(\d+)\s+([^,]+)", e.location)
+        if not m:
+            out.append(e)
+            continue
+        words = {w for w in plain_text(m.group(2)).split() if len(w) >= 4 and w not in ("montreal", "rue", "avenue")}
+        day = e.start.date() if isinstance(e.start, datetime) else e.start
+        if any(s == e.source and n == m.group(1) and d == day and words & ws for s, n, d, ws in seen):
+            continue
+        seen.append((e.source, m.group(1), day, words))
+        out.append(e)
+    return out
+
+
 # Weekly nights known first-hand, with no website to read.
 # (filter chip, title, weekday 0=Mon, start time, location, free)
 WEEKLY_BY_HAND = [
@@ -752,9 +1586,97 @@ ONE_OFF_BY_HAND: list[tuple] = [
 ]
 
 
+# Igloofest 2027 (Quai Jacques-Cartier, Old Port), all 12 nights. Line-up and set times from igloofest.ca's
+# weekend pages, checked 2026-11-26. General admission from $49 + tax.
+# (date, headliners for the title, the night's line-up by stage)
+IGLOO = "https://igloofest.ca/en/festival/2027-week-end-{}"
+IGLOOFEST_2027 = [
+    (date(2027, 1, 14), "KAYTRANADA, Make A Dance", 1,
+     "Sapporo stage: KAYTRANADA 10 pm · Lou Phelps 8:30 pm · Taima 7:30 pm\nVidéotron stage (Ferias): Make A Dance 8:45 pm · silktits 7:30 pm"),
+    (date(2027, 1, 15), "James Hype, Prïa b2b Zac Martel b2b NAB", 1,
+     "Sapporo stage: James Hype 11 pm · Tini Gessler 9:30 pm · The Holy 7:30 pm\nVidéotron stage (AMPER): Prïa b2b Zac Martel b2b NAB 7:30 pm"),
+    (date(2027, 1, 16), "Chris Lorenzo, SALOME", 1,
+     "Sapporo stage: Chris Lorenzo 10:30 pm · SAPIAN 9 pm · Anna Wilder 7:30 pm\nVidéotron stage: SALOME 9:30 pm · Xia 8:30 pm · No Police 7:30 pm"),
+    (date(2027, 1, 21), "Fatboy Slim", 2,
+     "Sapporo stage: Fatboy Slim 9:30 pm · Mystery guest 8:30 pm · Lia Plutonic 7:30 pm"),
+    (date(2027, 1, 22), "KETTAMA, Chippy Nonstop b2b Nino Brown b2b Young Teesh (sold out)", 2,
+     "Sapporo stage: KETTAMA 11 pm · Robbie Doherty 9:30 pm · Elvis Guetta 8:30 pm · syd woz 7:30 pm\n"
+     "Vidéotron stage (Pep Rally): Chippy Nonstop b2b Nino Brown b2b Young Teesh 7:30 pm"),
+    (date(2027, 1, 23), "Ninajirachi, Mowie b2b the bald girl", 2,
+     "Sapporo stage: Ninajirachi 11 pm · Frost Children (DJ set) 10 pm · MGNA CRRRTA (DJ set) 9 pm · Isla Den (DJ set) 7:30 pm\n"
+     "Vidéotron stage: Mowie b2b the bald girl 10 pm · swedm® (Varg²™ + jamesjamesjames) 8:30 pm · Beamskii 7:30 pm"),
+    (date(2027, 1, 28), "Mosimann", 3,
+     "Sapporo stage: Mosimann 9:30 pm · Tony Romera 8:30 pm · V!A 7:30 pm"),
+    (date(2027, 1, 29), "Seven Lions, Chris Luno", 3,
+     "Sapporo stage: Seven Lions 11:15 pm · Trivecta 9:45 pm · MUST DIE! 7:30 pm · PØPTRT 7:30 pm\n"
+     "Vidéotron stage: Chris Luno 9:30 pm · Moti (CR) 8:30 pm · DUZA 7:30 pm"),
+    (date(2027, 1, 30), "deadmau5, Rodriguez Jr. (DJ set)", 3,
+     "Sapporo stage: deadmau5 10:30 pm · TDJ 9 pm · Claireyy 7:30 pm\nVidéotron stage (Sun & Earth): Rodriguez Jr. (DJ set) 9 pm · Hicky & Kalo 7:30 pm"),
+    (date(2027, 2, 4), "Fcukers (DJs), Marie Davidson (DJ set)", 4,
+     "Sapporo stage: Fcukers (DJs) 9:30 pm · Marie Davidson (DJ set) 8 pm · Field Note 7:30 pm"),
+    (date(2027, 2, 5), "Boris Brejcha, tINI", 4,
+     "Sapporo stage: Boris Brejcha 11 pm · DREYA V 9:30 pm · Kolophane 7:30 pm\nVidéotron stage (KNTC): tINI 9 pm · Dimitry b2b Lara Bee 7:30 pm"),
+    (date(2027, 2, 6), "Subtronics, Miss Bashful", 4,
+     "Sapporo stage: Subtronics 11:15 pm · Taiki Nulight 9:30 pm · NAË 7:30 pm\nVidéotron stage (Hauterageous): Miss Bashful 10:15 pm · Siren Mars 8:45 pm · HŸDRA 7:30 pm"),
+]
+
+
+# Oyster deals (Oysters tab). Only deals confirmed by the place itself or a 2026 source; checked 2026-11-26.
+# Deals change with the season and supply, so each listing says where it was confirmed.
+# (place, address, weekdays 0=Mon, start, end or None for "to closing", price per oyster or None,
+#  price text, conditions, where it was confirmed, link)
+OYSTER_DEALS = [
+    ("Bar Dominion", "1243 rue Metcalfe", [6, 0], time(16, 0), None, 1.0, "$1 / oyster",
+     "All evening, Sundays and Mondays.", "Restomontreal, Jan 2026",
+     "https://www.restomontreal.ca/article/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/"),
+    ("La Part des Anges", "5425 rue Chapleau", [2, 3, 4, 5, 6], time(17, 0), None, 1.0, "$1 / oyster",
+     "Every day it's open (Wed–Sun), 5 pm to closing, while supplies last. Up to 12 per person at $1, then regular "
+     "price; $15 minimum spend per person.", "the restaurant's own site",
+     "https://www.lapartdesanges.ca/huitres-1-montreal-rosemont"),
+    ("Joséphine", "4007 rue Saint-Denis", [2], time(17, 0), None, 1.25, "$1.25 / oyster",
+     "Wednesdays. Not combinable with other offers.", "the restaurant's promotions page (Restomontreal)",
+     "https://www.restomontreal.ca/resto/josephine-montreal/12440/en/promos/"),
+    ("Joséphine", "4007 rue Saint-Denis", [1, 3, 4, 5], time(17, 0), time(19, 0), None, "half price",
+     "Happy hour (5 à 7), Tuesday to Saturday: oysters at half price. (On Wednesdays the $1.25 deal applies "
+     "instead.)", "the restaurant's promotions page (Restomontreal)",
+     "https://www.restomontreal.ca/resto/josephine-montreal/12440/en/promos/"),
+    ("Chez Victoire", "1453 avenue du Mont-Royal Est", [2], time(17, 0), None, 1.0, "$1 / oyster",
+     "Wednesdays.", "Tastet, Oct 2026", "https://tastet.ca/en/lists/where-to-eat-great-oysters-in-montreal/"),
+    ("Bootlegger", "3481 boul. Saint-Laurent", [6], time(17, 0), None, 1.0, "$1 / oyster",
+     "Sundays (jazz night), while supplies last; the bar says to come early and reserve. Depends on arrivals.",
+     "the bar's own site (Sept 2026) and Restomontreal (Aug 2026)",
+     "https://barbootlegger.com/one-dollar-oysters-montreal/"),
+    ("Le Majestique", "4105 boul. Saint-Laurent", [0, 1, 2, 3, 4, 5, 6], time(17, 0), time(19, 0), 2.5,
+     "$2.50 / oyster", "Happy hour, until 7 pm (the source doesn't say which days; call ahead).",
+     "Tastet, Oct 2026", "https://tastet.ca/en/lists/where-to-eat-great-oysters-in-montreal/"),
+]
+OYSTER_PLACES = {d[0] for d in OYSTER_DEALS}
+
+
+def oyster_deals(weeks: int = 3) -> list[Ev]:
+    today = datetime.now(TZ).date()
+    out = []
+    for place, addr, days, start, end, each, label, terms, where, url in OYSTER_DEALS:
+        for w in range(weeks):
+            for wd in days:
+                d = today + timedelta(days=(wd - today.weekday()) % 7 + 7 * w)
+                s = local(d, start)
+                title = f"{'Half-price' if each is None else label.split(' /')[0]} oysters at {place}"
+                ev = Ev(place, title, s, url, local(d, end) if end else None, f"{place}, {addr}", kind="Oyster deal")
+                ev.desc = f"{terms}\n\nConfirmed by {where}; checked Nov 26, 2026. Deals change with the season, so call ahead."
+                ev.genres = ["Food & Drink"]
+                out.append(priced(ev, False, each, text=label))
+    return out
+
+
 def by_hand(weeks: int = 4) -> list[Ev]:
     today = datetime.now(TZ).date()
     out = []
+    for d, heads, we, lineup in IGLOOFEST_2027:
+        ev = Ev("Igloofest", f"Igloofest: {heads}", local(d, time(19, 30)), IGLOO.format(we),
+                location="Quai Jacques-Cartier, Old Port")
+        ev.desc = lineup
+        out.append(priced(ev, False, 49.0, text="from $49 + tax"))
     for source, title, weekday, t, loc, free in WEEKLY_BY_HAND:
         first = today + timedelta(days=(weekday - today.weekday()) % 7)
         for w in range(weeks):
@@ -1282,6 +2204,59 @@ def cinema_moderne() -> list[Ev]:
     return out
 
 
+CQ_WHEN = re.compile(r"([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\s+at\s+(\d{1,2}):(\d{2})")
+
+
+def cinematheque() -> list[Ev]:
+    """Cinémathèque québécoise: every film card on /en/program/ (this week) and /en/cinema/ (all current films)
+    opens a tickets modal listing its showtimes; each film page adds the running time and a synopsis."""
+    base = "https://www.cinematheque.qc.ca"
+    shows, films = {}, {}
+    for path in ("/en/program/", "/en/cinema/"):
+        s = soup(base + path)
+        cards = {}
+        for card in s.select("article.js-card-projection"):
+            btn = card.select_one("[data-change-state-click-target*='modal-tickets-']")
+            a = card.select_one("a[href^='/en/cinema/']")
+            if btn and a:
+                mid = re.search(r"modal-tickets-(\d+)", btn["data-change-state-click-target"]).group(1)
+                img = card.select_one("img[src]")
+                cards[mid] = (a["href"], img["src"] if img else "")
+        for modal in s.select(".js-struct-modal[data-id^='modal-tickets-']"):
+            mid = modal["data-id"].rsplit("-", 1)[1]
+            if mid not in cards:
+                continue
+            href, img = cards[mid]
+            head = modal.select_one(".font-weight-medium")
+            films.setdefault(href, {"title": clean(head.get_text(" ")) if head else "", "image": img})
+            for a in modal.select("a[href*='perfix=']"):
+                m = CQ_WHEN.search(clean(a.get_text(" ")))
+                if not m or m.group(1).lower() not in EN_MONTHS:
+                    continue
+                start = datetime(int(m.group(3)), EN_MONTHS[m.group(1).lower()], int(m.group(2)),
+                                 int(m.group(4)), int(m.group(5)), tzinfo=TZ)
+                shows[re.search(r"perfix=(\d+)", a["href"]).group(1)] = (href, start, a["href"])
+    for href, f in films.items():
+        try:
+            page = soup(base + href)
+        except Exception:
+            continue
+        meta = page.select_one("meta[name=description]")
+        f["desc"] = clean(meta["content"]) if meta and meta.get("content") else ""
+        dur = re.search(r"Duration\s+(\d{2,3})\s*min", page.get_text(" "))
+        f["minutes"] = int(dur.group(1)) if dur else 0
+    out = []
+    for href, start, ticket in shows.values():
+        f = films[href]
+        if not f["title"]:
+            continue
+        end = start + timedelta(minutes=f["minutes"]) if f.get("minutes") else None
+        image = base + f["image"] if f["image"].startswith("/") else f["image"]
+        out.append(Ev("Cinémathèque québécoise", f["title"], start, base + href, end,
+                      "Cinémathèque québécoise, 335 boul. de Maisonneuve Est", image=image, desc=f.get("desc", "")))
+    return out
+
+
 EVENT_SOURCES = {
     "SAT": sat,
     "Favourite Library": favourite_library,
@@ -1289,6 +2264,15 @@ EVENT_SOURCES = {
     "Le Red Room": red_room,
     "Vino Disco": lambda: ra_events("promoter", "133188", "Vino Disco"),
     "Bar Datcha": lambda: ra_events("venue", "94451", "Bar Datcha"),
+    # Barbossa (3956A St-Laurent): its own site is a Facebook page; its club nights go on RA venue 179148
+    "Barbossa": lambda: ra_events("venue", "179148", "Barbossa"),
+    # jazz & blues rooms
+    "Dièse Onze": dieseonze,
+    "Bistro à Jojo": bistro_a_jojo,
+    "Brutopia": brutopia,
+    "Bootlegger": bootlegger,   # jazz Wed & Sun, DJs Fri & Sat (its Tuesday comedy comes from Laugh It Off)
+    # LATEX. (latexrave.com): queer fetish rave, 20+; tickets on Ticket Tailor (organizer "slataprod")
+    "LATEX.": lambda: tickettailor("slataprod", "LATEX."),
     "5 à Set": lambda: eventbrite_organizer("https://www.eventbrite.ca/o/5-a-set-120716281994", "5 à Set"),
     "Le Marché Vintage": lambda: eventbrite_organizer("https://www.eventbrite.ca/o/le-marche-vintage-65263991233",
                                                       "Le Marché Vintage"),
@@ -1305,7 +2289,11 @@ EVENT_SOURCES = {
                                                  "Bar Le Ritz PDB, 179 Rue Jean-Talon O"),
     "Théâtre Fairmount": lambda: squarespace_shows("https://www.theatrefairmount.com", "Théâtre Fairmount",
                                                    "Théâtre Fairmount, 5240 Av. du Parc"),
-    "L'Escogriffe": lambda: ra_events("venue", "124247", "L'Escogriffe"),   # its own site is a Facebook page
+    # L'Escogriffe's own site is a Facebook page. Live Nation lists the shows it sells there (Songkick has more but
+    # refuses GitHub's servers); RA gets the odd club night.
+    "L'Escogriffe": lambda: livenation_venue("KovZ917AIrp/l-escogriffe-bar-spectacle-events", "L'Escogriffe",
+                                             "L'Escogriffe, 4461 rue St-Denis"),
+    "L'Escogriffe (RA)": lambda: ra_events("venue", "124247", "L'Escogriffe"),
     "Ausgang Plaza": lambda: ra_events("venue", "158331", "Ausgang Plaza"),
     "Quai des Brumes": quai_des_brumes,
     "Sans Soleil": lambda: ra_events("venue", "203475", "Sans Soleil"),   # basement bar; site is Instagram only
@@ -1326,11 +2314,19 @@ EVENT_SOURCES = {
     "New City Gas": new_city_gas,
     # Eastern Bloc posts mostly on Instagram; its parties and Sight+Sound festival go on RA venue 147287
     "Eastern Bloc": lambda: ra_events("venue", "147287", "Eastern Bloc"),
+    "Rave.ca": rave_ca,   # listings site; its nights that another source has are dropped (dedupe_aggregator)
+    "White Wall Studio": lambda: ra_events("venue", "270118", "White Wall Studio"),   # 4532 av. Laval; ambient / experimental nights
+    "Brasserie Beaubien": lambda: ra_events("venue", "98180", "Brasserie Beaubien"),   # 73 Beaubien E; DJ nights now and then
+    "La Récré": lambda: ra_events("venue", "280806", "La Récré"),   # 5860 De Lorimier
+    "Union Française": lambda: ra_events("venue", "141219", "Union Française"),   # 429 Viger E
     "Trivia Nights": lambda: badslava("trivia-nights.php?city=Montreal&state=QC", "Trivia Nights", "Trivia Night"),
     "Comedy Open Mics": lambda: badslava("open-mics.php?city=Montreal&state=QC&type=Comedy", "Comedy Open Mics",
                                          "Comedy Open Mic"),
     "Karaoke Nights": lambda: badslava("karaoke-nights.php?city=Montreal&state=QC", "Karaoke Nights", "Karaoke"),
     "Added by hand": by_hand,   # events carry their own chip name (e.g. "Trivia Nights")
+    "Oyster deals": oyster_deals,   # Oysters tab; each place is its own chip
+    # more bar trivia (after badslava and the by-hand list, so those win when both list the same night)
+    "TriviaNearMe": trivianearme,
 }
 
 
@@ -1470,12 +2466,12 @@ _GENRE_RX = [(g, re.compile(p, re.I)) for g, p in GENRES]
 ELECTRONIC_KIDS = {"Techno", "House", "Disco", "Bass & DnB"}
 # When a title says nothing about the music: what the venue mostly does.
 VENUE_GENRES = {
-    "Stereo": ["Electronic", "House"], "StereoBar": ["Electronic", "House"], "Sans Soleil": ["Electronic"],
+    "LATEX.": ["Electronic", "Techno"], "Stereo": ["Electronic", "House"], "StereoBar": ["Electronic", "House"], "Sans Soleil": ["Electronic"], "White Wall Studio": ["Electronic", "Experimental"], "Brasserie Beaubien": ["Electronic"],
     "Blue Room": ["Electronic"], "Heures ouvrables": ["Dance", "Electronic"], "New City Gas": ["Electronic"], "Système": ["Electronic"],
     "Salon Daomé": ["Electronic", "House"], "Bar Datcha": ["Electronic"], "Vino Disco": ["Disco", "House", "Electronic"],
     "Ausgang Plaza": ["House", "Electronic"], "Le Red Room": ["Electronic", "Techno"], "SAT": ["Electronic"],
     "Boiler Room": ["Electronic"], "Eastern Bloc": ["Electronic", "Experimental"], "Newspeak": ["Electronic"],
-    "Turbo Haüs": ["Punk & Hardcore", "Rock & Indie"], "Le Belmont": ["Pop & Throwback", "Dance"],
+    "Igloofest": ["Electronic"], "Dièse Onze": ["Jazz & Blues"], "Bistro à Jojo": ["Jazz & Blues"], "Turbo Haüs": ["Punk & Hardcore", "Rock & Indie"], "Le Belmont": ["Pop & Throwback", "Dance"],
     # (no default for the live-band rooms — Casa del Popolo, Fairmount, Le Ritz, Quai des Brumes, L'Escogriffe:
     #  they book everything from folk metal to blues to improv, so an untagged show there stays untagged)
     "Laugh It Off": ["Comedy"], "Comedy Open Mics": ["Comedy"],
@@ -1515,8 +2511,14 @@ def is_comedy(e: Ev) -> bool:
         re.search(r"\b(?:stand-?up|humoriste|comedian|com[ée]dien)\b", e.blurb, re.I))
 
 
+JAZZ_ROOMS = {"Dièse Onze", "Bistro à Jojo"}
+
+
 def tag_genres(e: Ev, tab: str) -> None:
-    if tab in ("museums", "movies"):
+    if tab in ("museums", "movies", "oysters"):
+        return
+    if tab == "classical":
+        e.genres = classical_types(e)
         return
     tags = list(dict.fromkeys(e.genres + genres_in(e.title) + genres_in(e.blurb)))
     if is_comedy(e):
@@ -1543,6 +2545,15 @@ def tag_genres(e: Ev, tab: str) -> None:
         tags = [g for g in tags if g in non_music]
     if tab == "music":   # "Productions" in a promoter's name, "Cirque Cosmic" the DJ… not theatre
         tags = [g for g in tags if g != "Theatre & Shows"]
+    if e.source in JAZZ_ROOMS:   # a "Quartet" at a jazz club isn't classical; "Matt Rock" plays the blues
+        tags = [g for g in tags if g not in ("Classical & Choral", "Rock & Indie", "Pop & Throwback")]
+        tags = tags + ["Jazz & Blues"] if "Jazz & Blues" not in tags else tags
+    if tab == "music":
+        music_tags = [g for g in tags if g not in non_music and g != "Live Music"]
+        if music_tags:
+            # "Live Music" only says it's a band when nothing better is known; a DJ called "DJ Cinéma" isn't a film,
+            # a market held at a club isn't music. (Holiday Season stays: Christmas and New Year shows.)
+            tags = [g for g in tags if g not in ("Live Music", "Film", "Markets & Fairs")]
     order = [g for g, _ in GENRES]
     e.genres = sorted(set(tags), key=order.index)
 
@@ -1550,12 +2561,18 @@ def tag_genres(e: Ev, tab: str) -> None:
 # Events are split into "Music and Dance" and "Other Events".
 # Whole sources that are never music:
 OTHER_SOURCES = {"MTL Cookbook Club", "Soft Studio Days", "Le Marché Vintage", "5 à Set", "Favourite Library",
-                 "MBAM", "MBAM La Buvette", "McCord Museum", "McCord After Hours",
-                 "Marchés publics", "Holiday markets", "Ateliers & Saveurs"}
+                 "MBAM", "MBAM La Buvette", "McCord Museum", "McCord After Hours"}
+# Classes and workshops get their own tab: these sources, and any class / workshop title in Socials, Music or City
+CLASS_SOURCES = {"Ateliers & Saveurs"}
+CLASS_TITLES = re.compile(r"\bateliers?\s+(?:de|d['’]|culinaire|cr[ée]ati)|^\W*ateliers?\b|\bworkshops?\b|"
+                          r"\bmaster ?class|\bcours\s+(?:de|d['’])|\bclass(?:es)?\b(?!\s+of)|\bdance lessons?\b", re.I)
 # Run by the City of Montreal (montreal.ca): their own tab
-CITY_SOURCES = {"Ville de Montréal", "Maisons de la culture", "Bibliothèques de Montréal", "Other city venues"}
+FREE_TO_BARS = {"Bootlegger", "Bistro à Jojo"}   # their free nights go in Bar Nights; paid ones stay in Music & Dance
+CITY_SOURCES = {"Ville de Montréal", "Maisons de la culture", "Bibliothèques de Montréal", "Other city venues",
+                "Marchés publics",   # the public markets (Jean-Talon, Atwater, Maisonneuve…)
+                "Holiday markets"}   # the Christmas markets (Grand Marché de Noël, Village de Noël)
 # Recurring bar nights get their own tab:
-BAR_SOURCES = {"Trivia Nights", "Comedy Open Mics", "Karaoke Nights", "Laugh It Off", "Added by hand"}
+BAR_SOURCES = {"Trivia Nights", "Comedy Open Mics", "Karaoke Nights", "Laugh It Off", "Added by hand", "TriviaNearMe"}
 # Non-music nights at music venues (comedy, talks, quizzes...):
 OTHER_TITLES = re.compile(r"comed|stand-?up|humou?r|\broast\b|podcast|\bquiz\b|trivia|\blecture\b|"
                           r"book launch|lancement de livre|open mic comedy|conf[ée]rence", re.I)
@@ -1564,6 +2581,16 @@ SKIP_TITLES = re.compile(r"^\W*(ferm[ée]s?\s*//\s*closed|[ée]v[ée]nement priv
 
 
 def event_tab(e: Ev) -> str:
+    if e.kind == "Oyster deal":
+        return "oysters"
+    if e.source in CLASS_SOURCES or CLASS_TITLES.search(e.title):
+        return "classes"
+    if e.source == "Brutopia" and re.search(r"(?i)trivia|open mic", e.title):   # its open mic and trivia are bar nights
+        return "bars"
+    if re.search(r"(?i)\bB[- ]?Hive\b", e.location + " " + e.source):   # Café Social B Hive: mixers, sunset sessions
+        return "other"
+    if e.source in FREE_TO_BARS and e.free:   # free bar music (Jojo's 5 pm sets, Bootlegger's DJs) sits with the bar nights
+        return "bars"
     if e.source in CITY_SOURCES:
         return "city"
     if e.source in BAR_SOURCES:
@@ -1572,6 +2599,10 @@ def event_tab(e: Ev) -> str:
 
 
 def source_tab(name: str) -> str:
+    if name in CLASS_SOURCES:
+        return "classes"
+    if name == "Oyster deals":
+        return "oysters"
     if name in CITY_SOURCES:
         return "city"
     return "bars" if name in BAR_SOURCES else "other" if name in OTHER_SOURCES else "music"
@@ -1579,12 +2610,15 @@ def source_tab(name: str) -> str:
 
 # tab id -> (title, feed file); order = order on the page
 TABS = {
-    "music": ("Montreal Music & Dance", "music.ics"),
-    "other": ("Montreal Other Events", "other.ics"),
-    "bars": ("Montreal Bar Nights", "bars.ics"),
-    "city": ("Montreal City Events", "city.ics"),
-    "museums": ("Montreal Museums & Galleries", "museums.ics"),
-    "movies": ("Montreal Movies", "movies.ics"),
+    "music": ("Montreal Music", "music.ics"),
+    "other": ("Montreal Socials", "other.ics"),
+    "bars": ("Montreal Bar", "bars.ics"),
+    "oysters": ("Montreal Oyster Deals", "oysters.ics"),
+    "museums": ("Montreal Exhibitions", "museums.ics"),
+    "classical": ("Montreal Traditional", "classical.ics"),
+    "city": ("Montreal City", "city.ics"),
+    "classes": ("Montreal Classes", "classes.ics"),
+    "movies": ("Montreal Film", "movies.ics"),
 }
 # (sources, function choosing each event's tab, tab to file the source's status under)
 SOURCE_GROUPS = [
@@ -1596,13 +2630,39 @@ SOURCE_GROUPS = [
     # Montreal Art Center: its film screenings go to Movies, exhibitions and events to Museums & Galleries
     ({"Montreal Art Center": montreal_art_center}, lambda e: "movies" if e.kind == "Screening" else "museums",
      lambda name: "museums"),
-    ({"Cinéma Cinéma": cinema_cinema, "Cinéma Moderne": cinema_moderne}, lambda e: "movies", lambda name: "movies"),
+    # concert halls and the opera: their own tab, with kinds of concert instead of genres
+    ({"Opéra de Montréal": opera_de_montreal, "Salle Bourgie": salle_bourgie, "McGill Schulich": mcgill_schulich,
+      "Place des Arts": place_des_arts}, lambda e: "classical", lambda name: "classical"),
+    ({"Cinéma Cinéma": cinema_cinema, "Cinéma Moderne": cinema_moderne,
+      "Cinémathèque québécoise": cinematheque}, lambda e: "movies", lambda name: "movies"),
 ]
 # calendar.ics (the original feed) keeps carrying both event tabs, so existing subscriptions don't change
 COMBINED = ("Montreal Events", "calendar.ics", {"music", "other"})
 
 
 # ------------------------------------------------------------------- output
+def short_about(text: str, limit: int = 420) -> str:
+    """The first few sentences of a description: links, ***, hashtags and ticket boilerplate out, paragraphs kept."""
+    import html
+    text = html.unescape(html.unescape(text or ""))   # some pages escape twice ("&amp;nbsp;")
+    text = re.sub(r"https?://\S+|www\.\S+|#\w+|\*{2,}|_{3,}|={3,}", " ", text)
+    paras = [re.sub(r"[ \t\xa0]+", " ", x).strip() for x in re.split(r"\n", text)]
+    paras = [x for x in paras if len(x) > 2 and not re.match(r"(?i)(billets|tickets|info|rsvp|line-?up)\s*[:|]?\s*$", x)]
+    out = ""
+    for x in paras:
+        if len(out) + len(x) + 2 <= limit:
+            out += ("\n\n" if out else "") + x
+            continue
+        if not out:   # one long paragraph: cut at a sentence (or word) boundary
+            cut = x[:limit]
+            stop = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+            out = cut[:stop + 1] if stop > limit * .5 else cut.rsplit(" ", 1)[0] + "…"
+        elif not out.endswith((".", "!", "?", "…")):
+            out += "…"
+        break
+    return out.strip()
+
+
 def to_json(e: Ev, tab: str) -> dict:
     d = asdict(e)
     d["start"] = e.start.isoformat()
@@ -1611,10 +2671,15 @@ def to_json(e: Ev, tab: str) -> dict:
     d["tab"] = tab
     d["id"] = stable_uid(e)
     blurb = re.sub(r"\s*\|?\s*BILLETS\s*\|\s*TICKETS\s*$", "", d.pop("blurb", "") or "").strip()
-    if blurb:   # a short "about" for the detail panel (not the whole description)
-        d["about"] = blurb if len(blurb) <= 280 else blurb[:277].rsplit(" ", 1)[0] + "…"
-    if e.lat is None or e.lng is None:
-        d.pop("lat"); d.pop("lng")
+    about = short_about(d.pop("desc", "") or blurb)
+    if about:   # a short "about" for the detail panel (not the whole description)
+        d["about"] = about
+    if e.lat is None or e.lng is None:   # (the Map view places the rest by these)
+        d.pop("lat", None); d.pop("lng", None)
+    if not e.hood:
+        d.pop("hood", None)
+    if not e.via:
+        d.pop("via", None)
     d["added"] = FIRST_SEEN.get(d["id"], "")
     if any(p.lower() in e.title.lower() for p in EDITOR_PICKS):
         d["pick"] = True
@@ -1701,39 +2766,146 @@ def last_moment(e: Ev) -> datetime:
     return d if isinstance(d, datetime) else datetime.combine(d, time(23, 59), TZ)
 
 
-# ------------------------------------------------------------------ images
-IMAGE_CACHE = OUT / "image_cache.json"   # event page URL -> its share image ("" = none); kept between runs
-NO_IMAGE_LOOKUP = ("ra.co", "linktr.ee", "zeffy.com", "facebook.com", "tixr.com", "macm.org", "instagram.com")
+# ------------------------------------------------------------------ images & descriptions
+IMAGE_CACHE = OUT / "image_cache.json"   # event page URL -> {"image": share image, "about": description}; kept between runs
+NO_IMAGE_LOOKUP = ("mcgill.ca", "rave.ca",   # its event pages sit behind a bot check when asked for many at once
+                   "ra.co", "linktr.ee", "zeffy.com", "facebook.com", "tixr.com", "macm.org", "instagram.com")
 
 
-def fill_images(events: list[Ev], budget: int = 120) -> None:
-    """For events without an image, use the share image (og:image) of the event's own page. Pages are fetched once
-    and remembered in docs/image_cache.json; at most `budget` new pages per run. Pages shared by several events
-    (a venue's listing page) are skipped: their image is the venue's logo, not the event's."""
-    from collections import Counter
-    from urllib.parse import urljoin
+def plain_text(s: str) -> str:
+    return re.sub(r"\W+", " ", s.lower()).strip()
+
+
+FILLER_WORDS = set("""montreal montréal qc quebec québec canada tickets billets buy get event events show the a and at in
+of on de la le les du des et à au en pm am est edt monday tuesday wednesday thursday friday saturday sunday lundi mardi
+mercredi jeudi vendredi samedi dimanche january february march april may june july august september october november
+december janvier février mars avril mai juin juillet août septembre octobre novembre décembre""".split())
+
+
+def says_more(about: str, e: Ev) -> bool:
+    """False for descriptions that only repeat the title, venue and date ("KILLED, OBELISK · Thursday, Nov 26 · Turbo Haüs")."""
+    known = set(plain_text(f"{e.title} {e.source} {e.location}").split()) | FILLER_WORDS
+    rest = [w for w in plain_text(about).split() if w not in known and not w.isdigit() and len(w) > 1]
+    return len(rest) >= 6
+
+
+def fill_page_info(events: list[Ev], budget: int = 250) -> None:
+    """For events missing an image or a description, use the share image (og:image) and description
+    (og:description) of the event's own page. Pages are fetched once and remembered in docs/image_cache.json;
+    at most `budget` new pages per run. Listing pages shared by several different events are skipped (their
+    image is the venue's logo), and a description that's the same on several of a site's pages (the site's
+    own tagline) is dropped."""
+    from collections import Counter, defaultdict
+    from concurrent.futures import ThreadPoolExecutor
+    from urllib.parse import urljoin, urlparse
     try:
         cache = json.loads(IMAGE_CACHE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         cache = {}
-    uses = Counter(e.url for e in events if e.url)
+    cache = {u: (v if isinstance(v, dict) else {"image": v}) for u, v in cache.items()}   # old format: url -> image
+    titles = defaultdict(set)
     for e in events:
-        if e.image or not e.url or uses[e.url] > 3 or any(d in e.url for d in NO_IMAGE_LOOKUP):
-            continue
-        if e.url not in cache:
-            if budget <= 0:
-                continue
-            budget -= 1
-            try:
-                page = soup(e.url)
-                meta = page.find("meta", property="og:image") or page.find("meta", attrs={"name": "twitter:image"})
-                cache[e.url] = urljoin(e.url, meta["content"]) if meta and meta.get("content") else ""
-            except (requests.RequestException, KeyError):
-                continue   # try again next run
-        e.image = cache.get(e.url, "")
+        if e.url:
+            titles[e.url].add(e.title.lower())
+    wanted = [e for e in events if e.url and len(titles[e.url]) <= 3 and not any(d in e.url for d in NO_IMAGE_LOOKUP)
+              and e.kind != "Oyster deal"   # their links are guides and promo pages: the picture isn't the place's
+              and (not e.image or not (e.desc or e.blurb))]
+    todo = list(dict.fromkeys(e.url for e in wanted if "about" not in cache.get(e.url, {})))[:budget]
+
+    def fetch(url):
+        try:
+            page = BeautifulSoup(get(url).content, "html.parser")   # bytes: let the page's own charset decide
+        except Exception:
+            return url, None   # try again next run
+
+        def meta(*keys):
+            for k in keys:
+                m = page.find("meta", property=k) or page.find("meta", attrs={"name": k})
+                if m and m.get("content", "").strip():
+                    return m["content"].strip()
+            return ""
+        img = meta("og:image", "twitter:image")
+        return url, {"image": urljoin(url, img) if img else "",
+                     "about": meta("og:description", "twitter:description", "description")}
+
+    with ThreadPoolExecutor(8) as pool:
+        for url, info in pool.map(fetch, todo):
+            if info is not None:
+                cache[url] = info
+    # a site's tagline shows up as the description of many of its pages: it's not about the event
+    per_site = Counter((urlparse(u).netloc, v.get("about")) for u, v in cache.items() if v.get("about"))
+    for e in wanted:
+        c = cache.get(e.url) or {}
+        if not e.image and c.get("image"):
+            e.image = c["image"]
+        a = c.get("about") or ""
+        if not (e.desc or e.blurb) and len(a) > 40 and per_site[(urlparse(e.url).netloc, a)] < 3 and says_more(a, e):
+            e.desc = a
     live = {e.url for e in events}
-    IMAGE_CACHE.write_text(json.dumps({u: i for u, i in cache.items() if u in live}, ensure_ascii=False, indent=0),
+    IMAGE_CACHE.write_text(json.dumps({u: v for u, v in cache.items() if u in live}, ensure_ascii=False, indent=0),
                            encoding="utf-8")
+
+
+IMG_DIR = OUT / "img"                  # our own small copies of event images (a venue's server can't break the page)
+IMG_FAILED = IMG_DIR / "failed.json"   # image URL -> date it last failed to download; retried after 3 days
+IMG_WIDTH = 480
+
+
+def localize_images(events: list[Ev], budget: int = 900) -> None:
+    """Download each event image once, shrink it to IMG_WIDTH px wide WebP in docs/img/ and point the event at
+    that copy. Images that can't be fetched keep their original address (the page shows a fallback if those
+    fail too). Copies no event uses any more are deleted."""
+    import hashlib
+    from concurrent.futures import ThreadPoolExecutor
+    from io import BytesIO
+    from PIL import Image
+    IMG_DIR.mkdir(exist_ok=True)
+    try:
+        failed = json.loads(IMG_FAILED.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        failed = {}
+    today = datetime.now(TZ).date()
+
+    def name(u):
+        return hashlib.sha1(u.encode()).hexdigest()[:16] + ".webp"
+    urls = list(dict.fromkeys(e.image for e in events if e.image.startswith("http")))
+    todo = [u for u in urls if not (IMG_DIR / name(u)).exists()
+            and not (u in failed and (today - date.fromisoformat(failed[u])).days < 3)][:budget]
+
+    def get(u):
+        try:
+            r = SESSION.get(u, timeout=20)
+            r.raise_for_status()
+            im = Image.open(BytesIO(r.content))
+            im.seek(0)   # first frame of a GIF
+            im = im.convert("RGBA") if im.mode in ("P", "LA", "RGBA", "PA") else im.convert("RGB")
+            if im.mode == "RGBA":   # transparent logos sit on black, like the page
+                bg = Image.new("RGB", im.size, (11, 11, 11))
+                bg.paste(im, mask=im.split()[3])
+                im = bg
+            if im.width > IMG_WIDTH:
+                im = im.resize((IMG_WIDTH, max(1, round(im.height * IMG_WIDTH / im.width))), Image.LANCZOS)
+            im.save(IMG_DIR / name(u), "WEBP", quality=72, method=5)
+            return u, True
+        except Exception:
+            return u, False
+
+    with ThreadPoolExecutor(8) as pool:
+        for u, ok in pool.map(get, todo):
+            if ok:
+                failed.pop(u, None)
+            else:
+                failed[u] = today.isoformat()
+    for e in events:
+        if e.image.startswith("http") and (IMG_DIR / name(e.image)).exists():
+            e.image = "img/" + name(e.image)
+    used = {e.image[4:] for e in events if e.image.startswith("img/")}
+    for f in IMG_DIR.glob("*.webp"):
+        if f.name not in used:
+            f.unlink()
+    live = set(urls)
+    IMG_FAILED.write_text(json.dumps({u: d for u, d in failed.items() if u in live}, indent=0), encoding="utf-8")
+    print(f"  images: {len(used)} local copies, {len(todo)} tried this run, {len(failed)} failing")
 
 
 # --------------------------------------------------------------------- map
@@ -1778,7 +2950,37 @@ VENUE_COORDS: dict[str, tuple[float, float]] = {
     "Cinéma du Parc": (45.51046, -73.57500),        # 3575 av. du Parc
     "Cinéma du Musée": (45.49869, -73.58002),       # 1379A Sherbrooke O
     "Cinéma Moderne": (45.52340, -73.59390),        # 5150 Saint-Laurent
+    "Cinémathèque québécoise": (45.51490, -73.56240),  # 335 de Maisonneuve E
     "Place des Festivals": (45.50744, -73.56737),
+    "Maison symphonique": (45.50843, -73.56732),   # Place des Arts halls
+    "Salle Wilfrid-Pelletier": (45.50829, -73.56636), "Théâtre Maisonneuve": (45.50832, -73.56584),
+    "Théâtre Jean-Duceppe": (45.50832, -73.56584), "Cinquième Salle": (45.50812, -73.56608),
+    "Studio TD": (45.50812, -73.56608), "Salle Claude-Léveillée": (45.50812, -73.56608),
+    "Place des Arts": (45.50829, -73.56636),
+    "Bourgie Hall": (45.49870, -73.57890),          # 1339 Sherbrooke O
+    "Salle Bourgie": (45.49870, -73.57890),
+    "Schulich School of Music": (45.50527, -73.57471),   # 555 Sherbrooke O (Pollack Hall, Tanna Schulich Hall)
+    "Pollack Hall": (45.50527, -73.57471),
+    "Bistro à Jojo": (45.51589, -73.56645),         # 1627 Saint-Denis
+    "Dièse Onze": (45.52072, -73.58195),            # 4115 Saint-Denis
+    "Brutopia": (45.49690, -73.57686),              # 1219 Crescent
+    "Le Majestique": (45.51934, -73.58410),         # 4105 Saint-Laurent
+    "Bootlegger": (45.51458, -73.57376),            # 3481 Saint-Laurent
+    "Joséphine": (45.51943, -73.58053),             # 4007 Saint-Denis
+    "La Part des Anges": (45.54080, -73.58017),     # 5425 Chapleau
+    "Quai Jacques-Cartier": (45.50752, -73.54956),
+    "White Wall Studio": (45.52157, -73.58337),     # 4532 av. Laval
+    "Brasserie Beaubien": (45.53317, -73.60457),    # 73 Beaubien E
+    "La Récré": (45.54244, -73.58845),              # 5860 De Lorimier
+    "Union Française": (45.51227, -73.55555),       # 429 Viger E
+    "Le Studio TD": (45.50812, -73.56608),
+    "Salle Ludger-Duvernay du Monument-National": (45.51010, -73.56270),   # 1182 Saint-Laurent
+    "Hydro-Québec Studio": (45.51010, -73.56270),   # Monument-National
+    "MEM - Centre des mémoires montréalaises": (45.51046, -73.56243),   # 1210 Saint-Laurent
+    "Galerie de l'UQAM": (45.51280, -73.56050),
+    "Honey Martin": (45.46850, -73.61700),          # 5916 Sherbrooke O
+    "Pub McCarold": (45.49460, -73.62350),          # 5400 Côte-des-Neiges
+    "Café Social B Hive": (45.48380, -73.58040),
     "Place du Marché Atwater": (45.47853, -73.57605),   # 138 Atwater
     # Other Events places OpenStreetMap doesn't know by name
     "Ateliers & Saveurs Vieux-Montréal": (45.50335, -73.55653),        # 444 Saint-François-Xavier
@@ -1877,7 +3079,7 @@ GEO_COMMON_WORDS = {"maison", "culture", "bibliotheque", "montreal", "musee", "m
 
 
 def place_events(events: list[Ev], budget: int = 150, retry_days: int = 30) -> None:
-    """Give each event a lat/lng for the map: fixed venues from VENUE_COORDS, other locations from OpenStreetMap
+    """Give each event a lat/lng for its neighbourhood: fixed venues from VENUE_COORDS, other locations from OpenStreetMap
     (at most `budget` new places per run, 1 request a second; places not found are tried again after `retry_days`)."""
     import time as _time
     try:
@@ -1921,8 +3123,94 @@ def place_events(events: list[Ev], budget: int = 150, retry_days: int = 30) -> N
         if hit:
             e.lat, e.lng = hit
             placed += 1
-    print(f"  map: {placed} of {len(events)} events placed")
+    print(f"  places: {placed} of {len(events)} events placed")
     GEO_CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+# ------------------------------------------------------------ neighbourhoods
+# Each event's neighbourhood: its venue's coordinates (place_events) inside the City of Montreal's "quartiers de
+# référence en habitation" (data/quartiers.json, from donnees.montreal.ca, CC BY 4.0), under the names people use.
+QUARTIERS_FILE = Path(__file__).parent / "data" / "quartiers.json"
+HOOD_NAMES = {   # city's quartier -> everyday name (quartiers not listed: their borough or town, see HOOD_BOROUGHS)
+    "Mile End": "Mile End", "Milton-Parc": "Milton-Parc",
+    "Saint-Louis": "Plateau", "Parc-Laurier": "Plateau", "Parc-Lafontaine": "Plateau", "Lorimier": "Plateau",
+    "Montagne": "Downtown", "Vieux-Montréal": "Old Montreal", "Sainte-Marie": "Centre-Sud",
+    "René-Lévesque": "Quartier Latin",   # split below into Downtown / Quartier des spectacles / Quartier Latin / Village
+    "Petite-Bourgogne": "Little Burgundy",   # split below: east of the Lachine Canal's turn is Griffintown
+    "Saint-Édouard": "Little Italy", "Louis-Hébert": "Petite-Patrie", "Père-Marquette": "Petite-Patrie",
+    "Vieux-Rosemont": "Rosemont", "Marie-Victorin": "Rosemont", "Étienne Desmarteaux": "Rosemont", "Petite-Côte": "Rosemont",
+    "Parc-Jarry": "Villeray", "Crémazie": "Villeray", "Parc-Extension": "Parc-Ex",
+    "François-Perrault": "Saint-Michel", "Sainte-Lucie": "Saint-Michel", "René-Goupil": "Saint-Michel",
+    "Gabriel-Sagard": "Saint-Michel",
+    "Hochelaga": "Hochelaga", "Maisonneuve": "Hochelaga", "Préfontaine": "Hochelaga",
+    "Saint-Henri": "Saint-Henri", "Pointe-Saint-Charles": "Pointe-Saint-Charles",
+    "Côte-Saint-Paul": "Côte-Saint-Paul", "Ville-Émard": "Côte-Saint-Paul",
+    "Verdun-Centre": "Verdun", "Desmarchais-Crawford": "Verdun", "Ile-des-Soeurs": "Nuns' Island",
+    "Côte-Saint-Antoine": "NDG", "Loyola": "NDG", "Upper Lachine": "NDG",
+    "Snowdon": "Côte-des-Neiges", "Édouard-Montpetit": "Côte-des-Neiges", "Savane": "Côte-des-Neiges",
+    "Parc-Kent": "Côte-des-Neiges", "Outremont": "Outremont",
+}
+HOOD_BOROUGHS = {   # the rest, by borough or town
+    "Mercier–Hochelaga-Maisonneuve": "Mercier", "Ahuntsic-Cartierville": "Ahuntsic-Cartierville",
+    "Rivière-des-Prairies–Pointe-aux-Trembles": "RDP–Pointe-aux-Trembles", "Pierrefonds-Roxboro": "West Island",
+    "L'Île-Bizard–Sainte-Geneviève": "West Island", "Mont-Royal": "Town of Mount Royal",
+}
+WEST_ISLAND = {"Dorval", "Pointe-Claire", "Beaconsfield", "Kirkland", "Baie-D'Urfé", "Sainte-Anne-de-Bellevue",
+               "Senneville", "Dollard-Des Ormeaux"}
+_QUARTIERS: list | None = None
+
+
+def _in_ring(x: float, y: float, ring: list) -> bool:
+    inside = False
+    for i in range(len(ring)):
+        x1, y1 = ring[i]
+        x2, y2 = ring[i - 1]
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            inside = not inside
+    return inside
+
+
+def neighbourhood(lat: float, lng: float) -> str:
+    """The everyday name of the neighbourhood at a point ('Mile End', 'Village', 'West Island'…), or '' off the island.
+    A point just outside every quartier (a pier in the Old Port, a park on the water) takes the nearest one, up to ~600 m."""
+    global _QUARTIERS
+    if _QUARTIERS is None:
+        _QUARTIERS = json.loads(QUARTIERS_FILE.read_text(encoding="utf-8"))["quartiers"]
+    found = None
+    for q in _QUARTIERS:
+        if any(_in_ring(lng, lat, poly[0]) and not any(_in_ring(lng, lat, h) for h in poly[1:]) for poly in q["polygons"]):
+            found = q
+            break
+    if not found:   # nearest boundary point, if close
+        best = min(((min((px - lng) ** 2 + ((py - lat) * 1.42) ** 2 for poly in q["polygons"] for px, py in poly[0]), i)
+                    for i, q in enumerate(_QUARTIERS)), default=(1, 0))
+        if best[0] > 0.0055 ** 2:
+            return ""
+        found = _QUARTIERS[best[1]]
+    name, borough, city = found["quartier"], found["borough"], found["city"]
+    if name == "René-Lévesque":   # one city quartier, four places people name: whichever centre is nearest
+        centres = {"Downtown": (45.5000, -73.5740), "Quartier des spectacles": (45.5083, -73.5664), "Quartier Latin": (45.5155, -73.5655),
+                   "Village": (45.5185, -73.5560)}
+        return min(centres, key=lambda k: (centres[k][0] - lat) ** 2 + ((centres[k][1] - lng) * 0.7) ** 2)
+    if name == "Petite-Bourgogne":
+        return "Griffintown" if lng > -73.5685 else "Little Burgundy"
+    if name in HOOD_NAMES:
+        return HOOD_NAMES[name]
+    if city in WEST_ISLAND:
+        return "West Island"
+    if city and city != "Montréal":
+        return HOOD_BOROUGHS.get(city, city)
+    return HOOD_BOROUGHS.get(borough, borough or name)
+
+
+def set_neighbourhoods(events: list[Ev]) -> None:
+    memo: dict[tuple, str] = {}
+    for e in events:
+        if e.lat is not None and e.lng is not None:
+            k = (e.lat, e.lng)
+            if k not in memo:
+                memo[k] = neighbourhood(e.lat, e.lng)
+            e.hood = memo[k]
 
 
 def main() -> int:
@@ -1935,6 +3223,7 @@ def main() -> int:
 
     by_tab: dict[str, list[Ev]] = {t: [] for t in TABS}
     status = {}
+    previous = previous_listings()
     for sources, pick_tab, home_tab in SOURCE_GROUPS:
         for name, fn in sources.items():
             try:
@@ -1953,14 +3242,24 @@ def main() -> int:
                 status[name] = {"ok": False, "error": f"{type(ex).__name__}: {ex}"[:300], "tab": home_tab(name)}
                 print(f"  FAIL {home_tab(name):8} {name:20} {ex}")
                 traceback.print_exc(limit=2)
+                # couldn't check: keep what it listed last time (still upcoming) until a good read says otherwise
+                kept = [(tab, e) for tab, e in previous.get(name, []) if tab in by_tab and last_moment(e) >= cutoff]
+                for tab, e in kept:
+                    by_tab[tab].append(e)
+                if kept:
+                    status[name]["kept"] = len(kept)
+                    print(f"       kept {len(kept)} earlier listings")
 
-    fill_images([e for evs in by_tab.values() for e in evs])
-    try:
-        place_events([e for evs in by_tab.values() for e in evs])
-    except Exception as ex:   # the map is a nice-to-have: never let it stop the feed
-        print(f"  (placing events on the map failed: {ex})")
-        traceback.print_exc(limit=2)
+    dedupe_aggregator(by_tab)
+    by_tab["bars"] = dedupe_bar_nights(by_tab["bars"])
+    by_tab["classical"] = dedupe_concerts(by_tab["classical"])
+    by_tab["music"] = merge_repeats(sorted(by_tab["music"], key=sort_key))
+    tidy_rooms([e for evs in by_tab.values() for e in evs])
+    fill_page_info([e for evs in by_tab.values() for e in evs])
+    localize_images([e for evs in by_tab.values() for e in evs])
     update_first_seen([e for evs in by_tab.values() for e in evs])
+    place_events([e for evs in by_tab.values() for e in evs])
+    set_neighbourhoods([e for evs in by_tab.values() for e in evs])
     payload_events, tabs = [], {}
     for tab, (title, feed) in TABS.items():
         by_tab[tab].sort(key=sort_key)
@@ -1973,7 +3272,7 @@ def main() -> int:
 
     alerts = check_health(status)
     payload = {"generated": datetime.now(TZ).isoformat(timespec="minutes"),
-               "tabs": tabs, "sources": status, "genres": [g for g, _ in GENRES], "events": payload_events}
+               "tabs": tabs, "sources": status, "genres": list(dict.fromkeys([g for g, _ in GENRES] + [g for g, _ in CLASSICAL_TYPES])), "events": payload_events}
     (OUT / "events.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\n{len(payload_events)} events written to {OUT}")
     ALERTS.unlink(missing_ok=True)
@@ -1985,6 +3284,31 @@ def main() -> int:
 
 
 ALERTS = Path(__file__).parent / "alerts.md"
+
+
+def previous_listings() -> dict[str, list[tuple[str, Ev]]]:
+    """The last run's events (docs/events.json), by source, as (tab, Ev). A source that fails to load keeps these,
+    so a one-off error (a timeout, "too many requests") doesn't empty it; only a good read removes a listing."""
+    try:
+        old = json.loads((OUT / "events.json").read_text(encoding="utf-8")).get("events", [])
+    except (OSError, ValueError):
+        return {}
+
+    def when(v, all_day):
+        if not v:
+            return None
+        return date.fromisoformat(v[:10]) if all_day else datetime.fromisoformat(v)
+    out: dict[str, list[tuple[str, Ev]]] = {}
+    for d in old:
+        try:
+            e = Ev(d["source"], d["title"], when(d["start"], d.get("all_day")), d.get("url", ""),
+                   when(d.get("end"), d.get("all_day")), d.get("location", ""), d.get("kind", ""), d.get("free"),
+                   d.get("price", ""), d.get("price_lo"), list(d.get("genres") or []), "", d.get("image", ""),
+                   d.get("about", ""), via=d.get("via", ""))
+        except (KeyError, ValueError, TypeError):
+            continue
+        out.setdefault(d.get("via") or d["source"], []).append((d.get("tab", ""), e))   # filed under the source that read it
+    return out
 
 
 def check_health(status: dict) -> list[str]:
@@ -2023,9 +3347,13 @@ QUIET_OK = {
     "McCord After Hours",        # page says "Stay tuned!" until the next date is set
     "Boiler Room",               # no Montreal show announced (last: March 2025)
     "Eastern Bloc",              # RA venue; last event May 2025, announces mostly on Instagram
-    "L'Escogriffe",              # posts on RA only occasionally (last: Aug 2026)
+    "Brasserie Beaubien",        # RA venue; a DJ night every few months (last: May 2026)
+    "L'Escogriffe",              # Live Nation lists only the shows it sells there (a few a season)
+    "L'Escogriffe (RA)",         # club nights on RA only occasionally (last: Aug 2026)
     "Le Marché Vintage",         # Eventbrite organizer between markets (last: Nov 21)
     "Espace Transmission",       # RA venue; last event July 2026
+    "LATEX.",                    # a party every month or two; nothing listed between editions
+    "Barbossa",                  # RA venue; posts a night or two at a time, announces mostly on Facebook
     "Espace Transmission (site)",  # site is an archive (newest entry Nov 2024); the reader parses it fine
 }
 
