@@ -383,23 +383,24 @@
 </dialog>
 <div class="toast" id="toast">Copied</div>
 <script>
-const TAB_LABEL = { music: "Music", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
-                    classical: "Traditional", city: "City", classes: "Classes", movies: "Film", date: "By Date" };
-const TAB_SHORT = { music: "Music", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
-                    classical: "Traditional", city: "City", classes: "Classes", movies: "Film", date: "By Date" };   // narrow screens
-const PLACEHOLDER = { music: "Search artists, titles, rooms…", classical: "Search composers, performers, halls…", other: "Search events, venues…",
+const TAB_LABEL = { music: "Music", jazz: "Jazz", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
+                    classical: "Classical", city: "City", classes: "Classes", movies: "Film", date: "By Date" };
+const TAB_SHORT = { music: "Music", jazz: "Jazz", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
+                    classical: "Classical", city: "City", classes: "Classes", movies: "Film", date: "By Date" };   // narrow screens
+const PLACEHOLDER = { music: "Search artists, titles, rooms…", jazz: "Search musicians, clubs…", classical: "Search composers, performers, halls…", other: "Search events, venues…",
                       bars: "Search bars, streets…", city: "Search shows, libraries, boroughs…", oysters: "Search restaurants, streets…", museums: "Search exhibitions, museums, galleries…", movies: "Search films, cinemas…",
                       classes: "Search cooking, writing, dance…",
                       date: "Search this day…" };
 // "By Date" view: everything on one day, in this order of types
 const DAY_GROUPS = [
   ["Music", e => e.tab === "music"],
+  ["Jazz", e => e.tab === "jazz"],
   ["Socials", e => e.tab === "other"],
   ["Bar", e => e.tab === "bars"],
   ["Oyster deals", e => e.tab === "oysters"],
   ["Exhibition events", e => e.tab === "museums" && e.kind !== "exhibition"],
   ["Exhibitions on view", e => e.tab === "museums" && e.kind === "exhibition"],
-  ["Traditional", e => e.tab === "classical"],
+  ["Classical", e => e.tab === "classical"],
   ["City", e => e.tab === "city"],
   ["Classes", e => e.tab === "classes"],
   ["Film", e => e.tab === "movies"],
@@ -407,7 +408,7 @@ const DAY_GROUPS = [
 // A chip stands for a venue (the event's source), except in Bar, where it's the kind of night (scrape.py's bar_type)
 const chipOf = e => e.group || e.source;
 const BAR_TYPES = ["Trivia", "Karaoke", "Comedy", "Open Mic", "Performance"];   // Bar's chips, in this order
-const EVENT_TABS = ["music", "classical", "other", "bars", "city", "classes", "oysters"];   // tabs filtered by venue chips
+const EVENT_TABS = ["music", "jazz", "classical", "other", "bars", "city", "classes", "oysters"];   // tabs filtered by venue chips
 const $ = id => document.getElementById(id);
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -914,7 +915,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     if (!shown.length) { list.innerHTML = `<p class="empty">${picksOnly ? "Nothing selected in this tab yet." : "Nothing matches."}</p>`; return; }
     // "Tonight's picks": big cards on top of Music & Dance and Other Events when no filter or search is on
     const filtering = term || picksOnly || fresh || when !== "any" || slot !== "any" || price !== "any" || genreSel.size;
-    if ((tab === "music" || tab === "other" || tab === "city") && !filtering) {
+    if ((tab === "music" || tab === "jazz" || tab === "other" || tab === "city") && !filtering) {
       const daysAgo = s => s ? (noon(today) - noon(s)) / 864e5 : 99;
       const g = e => new Set(e.genres || []);
       const SHOWY = ["Live Music", "Theatre & Shows", "Classical & Choral", "Comedy", "Film", "Jazz & Blues", "Dance"];
@@ -1180,7 +1181,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
                              && !seen.has(p.toLowerCase()) && seen.add(p.toLowerCase()))
                 .slice(0, 8);
   }
-  const MUSICISH = new Set(["music", "bars"]);
+  const MUSICISH = new Set(["music", "jazz", "bars"]);
   function openDetail(e) {
     const box = $("dcontent"); box.innerHTML = "";
     box.appendChild(picture(e, "dhero"));

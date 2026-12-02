@@ -2652,7 +2652,21 @@ def is_comedy(e: Ev) -> bool:
         re.search(r"\b(?:stand-?up|humoriste|comedian|com[ée]dien)\b", e.blurb, re.I))
 
 
-JAZZ_ROOMS = {"Dièse Onze", "Bistro à Jojo"}
+JAZZ_ROOMS = {"Dièse Onze", "Bistro à Jojo", "Upstairs Jazz"}
+JAZZ_WORDS = re.compile(r"jazz|blues|\bswing\b|bebop|big band|be-bop|manouche", re.I)
+
+
+def is_jazz(e: Ev, tab: str) -> bool:
+    """Goes to the Jazz tab instead of Music or Classical: everything at a jazz / blues club (its free bar sets are
+    already in Bar), a concert hall's jazz nights (Classical's "Jazz" type), and Music events that say jazz or blues
+    and are tagged nothing else musical (so "jazz-house" DJs and rock bands with a "blues" song stay in Music)."""
+    if e.source in JAZZ_ROOMS:
+        return True
+    if tab == "classical":   # (a neo-classical pianist booked by the jazz festival stays in Classical)
+        return "Jazz" in e.genres and not re.search(r"(?i)classical", e.blurb)
+    other = {g for g in e.genres if g not in ("Jazz & Blues", "Live Music", "Experimental", "Holiday Season",
+                                               "Afro & Latin", "Dance")}
+    return "Jazz & Blues" in e.genres and not other and bool(JAZZ_WORDS.search(f"{e.title} {e.blurb}"))
 
 
 def tag_genres(e: Ev, tab: str) -> None:
@@ -2785,17 +2799,20 @@ def source_tab(name: str) -> str:
         return "oysters"
     if name in CITY_SOURCES:
         return "city"
+    if name in JAZZ_ROOMS:
+        return "jazz"
     return "bars" if name in BAR_SOURCES else "other" if name in OTHER_SOURCES else "music"
 
 
 # tab id -> (title, feed file); order = order on the page
 TABS = {
     "music": ("Montreal Music", "music.ics"),
+    "jazz": ("Montreal Jazz", "jazz.ics"),
     "other": ("Montreal Socials", "other.ics"),
     "bars": ("Montreal Bar", "bars.ics"),
     "oysters": ("Montreal Oyster Deals", "oysters.ics"),
     "museums": ("Montreal Exhibitions", "museums.ics"),
-    "classical": ("Montreal Traditional", "classical.ics"),
+    "classical": ("Montreal Classical", "classical.ics"),
     "city": ("Montreal City", "city.ics"),
     "classes": ("Montreal Classes", "classes.ics"),
     "movies": ("Montreal Film", "movies.ics"),
@@ -2817,7 +2834,7 @@ SOURCE_GROUPS = [
       "Cinémathèque québécoise": cinematheque}, lambda e: "movies", lambda name: "movies"),
 ]
 # calendar.ics (the original feed) keeps carrying both event tabs, so existing subscriptions don't change
-COMBINED = ("Montreal Events", "calendar.ics", {"music", "other"})
+COMBINED = ("Montreal Events", "calendar.ics", {"music", "jazz", "other"})   # jazz was part of Music until Dec 2026
 
 
 # ------------------------------------------------------------------- output
@@ -3420,6 +3437,10 @@ def main() -> int:
                     if tab == "bars":
                         e.group = bar_type(e)
                     tag_genres(e, tab)
+                    if tab in ("music", "classical") and is_jazz(e, tab):
+                        if tab == "classical":   # a genre instead of the concert types ("jazz bass" isn't Bass & DnB)
+                            e.genres = ["Jazz & Blues"]
+                        tab = "jazz"
                     by_tab[tab].append(e)
                 status[name] = {"ok": True, "count": len(evs), "tab": home_tab(name)}
                 print(f"  ok   {home_tab(name):8} {name:20} {len(evs):3} events")
