@@ -1022,7 +1022,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       if (museumView === "events") return shown.filter(e => e.kind !== "exhibition");
       return shown.filter(e => e.kind === "exhibition" && (museumView === "now" ? e.start <= today : e.start > today));
     }
-    return picksOnly ? shown : shown.filter(e => !hidden.has(e.source));
+    return picksOnly ? shown : shown.filter(e => !hidden.has(chipOf(e)));
   }
   // Leaflet (cdnjs, pinned version + integrity hash) is only fetched the first time the map is opened
   const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
