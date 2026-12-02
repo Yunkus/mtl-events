@@ -9,6 +9,7 @@ Outputs (in ./docs, served by GitHub Pages):
 """
 from __future__ import annotations
 
+import html as html_lib
 import json
 import re
 import sys
@@ -1389,6 +1390,123 @@ def bootlegger() -> list[Ev]:
     return out
 
 
+def verre_bouteille() -> list[Ev]:
+    """Le Verre Bouteille (bar, 2112 Mont-Royal E): verrebouteille.com/shows.php, cards with a title, the artist
+    and "5 Décembre à 20h" (no year). Long titles are cut with "...", so then the artist name is used. Each
+    show's page gives the price ("Billets: 15$", "Billet Gratuit")."""
+    base = "https://verrebouteille.com/"
+    out = []
+    for card in soup(base + "shows.php").select(".card-container"):
+        a = card.select_one("a[href*='showInfo.php']")
+        title_el, artist_el = card.select_one(".card-title"), card.select_one(".card-text")
+        heads = [clean(h.get_text()) for h in card.select("h3")]
+        when = next((h for h in heads if re.search(r"\d{1,2}\s+[A-Za-zéû]+\s+à", h)), "")
+        d = fr_date(when.lower())
+        if not (a and d and (title_el or artist_el)):
+            continue
+        title = clean(title_el.get_text()) if title_el else ""
+        if not title or title.endswith("..."):
+            title = clean(artist_el.get_text()) if artist_el else title.rstrip(". ")
+        title = re.sub(r"\s*-\s*\d{1,2}\s+[a-zéû]+(?:\s+\d{4})?\s*$", "", title.replace("''", '"'), flags=re.I)
+        url = urljoin_(base, a["href"])
+        ev = Ev("Le Verre Bouteille", title.strip('" ') if title.count('"') == 2 and title.startswith('"') else title,
+                local(d, parse_time(when)), url, location="Le Verre Bouteille, 2112 av. du Mont-Royal E")
+        bg = card.select_one(".card[style]")
+        m = re.search(r"url\('([^']+)'\)", bg["style"]) if bg else None
+        if m:
+            ev.image = requests.utils.requote_uri(m.group(1))
+        try:
+            page = clean(soup(url).get_text(" "))
+            price = re.search(r"Billets?\s*:?\s*(Gratuit|\d+(?:[.,]\d+)?\s*\$)", page, re.I)
+            priced(ev, *price_from_text(price.group(1) if price else ""))
+        except requests.RequestException:
+            pass
+        out.append(ev)
+    return out
+
+
+def balattou() -> list[Ev]:
+    """Club Balattou (4372 St-Laurent): world music Thursday to Sunday at 9 pm (Wix events on its "concerts à
+    l'année" page). The home page says every night is $15."""
+    out = wix_events("https://www.balattou.com/concerts-a-l-annee", "Club Balattou",
+                     "Club Balattou, 4372 boul. Saint-Laurent")
+    for e in out:
+        e.title = tidy_case(e.title)
+        priced(e, False, 15.0)
+    return out
+
+
+def upstairs_jazz() -> list[Ev]:
+    """Upstairs Jazz Bar & Grill (1254 Mackay): its /calendar-2/ page carries a schema.org Event per show for the
+    next couple of months ("2026-12-18T19:00-5:00", odd offset). "Closed" days are skipped."""
+    html = get("https://www.upstairsjazz.com/calendar-2/").text
+    out, seen = [], set()
+    pat = re.compile(r'"name":\s*"((?:[^"\\]|\\.)*)",\s*"url":\s*"([^"]*)",\s*"startDate":\s*"(\d{4})-(\d{1,2})-(\d{1,2})'
+                     r'(?:T(\d{1,2}):(\d{2}))?')
+    for m in pat.finditer(html):
+        title = clean(re.sub(r"(?i)<br\s*/?>", " – ", html_lib.unescape(json.loads(f'"{m.group(1)}"'))))
+        if re.match(r"(?i)closed|ferm", title):
+            continue
+        d = date(int(m.group(3)), int(m.group(4)), int(m.group(5)))
+        start = local(d, time(int(m.group(6)), int(m.group(7))) if m.group(6) else None)
+        if (title, str(start)) in seen:
+            continue
+        seen.add((title, str(start)))
+        out.append(Ev("Upstairs Jazz", title, start, m.group(2), location="Upstairs Jazz Bar & Grill, 1254 rue Mackay"))
+    return out
+
+
+# Venues whose own site already lists their jam / open mic, so Jam-In's and badslava's copies are dropped:
+# Upstairs (1254 Mackay, Wednesday jam) and Brutopia (1219 Crescent, Sunday open mic) for both; Turbo Haüs
+# (2040 St-Denis) and Dièse Onze (4115 St-Denis, Tuesday jam) for Jam-In only (Turbo's Tuesday open mic isn't on
+# its site; badslava has it).
+OWN_LISTING = re.compile(r"\b(?:1254\b.*Mackay|1219\b.*Crescent)", re.I)
+OWN_LISTING_JAMS = re.compile(r"\b(?:1254\b.*Mackay|1219\b.*Crescent|(?:2040|4115)\b.*Saint-Denis)", re.I)
+JAMIN_DAYS = 28
+
+
+def jam_in() -> list[Ev]:
+    """Jam-In (jam-in.net), a directory of jams and open mics; its public events API (allowed in its robots.txt)
+    gives each one's weekday, time, address and how often it runs, but no dates. So only the weekly ones are
+    listed, for the next four weeks. Outdoor ones (a street corner, not an address) are left out November to April."""
+    out, cursor = [], None
+    for _ in range(10):
+        params = {"city": "Montréal"} | ({"cursor": cursor} if cursor else {})
+        d = get("https://www.jam-in.net/api/events/public", params=params).json()
+        for j in d.get("events", []):
+            if j.get("recurrence") != "Hebdo" or j.get("type") not in ("jam", "openmic", "open_mic", "open-mic") \
+                    or j.get("dayOfWeek") is None or not j.get("startTime"):
+                continue
+            addr = j.get("address") or ""
+            if OWN_LISTING_JAMS.search(addr):
+                continue
+            today = datetime.now(TZ).date()
+            if "&" in addr and today.month in (11, 12, 1, 2, 3, 4):
+                continue
+            weekday = (int(j["dayOfWeek"]) - 1) % 7   # theirs: 0 = Sunday
+            h, mi = (int(x) for x in j["startTime"].split(":")[:2])
+            place = j.get("locationName") or j.get("organizer") or ""
+            loc = f"{place}, {addr}" if place and place.lower() not in addr.lower() else addr
+            first = today + timedelta(days=(weekday - today.weekday()) % 7)
+            info = clean(j.get("practicalInfo") or "")
+            free = True if FREE_TEXT.search(info) else None   # its notes mix prices with street numbers: only "free" is trusted
+            for w in range(JAMIN_DAYS // 7):
+                ev = Ev("Jam-In", clean(j["name"]), local(first + timedelta(weeks=w), time(h, mi)),
+                        j.get("url") or j.get("eventLink") or "", location=loc)
+                ev.desc = info[:500]
+                out.append(priced(ev, free) if free else ev)
+        cursor = d.get("nextCursor")
+        if not cursor or not d.get("events"):
+            break
+    return out
+
+
+def music_open_mics() -> list[Ev]:
+    """badslava.com's music open mics for Montreal, minus the ones a venue's own site already lists (OWN_LISTING)."""
+    evs = badslava("open-mics.php?city=Montreal&state=QC&type=Music", "Music Open Mics", "Music Open Mic")
+    return [e for e in evs if not OWN_LISTING.search(e.location)]
+
+
 def tidy_case(title: str) -> str:
     """'CORAL EGAN TRIO' -> 'Coral Egan Trio' (titles typed in capitals); mixed-case titles are left alone."""
     if title != title.upper():
@@ -1553,7 +1671,9 @@ def merge_repeats(events: list[Ev]) -> list[Ev]:
 def dedupe_bar_nights(events: list[Ev]) -> list[Ev]:
     """The same bar's trivia (or karaoke…) on the same night from two sources: keep the first one listed.
     Bars are matched by street number + a word of the street name ("5752 Av de Monkland" = "5752 Monkland Ave"),
-    since bar names are spelled differently from site to site."""
+    since bar names are spelled differently from site to site. Music open mics (badslava) and jams (Jam-In) count
+    as one kind of night, so a bar listed by both shows once."""
+    family = {"Jam-In": "Music Open Mics"}
     out, seen = [], []
     for e in events:
         m = re.search(r",\s*(\d+)\s+([^,]+)", e.location)
@@ -1562,9 +1682,10 @@ def dedupe_bar_nights(events: list[Ev]) -> list[Ev]:
             continue
         words = {w for w in plain_text(m.group(2)).split() if len(w) >= 4 and w not in ("montreal", "rue", "avenue")}
         day = e.start.date() if isinstance(e.start, datetime) else e.start
-        if any(s == e.source and n == m.group(1) and d == day and words & ws for s, n, d, ws in seen):
+        src = family.get(e.source, e.source)
+        if any(s == src and n == m.group(1) and d == day and words & ws for s, n, d, ws in seen):
             continue
-        seen.append((e.source, m.group(1), day, words))
+        seen.append((src, m.group(1), day, words))
         out.append(e)
     return out
 
@@ -1574,6 +1695,13 @@ def dedupe_bar_nights(events: list[Ev]) -> list[Ev]:
 WEEKLY_BY_HAND = [
     ("Trivia Nights", "Trivia Night at Honey Martin", 1, time(21, 30),
      "Honey Martin, 5916 Sherbrooke St W Montreal QC", True),
+]
+
+# Monthly nights on set weeks of the month (Jam-In lists these without saying which weeks).
+# (source, title, weekday 0=Mon, which weeks of the month, start time, location, free, price text)
+MONTHLY_BY_HAND = [
+    # openmicmtl.com, checked 2026-12-02: "Every 2nd & 4th Tuesday, 8:30 PM-late"; $5 suggested (Jam-In)
+    ("Le Belmont", "PALA Jam", 1, (2, 4), time(20, 30), "Le Belmont, 4483 boul. Saint-Laurent", None, "$5 suggested"),
 ]
 
 
@@ -1682,6 +1810,12 @@ def by_hand(weeks: int = 4) -> list[Ev]:
         first = today + timedelta(days=(weekday - today.weekday()) % 7)
         for w in range(weeks):
             out.append(priced(Ev(source, title, local(first + timedelta(weeks=w), t), "", location=loc), free))
+    for source, title, weekday, nths, t, loc, free, price in MONTHLY_BY_HAND:
+        for i in range(weeks * 7 + 7):
+            d = today + timedelta(days=i)
+            if d.weekday() == weekday and (d.day - 1) // 7 + 1 in nths:
+                ev = Ev(source, title, local(d, t), "", location=loc)
+                out.append(priced(ev, True) if free else priced(ev, *price_from_text(price or "")))
     for source, title, d, t, url, loc, free, price in ONE_OFF_BY_HAND:
         ev = Ev(source, title, local(d, t), url, location=loc)
         out.append(priced(ev, True) if free else priced(ev, *price_from_text(price or "")))
@@ -2272,6 +2406,10 @@ EVENT_SOURCES = {
     "Bistro à Jojo": bistro_a_jojo,
     "Brutopia": brutopia,
     "Bootlegger": bootlegger,   # jazz Wed & Sun, DJs Fri & Sat (its Tuesday comedy comes from Laugh It Off)
+    "Upstairs Jazz": upstairs_jazz,
+    # small rooms
+    "Le Verre Bouteille": verre_bouteille,   # chanson / folk shows; its karaoke and jam nights go to Bar
+    "Club Balattou": balattou,               # African, Caribbean and Latin bands, Thursday to Sunday
     # LATEX. (latexrave.com): queer fetish rave, 20+; tickets on Ticket Tailor (organizer "slataprod")
     "LATEX.": lambda: tickettailor("slataprod", "LATEX."),
     "5 à Set": lambda: eventbrite_organizer("https://www.eventbrite.ca/o/5-a-set-120716281994", "5 à Set"),
@@ -2324,6 +2462,8 @@ EVENT_SOURCES = {
     "Comedy Open Mics": lambda: badslava("open-mics.php?city=Montreal&state=QC&type=Comedy", "Comedy Open Mics",
                                          "Comedy Open Mic"),
     "Karaoke Nights": lambda: badslava("karaoke-nights.php?city=Montreal&state=QC", "Karaoke Nights", "Karaoke"),
+    "Music Open Mics": music_open_mics,
+    "Jam-In": jam_in,   # weekly jams; after the music open mics, so badslava's copy of the same night wins
     "Added by hand": by_hand,   # events carry their own chip name (e.g. "Trivia Nights")
     "Oyster deals": oyster_deals,   # Oysters tab; each place is its own chip
     # more bar trivia (after badslava and the by-hand list, so those win when both list the same night)
@@ -2345,7 +2485,7 @@ TRAILING_DATE = re.compile(rf"\s*(?:[-–—,|]|\bon\b|\ble\b)\s*{_DATE}\s*$", r
 # (Laugh It Off lists each night as a series AND as a dated show; SAT adds a generic "Dômesicle Winter" next to each night)
 SAME_SLOT_DUPES = {"Laugh It Off", "SAT"}
 # Sources whose titles the scraper builds itself (badslava bar nights, hand-added nights)
-BUILT_TITLES = {"Trivia Nights", "Comedy Open Mics", "Karaoke Nights"}
+BUILT_TITLES = {"Trivia Nights", "Comedy Open Mics", "Karaoke Nights", "Music Open Mics"}
 
 
 def _plain(s: str) -> str:
@@ -2594,8 +2734,8 @@ def bar_type(e: Ev) -> str:
         return "Trivia"
     if re.search(r"(?i)karaok", text):
         return "Karaoke"
-    if e.source == "Comedy Open Mics" or re.search(r"(?i)open\s*mi(?:c|ke)", text):
-        return "Open Mic"
+    if e.source in ("Comedy Open Mics", "Music Open Mics", "Jam-In") or re.search(r"(?i)open\s*mi(?:c|ke)|\bjams?\b", text):
+        return "Open Mic"   # jams too: anyone can get up and play
     if e.source == "Laugh It Off" or re.search(r"(?i)comed|com[ée]die|humou?r|stand.?up|roast", text):
         return "Comedy"
     return "Performance"
@@ -2603,7 +2743,10 @@ CITY_SOURCES = {"Ville de Montréal", "Maisons de la culture", "Bibliothèques d
                 "Marchés publics",   # the public markets (Jean-Talon, Atwater, Maisonneuve…)
                 "Holiday markets"}   # the Christmas markets (Grand Marché de Noël, Village de Noël)
 # Recurring bar nights get their own tab:
-BAR_SOURCES = {"Trivia Nights", "Comedy Open Mics", "Karaoke Nights", "Laugh It Off", "Added by hand", "TriviaNearMe"}
+BAR_SOURCES = {"Trivia Nights", "Comedy Open Mics", "Karaoke Nights", "Laugh It Off", "Added by hand", "TriviaNearMe",
+               "Music Open Mics", "Jam-In"}
+# Music venues whose karaoke, open mic and jam nights belong in Bar with the others (their shows stay in Music)
+BAR_NIGHTS_AT = {"Le Verre Bouteille", "Le Belmont"}
 # Non-music nights at music venues (comedy, talks, quizzes...):
 OTHER_TITLES = re.compile(r"comed|stand-?up|humou?r|\broast\b|podcast|\bquiz\b|trivia|\blecture\b|"
                           r"book launch|lancement de livre|open mic comedy|conf[ée]rence", re.I)
@@ -2617,6 +2760,8 @@ def event_tab(e: Ev) -> str:
     if e.source in CLASS_SOURCES or CLASS_TITLES.search(e.title):
         return "classes"
     if e.source == "Brutopia" and re.search(r"(?i)trivia|open mic", e.title):   # its open mic and trivia are bar nights
+        return "bars"
+    if e.source in BAR_NIGHTS_AT and re.search(r"(?i)karaok|open\s*mi(?:c|ke)|\bjams?\b", e.title):
         return "bars"
     if is_performance(e):   # free bar bands and DJs: the Bar tab's "Performance" category
         return "bars"
@@ -2974,6 +3119,7 @@ VENUE_COORDS: dict[str, tuple[float, float]] = {
     "Ausgang Plaza": (45.53635, -73.60385),         # 6524 Saint-Hubert
     "Sans Soleil": (45.50656, -73.56051),           # 1002 Saint-Urbain
     "Blue Room": (45.51657, -73.57904),             # 3956 Saint-Laurent
+    "Barbossa": (45.51657, -73.57904),              # 3956A Saint-Laurent (OpenStreetMap puts "3956 A" in Villeray)
     "Système": (45.54052, -73.61250),               # 7119 Saint-Hubert
     "Eastern Bloc": (45.54465, -73.65583),          # 55 de Louvain O
     "Espace Transmission": (45.54067, -73.58203),   # 5435 des Érables
