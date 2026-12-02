@@ -361,7 +361,7 @@ const DAY_GROUPS = [
 ];
 // A chip stands for a venue (the event's source), except in Bar, where it's the kind of night (scrape.py's bar_type)
 const chipOf = e => e.group || e.source;
-const BAR_TYPES = ["Trivia", "Karaoke", "Comedy", "Performance"];   // Bar's chips, in this order
+const BAR_TYPES = ["Trivia", "Karaoke", "Comedy", "Open Mic", "Performance"];   // Bar's chips, in this order
 const EVENT_TABS = ["music", "classical", "other", "bars", "city", "classes", "oysters"];   // tabs filtered by venue chips
 const $ = id => document.getElementById(id);
 const store = {
@@ -736,7 +736,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     // chips = venues with events in this tab (not ones with nothing upcoming: "Boiler Room 0" looks broken),
     // plus sources that failed and have nothing kept from before, shown crossed out
     const names = new Set(inTab.map(chipOf));
-    if (tab === "bars") {   // kinds of night, always all four and in their own order
+    if (tab === "bars") {   // kinds of night, always all of them and in their own order
       if (inTab.some(e => e.group)) BAR_TYPES.forEach(t => names.add(t));
     } else {
       Object.keys(sources).forEach(n => { if (srcTab(n) === tab && !sources[n].ok) names.add(n); });
