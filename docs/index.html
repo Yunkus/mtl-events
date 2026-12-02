@@ -275,16 +275,13 @@
     .picks { margin-top: 14px; }
   }
 
-  /* ---- phones: filters fold into one button */
-  .filterbtn { display: none; }
-  @media (max-width: 640px) {
-    .filterbtn { display: flex; width: 100%; justify-content: space-between; align-items: center; margin: 14px 0 0;
-                 background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
-                 padding: 10px 12px; font: inherit; font-size: 14px; cursor: pointer; }
-    .filterbtn .on { color: var(--amber); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: 10px; }
-    .chips:not(.open) .chiprow { display: none; }
-    .chips:not(.open) { margin: 6px 0 0; }
-  }
+  /* ---- filters fold into one button (closed until tapped); it lists what's switched on */
+  .filterbtn { display: flex; width: 100%; justify-content: space-between; align-items: center; margin: 14px 0 0;
+               background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
+               padding: 10px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  .filterbtn .on { color: var(--amber); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: 10px; }
+  .chips:not(.open) .chiprow { display: none; }
+  .chips:not(.open) { margin: 6px 0 0; }
 
   /* ---- List / Map toggle and the map view */
   .searchrow { display: flex; gap: 8px; align-items: center; margin: 12px 0 4px; }
@@ -666,7 +663,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   }
   function chipRow(...kids) { const r = el("div", "chiprow"); r.append(...kids.filter(Boolean)); return r; }
 
-  // On phones the filters fold into one button; it lists what's switched on.
+  // The filters fold into one button, closed until tapped; it lists what's switched on.
   function filterSummary() {
     const on = [];
     if (picksOnly) on.push("Selected");
