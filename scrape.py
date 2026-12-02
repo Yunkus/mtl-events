@@ -58,6 +58,7 @@ class Ev:
     lng: float | None = None
     hood: str = ""                       # neighbourhood (see neighbourhood())
     via: str = ""                        # a listings site it came from (Rave.ca), when `source` is the venue itself
+    group: str = ""                      # Bar tab: the kind of night (see bar_type), shown as its chip instead of venues
 
     @property
     def all_day(self) -> bool:
@@ -2567,7 +2568,37 @@ CLASS_SOURCES = {"Ateliers & Saveurs"}
 CLASS_TITLES = re.compile(r"\bateliers?\s+(?:de|d['’]|culinaire|cr[ée]ati)|^\W*ateliers?\b|\bworkshops?\b|"
                           r"\bmaster ?class|\bcours\s+(?:de|d['’])|\bclass(?:es)?\b(?!\s+of)|\bdance lessons?\b", re.I)
 # Run by the City of Montreal (montreal.ca): their own tab
-FREE_TO_BARS = {"Bootlegger", "Bistro à Jojo"}   # their free nights go in Bar Nights; paid ones stay in Music & Dance
+FREE_TO_BARS = {"Bistro à Jojo"}   # their free nights go in Bar Nights; paid ones stay in Music & Dance
+# Bar tab "Performance": bands and DJs playing at a bar, free to walk in: Bootlegger's jazz and DJ nights,
+# Brutopia's nightly bands (no cover), Bistro à Jojo's free sets.
+PERFORMANCE_SOURCES = {"Bootlegger", "Brutopia", "Bistro à Jojo"}
+
+
+def is_performance(e: Ev) -> bool:
+    if e.source not in PERFORMANCE_SOURCES or e.kind == "Oyster deal":
+        return False
+    if re.search(r"(?i)trivia|open mic|comed|humou?r|stand.?up", e.title):   # Brutopia's quiz and open mic stay apart
+        return False
+    return e.source == "Bootlegger" or bool(e.free)
+
+
+# The Bar tab's chips are kinds of night, not venues, in this order
+BAR_TYPES = ["Trivia", "Karaoke", "Comedy", "Open Mic", "Performance"]
+
+
+def bar_type(e: Ev) -> str:
+    """Trivia / Karaoke / Comedy / Open Mic / Performance (bands, DJs) for an event in the Bar tab.
+    Open mics of any kind (music or comedy) are "Open Mic"; "Comedy" is the stand-up shows."""
+    text = f"{e.source} {e.kind} {e.title}"
+    if re.search(r"(?i)trivia|quiz", text):
+        return "Trivia"
+    if re.search(r"(?i)karaok", text):
+        return "Karaoke"
+    if e.source == "Comedy Open Mics" or re.search(r"(?i)open\s*mi(?:c|ke)", text):
+        return "Open Mic"
+    if e.source == "Laugh It Off" or re.search(r"(?i)comed|com[ée]die|humou?r|stand.?up|roast", text):
+        return "Comedy"
+    return "Performance"
 CITY_SOURCES = {"Ville de Montréal", "Maisons de la culture", "Bibliothèques de Montréal", "Other city venues",
                 "Marchés publics",   # the public markets (Jean-Talon, Atwater, Maisonneuve…)
                 "Holiday markets"}   # the Christmas markets (Grand Marché de Noël, Village de Noël)
@@ -2587,9 +2618,11 @@ def event_tab(e: Ev) -> str:
         return "classes"
     if e.source == "Brutopia" and re.search(r"(?i)trivia|open mic", e.title):   # its open mic and trivia are bar nights
         return "bars"
+    if is_performance(e):   # free bar bands and DJs: the Bar tab's "Performance" category
+        return "bars"
     if re.search(r"(?i)\bB[- ]?Hive\b", e.location + " " + e.source):   # Café Social B Hive: mixers, sunset sessions
         return "other"
-    if e.source in FREE_TO_BARS and e.free:   # free bar music (Jojo's 5 pm sets, Bootlegger's DJs) sits with the bar nights
+    if e.source in FREE_TO_BARS and e.free:   # free bar music (Jojo's 5 pm sets) sits with the bar nights
         return "bars"
     if e.source in CITY_SOURCES:
         return "city"
@@ -2599,6 +2632,8 @@ def event_tab(e: Ev) -> str:
 
 
 def source_tab(name: str) -> str:
+    if name in ("Bootlegger", "Brutopia"):   # everything they list now sits in Bar (Performance, trivia, open mic)
+        return "bars"
     if name in CLASS_SOURCES:
         return "classes"
     if name == "Oyster deals":
@@ -2680,6 +2715,8 @@ def to_json(e: Ev, tab: str) -> dict:
         d.pop("hood", None)
     if not e.via:
         d.pop("via", None)
+    if not e.group:
+        d.pop("group", None)
     d["added"] = FIRST_SEEN.get(d["id"], "")
     if any(p.lower() in e.title.lower() for p in EDITOR_PICKS):
         d["pick"] = True
@@ -3234,6 +3271,8 @@ def main() -> int:
                         e.free, e.price_lo = True, 0.0
                 for e in evs:
                     tab = pick_tab(e)
+                    if tab == "bars":
+                        e.group = bar_type(e)
                     tag_genres(e, tab)
                     by_tab[tab].append(e)
                 status[name] = {"ok": True, "count": len(evs), "tab": home_tab(name)}
