@@ -4,8 +4,8 @@ Scrapes upcoming events from a list of Montreal venues twice a day (4:43 a.m. an
 
 - `docs/index.html` – a filterable web page
 - one calendar feed per tab, to subscribe to in Google / Apple / Outlook Calendar:
-  `music.ics` (Music), `other.ics` (Socials), `bars.ics` (Bar), `city.ics` (City), `classical.ics` (Traditional), `oysters.ics` (Oysters), `museums.ics` (Exhibitions), `classes.ics` (Classes), `movies.ics` (Film).
-  `calendar.ics` is the original feed and still has Music and Socials together.
+  `music.ics` (Music), `jazz.ics` (Jazz), `other.ics` (Socials), `bars.ics` (Bar), `city.ics` (City), `classical.ics` (Classical), `oysters.ics` (Oysters), `museums.ics` (Exhibitions), `classes.ics` (Classes), `movies.ics` (Film).
+  `calendar.ics` is the original feed and still has Music, Jazz and Socials together.
 
 On the page you can also tick individual events (tap showtimes for movies). The bar at the bottom then
 downloads just those as a `.ics` file (opens in Apple Calendar / Outlook, or import into Google Calendar),
@@ -75,7 +75,17 @@ neighbourhood and only shows when no Area is ticked.
 Ateliers & Saveurs (cooking, cocktail, wine classes), and any class or workshop from the Socials, Music and City
 sources (`CLASS_TITLES`: "atelier de…", "cours de…", "workshop", "masterclass"; not "Class of 91", a band).
 
-## Traditional tab
+## Jazz tab
+
+Jazz and blues, split out of Music (`is_jazz`): everything at the jazz / blues clubs (`JAZZ_ROOMS`: Upstairs Jazz,
+Dièse Onze, Bistro à Jojo's evening bands), the concert halls' jazz nights (the Classical tab's "Jazz" type), and
+Music events that say jazz or blues and are tagged with nothing else musical (a "jazz-house" DJ stays in Music).
+Free jazz in bars (Bootlegger, Jojo's 5 pm sets) stays in Bar under "Performance", and jazz jams in Bar under
+"Open Mic". The tab id and feed is `jazz` / `jazz.ics`; `calendar.ics` still carries these nights.
+
+## Classical tab
+
+(Called "Traditional" before December 2026; its tab id and feed are still `classical` / `classical.ics`.)
 
 Concert halls and the opera, with kinds of concert (`CLASSICAL_TYPES`: Orchestral, Chamber Music, Opera, Choral &
 Vocal, Solo & Recitals, Early Music, Contemporary, Film in Concert, Jazz, Family, Holiday Season) instead of genres:
