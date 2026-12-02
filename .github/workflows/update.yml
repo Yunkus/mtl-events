@@ -2,7 +2,9 @@ name: Update events
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours
+    # twice a day, at quiet hours: 4:43 a.m. and 3:43 p.m. in Montreal (5:43 / 4:43 in summer time), so "Tonight"
+    # is fresh before the evening. (Cron is in UTC. Off the hour, as GitHub delays runs that start on the hour most.)
+    - cron: "43 9,20 * * *"
   workflow_dispatch:          # "Run workflow" button in the Actions tab
 
 permissions:
