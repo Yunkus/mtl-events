@@ -2807,11 +2807,11 @@ def source_tab(name: str) -> str:
 # tab id -> (title, feed file); order = order on the page
 TABS = {
     "music": ("Montreal Music", "music.ics"),
-    "jazz": ("Montreal Jazz", "jazz.ics"),
     "other": ("Montreal Socials", "other.ics"),
     "bars": ("Montreal Bar", "bars.ics"),
     "oysters": ("Montreal Oyster Deals", "oysters.ics"),
     "museums": ("Montreal Exhibitions", "museums.ics"),
+    "jazz": ("Montreal Jazz", "jazz.ics"),
     "classical": ("Montreal Classical", "classical.ics"),
     "city": ("Montreal City", "city.ics"),
     "classes": ("Montreal Classes", "classes.ics"),

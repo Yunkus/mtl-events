@@ -383,10 +383,10 @@
 </dialog>
 <div class="toast" id="toast">Copied</div>
 <script>
-const TAB_LABEL = { music: "Music", jazz: "Jazz", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
-                    classical: "Classical", city: "City", classes: "Classes", movies: "Film", date: "By Date" };
-const TAB_SHORT = { music: "Music", jazz: "Jazz", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
-                    classical: "Classical", city: "City", classes: "Classes", movies: "Film", date: "By Date" };   // narrow screens
+const TAB_LABEL = { music: "Music", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
+                    jazz: "Jazz", classical: "Classical", city: "City", classes: "Classes", movies: "Film", date: "By Date" };
+const TAB_SHORT = { music: "Music", other: "Socials", bars: "Bar", oysters: "Oysters", museums: "Exhibitions",
+                    jazz: "Jazz", classical: "Classical", city: "City", classes: "Classes", movies: "Film", date: "By Date" };   // narrow screens
 const PLACEHOLDER = { music: "Search artists, titles, rooms…", jazz: "Search musicians, clubs…", classical: "Search composers, performers, halls…", other: "Search events, venues…",
                       bars: "Search bars, streets…", city: "Search shows, libraries, boroughs…", oysters: "Search restaurants, streets…", museums: "Search exhibitions, museums, galleries…", movies: "Search films, cinemas…",
                       classes: "Search cooking, writing, dance…",
@@ -394,12 +394,12 @@ const PLACEHOLDER = { music: "Search artists, titles, rooms…", jazz: "Search m
 // "By Date" view: everything on one day, in this order of types
 const DAY_GROUPS = [
   ["Music", e => e.tab === "music"],
-  ["Jazz", e => e.tab === "jazz"],
   ["Socials", e => e.tab === "other"],
   ["Bar", e => e.tab === "bars"],
   ["Oyster deals", e => e.tab === "oysters"],
   ["Exhibition events", e => e.tab === "museums" && e.kind !== "exhibition"],
   ["Exhibitions on view", e => e.tab === "museums" && e.kind === "exhibition"],
+  ["Jazz", e => e.tab === "jazz"],
   ["Classical", e => e.tab === "classical"],
   ["City", e => e.tab === "city"],
   ["Classes", e => e.tab === "classes"],
