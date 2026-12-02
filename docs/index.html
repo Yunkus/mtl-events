@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Go Out Montreal</title>
-<meta name="description" content="Concerts, club nights, comedy, bar nights, galleries, museums and films in Montreal. Updated every 6 hours.">
+<meta name="description" content="Concerts, club nights, comedy, bar nights, galleries, museums and films in Montreal. Updated twice a day.">
 <meta name="theme-color" content="#0b0b0b">
 <!-- link previews (iMessage, WhatsApp, Slack…) -->
 <meta property="og:site_name" content="Go Out Montreal">
@@ -495,7 +495,7 @@ function googleLinks(e) {
 }
 
 fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
-  // Hide anything already over, by the visitor's own clock (the data can be up to 6 hours old).
+  // Hide anything already over, by the visitor's own clock (the data can be up to half a day old).
   // A show with no end time counts as over 3 hours after it starts.
   const nowMs = Date.now();
   const over = e => {

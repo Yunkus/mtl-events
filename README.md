@@ -1,6 +1,6 @@
 # Montreal Events calendar
 
-Scrapes upcoming events from a list of Montreal venues every 6 hours and publishes:
+Scrapes upcoming events from a list of Montreal venues twice a day (4:43 a.m. and 3:43 p.m., Montreal time) and publishes:
 
 - `docs/index.html` – a filterable web page
 - one calendar feed per tab, to subscribe to in Google / Apple / Outlook Calendar:

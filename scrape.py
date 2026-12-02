@@ -2770,7 +2770,7 @@ def build_ics(events: list[Ev], name: str) -> bytes:
     cal.add("version", "2.0")
     cal.add("x-wr-calname", name)
     cal.add("x-wr-timezone", "America/Montreal")
-    cal.add("refresh-interval;value=duration", "PT6H")
+    cal.add("refresh-interval;value=duration", "PT12H")   # the feed changes twice a day
     now = datetime.now(timezone.utc)
     today = datetime.now(TZ).date()
     for e in events:
