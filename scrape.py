@@ -2709,7 +2709,8 @@ def to_json(e: Ev, tab: str) -> dict:
     about = short_about(d.pop("desc", "") or blurb)
     if about:   # a short "about" for the detail panel (not the whole description)
         d["about"] = about
-    d.pop("lat", None); d.pop("lng", None)
+    if e.lat is None or e.lng is None:   # (the Map view places the rest by these)
+        d.pop("lat", None); d.pop("lng", None)
     if not e.hood:
         d.pop("hood", None)
     if not e.via:
