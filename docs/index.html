@@ -359,6 +359,9 @@ const DAY_GROUPS = [
   ["Classes", e => e.tab === "classes"],
   ["Film", e => e.tab === "movies"],
 ];
+// A chip stands for a venue (the event's source), except in Bar, where it's the kind of night (scrape.py's bar_type)
+const chipOf = e => e.group || e.source;
+const BAR_TYPES = ["Trivia", "Karaoke", "Comedy", "Open Mic", "Performance"];   // Bar's chips, in this order
 const EVENT_TABS = ["music", "classical", "other", "bars", "city", "classes", "oysters"];   // tabs filtered by venue chips
 const $ = id => document.getElementById(id);
 const store = {
@@ -619,8 +622,9 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     if (slot !== "any") on.push(slot === "late" ? "Late night" : "Early shows");
     if (price !== "any") on.push(price === "free" ? "Free" : "Under $20");
     genreSel.forEach(g => on.push(g));
-    const off = [...hidden].filter(n => srcTab(n) === tab).length;
-    if (off && EVENT_TABS.includes(tab)) on.push(`${off} venue${off > 1 ? "s" : ""} hidden`);
+    const off = tab === "bars" ? BAR_TYPES.filter(n => hidden.has(n)).length : [...hidden].filter(n => srcTab(n) === tab).length;
+    const what = tab === "bars" ? "type" : "venue";
+    if (off && EVENT_TABS.includes(tab)) on.push(`${off} ${what}${off > 1 ? "s" : ""} hidden`);
     $("filteron").textContent = on.join(" · ");
   }
   $("filterbtn").onclick = () => {
@@ -636,7 +640,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       const n = tabBtns[id].querySelector(".n"); if (!n) continue;
       const inT = events.filter(e => e.tab === id);
       n.textContent = inT.filter(e => matches(e, term) && passes(e, inT, st) && (!picksOnly || picked.has(e.id))
-                                       && (!EVENT_TABS.includes(id) || picksOnly || !hidden.has(e.source))).length;
+                                       && (!EVENT_TABS.includes(id) || picksOnly || !hidden.has(chipOf(e)))).length;
     }
   }
 
@@ -649,7 +653,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     const redo = () => { buildChips(); render(); };
     // Counts follow everything else that's active: search, Selected, shown venues and the other filters.
     const term = $("q").value.trim().toLowerCase();
-    const venueOn = e => tab === "date" || tab === "museums" || picksOnly || !hidden.has(e.source);
+    const venueOn = e => tab === "date" || tab === "museums" || picksOnly || !hidden.has(chipOf(e));
     const base = inTab.filter(e => matches(e, term) && (!picksOnly || picked.has(e.id)));
     let pool = base.filter(venueOn);
     if (tab === "museums")   // the quick-filter counts follow the current view and the Museums / Galleries toggles
@@ -728,13 +732,18 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       return;
     }
     const counts = {};
-    base.filter(e => passes(e, inTab)).forEach(e => counts[e.source] = (counts[e.source] || 0) + 1);
+    base.filter(e => passes(e, inTab)).forEach(e => counts[chipOf(e)] = (counts[chipOf(e)] || 0) + 1);
     // chips = venues with events in this tab (not ones with nothing upcoming: "Boiler Room 0" looks broken),
     // plus sources that failed and have nothing kept from before, shown crossed out
-    const names = new Set(inTab.map(e => e.source));
-    Object.keys(sources).forEach(n => { if (srcTab(n) === tab && !sources[n].ok) names.add(n); });
+    const names = new Set(inTab.map(chipOf));
+    if (tab === "bars") {   // kinds of night, always all of them and in their own order
+      if (inTab.some(e => e.group)) BAR_TYPES.forEach(t => names.add(t));
+    } else {
+      Object.keys(sources).forEach(n => { if (srcTab(n) === tab && !sources[n].ok) names.add(n); });
+    }
     if (names.size < 2) { venues.remove(); return; }
-    [...names].sort().forEach(name => {
+    const order = n => (BAR_TYPES.includes(n) ? BAR_TYPES.indexOf(n) : 99);
+    [...names].sort((a, b) => order(a) - order(b) || (a < b ? -1 : a > b ? 1 : 0)).forEach(name => {
       const s = sources[name];
       const n = counts[name] || 0;
       const b = el("button", "chip" + (s && !s.ok && !s.kept ? " bad" : "") + (n === 0 ? " zero" : ""));
@@ -844,7 +853,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
       if (museumView !== "events") return renderExhibitions(list, shown.filter(e => e.kind === "exhibition"), museumView);
       shown = shown.filter(e => e.kind !== "exhibition");
     } else if (!picksOnly) {
-      shown = shown.filter(e => !hidden.has(e.source));
+      shown = shown.filter(e => !hidden.has(chipOf(e)));
     }
     if (!shown.length) { list.innerHTML = `<p class="empty">${picksOnly ? "Nothing selected in this tab yet." : "Nothing matches."}</p>`; return; }
     // "Tonight's picks": big cards on top of Music & Dance and Other Events when no filter or search is on
