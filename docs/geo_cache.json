@@ -1,4 +1,5 @@
 {
+"1 Hotel Toronto": "2026-12-02",
 "100Lux": "2026-11-27",
 "15 Ontario Street East": "2026-11-27",
 "2000 Av. Northcliffe, Montréal, QC H4A 3K5, Canada": [
@@ -41,13 +42,29 @@
 45.49827,
 -73.57829
 ],
+"Bar L'Hemisphère Gauche, 221 Rue Beaubien E Montreal QC": [
+45.53224,
+-73.60687
+],
+"Bar La Marche A Cote, 5043 Rue Saint-Denis Montreal QC": [
+45.5268,
+-73.58873
+],
 "Bar La Succursale, 3188 Rue Masson Montreal QC": [
 45.55016,
 -73.57346
 ],
+"Bar Social Verdun, 3819 Rue Wellington Montreal QC": [
+45.46558,
+-73.5669
+],
 "Bar Waverly, 5550 Boul. Saint-Laurent Montreal QC": [
 45.52575,
 -73.59918
+],
+"Bar de Courcelle, 4685 Rue Notre-Dame Ouest Montreal QC": [
+45.4729,
+-73.58881
 ],
 "Barbossa": [
 45.51664,
@@ -57,6 +74,10 @@
 45.51705,
 -73.57994
 ],
+"Barfly, 4062A Boulevard Saint-Laurent Montreal QC": [
+45.54243,
+-73.64133
+],
 "Barrelmans, 410 Rue Saint-Pierre Montreal QC": [
 45.5013,
 -73.55666
@@ -64,6 +85,10 @@
 "Basement of St Denis Church, 5050a Rue Berri": [
 45.55142,
 -73.65796
+],
+"Benelux Verdun, 4026 Rue Wellington Montreal QC": [
+45.46344,
+-73.56682
 ],
 "Benny Fab": "2026-11-26",
 "Bibliothèque Benny": [
@@ -234,6 +259,10 @@
 -73.55297
 ],
 "Café Social B Hive": "2026-11-26",
+"Café des Habitudes, 1104 Rue Saint-Zotique Est": [
+45.53415,
+-73.60979
+],
 "Casa Obscura, 4381 Papineau": [
 45.5324,
 -73.5728
@@ -276,6 +305,10 @@
 45.48833,
 -73.88128
 ],
+"Ceol le Cairde, 206 Rue Bernard O": [
+45.52471,
+-73.60441
+],
 "Chez Victoire, 1453 avenue du Mont-Royal Est": [
 45.53107,
 -73.57651
@@ -291,6 +324,10 @@
 "Château Ramezay, Historic site and museum of Montreal": [
 45.50876,
 -73.55317
+],
+"Club Balattou, 4372 boul. Saint-Laurent": [
+45.51913,
+-73.58458
 ],
 "Ctrllab, 3634 St Laurent": [
 45.50888,
@@ -333,6 +370,10 @@
 ],
 "Galerie de l'UQAM": "2026-11-26",
 "Galerie d’Outremont": "2026-11-26",
+"Grumpy's Bar, 1242 Rue Bishop Montreal QC": [
+45.49607,
+-73.57569
+],
 "Grumpys Bar, 1242 R. Bishop Montreal QC": [
 45.49609,
 -73.57566
@@ -372,9 +413,17 @@
 45.52649,
 -73.55904
 ],
+"L'Entracte, 1112 Rue Sainte-Catherine Ouest": [
+45.49956,
+-73.57299
+],
 "L'Hemisphere Gauche, 221 Beaubien Est": [
 45.53221,
 -73.6068
+],
+"La Cale - pub zero dechet, 6839 Rue Saint-Hubert Montreal QC": [
+45.53868,
+-73.60844
 ],
 "La Petite Grenouille, 3435 St Laurent Blvd Montreal QC": [
 45.51292,
@@ -384,9 +433,25 @@
 45.54244,
 -73.58845
 ],
+"La STATION - Maison intergénérationnelle": [
+45.45994,
+-73.54444
+],
 "La Tetro Coop, 8628 Rue Hochelaga Montreal QC": [
 45.60048,
 -73.52025
+],
+"Le Barde Herboriste, 4603 Boul. Saint-Laurent": [
+45.52102,
+-73.58796
+],
+"Le Billy, 4019 Rue Wellington, Verdun, QC H4G 1V6, Canada": [
+45.46355,
+-73.56708
+],
+"Le Bleury Bar a Vinyle, 2109 Bleury Montreal QC": [
+45.50806,
+-73.57026
 ],
 "Le Cheval Blanc, 809 rue Ontario Est": [
 45.51821,
@@ -408,9 +473,17 @@
 45.52045,
 -73.58682
 ],
+"Le Verre Bouteille, 2112 av. du Mont-Royal E": [
+45.53537,
+-73.57201
+],
 "Le Vestiaire, 6634 Rue St-Hubert Montreal QC": [
 45.53713,
 -73.60559
+],
+"LeCypherX, 356 Avenue du Mont-Royal E": [
+45.52343,
+-73.58311
 ],
 "Les Sans Taverne, 1900 rue LeBer": "2026-11-27",
 "Location TBA": "2026-11-27",
@@ -502,6 +575,10 @@
 45.4985,
 -73.55221
 ],
+"Mariposa Cafe, 5562 Chemin Upper Lachine Montreal QC": [
+45.46976,
+-73.60811
+],
 "McCord Stewart museum": [
 45.50429,
 -73.57339
@@ -577,6 +654,10 @@
 ],
 "Pavillon La Fontaine": "2026-11-26",
 "Pavillon du parc de la Savane": "2026-11-26",
+"Phoenix Books, 5928 Rue Sherbrooke Ouest Montreal QC": [
+45.46868,
+-73.619
+],
 "Place des Montréalaises": [
 45.50963,
 -73.55596
@@ -629,6 +710,10 @@
 45.48232,
 -73.58263
 ],
+"Shaika Cafe, 5526 Rue Sherbrooke Ouest Montreal QC": [
+45.47208,
+-73.61234
+],
 "Soft Studio Days, 2000 av. Northcliffe #216": [
 45.47345,
 -73.60572
@@ -657,6 +742,10 @@
 "The Old Dublin Pub, 636 Rue Cathcart Montreal QC": [
 45.50311,
 -73.56851
+],
+"The Wheel Club, 3373 Boulevard Cavendish Montreal QC": [
+45.46345,
+-73.62788
 ],
 "The Wheel Club, 3373 Cavendish Blvd Montreal QC": [
 45.46345,
@@ -688,6 +777,10 @@
 -73.55552
 ],
 "Upstairs Jazz Bar & Grill, 1254 Mackay St Montreal QC": [
+45.49533,
+-73.57642
+],
+"Upstairs Jazz Bar & Grill, 1254 rue Mackay": [
 45.49533,
 -73.57642
 ],
