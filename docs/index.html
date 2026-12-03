@@ -34,7 +34,7 @@
                font-weight: 400; font-style: normal; font-display: swap; }
   :root {
     color-scheme: dark;
-    --black: #0b0b0b; --black-2: #161616; --black-line: #2a2a2a; --cloud: #f2f2ee; --cloud-dim: #a9a9a5;
+    --black: #0b0b0b; --black-2: #161616; --black-line: #2a2a2a; --cloud: #f2f2ee; --cloud-dim: #c2c2bd;
     --amber: #ffb000; --amber-dark: #c46a00;
     --bg: var(--black); --surface: var(--black-2); --text: var(--cloud); --muted: var(--cloud-dim); --line: var(--black-line);
     --accent: var(--amber); --accent-ink: var(--amber); --on-accent: var(--black); --pick: var(--amber);
@@ -79,7 +79,7 @@
     100% { transform: scale(1, 1); }
   }
   @media (prefers-reduced-motion: reduce) { .logo.jiggle { animation-duration: .3s; } }
-  .meta { color: var(--muted); font-size: 13px; }
+  .meta { color: var(--muted); font-size: 14px; }
   .band .meta { color: var(--band-muted); }
   .btn { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 8px;
          padding: 7px 12px; font: inherit; font-size: 13px; cursor: pointer; text-decoration: none; white-space: nowrap; }
@@ -92,7 +92,7 @@
          padding: 9px 12px; border-radius: 8px 8px 0 0; }
   .tab:hover { color: var(--band-text); }
   .tab[aria-selected="true"] { color: var(--amber); background: var(--bg); box-shadow: inset 0 2px 0 var(--amber); }   /* folder tab joining the page */
-  .tab .n { font: 400 13px/1 var(--sans); margin-left: 4px; opacity: .8; }
+  .tab .n { font: 400 13px/1 var(--sans); margin-left: 4px; color: var(--amber); opacity: .85; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
   .chips:empty { display: none; }
   /* venue chips: filled with a dark-amber edge when picked (then only picked ones show), faint outline otherwise */
@@ -115,23 +115,25 @@
   .chiprow:empty { display: none; }
   .rowlabel { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-right: 2px; }
   .chip.special.genre[aria-pressed="true"] { background: var(--amber); color: var(--black); border-color: var(--amber); }
-  .ev .tags { font-size: 12px; color: var(--muted); margin-top: 2px; letter-spacing: .02em; }
+  .ev .tags { font-size: 13px; color: var(--muted); margin-top: 2px; letter-spacing: .02em; }
   .ev .unknown { color: var(--muted); font-style: italic; }
   .chip.zero { opacity: .45; }   /* nothing matches with the current filters */
   .search { width: 100%; margin: 12px 0 4px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line);
             background: var(--surface); color: var(--text); font: inherit; }
   .day { margin-top: 28px; }
-  .day h2 { font: 700 15px/1.3 var(--serif); letter-spacing: .01em; color: var(--muted);
-            margin: 0 0 8px; padding: 6px 0; }   /* sits straight on the page, no box behind it */
+  /* day headings stay pinned at the top while you scroll through that day */
+  .day h2 { font: 700 18px/1.3 var(--serif); letter-spacing: .01em; color: var(--amber);
+            margin: 0 0 4px; padding: 8px 0 6px; position: sticky; top: 0; z-index: 3;
+            background: var(--bg); border-bottom: 1px solid var(--amber-dark); }
   .ev { display: grid; grid-template-columns: 26px 64px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); align-items: start; }
   .ev.wide { grid-template-columns: 26px 110px 1fr; }
   .ev.movie { grid-template-columns: 1fr; }
   .ev.on { background: var(--picked-row); }
-  .ev time { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; padding-top: 1px; }
+  .ev time { font-variant-numeric: tabular-nums; color: var(--text); font-size: 15px; padding-top: 1px; }
   .ev input[type=checkbox] { width: 18px; height: 18px; margin: 2px 0 0 2px; accent-color: var(--pick); cursor: pointer; }
   .ev .t { color: var(--text); text-decoration: none; font-weight: 600; }
   .ev a.t:hover { color: var(--accent-ink); }
-  .ev .where { color: var(--muted); font-size: 13px; }
+  .ev .where { color: var(--muted); font-size: 14px; }
   .ev .src { color: var(--accent-ink); font-weight: 600; }
   .free { display: inline-block; vertical-align: 2px; margin-left: 6px; font-size: 11px; font-weight: 700; letter-spacing: .05em;
           color: var(--free); background: var(--free-bg); border-radius: 4px; padding: 1px 6px; }
@@ -140,7 +142,7 @@
                   border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: pointer; }
   .times button:hover { border-color: var(--accent); }
   .times button[aria-pressed="true"] { background: var(--chip-on); border-color: var(--chip-on); color: var(--chip-on-text); font-weight: 600; }
-  .hint { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .hint { color: var(--muted); font-size: 13px; margin-top: 4px; }
   .empty { color: var(--muted); margin-top: 40px; text-align: center; }
   .bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--band); color: var(--band-text); border-top: 2px solid var(--amber-dark);
          transform: translateY(110%); transition: transform .2s; z-index: 5; }
@@ -187,8 +189,13 @@
   .card .ov { position: absolute; inset: auto 0 0 0; padding: 40px 12px 12px;
               background: linear-gradient(180deg, transparent, rgba(0, 0, 0, .88) 45%); }
   .card .ct { font-weight: 700; font-size: 15px; line-height: 1.25; }
-  .card .cw { color: var(--muted); font-size: 12px; margin-top: 3px; }
+  .card .cw { color: var(--muted); font-size: 13px; margin-top: 3px; }
   .card .cw b { color: var(--amber); font-weight: 600; }
+  /* no flyer: a compact text card instead of a big blank picture */
+  .cards { align-items: start; }
+  .card.noimg { aspect-ratio: auto; border-left: 3px solid var(--amber); }
+  .card.noimg .ov { position: static; padding: 12px; background: none; }
+  .card.noimg > :not(.ov) { display: none; }   /* a flyer that failed to load */
   @media (max-width: 560px) { .cards { grid-template-columns: repeat(2, 1fr); gap: 8px; } }
 
   /* ---- detail panel (slides up) */
@@ -249,7 +256,7 @@
     .tabs { margin-top: 10px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
     .tab { padding: 6px 2px 5px; font-size: 13px; text-align: center; border-radius: 8px; display: flex; flex-direction: column;
            align-items: center; gap: 2px; min-width: 0; }
-    .tab .n { margin: 0; font-size: 11px; }
+    .tab .n { margin: 0; font-size: 12px; }
     .tab[aria-selected="true"] { box-shadow: inset 0 0 0 1px var(--amber-dark), inset 0 2px 0 var(--amber); }
   }
 
@@ -260,7 +267,7 @@
     .brand { gap: 10px; flex: 1; }
     .logo { height: 46px; margin: 0; }
     .wordmark { margin-bottom: 4px; }
-    .meta { font-size: 12px; }
+    .meta { font-size: 13px; }
     .band .meta { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .search { margin-top: 8px; }
     .picks { margin-top: 14px; }
@@ -270,6 +277,7 @@
   .filterbtn { display: flex; width: 100%; justify-content: space-between; align-items: center; margin: 14px 0 0;
                background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
                padding: 10px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  .filterbtn .on.none { color: var(--muted); }
   .filterbtn .on { color: var(--amber); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: 10px; }
   .chips:not(.open) .chiprow { display: none; }
   .chips:not(.open) { margin: 6px 0 0; }
@@ -428,7 +436,26 @@ const today = keyFmt.format(new Date());
 
 function parse(e) {
   const d = e.all_day ? noon(e.start) : new Date(e.start);
-  return { ...e, tab: e.tab || "events", d, key: keyFmt.format(d), id: e.id || (e.source + "|" + e.url + "|" + e.start) };
+  return { ...e, title: calm(e.title || ""), tab: e.tab || "events", d, key: keyFmt.format(d),
+           id: e.id || (e.source + "|" + e.url + "|" + e.start) };
+}
+// Titles typed in ALL CAPS read as shouting next to the others: turn them into Title Case.
+// Short all-caps words that are usually acronyms (DJ, MTL, SAT, EP, B2B, R&B…) stay as they are.
+const KEEP_CAPS = new Set(["DJ", "DJS", "MC", "MTL", "SAT", "EP", "LP", "UK", "US", "USA", "NYC", "EDM", "B2B", "R&B", "II", "III", "IV",
+                           "VI", "TV", "QC", "TBA", "NFT", "AI", "LGBTQ", "LGBTQ+", "2SLGBTQ+", "ATSA", "ONF", "NFB", "UQAM", "OSM", "CBC"]);
+const SMALL = new Set(["a", "an", "and", "at", "by", "for", "in", "of", "on", "or", "the", "to", "with", "vs",
+                       "à", "au", "aux", "de", "des", "du", "en", "et", "la", "le", "les", "sur", "un", "une", "d", "l"]);
+function calm(s) {
+  const letters = s.replace(/[^A-Za-zÀ-ÿ]/g, "");
+  const upper = letters.replace(/[^A-ZÀ-Þ]/g, "").length;
+  if (letters.length < 8 || upper / letters.length < .8) return s;
+  let first = true;
+  return s.replace(/[A-Za-zÀ-ÿ0-9&+'’]+/g, w => {
+    const out = KEEP_CAPS.has(w.toUpperCase()) ? w.toUpperCase()
+      : (!first && SMALL.has(w.toLowerCase())) ? w.toLowerCase()
+      : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+    first = false; return out;
+  }).replace(/([:–—-]\s+)([a-zà-ÿ])/g, (m, p, c) => p + c.toUpperCase());   // capitalise after a colon or dash
 }
 function el(tag, cls, text) { const x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
 function link(href, cls, text) { const a = el("a", cls, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; }
@@ -569,9 +596,9 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     const bad = Object.keys(sources).filter(n => srcTab(n) === id && !sources[n].ok && !sources[n].kept);
     $("meta").textContent = `${events.filter(e => e.tab === id).length} upcoming · updated ${gen}` +
       (bad.length ? ` · not updating: ${bad.join(", ")}` : "");
-    $("hint").textContent = id === "movies" ? "Tap showtimes to select them."
+    $("hint").textContent = id === "movies" ? "Tap a showtime to save it, then add your picks to your calendar from the bar at the bottom."
       : id === "oysters" ? "Price per oyster. Each deal was confirmed on Nov 26, 2026 (tap one to see where). They change with the season and supply, so call ahead."
-      : "Tick events to add just those to your calendar.";
+      : "☐ Tick the box beside an event to save it, then add your picks to your calendar from the bar at the bottom.";
     buildChips(); render();
   }
 
@@ -584,7 +611,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     const n = events.filter(e => onDay(e, dayPick) && e.kind !== "exhibition").length;
     document.title = "Go Out Montreal · " + dayFmt.format(noon(dayPick));
     $("meta").textContent = `${dayFmt.format(noon(dayPick))} · ${n} event${n === 1 ? "" : "s"}, grouped by type · updated ${gen}`;
-    $("hint").textContent = "Tick events (or tap movie showtimes) to add just those to your calendar.";
+    $("hint").textContent = "☐ Tick the box beside an event (or tap a movie showtime) to save it, then add your picks to your calendar from the bar at the bottom.";
     buildChips(); render();
   }
   function buildDateBar(chips) {
@@ -650,7 +677,9 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
     genreSel.forEach(g => on.push(g));
     const sel = onlyIn(tab), what = tab === "bars" ? "type" : "venue";
     if (sel.length && EVENT_TABS.includes(tab)) on.push(sel.length <= 2 ? sel.join(", ") : `${sel.length} ${what}s`);
-    $("filteron").textContent = on.join(" · ");
+    $("filteron").textContent = on.length ? on.join(" · ") : "Date, price, area…";
+    $("filteron").classList.toggle("none", !on.length);
+    $("filterbtn").firstChild.textContent = on.length ? `Filters (${on.length})` : "Filters";
   }
   $("filterbtn").onclick = () => {
     const open = $("chips").classList.toggle("open");
@@ -792,7 +821,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
 
   function checkbox(e, row) {
     const c = el("input"); c.type = "checkbox"; c.checked = picked.has(e.id);
-    c.setAttribute("aria-label", "Select " + e.title);
+    c.setAttribute("aria-label", "Add to my calendar list: " + e.title); c.title = "Add to my calendar list";
     row.classList.toggle("on", c.checked);
     c.onchange = () => { toggle(e.id, c.checked); row.classList.toggle("on", c.checked); if (picksOnly && !c.checked) render(); };
     return c;
@@ -820,7 +849,7 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   function picture(e, cls, onfail) {
     if (!e.image) return art(e, cls);
     const i = el("img", cls); i.loading = "lazy"; i.decoding = "async"; i.alt = ""; i.referrerPolicy = "no-referrer";
-    i.src = e.image; i.onerror = () => i.replaceWith(art(e, cls));
+    i.src = e.image; i.onerror = () => { i.replaceWith(art(e, cls)); if (onfail) onfail(); };
     return i;
   }
   const thumb = e => picture(e, "thumb");
@@ -900,14 +929,16 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
                          - (g(e).has("Civic & Community") ? 4 : 0) - (g(e).has("Talks & Quizzes") ? 1 : 0)   // …not a meeting
                          - (/sold out|complet\b/i.test(e.title) ? 5 : 0)                                         // nor a sold-out one
                          - (e.image ? 0 : 1.5);                                                                  // pictures look best here
-      const tonight = shown.filter(e => e.key === today && e.kind !== "exhibition")
-                           .sort((a, b) => score(b) - score(a) || a.d - b.d).slice(0, 4);
+      const ranked = shown.filter(e => e.key === today && e.kind !== "exhibition")
+                          .sort((a, b) => score(b) - score(a) || a.d - b.d);
+      // events with a flyer first; ones without only fill in when there are fewer than four flyers
+      const tonight = [...ranked.filter(e => e.image), ...ranked.filter(e => !e.image)].slice(0, 4);
       if (tonight.length >= 2) {
         const sec = el("section", "picks"); sec.appendChild(el("h2", null, "Tonight"));
         const grid = el("div", "cards");
         for (const e of tonight) {
-          const c = el("div", "card"); c.tabIndex = 0; c.setAttribute("role", "button");
-          const img = picture(e, "");
+          const c = el("div", "card" + (e.image ? "" : " noimg")); c.tabIndex = 0; c.setAttribute("role", "button");
+          const img = e.image ? picture(e, "", () => c.classList.add("noimg")) : "";
           const ov = el("div", "ov");
           const t = el("div", "ct", e.title);
           if (e.pick) t.appendChild(el("span", "badge pick", "PICK"));
