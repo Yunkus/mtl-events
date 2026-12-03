@@ -2834,6 +2834,8 @@ def event_tab(e: Ev) -> str:
         return "bars"
     if e.source in BAR_NIGHTS_AT and re.search(r"(?i)karaok|open\s*mi(?:c|ke)|\bjams?\b", e.title):
         return "bars"
+    if e.source == "Bootlegger" and JAZZ_WORDS.search(e.title):   # its jazz nights (Wednesday, Sunday) go to Jazz
+        return "jazz"
     if is_performance(e):   # free bar bands and DJs: the Bar tab's "Performance" category
         return "bars"
     if re.search(r"(?i)\bB[- ]?Hive\b", e.location + " " + e.source):   # Café Social B Hive: mixers, sunset sessions
