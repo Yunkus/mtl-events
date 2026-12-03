@@ -3,7 +3,7 @@
 Scrapes upcoming events from a list of Montreal venues twice a day (4:43 a.m. and 3:43 p.m., Montreal time) and publishes:
 
 - `docs/index.html` – a filterable web page
-- one calendar feed per tab, to subscribe to in Google / Apple / Outlook Calendar:
+- one calendar feed per tab (the page no longer has a Subscribe button; add a feed's URL to Google / Apple / Outlook Calendar by hand):
   `music.ics` (Music), `jazz.ics` (Jazz), `other.ics` (Socials), `bars.ics` (Bar), `city.ics` (City), `classical.ics` (Classical), `oysters.ics` (Oysters), `museums.ics` (Exhibitions), `classes.ics` (Classes), `movies.ics` (Film).
   `calendar.ics` is the original feed and still has Music, Jazz and Socials together.
 
@@ -138,8 +138,7 @@ Bloc, L'Escogriffe, Le Marché Vintage) don't trigger it.
   `scrape.py` (title fragments; those events also get an "Editor's pick" badge), then newly listed events.
 - **New**: `docs/first_seen.json` keeps the day each event first appeared; the page marks anything added since
   your previous visit, and a "New" filter shows only those.
-- **Phones**: the header is compact (Subscribe is one button with a menu, the tabs are one row that scrolls
-  sideways and the filters fold into one button), so Tonight shows without scrolling.
+- **Phones**: the header is compact (Choose date sits top right and opens the one-day view, the tabs are a 5 × 2 grid and the filters fold into one button), so Tonight shows without scrolling.
 - **App**: `manifest.webmanifest` + `sw.js` make it installable (Add to Home Screen) and usable offline,
   including the images seen recently.
   Link previews use `og-image.jpg`.
@@ -258,7 +257,7 @@ If a site can't be read (a layout change, a timeout, "too many requests"), that 
 4. Open **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, and save.
 5. Open **Actions → Update events → Run workflow** to run it once now.
 
-Your page will be at `https://<you>.github.io/mtl-events/`. Its buttons subscribe your calendar to the feed.
+Your page will be at `https://<you>.github.io/mtl-events/`. Each tab's feed is at `<page URL>/<tab>.ics`.
 Google Calendar re-checks subscribed feeds every 12–24 hours, so new events can take that long to appear.
 
 ## Run locally
