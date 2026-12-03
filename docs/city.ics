@@ -9,7 +9,7 @@ SUMMARY:Last day: Le Grand Marché de Noël de Montréal @ Place des Festi
  vals\, Quartier des spectacles
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:3eee69e82165a0185d95@mtl-events
 DESCRIPTION:Holiday markets\nFree\nhttps://www.mtl.org/fr/quoi-faire/festi
  vals-et-evenements/le-grand-marche-de-noel
@@ -22,7 +22,7 @@ SUMMARY:Last day: Le Village de Noël de Montréal @ Place du Marché Atwa
  ter\, 3325 rue Saint-Ambroise
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0c8913a8cb7a0621d462@mtl-events
 DESCRIPTION:Holiday markets\nFree\nhttps://www.mtl.org/fr/quoi-faire/festi
  vals-et-evenements/le-village-de-noel-de-montreal
@@ -31,130 +31,10 @@ URL:https://www.mtl.org/fr/quoi-faire/festivals-et-evenements/le-village-d
  e-noel-de-montreal
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Nos échos - Philippe Arsenault @ Maisons de la culture
-DTSTART;TZID=America/Montreal:20261202T133000
-DTEND;TZID=America/Montreal:20261202T144800
-DTSTAMP:20261203T025302Z
-UID:b752063060e547ce6490@mtl-events
-DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/no
- s-echos-philippe-arsenault-115428
-LOCATION:Maison de la culture de Rosemont–La Petite-Patrie
-URL:https://montreal.ca/evenements/nos-echos-philippe-arsenault-115428
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Café rencontre des personnes aînées de Pierrefonds @ Bi
- bliothèques de Montréal
-DTSTART;TZID=America/Montreal:20261202T133000
-DTEND;TZID=America/Montreal:20261202T153000
-DTSTAMP:20261203T025302Z
-UID:420e9bf9a33be4c00e73@mtl-events
-DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
- nts/cafe-rencontre-des-personnes-ainees-de-pierrefonds-116529
-LOCATION:Bibliothèque de Pierrefonds
-URL:https://montreal.ca/evenements/cafe-rencontre-des-personnes-ainees-de-
- pierrefonds-116529
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Vernissage de Topographie du chaos @ Maisons de la culture
-DTSTART;TZID=America/Montreal:20261202T173000
-DTEND;TZID=America/Montreal:20261202T193000
-DTSTAMP:20261203T025302Z
-UID:a4aaa1747d888287d06e@mtl-events
-DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ve
- rnissage-de-topographie-du-chaos-121093
-LOCATION:Maison de la culture de Parc-Extension
-URL:https://montreal.ca/evenements/vernissage-de-topographie-du-chaos-1210
- 93
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Soirée tricot-cinéma @ Maisons de la culture
-DTSTART;TZID=America/Montreal:20261202T180000
-DTEND;TZID=America/Montreal:20261202T193000
-DTSTAMP:20261203T025302Z
-UID:a2c87f210f565d9a12cc@mtl-events
-DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/so
- iree-tricot-cinema-119209
-LOCATION:Maison de la culture Marie-Uguay
-URL:https://montreal.ca/evenements/soiree-tricot-cinema-119209
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Conférence : à la découverte Vietnam @ Bibliothèques d
- e Montréal
-DTSTART;TZID=America/Montreal:20261202T180000
-DTEND;TZID=America/Montreal:20261202T210000
-DTSTAMP:20261203T025302Z
-UID:725d9e18e1dc52e2237e@mtl-events
-DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
- nts/conference-la-decouverte-vietnam-115504
-LOCATION:Bibliothèque Marie-Uguay
-URL:https://montreal.ca/evenements/conference-la-decouverte-vietnam-115504
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Rencontre d'auteur: Marie Laberge @ Bibliothèques de Mont
- réal
-DTSTART;TZID=America/Montreal:20261202T183000
-DTEND;TZID=America/Montreal:20261202T200000
-DTSTAMP:20261203T025302Z
-UID:ec70120bbf04d6fb9100@mtl-events
-DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
- nts/rencontre-dauteur-marie-laberge-120274
-LOCATION:Bibliothèque de Notre-Dame-de-Grâce
-URL:https://montreal.ca/evenements/rencontre-dauteur-marie-laberge-120274
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Club de lecture à Ducharme @ Bibliothèques de Montréal
-DTSTART;TZID=America/Montreal:20261202T183000
-DTEND;TZID=America/Montreal:20261202T213000
-DTSTAMP:20261203T025302Z
-UID:4ab31054951233f83102@mtl-events
-DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
- nts/club-de-lecture-ducharme-115058
-LOCATION:Bibliothèque Réjean-Ducharme
-URL:https://montreal.ca/evenements/club-de-lecture-ducharme-115058
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Conifères Mélomanes - Mauve Fougère @ Maisons de la culture
-DTSTART;TZID=America/Montreal:20261202T190000
-DTEND;TZID=America/Montreal:20261202T203000
-DTSTAMP:20261203T025302Z
-UID:adde29869b7e85b84f8f@mtl-events
-DESCRIPTION:Maisons de la culture\n$10\nhttps://montreal.ca/evenements/con
- iferes-melomanes-mauve-fougere-118263
-LOCATION:Quai 5160 – Maison de la culture de Verdun
-URL:https://montreal.ca/evenements/coniferes-melomanes-mauve-fougere-11826
- 3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · La guitare de Schubert et Paganini - Ensemble l'Atelier Ro
- mantique (complet / sold out) @ Other city venues
-DTSTART;TZID=America/Montreal:20261202T193000
-DTEND;TZID=America/Montreal:20261202T204500
-DTSTAMP:20261203T025302Z
-UID:8d382a2be73744aa8f93@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/la-gui
- tare-de-schubert-et-paganini-ensemble-latelier-romantique-116954
-LOCATION:Salle Paul-Desmarais
-URL:https://montreal.ca/evenements/la-guitare-de-schubert-et-paganini-ense
- mble-latelier-romantique-116954
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · MUJER - Flavia Garcia et José Maria Gianelli @ Other city
-  venues
-DTSTART;TZID=America/Montreal:20261202T193000
-DTEND;TZID=America/Montreal:20261202T210000
-DTSTAMP:20261203T025302Z
-UID:c57e826106fa18c384c6@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/mujer-
- flavia-garcia-et-jose-maria-gianelli-119150
-LOCATION:Centre Sanaaq
-URL:https://montreal.ca/evenements/mujer-flavia-garcia-et-jose-maria-giane
- lli-119150
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261203T140000
 DTEND;TZID=America/Montreal:20261203T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f00ccf69e9bbc8124ae3@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-117556
@@ -166,7 +46,7 @@ SUMMARY:FREE · Lancement du Café Alcôve à la Bibliothèque de Pierrefo
  nds @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261203T150000
 DTEND;TZID=America/Montreal:20261203T170000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d7922c53dbd8c7b4bcda@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/lancement-du-cafe-alcove-la-bibliotheque-de-pierrefonds-122724
@@ -178,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Qui je suis par Gabriel Fredette @ Other city venues
 DTSTART;TZID=America/Montreal:20261203T190000
 DTEND;TZID=America/Montreal:20261203T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:a7e8d98930e36c079eab@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/qui-je
  -suis-par-gabriel-fredette-117300
@@ -190,7 +70,7 @@ SUMMARY:FREE · Noëls baroques français et mélodies d'hiver @ Other cit
  y venues
 DTSTART;TZID=America/Montreal:20261203T190000
 DTEND;TZID=America/Montreal:20261203T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d0951004fd9d2bbac4fc@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/noels-
  baroques-francais-et-melodies-dhiver-119942
@@ -203,7 +83,7 @@ SUMMARY:FREE · Racines - Zal Sissokho et Laurent Perrault-Jolicoeur @ Mai
  sons de la culture
 DTSTART;TZID=America/Montreal:20261203T193000
 DTEND;TZID=America/Montreal:20261203T204000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:51a3605779dc2fc91d1f@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ra
  cines-zal-sissokho-et-laurent-perrault-jolicoeur-114567
@@ -216,7 +96,7 @@ SUMMARY:FREE · L’espace entre nous - Production Pendar @ Maisons de la
  culture
 DTSTART;TZID=America/Montreal:20261203T193000
 DTEND;TZID=America/Montreal:20261203T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:306bbe3b7c962fdcdb7d@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/le
  space-entre-nous-production-pendar-111325
@@ -229,7 +109,7 @@ SUMMARY:FREE · Trésors de répertoire (complet / sold out) @ Maisons de
  la culture
 DTSTART;TZID=America/Montreal:20261203T193000
 DTEND;TZID=America/Montreal:20261203T223000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:165667364b548d21617b@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/tr
  esors-de-repertoire-117438
@@ -241,7 +121,7 @@ SUMMARY:FREE · Djata : Conversations du Manden - Kira Arts @ Maisons de l
  a culture
 DTSTART;TZID=America/Montreal:20261203T193000
 DTEND;TZID=America/Montreal:20261203T201500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f57fd9cc45fc30c6f536@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/dj
  ata-conversations-du-manden-kira-arts-110089
@@ -254,7 +134,7 @@ SUMMARY:La ferme ou comment nourrir un futur intelligent ATSA @ Maisons de
   la culture
 DTSTART;TZID=America/Montreal:20261203T193000
 DTEND;TZID=America/Montreal:20261203T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:fe4f58e00ec86e33fb91@mtl-events
 DESCRIPTION:Maisons de la culture\n$14\nhttps://montreal.ca/evenements/la-
  ferme-ou-comment-nourrir-un-futur-intelligent-atsa-118264
@@ -267,7 +147,7 @@ SUMMARY:FREE · Marie Denise Pelletier - Noël\, parle‑moi (complet / so
  ld out) @ Other city venues
 DTSTART;TZID=America/Montreal:20261203T193000
 DTEND;TZID=America/Montreal:20261203T223000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1f4e51d5791c7dcb5222@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/marie-
  denise-pelletier-noel-parle-moi-119285
@@ -280,7 +160,7 @@ SUMMARY:FREE · 6.58 : Manifesto - Andrea Peña & Artists @ Maisons de la
  culture
 DTSTART;TZID=America/Montreal:20261203T200000
 DTEND;TZID=America/Montreal:20261203T213000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:36a5c4629cb4609189f8@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/65
  8-manifesto-andrea-pena-artists-111505
@@ -293,7 +173,7 @@ SUMMARY:Opens: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean-Ta
  lon
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f1ecc333322673945c85@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
@@ -306,7 +186,7 @@ SUMMARY:Last day: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean
  -Talon
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f1ecc333322673945c85-1@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
@@ -318,7 +198,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Musique pour poupons @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261204T103000
 DTEND;TZID=America/Montreal:20261204T111500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:e35c1df1265783429a2d@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/musique-pour-poupons-120704
@@ -330,7 +210,7 @@ SUMMARY:FREE · Le balafon pour mieux communiquer - Centre des Musiciens d
  u Monde @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261204T140000
 DTEND;TZID=America/Montreal:20261204T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:9c3327e768f4a9439554@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/le
  -balafon-pour-mieux-communiquer-centre-des-musiciens-du-monde-121574
@@ -342,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Chantons! @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261204T150000
 DTEND;TZID=America/Montreal:20261204T164500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:801ca6877945b80f8274@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ch
  antons-119926
@@ -353,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Reflets du temps - Quatuor Cobalt @ Other city venues
 DTSTART;TZID=America/Montreal:20261204T193000
 DTEND;TZID=America/Montreal:20261204T223000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:569c9037db1c6bc3e8a1@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/reflet
  s-du-temps-quatuor-cobalt-110373
@@ -365,7 +245,7 @@ SUMMARY:FREE · Noël autour du monde - Montréal Guitare Trio (MG3) @ Oth
  er city venues
 DTSTART;TZID=America/Montreal:20261204T193000
 DTEND;TZID=America/Montreal:20261204T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d31928b450a423e26046@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/noel-a
  utour-du-monde-montreal-guitare-trio-mg3-118606
@@ -378,7 +258,7 @@ SUMMARY:FREE · Le thé : Conférence et dégustation @ Bibliothèques de
  Montréal
 DTSTART;TZID=America/Montreal:20261205T103000
 DTEND;TZID=America/Montreal:20261205T120000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:07b141bd2d6d160d33a4@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/le-conference-et-degustation-113315
@@ -389,7 +269,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Introduction à la machine à coudre @ Other city venues
 DTSTART;TZID=America/Montreal:20261205T103000
 DTEND;TZID=America/Montreal:20261205T133000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:25fc5f1a4831f6d1cd8b@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/introd
  uction-la-machine-coudre-117192
@@ -400,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Musique avec toi @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261205T103000
 DTEND;TZID=America/Montreal:20261205T113000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:7ca6a1a836c9b6d159f9@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/musique-avec-toi-117816
@@ -411,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Activité de cuisine @ Other city venues
 DTSTART;TZID=America/Montreal:20261205T110000
 DTEND;TZID=America/Montreal:20261205T140000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:333639c0958f35fd4d94@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/activi
  te-de-cuisine-119773
@@ -422,7 +302,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Callisthénie (complet / sold out) @ Other city venues
 DTSTART;TZID=America/Montreal:20261205T114500
 DTEND;TZID=America/Montreal:20261205T124500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d4a9f9b5623a24229fc2@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/callis
  thenie-118745
@@ -434,7 +314,7 @@ SUMMARY:FREE · Carnet 04 : Broderie sur papier avec Robie Schuler @ Maiso
  ns de la culture
 DTSTART;TZID=America/Montreal:20261205T130000
 DTEND;TZID=America/Montreal:20261205T143000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:2ac9684c04a482f8b4f3@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ca
  rnet-04-broderie-sur-papier-avec-robie-schuler-120407
@@ -446,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:Conte d'hiver - BOP @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261205T130000
 DTEND;TZID=America/Montreal:20261205T140000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:3b46f9b3c244e8b0b516@mtl-events
 DESCRIPTION:Maisons de la culture\n$7\nhttps://montreal.ca/evenements/cont
  e-dhiver-bop-110863
@@ -458,7 +338,7 @@ SUMMARY:FREE · Courrier des lutins et illumination des sapins @ Other cit
  y venues
 DTSTART;TZID=America/Montreal:20261205T133000
 DTEND;TZID=America/Montreal:20261205T180000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:6f37d03fb27a40a40200@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/courri
  er-des-lutins-et-illumination-des-sapins-78178
@@ -470,7 +350,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Les Illusionnistes @ Other city venues
 DTSTART;TZID=America/Montreal:20261205T140000
 DTEND;TZID=America/Montreal:20261205T151500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:96984533ae5fc79b313e@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/les-il
  lusionnistes-117305
@@ -481,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Rencontre informelle avec Hervé Mbelo @ Other city venues
 DTSTART;TZID=America/Montreal:20261205T140000
 DTEND;TZID=America/Montreal:20261205T170000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d43992aa4d0ec6969293@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/rencon
  tre-informelle-avec-herve-mbelo-120851
@@ -494,7 +374,7 @@ SUMMARY:FREE · Mario a un incroyable talent - Hugues Sarra-Bournet (compl
  et / sold out) @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261205T140000
 DTEND;TZID=America/Montreal:20261205T145500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:ecb70d31a2b779220a6b@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ma
  rio-un-incroyable-talent-hugues-sarra-bournet-118330
@@ -507,7 +387,7 @@ SUMMARY:FREE · Étoile vagabonde - Compagnie musicale La Nef @ Other city
   venues
 DTSTART;TZID=America/Montreal:20261205T140000
 DTEND;TZID=America/Montreal:20261205T144500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:bf8463243dcad9cb9d4d@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/etoile
  -vagabonde-compagnie-musicale-la-nef-119149
@@ -519,7 +399,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Concert de Noël baroque @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261205T143000
 DTEND;TZID=America/Montreal:20261205T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:58cdbedebae8e42f7809@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/concert-de-noel-baroque-119775
@@ -527,11 +407,33 @@ LOCATION:Bibliothèque du Boisé
 URL:https://montreal.ca/evenements/concert-de-noel-baroque-119775
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE · 18.015 - Nouena Danse @ Maisons de la culture
+DTSTART;TZID=America/Montreal:20261205T150000
+DTEND;TZID=America/Montreal:20261205T161500
+DTSTAMP:20261203T205025Z
+UID:3fc85464ec2c113adb3c@mtl-events
+DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/18
+ 015-nouena-danse-117462
+LOCATION:Maison de la culture Janine-Sutto
+URL:https://montreal.ca/evenements/18015-nouena-danse-117462
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Créer une courte bande dessinée @ Other city venues
+DTSTART;TZID=America/Montreal:20261205T150000
+DTEND;TZID=America/Montreal:20261205T160000
+DTSTAMP:20261203T205025Z
+UID:5bfee1863c8802565ab0@mtl-events
+DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/creer-
+ une-courte-bande-dessinee-97096
+LOCATION:Benny Fab
+URL:https://montreal.ca/evenements/creer-une-courte-bande-dessinee-97096
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Archipel - L’Illusion\, Théâtre de marionnettes @ Mais
  ons de la culture
 DTSTART;TZID=America/Montreal:20261205T150000
 DTEND;TZID=America/Montreal:20261205T154500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:8969c605090a09e68316@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ar
  chipel-lillusion-theatre-de-marionnettes-115200
@@ -540,33 +442,11 @@ URL:https://montreal.ca/evenements/archipel-lillusion-theatre-de-marionnet
  tes-115200
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Créer une courte bande dessinée @ Other city venues
-DTSTART;TZID=America/Montreal:20261205T150000
-DTEND;TZID=America/Montreal:20261205T160000
-DTSTAMP:20261203T025302Z
-UID:5bfee1863c8802565ab0@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/creer-
- une-courte-bande-dessinee-97096
-LOCATION:Benny Fab
-URL:https://montreal.ca/evenements/creer-une-courte-bande-dessinee-97096
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · 18.015 - Nouena Danse @ Maisons de la culture
-DTSTART;TZID=America/Montreal:20261205T150000
-DTEND;TZID=America/Montreal:20261205T161500
-DTSTAMP:20261203T025302Z
-UID:3fc85464ec2c113adb3c@mtl-events
-DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/18
- 015-nouena-danse-117462
-LOCATION:Maison de la culture Janine-Sutto
-URL:https://montreal.ca/evenements/18015-nouena-danse-117462
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Célébrations II - Là où le rythme devient fête @ Other city v
  enues
 DTSTART;TZID=America/Montreal:20261205T193000
 DTEND;TZID=America/Montreal:20261205T213000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f242dd1852f35a0a7ddc@mtl-events
 DESCRIPTION:Other city venues\n$30\nhttps://montreal.ca/evenements/celebra
  tions-ii-la-ou-le-rythme-devient-fete-123297
@@ -578,7 +458,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Des mots sur mesure @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261205T193000
 DTEND;TZID=America/Montreal:20261205T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:3554b55517dfcc4c7a4e@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/de
  s-mots-sur-mesure-119943
@@ -590,7 +470,7 @@ SUMMARY:FREE · Tire-toi une bûche! - Théâtre des Petites Âmes @ Other
   city venues
 DTSTART;TZID=America/Montreal:20261206T100000
 DTEND;TZID=America/Montreal:20261206T104500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:268eb4593204be3299de@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/tire-t
  oi-une-buche-theatre-des-petites-ames-121027
@@ -602,7 +482,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · L'arrivée du père Noël à Outremont @ Other city venues
 DTSTART;TZID=America/Montreal:20261206T100000
 DTEND;TZID=America/Montreal:20261206T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:e9b040822cb960a6edba@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/larriv
  ee-du-pere-noel-outremont-80633
@@ -614,7 +494,7 @@ SUMMARY:FREE · Tire-toi une bûche! - Théâtre des Petites Âmes @ Other
   city venues
 DTSTART;TZID=America/Montreal:20261206T110000
 DTEND;TZID=America/Montreal:20261206T114500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:c35019b91d77ee8dd316@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/tire-t
  oi-une-buche-theatre-des-petites-ames-121028
@@ -627,7 +507,7 @@ SUMMARY:FREE · Notes et brioches - Jeunes espoirs du Conservatoire de mus
  ique de Montréal @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261206T110000
 DTEND;TZID=America/Montreal:20261206T120000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:c133cc0ca3e2ff6020eb@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/no
  tes-et-brioches-jeunes-espoirs-du-conservatoire-de-musique-de-montreal-116
@@ -640,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Fabrication de couronnes des fêtes @ Other city venues
 DTSTART;TZID=America/Montreal:20261206T130000
 DTEND;TZID=America/Montreal:20261206T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:87b1f61acaaba1a8f458@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/fabric
  ation-de-couronnes-des-fetes-120546
@@ -652,7 +532,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Des semis à l’assiette @ Other city venues
 DTSTART;TZID=America/Montreal:20261206T130000
 DTEND;TZID=America/Montreal:20261206T143000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:85b0a20b755dae09e655@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/des-se
  mis-lassiette-120677
@@ -664,7 +544,7 @@ SUMMARY:FREE · Cinéclub Passerelles Interculturelles : Sur les toits Hav
  ane @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261206T133000
 DTEND;TZID=America/Montreal:20261206T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f09c9bd1badd24a1d354@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cineclub-passerelles-interculturelles-sur-les-toits-havane-123361
@@ -677,7 +557,7 @@ SUMMARY:FREE · Tous les matins d’Elinor - Elinor Frey @ Other city venu
  es
 DTSTART;TZID=America/Montreal:20261206T140000
 DTEND;TZID=America/Montreal:20261206T151500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:11168fbb434aeda405d2@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/tous-l
  es-matins-delinor-elinor-frey-118447
@@ -690,7 +570,7 @@ SUMMARY:FREE · Célébrations 30e saison - Quatuor Molinari @ Maisons de
  la culture
 DTSTART;TZID=America/Montreal:20261206T140000
 DTEND;TZID=America/Montreal:20261206T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:5e5fffe4dcde8ae9a4f9@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ce
  lebrations-30e-saison-quatuor-molinari-119480
@@ -703,7 +583,7 @@ SUMMARY:FREE · Visite guidée de l'exposition Revoir et relire avec Mimi
  et Jeanne d'Ève K Tremblay @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261206T140000
 DTEND;TZID=America/Montreal:20261206T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:5e96d7625c31841e7ade@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/vi
  site-guidee-de-lexposition-revoir-et-relire-avec-mimi-et-jeanne-deve-k-tre
@@ -717,7 +597,7 @@ SUMMARY:FREE · Noël s'invite chez vous - Marjolaine Morasse\, Élie Dupu
  is et Élia Laure (complet / sold out) @ Other city venues
 DTSTART;TZID=America/Montreal:20261206T140000
 DTEND;TZID=America/Montreal:20261206T151500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:e039157a74678c768846@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/noel-s
  invite-chez-vous-marjolaine-morasse-elie-dupuis-et-elia-laure-115009
@@ -729,7 +609,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Noël jazzé - Rémi Bolduc @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261206T150000
 DTEND;TZID=America/Montreal:20261206T161500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:bee3d7f6360e8c826536@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/no
  el-jazze-remi-bolduc-114890
@@ -741,7 +621,7 @@ SUMMARY:FREE · Rythmo-rigolo - Jeunesses Musicales Canada @ Maisons de la
   culture
 DTSTART;TZID=America/Montreal:20261206T150000
 DTEND;TZID=America/Montreal:20261206T163000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:8477ee4ee81e99fc790f@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ry
  thmo-rigolo-jeunesses-musicales-canada-116197
@@ -754,7 +634,7 @@ SUMMARY:FREE · Haydn : de Vienne à Londres - Andréanne Brisson-Paquin e
  t Meagan Milatz @ Other city venues
 DTSTART;TZID=America/Montreal:20261206T150000
 DTEND;TZID=America/Montreal:20261206T161500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:5bad2f3f60f71f041152@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/haydn-
  de-vienne-londres-andreanne-brisson-paquin-et-meagan-milatz-116964
@@ -767,7 +647,7 @@ SUMMARY:FREE · Minime rencontre les grands compositeurs | Benoît Brière
   et l’Ensemble Quatre Saisons @ Other city venues
 DTSTART;TZID=America/Montreal:20261206T160000
 DTEND;TZID=America/Montreal:20261206T173000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:a7f45e0a4e3e692265aa@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/minime
  -rencontre-les-grands-compositeurs-benoit-briere-et-lensemble-quatre-saiso
@@ -780,7 +660,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Couper le cordon d'Émilie Porry @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261207T133000
 DTEND;TZID=America/Montreal:20261207T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:7b42663ccd84ef3288f1@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/co
  uper-le-cordon-demilie-porry-118271
@@ -788,21 +668,10 @@ LOCATION:Quai 5160 – Maison de la culture de Verdun
 URL:https://montreal.ca/evenements/couper-le-cordon-demilie-porry-118271
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · FAB-ZINES : Zine pop-up @ Other city venues
-DTSTART;TZID=America/Montreal:20261207T140000
-DTEND;TZID=America/Montreal:20261207T160000
-DTSTAMP:20261203T025302Z
-UID:d5372c20a9727722f90a@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/fab-zi
- nes-zine-pop-119677
-LOCATION:FabricARThèque du Vieux-Saint-Laurent
-URL:https://montreal.ca/evenements/fab-zines-zine-pop-119677
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Plus fort que moi - Kirk Jones @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261207T140000
 DTEND;TZID=America/Montreal:20261207T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1f4554339f9fb0efccae@mtl-events
 DESCRIPTION:Maisons de la culture\n$6\nhttps://montreal.ca/evenements/plus
  -fort-que-moi-kirk-jones-115566
@@ -810,10 +679,21 @@ LOCATION:L’Entrepôt - maison de la culture de Lachine
 URL:https://montreal.ca/evenements/plus-fort-que-moi-kirk-jones-115566
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE · FAB-ZINES : Zine pop-up @ Other city venues
+DTSTART;TZID=America/Montreal:20261207T140000
+DTEND;TZID=America/Montreal:20261207T160000
+DTSTAMP:20261203T205025Z
+UID:d5372c20a9727722f90a@mtl-events
+DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/fab-zi
+ nes-zine-pop-119677
+LOCATION:FabricARThèque du Vieux-Saint-Laurent
+URL:https://montreal.ca/evenements/fab-zines-zine-pop-119677
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kaïros de Jennifer Alleyn @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T200000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:eee950c6df8fb79a00fd@mtl-events
 DESCRIPTION:Maisons de la culture\n$10\nhttps://montreal.ca/evenements/kai
  ros-de-jennifer-alleyn-118273
@@ -824,7 +704,7 @@ BEGIN:VEVENT
 SUMMARY:Plus fort que moi - Kirk Jones @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261207T193000
 DTEND;TZID=America/Montreal:20261207T213000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:e72f9ae622858fa4b9da@mtl-events
 DESCRIPTION:Maisons de la culture\n$6\nhttps://montreal.ca/evenements/plus
  -fort-que-moi-kirk-jones-115481
@@ -836,7 +716,7 @@ SUMMARY:FREE · Portes ouvertes sur la modernisation de la réglementation
   d'urbanisme de Côte-des-Neiges @ Other city venues
 DTSTART;TZID=America/Montreal:20261208T130000
 DTEND;TZID=America/Montreal:20261208T200000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0ca7819f91d6f470a423@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/portes
  -ouvertes-sur-la-modernisation-de-la-reglementation-durbanisme-de-cote-des
@@ -850,7 +730,7 @@ SUMMARY:FREE · Club de lecture de la bibliothèque du Plateau-Mont-Royal
  @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261208T130000
 DTEND;TZID=America/Montreal:20261208T141500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:9e8b03a0adc7e3f00c77@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-la-bibliotheque-du-plateau-mont-royal-116827
@@ -863,7 +743,7 @@ SUMMARY:FREE · Café rencontre des personnes aînées @ Bibliothèques de
   Montréal
 DTSTART;TZID=America/Montreal:20261208T133000
 DTEND;TZID=America/Montreal:20261208T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f0151a145a8563b19e57@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cafe-rencontre-des-personnes-ainees-117363
@@ -875,7 +755,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Rencontre avec Jimmy Suzan @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261208T180000
 DTEND;TZID=America/Montreal:20261208T193000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:e771523b006807350535@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/rencontre-avec-jimmy-suzan-114936
@@ -887,7 +767,7 @@ SUMMARY:FREE · Club de lecture du mardi soir @ Bibliothèques de Montréa
  l
 DTSTART;TZID=America/Montreal:20261208T180000
 DTEND;TZID=America/Montreal:20261208T194500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:a0a6e10499530cd8c28c@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-du-mardi-soir-121045
@@ -895,37 +775,10 @@ LOCATION:Bibliothèque Langelier
 URL:https://montreal.ca/evenements/club-de-lecture-du-mardi-soir-121045
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Séance d'information avec Service Canada - l’Assurance-
- emploi (AE) et le Guichet-Emplois @ Other city venues
-DTSTART;TZID=America/Montreal:20261208T180000
-DTEND;TZID=America/Montreal:20261208T194500
-DTSTAMP:20261203T025302Z
-UID:0b988f6569252d2ff1c3@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/seance
- -dinformation-avec-service-canada-lassurance-emploi-ae-et-le-guichet-emplo
- is-118961
-LOCATION:Centre Sanaaq
-URL:https://montreal.ca/evenements/seance-dinformation-avec-service-canada
- -lassurance-emploi-ae-et-le-guichet-emplois-118961
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Ciné‑Rencontres Wapikoni – Voix autochtones en courts
-  métrages @ Other city venues
-DTSTART;TZID=America/Montreal:20261208T183000
-DTEND;TZID=America/Montreal:20261208T200000
-DTSTAMP:20261203T025302Z
-UID:2cea172c7f4b5aaa9d77@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/cine-r
- encontres-wapikoni-voix-autochtones-en-courts-metrages-119420
-LOCATION:Centre Sanaaq
-URL:https://montreal.ca/evenements/cine-rencontres-wapikoni-voix-autochton
- es-en-courts-metrages-119420
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture du mercredi @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261209T133000
 DTEND;TZID=America/Montreal:20261209T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:349238048947528b39d2@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-du-mercredi-115644
@@ -937,7 +790,7 @@ SUMMARY:FREE · À travers tes yeux - Brigitte Poupart et Fabiola Pierre M
  onty @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261209T140000
 DTEND;TZID=America/Montreal:20261209T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:436a128e08e0921ac801@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/tr
  avers-tes-yeux-brigitte-poupart-et-fabiola-pierre-monty-121083
@@ -950,7 +803,7 @@ SUMMARY:FREE · Festivités inclusives et intergénérationnelles | La Por
  te jaune (complet / sold out) @ Other city venues
 DTSTART;TZID=America/Montreal:20261209T140000
 DTEND;TZID=America/Montreal:20261209T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:c8df45bb7a516dc52c78@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/festiv
  ites-inclusives-et-intergenerationnelles-la-porte-jaune-119163
@@ -963,7 +816,7 @@ SUMMARY:FREE · Personnalisation de décoration en gravure laser @ Other c
  ity venues
 DTSTART;TZID=America/Montreal:20261209T163000
 DTEND;TZID=America/Montreal:20261209T180000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:b5f847510da72641ef0c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/person
  nalisation-de-decoration-en-gravure-laser-117634
@@ -976,7 +829,7 @@ SUMMARY:FREE · Broderie : le point droit dans tous ses états @ Other cit
  y venues
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T200000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:2140d9c37a2a0f726f39@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/broder
  ie-le-point-droit-dans-tous-ses-etats-117664
@@ -989,7 +842,7 @@ SUMMARY:FREE · Activité de création de décorations de Noël avec des m
  atériaux de récupération @ Other city venues
 DTSTART;TZID=America/Montreal:20261209T173000
 DTEND;TZID=America/Montreal:20261209T193000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:08811a030d14c410c0fc@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/activi
  te-de-creation-de-decorations-de-noel-avec-des-materiaux-de-recuperation-1
@@ -1003,7 +856,7 @@ SUMMARY:FREE · Comité de démolition de LaSalle - 15\, 7e Avenue @ Other
   city venues
 DTSTART;TZID=America/Montreal:20261209T183000
 DTEND;TZID=America/Montreal:20261209T213000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0ac54f9aa92daea6f1ff@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/comite
  -de-demolition-de-lasalle-15-7e-avenue-122578
@@ -1016,7 +869,7 @@ SUMMARY:FREE · Schulich@Bon-Pasteur - Nelson Lee\, Denise Djokic et Kyoko
   Hashimoto @ Other city venues
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T204500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f822953fe288517c08ef@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/schuli
  chbon-pasteur-nelson-lee-denise-djokic-et-kyoko-hashimoto-118821
@@ -1028,7 +881,7 @@ BEGIN:VEVENT
 SUMMARY:6.58: Manifesto Andrea Peña & artists @ Other city venues
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1475406c41ade8cc5ac6@mtl-events
 DESCRIPTION:Other city venues\nhttps://montreal.ca/evenements/658-manifest
  o-andrea-pena-artists-114450
@@ -1041,7 +894,7 @@ SUMMARY:FREE · Cabarets scientifiques - Itinérance au féminin @ Maisons
   de la culture
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:739872a939761956a528@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ca
  barets-scientifiques-itinerance-au-feminin-122330
@@ -1053,7 +906,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alexandre Forest en rodage @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T204500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:4bddbe9faa5511a22479@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/al
  exandre-forest-en-rodage-114811
@@ -1065,7 +918,7 @@ SUMMARY:FREE · Jeunes souffles - Classe de flûtes du Conservatoire de mu
  sique de Montréal @ Other city venues
 DTSTART;TZID=America/Montreal:20261210T120000
 DTEND;TZID=America/Montreal:20261210T130000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:b0cd0112d6edcd7df222@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/jeunes
  -souffles-classe-de-flutes-du-conservatoire-de-musique-de-montreal-114810
@@ -1077,7 +930,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Clinique de soutien informatique @ Other city venues
 DTSTART;TZID=America/Montreal:20261210T130000
 DTEND;TZID=America/Montreal:20261210T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:99e2c2f279e8679b5741@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/cliniq
  ue-de-soutien-informatique-115659
@@ -1089,7 +942,7 @@ SUMMARY:FREE · Club de lecture de Roxboro en anglais @ Bibliothèques de
  Montréal
 DTSTART;TZID=America/Montreal:20261210T133000
 DTEND;TZID=America/Montreal:20261210T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:b6a9a0f3748d698d4e23@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-roxboro-en-anglais-117034
@@ -1101,7 +954,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261210T140000
 DTEND;TZID=America/Montreal:20261210T170000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:dea286789c34635a37e5@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-116102
@@ -1112,7 +965,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Zoolecture @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261210T183000
 DTEND;TZID=America/Montreal:20261210T193000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d93243275192052f7c6e@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/zoolecture-117741
@@ -1123,7 +976,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Couper le cordon - Émilie Porry @ Other city venues
 DTSTART;TZID=America/Montreal:20261210T190000
 DTEND;TZID=America/Montreal:20261210T202000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:5e884d5421e11632867b@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/couper
  -le-cordon-emilie-porry-117023
@@ -1135,7 +988,7 @@ SUMMARY:FREE · Sous ma peau de femme par Marie Denise Pelletier @ Other c
  ity venues
 DTSTART;TZID=America/Montreal:20261210T190000
 DTEND;TZID=America/Montreal:20261210T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:b8b154fbbea9459cb431@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/sous-m
  a-peau-de-femme-par-marie-denise-pelletier-117310
@@ -1147,7 +1000,7 @@ BEGIN:VEVENT
 SUMMARY:Spectacle en rodage - Virginie Fortin @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T213000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:3d95abf1ef0482450b19@mtl-events
 DESCRIPTION:Maisons de la culture\n$34\nhttps://montreal.ca/evenements/spe
  ctacle-en-rodage-virginie-fortin-108321
@@ -1160,7 +1013,7 @@ SUMMARY:FREE · Chant Jazz - Faculté de musique de l'UDeM @ Maisons de la
   culture
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:5aa0219ecac28b08f90d@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ch
  ant-jazz-faculte-de-musique-de-ludem-120499
@@ -1173,7 +1026,7 @@ SUMMARY:FREE · La tête ailleurs - Benoit Paradis Trio @ Maisons de la cu
  lture
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T204500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:f97f46e15113edd9177c@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/la
  -tete-ailleurs-benoit-paradis-trio-115429
@@ -1186,7 +1039,7 @@ SUMMARY:FREE · Fils manqués? - La Tourbière (complet / sold out) @ Mais
  ons de la culture
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T204000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:02328a868b7193dd4c2e@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/fi
  ls-manques-la-tourbiere-111193
@@ -1198,7 +1051,7 @@ SUMMARY:Voisinages – Le Vent du Nord (complet / sold out) @ Maisons de l
  a culture
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T213000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:10d070fcb5f7ba07a8a6@mtl-events
 DESCRIPTION:Maisons de la culture\n$14\nhttps://montreal.ca/evenements/voi
  sinages-le-vent-du-nord-118276
@@ -1210,7 +1063,7 @@ SUMMARY:Opens: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean-Ta
  lon
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:9c915786e45494fea664@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
@@ -1223,7 +1076,7 @@ SUMMARY:Last day: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean
  -Talon
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:9c915786e45494fea664-1@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
@@ -1236,7 +1089,7 @@ SUMMARY:FREE · Club de lecture de Roxboro en français @ Bibliothèques d
  e Montréal
 DTSTART;TZID=America/Montreal:20261211T100000
 DTEND;TZID=America/Montreal:20261211T113000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0ba24dc53fcf44119184@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-roxboro-en-francais-117336
@@ -1248,7 +1101,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Causeries Chaï & Tchat @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261211T100000
 DTEND;TZID=America/Montreal:20261211T113000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1e04f49bf8d6901f6ac4@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/causeries-chai-tchat-114588
@@ -1260,7 +1113,7 @@ SUMMARY:FREE · Danse-impro / expression corporelle @ Bibliothèques de Mo
  ntréal
 DTSTART;TZID=America/Montreal:20261211T101500
 DTEND;TZID=America/Montreal:20261211T113000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:6807858e542510d18779@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/danse-impro-expression-corporelle-121184
@@ -1272,7 +1125,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Conférence : testaments @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261211T103000
 DTEND;TZID=America/Montreal:20261211T120000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0570a9630ed3b663c36e@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/conference-testaments-122002
@@ -1284,7 +1137,7 @@ SUMMARY:FREE · Club de lecture de la bibliothèque Mordecai-Richler @ Bib
  liothèques de Montréal
 DTSTART;TZID=America/Montreal:20261211T140000
 DTEND;TZID=America/Montreal:20261211T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:63be767e49d54bd15730@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-la-bibliotheque-mordecai-richler-114444
@@ -1296,7 +1149,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Chantons! @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261211T150000
 DTEND;TZID=America/Montreal:20261211T164500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:442b57c1d2d432a807ea@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ch
  antons-119927
@@ -1307,7 +1160,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Fils manqués? - La Tourbière @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261211T193000
 DTEND;TZID=America/Montreal:20261211T204000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:fad836033fc94bcf47b5@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/fi
  ls-manques-la-tourbiere-110114
@@ -1319,7 +1172,7 @@ SUMMARY:FREE · Chant Jazz - Faculté de musique de l'UDeM @ Maisons de la
   culture
 DTSTART;TZID=America/Montreal:20261211T193000
 DTEND;TZID=America/Montreal:20261211T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:fc98ee7b12efcec32633@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ch
  ant-jazz-faculte-de-musique-de-ludem-120500
@@ -1332,7 +1185,7 @@ SUMMARY:FREE · Djata : Conversations du Manden - Kira Arts @ Maisons de l
  a culture
 DTSTART;TZID=America/Montreal:20261211T193000
 DTEND;TZID=America/Montreal:20261211T201500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1a83b228d017a1bf278b@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/dj
  ata-conversations-du-manden-kira-arts-109520
@@ -1345,7 +1198,7 @@ SUMMARY:FREE · Spectacle de lutte - Promotion de la lutte professionnelle
   (PLP) (complet / sold out) @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261211T200000
 DTEND;TZID=America/Montreal:20261211T220000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d61e5132bb1d184fe604@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/sp
  ectacle-de-lutte-promotion-de-la-lutte-professionnelle-plp-116284
@@ -1358,7 +1211,7 @@ SUMMARY:FREE · Les mini manifestes - Théâtre Fêlé (complet / sold out
  ) @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261212T100000
 DTEND;TZID=America/Montreal:20261212T130000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:64e0127618011033d492@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/le
  s-mini-manifestes-theatre-fele-117758
@@ -1370,7 +1223,7 @@ SUMMARY:FREE · Spectacle de Noël: Le Noël de Lëon (complet / sold out)
   @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261212T103000
 DTEND;TZID=America/Montreal:20261212T113000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d9bb3413cc8694ced0b2@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/spectacle-de-noel-le-noel-de-leon-115818
@@ -1382,7 +1235,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Musique au corps @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261212T103000
 DTEND;TZID=America/Montreal:20261212T111500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:3146129b0fc68ed7742f@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/musique-au-corps-118049
@@ -1393,7 +1246,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Introduction : machine à broder @ Other city venues
 DTSTART;TZID=America/Montreal:20261212T103000
 DTEND;TZID=America/Montreal:20261212T133000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:79399cc556942122dbea@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/introd
  uction-machine-broder-117646
@@ -1405,7 +1258,7 @@ SUMMARY:FREE · Les mini manifestes - Théâtre Fêlé (complet / sold out
  ) @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0e7218355e78cdbd3ae6@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/le
  s-mini-manifestes-theatre-fele-117759
@@ -1417,7 +1270,7 @@ SUMMARY:FREE · Marché de Noël artisanal et écoresponsable @ Other city
   venues
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T170000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:c4734a72335fb869a2cf@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/marche
  -de-noel-artisanal-et-ecoresponsable-114737
@@ -1430,7 +1283,7 @@ SUMMARY:FREE · Broderie au poinçon (Broderie Punchneedle) @ Other city v
  enues
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:01d820b3012e4744860e@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/broder
  ie-au-poincon-broderie-punchneedle-117445
@@ -1443,7 +1296,7 @@ SUMMARY:Le loup de Noël - Edgar Bori et Bon Débarras @ Maisons de la cul
  ture
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T140000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1bc75909517e8cba5706@mtl-events
 DESCRIPTION:Maisons de la culture\n$7\nhttps://montreal.ca/evenements/le-l
  oup-de-noel-edgar-bori-et-bon-debarras-118278
@@ -1455,7 +1308,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Après-midi cinéma @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:8f5da13809e2dd16c3f1@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/apres-midi-cinema-120298
@@ -1466,7 +1319,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mlle Bottine - Yan Lanouette Turgeon @ Other city venues
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:411ca05cd090d6ee906c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/mlle-b
  ottine-yan-lanouette-turgeon-109478
@@ -1478,7 +1331,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Chansons honnêtes par Germaine @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T151500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:093a45c81f45780749dc@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ch
  ansons-honnetes-par-germaine-118747
@@ -1489,7 +1342,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Lux Hodie - Le Chœur Karen Young @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261212T150000
 DTEND;TZID=America/Montreal:20261212T161500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:92aae5e21f1a9d306ea0@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/lu
  x-hodie-le-choeur-karen-young-115201
@@ -1501,7 +1354,7 @@ SUMMARY:FREE · La Magie de Noël - Julien Bauby et Jérôme Cattari (comp
  let / sold out) @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261212T150000
 DTEND;TZID=America/Montreal:20261212T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d6c71685acfec9956a85@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/la
  -magie-de-noel-julien-bauby-et-jerome-cattari-108341
@@ -1514,7 +1367,7 @@ SUMMARY:FREE · Club de lecture silencieux : livres et musique @ Biblioth
  èques de Montréal
 DTSTART;TZID=America/Montreal:20261212T150000
 DTEND;TZID=America/Montreal:20261212T164500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:8a13e17ccb92f4db49ac@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-silencieux-livres-et-musique-116138
@@ -1526,7 +1379,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le Roi boréal - L’Imagier vivant @ Other city venues
 DTSTART;TZID=America/Montreal:20261212T163000
 DTEND;TZID=America/Montreal:20261212T170000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:cbba4e31e752f680c3b5@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-roi
  -boreal-limagier-vivant-121068
@@ -1537,7 +1390,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Soirée de danse en ligne @ Other city venues
 DTSTART;TZID=America/Montreal:20261212T180000
 DTEND;TZID=America/Montreal:20261212T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:1619b50f37420bf9f173@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/soiree
  -de-danse-en-ligne-120452
@@ -1548,7 +1401,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Conte d'hiver - BOP @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261212T190000
 DTEND;TZID=America/Montreal:20261212T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:bb15f98b39bf1ddff123@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/co
  nte-dhiver-bop-111624
@@ -1560,7 +1413,7 @@ SUMMARY:Orchestre national de jazz & Marianne Trudel (complet / sold out)
  @ Other city venues
 DTSTART;TZID=America/Montreal:20261212T193000
 DTEND;TZID=America/Montreal:20261212T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:271351dae91820f5847c@mtl-events
 DESCRIPTION:Other city venues\n$19\nhttps://montreal.ca/evenements/orchest
  re-national-de-jazz-marianne-trudel-116475
@@ -1569,21 +1422,10 @@ URL:https://montreal.ca/evenements/orchestre-national-de-jazz-marianne-tru
  del-116475
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Le chat du père Noël @ Other city venues
-DTSTART;TZID=America/Montreal:20261213T103000
-DTEND;TZID=America/Montreal:20261213T113000
-DTSTAMP:20261203T025302Z
-UID:15c42fde81d3aed3765a@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-cha
- t-du-pere-noel-118917
-LOCATION:Centre Sanaaq
-URL:https://montreal.ca/evenements/le-chat-du-pere-noel-118917
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Gilbert Lachance | Série Panorama @ Other city venues
 DTSTART;TZID=America/Montreal:20261213T110000
 DTEND;TZID=America/Montreal:20261213T120000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:eac5fecc0c23a627daa6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/gilber
  t-lachance-serie-panorama-121111
@@ -1595,7 +1437,7 @@ SUMMARY:FREE · Canzona Furioso - Théâtre de l'Œil @ Maisons de la cult
  ure
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:730e63aeaf5d636b2a9a@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ca
  nzona-furioso-theatre-de-loeil-119482
@@ -1607,7 +1449,7 @@ SUMMARY:FREE · Peinture sur bois - COMPLET - Liste d'attente @ Other city
   venues
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:eaa7a7dfc7e08a8ed019@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/peintu
  re-sur-bois-complet-liste-dattente-119680
@@ -1619,7 +1461,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Tadam et les lutins magnifiques @ Other city venues
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:47f5ac58d278f9bab003@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/tadam-
  et-les-lutins-magnifiques-117318
@@ -1631,7 +1473,7 @@ SUMMARY:FREE · Projection-discussion : La richesse des ordures @ Biblioth
  èques de Montréal
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:727af3ce6195a64c6e58@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/projection-discussion-la-richesse-des-ordures-115120
@@ -1644,7 +1486,7 @@ SUMMARY:FREE · Ruche de zines : archives et poésie @ Bibliothèques de M
  ontréal
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:4a256f95bddbade76575@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/ruche-de-zines-archives-et-poesie-117926
@@ -1656,7 +1498,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture pour jeunes @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0902a6db937a8cab7767@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-pour-jeunes-117886
@@ -1668,7 +1510,7 @@ SUMMARY:FREE · Patinage libre : un Noël traditionnel... ou presque! @ Ot
  her city venues
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T170000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:fc4a024ffd02aafad778@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/patina
  ge-libre-un-noel-traditionnel-ou-presque-123106
@@ -1677,22 +1519,11 @@ URL:https://montreal.ca/evenements/patinage-libre-un-noel-traditionnel-ou-
  presque-123106
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Création d’un livre pop-up @ Other city venues
-DTSTART;TZID=America/Montreal:20261213T140000
-DTEND;TZID=America/Montreal:20261213T160000
-DTSTAMP:20261203T025302Z
-UID:ece996dd3e0556884c9e@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/creati
- on-dun-livre-pop-118943
-LOCATION:Centre Sanaaq
-URL:https://montreal.ca/evenements/creation-dun-livre-pop-118943
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Entre givre et lumière - Les Chantres Musiciens @ Other c
  ity venues
 DTSTART;TZID=America/Montreal:20261213T150000
 DTEND;TZID=America/Montreal:20261213T161500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:c5bda36da0f7ec1966e0@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/entre-
  givre-et-lumiere-les-chantres-musiciens-118822
@@ -1705,7 +1536,7 @@ SUMMARY:FREE · Conférence-concert : Airs de Noël et folklore d'antan @
  Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261214T100000
 DTEND;TZID=America/Montreal:20261214T111500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d538b0b9a7005eec1e16@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/conference-concert-airs-de-noel-et-folklore-dantan-117099
@@ -1718,7 +1549,7 @@ SUMMARY:FREE · Club de lecture du lundi après-midi @ Bibliothèques de M
  ontréal
 DTSTART;TZID=America/Montreal:20261214T133000
 DTEND;TZID=America/Montreal:20261214T163000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:b7e21bb8462a12f65180@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-du-lundi-apres-midi-121042
@@ -1731,7 +1562,7 @@ SUMMARY:FREE · Vernissage de l'oeuvre Au fil du fleuve @ Other city venue
  s
 DTSTART;TZID=America/Montreal:20261214T140000
 DTEND;TZID=America/Montreal:20261214T160000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d209e8fc9543d8a3e2ea@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/vernis
  sage-de-loeuvre-au-fil-du-fleuve-123609
@@ -1744,7 +1575,7 @@ SUMMARY:Tour des mondes\, mes coups de cœur à vie de Claude Pilote @ Mai
  sons de la culture
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:299821a57d73dbfbf26f@mtl-events
 DESCRIPTION:Maisons de la culture\n$10\nhttps://montreal.ca/evenements/tou
  r-des-mondes-mes-coups-de-coeur-vie-de-claude-pilote-118284
@@ -1756,7 +1587,7 @@ BEGIN:VEVENT
 SUMMARY:Nina Roza - Geneviève Dulude-De Celles @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T211500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:392bc76156c073a7cfea@mtl-events
 DESCRIPTION:Maisons de la culture\n$6\nhttps://montreal.ca/evenements/nina
  -roza-genevieve-dulude-de-celles-115477
@@ -1768,7 +1599,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Éveil à la lecture @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261215T100000
 DTEND;TZID=America/Montreal:20261215T110000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d0c6894695191ff4ffa7@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/eveil-la-lecture-117913
@@ -1780,7 +1611,7 @@ SUMMARY:FREE · Cercle de lecture - Récits de voyage @ Bibliothèques de
  Montréal
 DTSTART;TZID=America/Montreal:20261215T103000
 DTEND;TZID=America/Montreal:20261215T120000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:2b146b52bb500df9fcbc@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cercle-de-lecture-recits-de-voyage-117731
@@ -1792,7 +1623,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Lux Hodie - Le Chœur Karen Young @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261215T140000
 DTEND;TZID=America/Montreal:20261215T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:9f161a116a9ddd0d526f@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/lu
  x-hodie-le-choeur-karen-young-120880
@@ -1804,7 +1635,7 @@ SUMMARY:FREE · Club de lecture en anglais (Du Boisé Book Club) @ Bibliot
  hèques de Montréal
 DTSTART;TZID=America/Montreal:20261215T140000
 DTEND;TZID=America/Montreal:20261215T153000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:da8c78f6f5404800f2ce@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-en-anglais-du-boise-book-club-119893
@@ -1816,7 +1647,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Ciné-club @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261215T180000
 DTEND;TZID=America/Montreal:20261215T193000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:0296b6f1e0aba71c153b@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cine-club-118071
@@ -1824,23 +1655,10 @@ LOCATION:Bibliothèque de Rosemont
 URL:https://montreal.ca/evenements/cine-club-118071
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Initiation à la création musicale sur iPad @ Other city 
- venues
-DTSTART;TZID=America/Montreal:20261215T180000
-DTEND;TZID=America/Montreal:20261215T193000
-DTSTAMP:20261203T025302Z
-UID:2ea22b4853428c81500d@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
- tion-la-creation-musicale-sur-ipad-118633
-LOCATION:Centre Sanaaq
-URL:https://montreal.ca/evenements/initiation-la-creation-musicale-sur-ipa
- d-118633
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture queer @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261215T183000
 DTEND;TZID=America/Montreal:20261215T200000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:7a64a1e36aa7021117be@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-queer-119244
@@ -1851,7 +1669,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture @ Other city venues
 DTSTART;TZID=America/Montreal:20261215T183000
 DTEND;TZID=America/Montreal:20261215T193000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:8b09569cfe772b194752@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/club-d
  e-lecture-118481
@@ -1862,7 +1680,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mouvements Nomades - Trüko @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261215T193000
 DTEND;TZID=America/Montreal:20261215T205000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:b03c88ecd821292b3291@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/mo
  uvements-nomades-truko-117899
@@ -1873,7 +1691,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Noël chez Rainbow @ Maisons de la culture
 DTSTART;TZID=America/Montreal:20261215T193000
 DTEND;TZID=America/Montreal:20261215T210000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:e382deba0a51867db47d@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/no
  el-chez-rainbow-118887
@@ -1885,7 +1703,7 @@ SUMMARY:Contes d'hiver - Camille Deslauriers-Ménard @ Maisons de la cultu
  re
 DTSTART;TZID=America/Montreal:20261215T193000
 DTEND;TZID=America/Montreal:20261215T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:65177be6fbeb95506a25@mtl-events
 DESCRIPTION:Maisons de la culture\n$10\nhttps://montreal.ca/evenements/con
  tes-dhiver-camille-deslauriers-menard-118285
@@ -1898,7 +1716,7 @@ SUMMARY:FREE · Rencontre avec l'autrice Julie Hyland @ Bibliothèques de
  Montréal
 DTSTART;TZID=America/Montreal:20261216T130000
 DTEND;TZID=America/Montreal:20261216T150000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:d67d523ecfa9c1b7754c@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/rencontre-avec-lautrice-julie-hyland-119726
@@ -1911,7 +1729,7 @@ SUMMARY:FREE · Concert commenté (Grand public) @ Bibliothèques de Montr
  éal
 DTSTART;TZID=America/Montreal:20261216T140000
 DTEND;TZID=America/Montreal:20261216T151500
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:61cee6be72d778308c02@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/concert-commente-grand-public-116941
@@ -1923,7 +1741,7 @@ SUMMARY:FREE · Club de lecture de Pierrefonds en anglais @ Bibliothèques
   de Montréal
 DTSTART;TZID=America/Montreal:20261216T150000
 DTEND;TZID=America/Montreal:20261216T163000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:08184d164ab9198b1ece@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-pierrefonds-en-anglais-117313
@@ -1936,7 +1754,7 @@ SUMMARY:FREE · Personnalisation de décoration en gravure laser @ Other c
  ity venues
 DTSTART;TZID=America/Montreal:20261216T163000
 DTEND;TZID=America/Montreal:20261216T180000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:354b6b1338efdeebe001@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/person
  nalisation-de-decoration-en-gravure-laser-117635
@@ -1949,7 +1767,7 @@ SUMMARY:FREE · Club de lecture de Pierrefonds en anglais @ Bibliothèques
   de Montréal
 DTSTART;TZID=America/Montreal:20261216T190000
 DTEND;TZID=America/Montreal:20261216T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:cbae4c1472dde1d7060f@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-pierrefonds-en-anglais-117314
@@ -1962,7 +1780,7 @@ SUMMARY:FREE · Rencontre d'auteur : Francis Ouellette @ Bibliothèques de
   Montréal
 DTSTART;TZID=America/Montreal:20261216T190000
 DTEND;TZID=America/Montreal:20261216T203000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:6289075a2f2e70b3ae27@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/rencontre-dauteur-francis-ouellette-119403
@@ -1975,7 +1793,7 @@ SUMMARY:FREE · Des pas dans la neige - Maryse Letarte @ Maisons de la cul
  ture
 DTSTART;TZID=America/Montreal:20261216T193000
 DTEND;TZID=America/Montreal:20261216T205000
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:c256e7913aa1c74b8af9@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/de
  s-pas-dans-la-neige-maryse-letarte-119483
@@ -1984,11 +1802,74 @@ URL:https://montreal.ca/evenements/des-pas-dans-la-neige-maryse-letarte-11
  9483
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE · Club de lecture de Pierrefonds en français @ Bibliothèqu
+ es de Montréal
+DTSTART;TZID=America/Montreal:20261217T150000
+DTEND;TZID=America/Montreal:20261217T163000
+DTSTAMP:20261203T205025Z
+UID:ed5a07fd4303ea17a24f@mtl-events
+DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
+ nts/club-de-lecture-de-pierrefonds-en-francais-117328
+LOCATION:Bibliothèque de Pierrefonds
+URL:https://montreal.ca/evenements/club-de-lecture-de-pierrefonds-en-franc
+ ais-117328
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Chants de Noël ambulants dans Outremont @ Other city venu
+ es
+DTSTART;TZID=America/Montreal:20261217T153000
+DTEND;TZID=America/Montreal:20261217T180000
+DTSTAMP:20261203T205025Z
+UID:862251ba1d08ead927b7@mtl-events
+DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/chants
+ -de-noel-ambulants-dans-outremont-123133
+LOCATION:Outremont
+URL:https://montreal.ca/evenements/chants-de-noel-ambulants-dans-outremont
+ -123133
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Jeudis mocktails avec les membres du conseil @ Other city 
+ venues
+DTSTART;TZID=America/Montreal:20261217T173000
+DTEND;TZID=America/Montreal:20261217T190000
+DTSTAMP:20261203T205025Z
+UID:ec2f9768e92940ad8a88@mtl-events
+DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/jeudis
+ -mocktails-avec-les-membres-du-conseil-120456
+LOCATION:Mairie d'arrondissement de Lachine
+URL:https://montreal.ca/evenements/jeudis-mocktails-avec-les-membres-du-co
+ nseil-120456
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Possessions - Théâtre Bistouri @ Maisons de la culture
+DTSTART;TZID=America/Montreal:20261217T180000
+DTEND;TZID=America/Montreal:20261217T190000
+DTSTAMP:20261203T205025Z
+UID:fa2880a742e2553cca6f@mtl-events
+DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/po
+ ssessions-theatre-bistouri-109104
+LOCATION:L’Entrepôt - maison de la culture de Lachine
+URL:https://montreal.ca/evenements/possessions-theatre-bistouri-109104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · L’espace entre nous - Production Pendar @ Other city ven
+ ues
+DTSTART;TZID=America/Montreal:20261217T190000
+DTEND;TZID=America/Montreal:20261217T200000
+DTSTAMP:20261203T205025Z
+UID:74ceef8b0ef38609c455@mtl-events
+DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/lespac
+ e-entre-nous-production-pendar-117323
+LOCATION:Centre culturel et communautaire Henri-Lemieux
+URL:https://montreal.ca/evenements/lespace-entre-nous-production-pendar-11
+ 7323
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Opens: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean-Ta
  lon
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:fad610f58c38650de051@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
@@ -2001,7 +1882,7 @@ SUMMARY:Last day: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean
  -Talon
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261203T025302Z
+DTSTAMP:20261203T205025Z
 UID:fad610f58c38650de051-1@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
