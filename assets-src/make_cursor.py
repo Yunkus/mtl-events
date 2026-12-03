@@ -14,7 +14,7 @@ for _ in range(24):            # ~96px at full size: the rim stays solid
 inner = inner.filter(ImageFilter.GaussianBlur(6)).resize(im.size, Image.BICUBIC)
 # keep bright bits (highlights, bubbles, sparkles) solid even inside
 lum = im.convert("L").point(lambda v: 0 if v < 120 else min(255, (v - 120) * 3))
-CENTRE = 0.42                  # alpha of the clear middle
+CENTRE = 0.70                  # alpha of the see-through middle (1 = solid)
 fade = inner.point(lambda v: int(255 - v * (1 - CENTRE)))          # 255 at the rim, ~107 in the middle
 keep = ImageChops.lighter(fade, lum)
 alpha = ImageChops.multiply(a, keep)
