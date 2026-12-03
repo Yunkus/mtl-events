@@ -79,9 +79,9 @@ sources (`CLASS_TITLES`: "atelier de…", "cours de…", "workshop", "masterclas
 
 Jazz and blues, split out of Music (`is_jazz`): everything at the jazz / blues clubs (`JAZZ_ROOMS`: Upstairs Jazz,
 Dièse Onze, Bistro à Jojo's evening bands), the concert halls' jazz nights (the Classical tab's "Jazz" type), and
-Music events that say jazz or blues and are tagged with nothing else musical (a "jazz-house" DJ stays in Music).
-Free jazz in bars (Bootlegger, Jojo's 5 pm sets) stays in Bar under "Performance", and jazz jams in Bar under
-"Open Mic". The tab id and feed is `jazz` / `jazz.ics`; `calendar.ics` still carries these nights.
+Music events that say jazz or blues and are tagged with nothing else musical (a "jazz-house" DJ stays in Music),
+and Bootlegger's jazz nights (Wednesday and Sunday; its DJ nights stay in Bar). Jojo's free 5 pm sets stay in Bar
+under "Performance", and jazz jams in Bar under "Open Mic". The tab id and feed is `jazz` / `jazz.ics`; `calendar.ics` still carries these nights.
 
 ## Classical tab
 
@@ -186,7 +186,7 @@ Each event in the venue list below goes to **Music** unless:
 | Bistro à Jojo | the bar's public Google Calendar (what its site's calendar widget shows), next 3 weeks; 5 pm acoustic sets marked free (tips), as the bar says. `google_calendar()` works for any venue with a public Google Calendar. The free 5 pm sets are listed in Bar under "Performance" (`FREE_TO_BARS`, `is_performance`); the evening bands stay in Music. |
 | Brutopia | brutopia.net/entertainment: one act a night as "Friday Nov 27" + name (no year; the weekday must match the guessed year). Every show at 10 pm, no cover (the site says so), so all marked free. Everything goes to the Bar tab: the bands under "Performance" (`is_performance`), the Sunday open mic under "Open Mic", the Monday trivia under "Trivia" (`bar_type`). "Fermé / Closed" nights skipped. |
 | Rave.ca | Each night is listed under its venue (Exhibit A, Breakglass Studio…), not "Rave.ca"; only secret-location parties keep that name. rave.ca/en/calendar/<year>/<month>/<day>/ with **today's date put in the address on every run** (that page lists about a month of nights from that day). Montreal listings only; off-island venues skipped. Each event page (time, address, description, price) is read once and remembered for 3 days in `docs/rave_cache.json`. Most of its nights are already on the site from the venues' own sources, so `dedupe_aggregator()` drops a Rave.ca listing when another source has the same night: same venue starting within 2 hours (or sharing a title word), the same street number, or two title words in common. What's left is venues with no source of their own (Breakglass, Exhibit A, Error 403, Cabaret Berlin, NWHR…). |
-| Bootlegger | barbootlegger.com/event (WP Event Manager): weekly series with a date range (jazz Wednesdays and Sundays, DJs Fridays & Saturdays, free entry); each series page's schema.org data gives the first night, repeated weekly to the range's end. Its Tuesday stand-up is Laugh It Off's and already comes from Laugh It Off's site, so it's skipped here. All its nights (jazz and DJs) are listed in Bar under "Performance" (`is_performance`). |
+| Bootlegger | barbootlegger.com/event (WP Event Manager): weekly series with a date range (jazz Wednesdays and Sundays, DJs Fridays & Saturdays, free entry); each series page's schema.org data gives the first night, repeated weekly to the range's end. Its Tuesday stand-up is Laugh It Off's and already comes from Laugh It Off's site, so it's skipped here. Its jazz nights go to the Jazz tab; the DJ nights are listed in Bar under "Performance" (`is_performance`). |
 | Igloofest 2027 | by hand (`IGLOOFEST_2027` in `scrape.py`): all 12 nights, Jan 14 – Feb 6, line-up by stage with set times from igloofest.ca, GA from $49 + tax |
 | Ausgang Plaza | Resident Advisor venue 158331 |
 | Quai des Brumes | quaidesbrumes.ca/calendrier (Modern Events Calendar list; year from each entry's CSS class) |
