@@ -48,13 +48,15 @@
   }
   ::placeholder { color: var(--cloud-dim); }
   * { box-sizing: border-box; }
-  /* the glass arrow cursor (rim solid, centre see-through); hotspot at the tip. Text fields keep the I-beam. */
+  /* the glass arrow cursor (rim solid, centre see-through); hotspot at the tip. Text fields get the glass I-beam. */
   /* (a browser that can't read image-set here just shows its normal cursor) */
   :root { --cur: image-set(url("cursor-32.png?v=3") 1x, url("cursor-64.png?v=3") 2x) 1 1, auto;
           --cur-click: var(--cur); }
   html, body { cursor: var(--cur); }
   a, button, label, summary, select, [role="button"], [role="tab"], input[type=checkbox], input[type=date] { cursor: var(--cur-click); }
-  input[type=search], input[type=text], textarea { cursor: text; }
+  /* text fields get the glass I-beam, hotspot in its middle */
+  input[type=search], input[type=text], textarea {
+    cursor: image-set(url("text-cursor-32.png?v=1") 1x, url("text-cursor-64.png?v=1") 2x) 16 16, text; }
   body { margin: 0; color: var(--text); min-height: 100vh;
          background: radial-gradient(120% 60% at 50% 0%, rgba(255, 176, 0, .07), transparent 60%), var(--bg);
          font: 16px/1.45 var(--sans); }
