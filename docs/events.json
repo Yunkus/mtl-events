@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T21:45-05:00",
+ "generated": "2026-12-02T21:53-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
@@ -9,12 +9,12 @@
   "other": {
    "title": "Montreal Socials",
    "feed": "other.ics",
-   "count": 24
+   "count": 25
   },
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 445
+   "count": 439
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -29,7 +29,7 @@
   "jazz": {
    "title": "Montreal Jazz",
    "feed": "jazz.ics",
-   "count": 122
+   "count": 128
   },
   "classical": {
    "title": "Montreal Classical",
@@ -49,7 +49,7 @@
   "movies": {
    "title": "Montreal Film",
    "feed": "movies.ics",
-   "count": 475
+   "count": 473
   }
  },
  "sources": {
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "Casa del Popolo": {
@@ -106,7 +106,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 12,
+   "zero_streak": 13,
    "zero_alerted": true
   },
   "Dièse Onze": {
@@ -126,12 +126,12 @@
    "zero_alerted": false
   },
   "Brutopia": {
-   "ok": true,
-   "count": 25,
+   "ok": false,
+   "error": "SSLError: HTTPSConnectionPool(host='www.brutopia.net', port=443): Max retries exceeded with url: /entertainment (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))",
    "tab": "bars",
+   "kept": 25,
    "last_count": 25,
-   "zero_streak": 0,
-   "zero_alerted": false
+   "fail_streak": 1
   },
   "Bootlegger": {
    "ok": true,
@@ -170,14 +170,14 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 12,
+   "zero_streak": 13,
    "zero_alerted": true
   },
   "5 à Set": {
    "ok": true,
-   "count": 2,
+   "count": 3,
    "tab": "other",
-   "last_count": 2,
+   "last_count": 3,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 82,
+   "zero_streak": 83,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 35,
+   "zero_streak": 36,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 67,
+   "zero_streak": 68,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 82,
+   "zero_streak": 83,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 9,
+   "zero_streak": 10,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 18,
+   "zero_streak": 19,
    "zero_alerted": true
   },
   "La Récré": {
@@ -458,7 +458,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 12,
+   "zero_streak": 13,
    "zero_alerted": true
   },
   "Trivia Nights": {
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -631,9 +631,9 @@
   },
   "Cinémathèque québécoise": {
    "ok": true,
-   "count": 51,
+   "count": 49,
    "tab": "movies",
-   "last_count": 51,
+   "last_count": 49,
    "zero_streak": 0,
    "zero_alerted": false
   }
@@ -11220,6 +11220,28 @@
   },
   {
    "source": "5 à Set",
+   "title": "5 à Set in Toronto: Mariah Carey \"Merry Christmas\" Listening Party",
+   "start": "2026-12-10T19:00:00-05:00",
+   "url": "https://www.eventbrite.com/e/5-a-set-in-toronto-mariah-carey-merry-christmas-listening-party-tickets-2005823538198",
+   "end": "2026-12-10T19:00:00-05:00",
+   "location": "1 Hotel Toronto",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 21.87,
+   "genres": [
+    "Listening Party",
+    "Holiday Season"
+   ],
+   "image": "img/861800553fa78b5d.webp",
+   "all_day": false,
+   "tab": "other",
+   "id": "435902983aa1b9def58a",
+   "about": "Celebrate the holidays with everyone’s favourite diva! Enjoy Mariah Carey’s “Merry Christmas” album at a festive listening party.",
+   "added": "2026-12-02"
+  },
+  {
+   "source": "5 à Set",
    "title": "Best of 5 à Set",
    "start": "2026-12-11T20:00:00-05:00",
    "url": "https://www.eventbrite.com/e/best-of-5-a-set-tickets-2005598035714",
@@ -11756,31 +11778,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Bootlegger",
-   "title": "Groovy Jazz Wednesday",
-   "start": "2026-12-02T20:00:00-05:00",
-   "url": "https://barbootlegger.com/event/wednesday-latin-jazz-latin-jazz-nights-at-bootlegger/",
-   "end": "2026-12-02T23:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Jazz & Blues"
-   ],
-   "image": "img/3b75cde8f5fea653.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "8b848ce85c5e47870b71",
-   "about": "Live jazz band every Wednesday at 8 PM at Bootlegger on boulevard Saint-Laurent: a groovier, festive jazz night with signature cocktails and dinner.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Laugh It Off",
    "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
    "start": "2026-12-02T20:00:00-05:00",
@@ -12037,7 +12034,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "c0e36e646469ff1817fe",
@@ -12386,7 +12382,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "9e7ae04704bc74e2ccc6",
@@ -12678,7 +12673,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "8ae896b245d3523393d8",
@@ -12842,7 +12836,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "2fc97b0207566fa4d3bd",
@@ -13109,32 +13102,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Bootlegger",
-   "title": "Sunday Live Jazz Band",
-   "start": "2026-12-06T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/sunday-jazz-sunday-jazz-at-bootlegger/",
-   "end": "2026-12-06T23:59:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Jazz & Blues",
-    "Live Music"
-   ],
-   "image": "img/aa1402f5b5df39f1.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "f807c5bf5121c11e7b87",
-   "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Brutopia",
    "title": "Open Mic with FUZION",
    "start": "2026-12-06T22:00:00-05:00",
@@ -13150,7 +13117,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Open Mic",
    "all_day": false,
    "tab": "bars",
    "id": "dd05d9fca42ace8e368d",
@@ -13736,7 +13702,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Trivia",
    "all_day": false,
    "tab": "bars",
    "id": "4fba0a3c2298d080428d",
@@ -14444,31 +14409,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Bootlegger",
-   "title": "Groovy Jazz Wednesday",
-   "start": "2026-12-09T20:00:00-05:00",
-   "url": "https://barbootlegger.com/event/wednesday-latin-jazz-latin-jazz-nights-at-bootlegger/",
-   "end": "2026-12-09T23:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Jazz & Blues"
-   ],
-   "image": "img/3b75cde8f5fea653.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "17d595a736142b780268",
-   "about": "Live jazz band every Wednesday at 8 PM at Bootlegger on boulevard Saint-Laurent: a groovier, festive jazz night with signature cocktails and dinner.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Laugh It Off",
    "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
    "start": "2026-12-09T20:00:00-05:00",
@@ -14725,7 +14665,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "eb0e984f31f422144697",
@@ -15052,7 +14991,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "70c3b9cefa57fca3014e",
@@ -15344,7 +15282,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "e7cc5bb4c50d87a2547a",
@@ -15507,7 +15444,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "8613577b3f64ad66f706",
@@ -15774,32 +15710,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Bootlegger",
-   "title": "Sunday Live Jazz Band",
-   "start": "2026-12-13T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/sunday-jazz-sunday-jazz-at-bootlegger/",
-   "end": "2026-12-13T23:59:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Jazz & Blues",
-    "Live Music"
-   ],
-   "image": "img/aa1402f5b5df39f1.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "0311ccd656b7544edc9d",
-   "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Brutopia",
    "title": "Open Mic with Chris Clarke",
    "start": "2026-12-13T22:00:00-05:00",
@@ -15815,7 +15725,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Open Mic",
    "all_day": false,
    "tab": "bars",
    "id": "6c9242c66428d830984c",
@@ -16376,7 +16285,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Trivia",
    "all_day": false,
    "tab": "bars",
    "id": "f7f04ecdc793833bd587",
@@ -17061,31 +16969,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Bootlegger",
-   "title": "Groovy Jazz Wednesday",
-   "start": "2026-12-16T20:00:00-05:00",
-   "url": "https://barbootlegger.com/event/wednesday-latin-jazz-latin-jazz-nights-at-bootlegger/",
-   "end": "2026-12-16T23:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Jazz & Blues"
-   ],
-   "image": "img/3b75cde8f5fea653.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "699d01fafdc591ff87ed",
-   "about": "Live jazz band every Wednesday at 8 PM at Bootlegger on boulevard Saint-Laurent: a groovier, festive jazz night with signature cocktails and dinner.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Laugh It Off",
    "title": "Spectacle d’humour MERCREDI à Montréal | Open mic à Griffintown",
    "start": "2026-12-16T20:00:00-05:00",
@@ -17343,7 +17226,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "8178c6256ba91d97073c",
@@ -17694,7 +17576,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "406d7a366d40920c4e82",
@@ -17986,7 +17867,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "13345e5ad3f0ae19390e",
@@ -18125,7 +18005,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "87624661d30f8cf3f9d9",
@@ -18392,32 +18271,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Bootlegger",
-   "title": "Sunday Live Jazz Band",
-   "start": "2026-12-20T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/sunday-jazz-sunday-jazz-at-bootlegger/",
-   "end": "2026-12-20T23:59:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Jazz & Blues",
-    "Live Music"
-   ],
-   "image": "img/aa1402f5b5df39f1.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "d35b4bfc6d3281c2320f",
-   "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Brutopia",
    "title": "Open Mic with Emma",
    "start": "2026-12-20T22:00:00-05:00",
@@ -18433,7 +18286,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Open Mic",
    "all_day": false,
    "tab": "bars",
    "id": "b3f0f9608ec4a7a4eefc",
@@ -18994,7 +18846,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Trivia",
    "all_day": false,
    "tab": "bars",
    "id": "9668e2a0408f79927848",
@@ -19959,7 +19810,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "d51d1f30b4a4f8d37147",
@@ -20261,7 +20111,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "e6ae9c9de54dd2d2fb42",
@@ -20620,7 +20469,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "10ebc667bad4609b5395",
@@ -20877,7 +20725,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Open Mic",
    "all_day": false,
    "tab": "bars",
    "id": "bcb36e472c941772eeff",
@@ -21438,7 +21285,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Trivia",
    "all_day": false,
    "tab": "bars",
    "id": "af8eeb1fb1b01322f97a",
@@ -21918,7 +21764,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "b46d9b7fded4f5db996e",
@@ -21942,7 +21787,6 @@
    "lat": 45.4969,
    "lng": -73.57686,
    "hood": "Downtown",
-   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "d2654f24e7bcd096b7e5",
@@ -25211,6 +25055,30 @@
    "added": "2026-12-02"
   },
   {
+   "source": "Bootlegger",
+   "title": "Groovy Jazz Wednesday",
+   "start": "2026-12-02T20:00:00-05:00",
+   "url": "https://barbootlegger.com/event/wednesday-latin-jazz-latin-jazz-nights-at-bootlegger/",
+   "end": "2026-12-02T23:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3b75cde8f5fea653.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "8b848ce85c5e47870b71",
+   "about": "Live jazz band every Wednesday at 8 PM at Bootlegger on boulevard Saint-Laurent: a groovier, festive jazz night with signature cocktails and dinner.",
+   "added": "2026-11-26"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Rocky & Friends",
    "start": "2026-12-02T22:00:00-05:00",
@@ -25517,6 +25385,31 @@
    "added": "2026-12-02"
   },
   {
+   "source": "Bootlegger",
+   "title": "Sunday Live Jazz Band",
+   "start": "2026-12-06T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/sunday-jazz-sunday-jazz-at-bootlegger/",
+   "end": "2026-12-06T23:59:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Live Music"
+   ],
+   "image": "img/aa1402f5b5df39f1.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "f807c5bf5121c11e7b87",
+   "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
+   "added": "2026-11-26"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Fredy Freedom Band",
    "start": "2026-12-06T22:00:00-05:00",
@@ -25703,6 +25596,30 @@
    "tab": "jazz",
    "id": "6cd29308df41aa9f5f2c",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Groovy Jazz Wednesday",
+   "start": "2026-12-09T20:00:00-05:00",
+   "url": "https://barbootlegger.com/event/wednesday-latin-jazz-latin-jazz-nights-at-bootlegger/",
+   "end": "2026-12-09T23:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3b75cde8f5fea653.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "17d595a736142b780268",
+   "about": "Live jazz band every Wednesday at 8 PM at Bootlegger on boulevard Saint-Laurent: a groovier, festive jazz night with signature cocktails and dinner.",
+   "added": "2026-11-26"
   },
   {
    "source": "Bistro à Jojo",
@@ -25991,6 +25908,31 @@
    "added": "2026-12-02"
   },
   {
+   "source": "Bootlegger",
+   "title": "Sunday Live Jazz Band",
+   "start": "2026-12-13T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/sunday-jazz-sunday-jazz-at-bootlegger/",
+   "end": "2026-12-13T23:59:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Live Music"
+   ],
+   "image": "img/aa1402f5b5df39f1.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "0311ccd656b7544edc9d",
+   "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
+   "added": "2026-11-26"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "David Segreti Band",
    "start": "2026-12-13T22:30:00-05:00",
@@ -26178,6 +26120,30 @@
    "tab": "jazz",
    "id": "5971a48c6c8320ccb64a",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Groovy Jazz Wednesday",
+   "start": "2026-12-16T20:00:00-05:00",
+   "url": "https://barbootlegger.com/event/wednesday-latin-jazz-latin-jazz-nights-at-bootlegger/",
+   "end": "2026-12-16T23:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3b75cde8f5fea653.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "699d01fafdc591ff87ed",
+   "about": "Live jazz band every Wednesday at 8 PM at Bootlegger on boulevard Saint-Laurent: a groovier, festive jazz night with signature cocktails and dinner.",
+   "added": "2026-11-26"
   },
   {
    "source": "Bistro à Jojo",
@@ -26442,6 +26408,31 @@
    "id": "6291f50490fa0c881eb5",
    "about": "Maia Prasad is a Montreal based jazz vocalist drawing inspiration from the voices of Betty Carter, Sarah Vaughan, and Erykah Badu, among others. With her blues, soul, and folk influences,...",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Sunday Live Jazz Band",
+   "start": "2026-12-20T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/sunday-jazz-sunday-jazz-at-bootlegger/",
+   "end": "2026-12-20T23:59:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Live Music"
+   ],
+   "image": "img/aa1402f5b5df39f1.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "d35b4bfc6d3281c2320f",
+   "about": "Every Sunday at Bootlegger Montreal: happy hour 5 to 7 p.m., $1 oysters all evening while supplies last, and a live jazz trio from 9 p.m. to midnight.",
+   "added": "2026-11-26"
   },
   {
    "source": "Bistro à Jojo",
@@ -45211,7 +45202,7 @@
    "title": "The Marshes of Death",
    "start": "2026-12-03T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-marshes-of-death/",
-   "end": "2026-12-03T21:02:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -45893,7 +45884,7 @@
    "title": "Marie Madeleine",
    "start": "2026-12-04T13:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/",
-   "end": "2026-12-04T14:44:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -46223,7 +46214,7 @@
    "title": "Ray Gunn",
    "start": "2026-12-04T17:15:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ray-gunn/",
-   "end": "2026-12-04T19:14:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -46237,7 +46228,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "ce7c77361a44f70eaa23",
-   "about": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
    "added": "2026-12-01"
   },
   {
@@ -46311,7 +46301,7 @@
    "title": "The Doll",
    "start": "2026-12-04T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-doll/",
-   "end": "2026-12-04T19:06:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -46487,7 +46477,7 @@
    "title": "Marche à l'ombre",
    "start": "2026-12-04T19:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marche-a-lombre/",
-   "end": "2026-12-04T21:10:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -46531,7 +46521,7 @@
    "title": "Bitter Christmas",
    "start": "2026-12-04T20:15:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/bitter-christmas/",
-   "end": "2026-12-04T22:06:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47059,7 +47049,7 @@
    "title": "Bitter Christmas",
    "start": "2026-12-05T13:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/bitter-christmas/",
-   "end": "2026-12-05T14:51:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47366,7 +47356,7 @@
    "title": "Ray Gunn",
    "start": "2026-12-05T15:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ray-gunn/",
-   "end": "2026-12-05T17:29:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47380,7 +47370,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "b1844afbf61f78214d0c",
-   "about": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
    "added": "2026-12-01"
   },
   {
@@ -47563,7 +47552,7 @@
    "title": "Small Soldiers",
    "start": "2026-12-05T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/small-soldiers/",
-   "end": "2026-12-05T19:57:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47805,7 +47794,7 @@
    "title": "Marie Madeleine",
    "start": "2026-12-05T20:15:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/",
-   "end": "2026-12-05T21:59:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47871,7 +47860,7 @@
    "title": "Ugly, Dirty and Bad",
    "start": "2026-12-05T20:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ugly-dirty-and-bad/",
-   "end": "2026-12-05T22:26:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48333,7 +48322,7 @@
    "title": "Ray Gunn",
    "start": "2026-12-06T13:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ray-gunn/",
-   "end": "2026-12-06T14:59:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48347,7 +48336,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "19494806c6c3fdc1b7ac",
-   "about": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
    "added": "2026-12-01"
   },
   {
@@ -48509,7 +48497,7 @@
    "title": "Toy Story",
    "start": "2026-12-06T15:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/toy-story/",
-   "end": "2026-12-06T16:21:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48553,7 +48541,7 @@
    "title": "Bitter Christmas",
    "start": "2026-12-06T15:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/bitter-christmas/",
-   "end": "2026-12-06T17:21:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48707,7 +48695,7 @@
    "title": "The Visitor",
    "start": "2026-12-06T17:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-visitor/",
-   "end": "2026-12-06T18:52:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48751,7 +48739,7 @@
    "title": "Marie Madeleine",
    "start": "2026-12-06T17:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/",
-   "end": "2026-12-06T19:29:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49477,7 +49465,7 @@
    "title": "Bitter Christmas",
    "start": "2026-12-07T15:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/bitter-christmas/",
-   "end": "2026-12-07T17:21:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49543,7 +49531,7 @@
    "title": "Marie Madeleine",
    "start": "2026-12-07T15:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/",
-   "end": "2026-12-07T17:29:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49691,28 +49679,6 @@
    "id": "9613f68d4405a6887bbe",
    "about": "*Prix de la mise en scène (ex æquo) - Festival de Cannes 2026.*Prix du public (meilleur film) - TIFF 2026.*Représentant de l'Espagne - Oscars 2027.Espagne, trois époques distinctes. En 1932, un jeune héritier, soupçonné d’homosexualité, est exclu du cercle fermé d’un casino huppé. En 1937, un soldat phalangiste s’éprend d’un prisonnier républicain au charme ravageur.",
    "added": "2026-11-30"
-  },
-  {
-   "source": "Cinémathèque québécoise",
-   "title": "Frampton and His Double",
-   "start": "2026-12-07T18:00:00-05:00",
-   "url": "https://www.cinematheque.qc.ca/en/cinema/frampton-and-his-double/",
-   "end": "2026-12-07T19:18:00-05:00",
-   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/acc2075f71228115.webp",
-   "lat": 45.5149,
-   "lng": -73.5624,
-   "hood": "Quartier Latin",
-   "all_day": false,
-   "tab": "movies",
-   "id": "66d80582094c528ab082",
-   "about": "Screening of three short films directed by Hollis Frampton, preserved in the Cinémathèque québécoise's collections.",
-   "added": "2026-12-02"
   },
   {
    "source": "Cinéma Beaubien",
@@ -49873,7 +49839,7 @@
    "title": "Ray Gunn",
    "start": "2026-12-07T20:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ray-gunn/",
-   "end": "2026-12-07T21:59:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49887,30 +49853,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "6bc02a7defe573611aa2",
-   "about": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
    "added": "2026-12-01"
-  },
-  {
-   "source": "Cinémathèque québécoise",
-   "title": "March's Child",
-   "start": "2026-12-07T20:00:00-05:00",
-   "url": "https://www.cinematheque.qc.ca/en/cinema/marchs-child/",
-   "end": "2026-12-07T21:50:00-05:00",
-   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/c677bf9d1e7427dd.webp",
-   "lat": 45.5149,
-   "lng": -73.5624,
-   "hood": "Quartier Latin",
-   "all_day": false,
-   "tab": "movies",
-   "id": "0ff98815b3a176777a1a",
-   "about": "Francesca and Sandro fall in love and get married despite their age difference of more than ten years. To satisfy his wife’s taste for luxury, Sandro works hard. Tensions mount to the point of putting their relationship at risk.",
-   "added": "2026-12-02"
   },
   {
    "source": "Cinéma Beaubien",
@@ -50357,7 +50300,7 @@
    "title": "Marie Madeleine",
    "start": "2026-12-08T13:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/",
-   "end": "2026-12-08T14:44:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -50665,7 +50608,7 @@
    "title": "Bitter Christmas",
    "start": "2026-12-08T17:15:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/bitter-christmas/",
-   "end": "2026-12-08T19:06:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -51611,7 +51554,7 @@
    "title": "Ray Gunn",
    "start": "2026-12-09T17:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ray-gunn/",
-   "end": "2026-12-09T18:59:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -51625,7 +51568,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "a114eb20b1d5446a2bc1",
-   "about": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
    "added": "2026-12-01"
   },
   {
@@ -51809,7 +51751,7 @@
    "title": "Marie Madeleine",
    "start": "2026-12-09T19:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/",
-   "end": "2026-12-09T21:14:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -52227,7 +52169,7 @@
    "title": "Bitter Christmas",
    "start": "2026-12-10T13:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/bitter-christmas/",
-   "end": "2026-12-10T14:51:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -52293,7 +52235,7 @@
    "title": "Ray Gunn",
    "start": "2026-12-10T14:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ray-gunn/",
-   "end": "2026-12-10T16:29:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -52307,7 +52249,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "d407533d9f8fc53218c9",
-   "about": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
    "added": "2026-12-01"
   },
   {
@@ -53040,7 +52981,7 @@
    "title": "Escondites (Cachettes)",
    "start": "2026-12-11T19:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/escondites-cachettes/",
-   "end": "2026-12-11T21:00:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -53237,7 +53178,7 @@
    "title": "Prelude and Fugues - The wood thrush",
    "start": "2026-12-12T16:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/prelude-and-fugues-the-wood-thrush/",
-   "end": "2026-12-12T16:50:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -53588,7 +53529,7 @@
    "title": "Prelude and Fugues - The wood thrush",
    "start": "2026-12-15T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/prelude-and-fugues-the-wood-thrush/",
-   "end": "2026-12-15T18:50:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
