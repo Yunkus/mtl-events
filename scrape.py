@@ -2255,6 +2255,59 @@ def ateliers_et_saveurs(days: int = 14) -> list[Ev]:
     return list({(e.url, e.start): e for e in out}.values())
 
 
+AFFUTES_PLACES = {"Mile-Ex": "Les Affûtés Mile-Ex, 6540 rue Waverly", "Village": "Les Affûtés Village, 1385 rue Ontario E"}
+
+
+def les_affutes(days: int = 14) -> list[Ev]:
+    """Les Affûtés (makerspace: woodworking, sewing, cooking, renovation… classes in Mile-Ex and the Village).
+    Its workshop list pages through admin-ajax.php (the "load more" button's own request; its robots.txt allows it),
+    50 classes at a time, in date order. Each card: start, title, link, place, length, price; full ones are skipped."""
+    out, seen = [], set()
+    end = datetime.now(TZ) + timedelta(days=days)
+    for page in range(1, 12):
+        d = get("https://www.les-affutes.ca/wp-admin/admin-ajax.php",
+                params={"action": "affutes_acuity_get_more_classes", "mode": "chrono", "page_num": page,
+                        "how_many": 50, "lang": "en"}).json().get("data") or {}
+        cards = BeautifulSoup("".join(x for v in (d.get("data_html") or {}).values() for x in v), "html.parser")
+        last = None
+        for c in cards.select(".workshop[data-class-datetime]"):
+            start = datetime.strptime(c["data-class-datetime"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=TZ)
+            last = start
+            a = c.select_one(".workshop-title a")
+            key = c.get("data-workshop-class-acuity-id") or (a and a.get_text(), start)
+            if not a or key in seen or start > end or "no-slots-left" in c.get("class", []):
+                continue
+            seen.add(key)
+            info = {clean(p.select_one(".information-type").get_text()): clean(p.select_one(".information-value").get_text())
+                    for p in c.select(".information-pair") if p.select_one(".information-type") and p.select_one(".information-value")}
+            place = info.get("Location", "")
+            if place and place not in AFFUTES_PLACES:   # their Toronto workshops
+                continue
+            hours = re.match(r"(\d+)(?::(\d{2}))?", info.get("Duration", ""))
+            stop = start + timedelta(hours=int(hours.group(1)), minutes=int(hours.group(2) or 0)) if hours else None
+            ev = Ev("Les Affûtés", clean(a.get_text()), start, a["href"].split("?")[0], stop,
+                    AFFUTES_PLACES.get(place, "Les Affûtés"))
+            ev.blurb = " ".join(t.get_text() for t in c.select(".workshop-category-tag"))   # Cooking, Woodworking…
+            img = c.select_one("img[data-lazy-src], img[src^='http']")
+            ev.image = (img.get("data-lazy-src") or img.get("src")) if img else ""
+            price = c.select_one(".workshop-price")   # "Price $129 + txs Only 6 slots left …": just the price
+            amount = re.search(r"\$\s?\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s?\$", price.get_text(" ")) if price else None
+            priced(ev, *price_from_text(amount.group(0) if amount else ""))
+            if amount:
+                ev.price += " + tax"
+            out.append(ev)
+        if not d.get("has_more_pages") or not last or last > end:
+            break
+    return out
+
+
+def petite_revolution() -> list[Ev]:
+    """Petite Révolution de Montréal (Jean Campbell's meet-new-people nights): salsa and bachata classes go to
+    Classes; board games, language exchanges, karaoke and parties to Socials (see event_tab)."""
+    return eventbrite_organizer("https://www.eventbrite.ca/o/jean-campbell-petite-revolution-de-montreal-109485906831",
+                                "Petite Révolution")
+
+
 def linktree_dated(url: str, source: str, location: str = "") -> list[Ev]:
     """A Linktree page whose ticket links carry a date in their name, e.g. 'BILLETS | Heures ouvrables 007 (6 mars 2026)'."""
     nd = json.loads(soup(url).find("script", id="__NEXT_DATA__").string)
@@ -2447,6 +2500,8 @@ EVENT_SOURCES = {
     "Ville de Montréal": montreal_ca,
     "Marchés publics": marches_publics,
     "Ateliers & Saveurs": ateliers_et_saveurs,
+    "Les Affûtés": les_affutes,   # makerspace classes (woodworking, sewing, cooking, renovation…)
+    "Petite Révolution": petite_revolution,   # salsa / bachata classes (Classes) and social nights (Socials)
     # tixr.com/groups/stereobar blocks automated access; the same nights are on RA venue 138829
     "StereoBar": lambda: ra_events("venue", "138829", "StereoBar"),
     "Système": lambda: ra_events("venue", "201918", "Système"),   # systememtl.com links to RA club 201918
@@ -2716,9 +2771,9 @@ def tag_genres(e: Ev, tab: str) -> None:
 # Events are split into "Music and Dance" and "Other Events".
 # Whole sources that are never music:
 OTHER_SOURCES = {"MTL Cookbook Club", "Soft Studio Days", "Le Marché Vintage", "5 à Set", "Favourite Library",
-                 "MBAM", "MBAM La Buvette", "McCord Museum", "McCord After Hours"}
+                 "MBAM", "MBAM La Buvette", "McCord Museum", "McCord After Hours", "Petite Révolution"}
 # Classes and workshops get their own tab: these sources, and any class / workshop title in Socials, Music or City
-CLASS_SOURCES = {"Ateliers & Saveurs"}
+CLASS_SOURCES = {"Ateliers & Saveurs", "Les Affûtés"}
 CLASS_TITLES = re.compile(r"\bateliers?\s+(?:de|d['’]|culinaire|cr[ée]ati)|^\W*ateliers?\b|\bworkshops?\b|"
                           r"\bmaster ?class|\bcours\s+(?:de|d['’])|\bclass(?:es)?\b(?!\s+of)|\bdance lessons?\b", re.I)
 # Run by the City of Montreal (montreal.ca): their own tab
@@ -2772,6 +2827,8 @@ def event_tab(e: Ev) -> str:
     if e.kind == "Oyster deal":
         return "oysters"
     if e.source in CLASS_SOURCES or CLASS_TITLES.search(e.title):
+        return "classes"
+    if e.source == "Petite Révolution" and re.search(r"(?i)salsa|bachata|\bcours\b|lesson", e.title):   # dance classes
         return "classes"
     if e.source == "Brutopia" and re.search(r"(?i)trivia|open mic", e.title):   # its open mic and trivia are bar nights
         return "bars"
@@ -3137,6 +3194,8 @@ VENUE_COORDS: dict[str, tuple[float, float]] = {
     "Sans Soleil": (45.50656, -73.56051),           # 1002 Saint-Urbain
     "Blue Room": (45.51657, -73.57904),             # 3956 Saint-Laurent
     "Barbossa": (45.51657, -73.57904),              # 3956A Saint-Laurent (OpenStreetMap puts "3956 A" in Villeray)
+    "Les Affûtés Mile-Ex": (45.52907, -73.61190),   # 6540 Waverly (from its own map link)
+    "Les Affûtés Village": (45.52342, -73.56116),   # 1385 Ontario E
     "Système": (45.54052, -73.61250),               # 7119 Saint-Hubert
     "Eastern Bloc": (45.54465, -73.65583),          # 55 de Louvain O
     "Espace Transmission": (45.54067, -73.58203),   # 5435 des Érables

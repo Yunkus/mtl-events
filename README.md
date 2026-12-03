@@ -72,7 +72,8 @@ neighbourhood and only shows when no Area is ticked.
 
 ## Classes tab
 
-Ateliers & Saveurs (cooking, cocktail, wine classes), and any class or workshop from the Socials, Music and City
+Ateliers & Saveurs (cooking, cocktail, wine classes), Les Affûtés (woodworking, sewing, cooking, renovation…),
+Petite Révolution's salsa and bachata classes, and any class or workshop from the Socials, Music and City
 sources (`CLASS_TITLES`: "atelier de…", "cours de…", "workshop", "masterclass"; not "Class of 91", a band).
 
 ## Jazz tab
@@ -239,6 +240,8 @@ The movies feed has every showtime (several hundred). Subscribe to it only if yo
 | Ville de Montréal — **City tab** (`docs/city.ics`) | montreal.ca/evenements, next 14 days, everything put on by the City: every Maison de la culture event; adult cultural library events (talks, author meetings, readings, concerts, screenings; no storytime, homework help, chess…); and shows, concerts, talks, workshops and park events at other city venues (cultural and community centres, halls, parks). Left out: council meetings, fitness classes, conversation groups, kids'/teen activities, postponed events. Sold-out shows are marked. (biblio.montreal.ca itself sits behind a bot check.) |
 | Marchés publics — Socials | marchespublics-mtl.com events: each weekend range ('4 - 6 décembre 2026') is one multi-day entry; toddler workshops skipped |
 | Ateliers & Saveurs — Classes | the public agenda pages (cooking, cocktail, wine): Montreal branches, next 14 days, classes with places left. Their JSON feed answers 403, so it isn't used. |
+| Les Affûtés — Classes | the workshop list's own "load more" request (`admin-ajax.php?action=affutes_acuity_get_more_classes`, allowed in its robots.txt; the plain list pages only show 20), 50 classes a page in date order, next 14 days. Mile-Ex and Village workshops only (Toronto skipped); full classes skipped. Price is the card's "$99 + txs". |
+| Petite Révolution — Classes / Socials | its Eventbrite organizer page (`eventbrite_organizer`). Salsa and bachata nights (a class, then social dancing) go to Classes; board games, language exchanges, karaoke and parties to Socials. |
 | Holiday markets — City | `SEASONAL_BY_HAND` in `scrape.py` (Grand Marché de Noël, Village de Noël at Atwater; dates from mtl.org). Multi-day entries show under "Ongoing". |
 
 **Not included: Jeudis du MAC** (macm.org sits behind Cloudflare's bot check), **Heures ouvrables** (Linktree refuses requests from GitHub's servers), **Vidéographe** (its program loads from a data service that refuses automated requests), **Supersystème** (a graphic design studio's portfolio, not a venue), **Aire Commune.** Its site has no dated events, and its Tixr page blocks automated access.
