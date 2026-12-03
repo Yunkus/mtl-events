@@ -5,11 +5,97 @@ X-WR-CALNAME:Montreal Classes
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
+SUMMARY:Introduction to basketry – Making a large shopping basket @ Les 
+ Affûtés
+DTSTART;TZID=America/Montreal:20261203T090000
+DTEND;TZID=America/Montreal:20261203T130000
+DTSTAMP:20261203T024532Z
+UID:7452fa9ba9495a1ba2de@mtl-events
+DESCRIPTION:Les Affûtés\n$129 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/basketry/introduction-to-basketry-making-a-large-shopping-basket/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/basketry/introduction-to-baske
+ try-making-a-large-shopping-basket/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Building a gypsum wall @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261203T100000
+DTEND;TZID=America/Montreal:20261203T130000
+DTSTAMP:20261203T024532Z
+UID:281d09d0410a1957a5ef@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/building-a-gypsum-wall/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/building-a-gypsum-w
+ all/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Learning how to use the essential DIY tools @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261203T180000
+DTEND;TZID=America/Montreal:20261203T210000
+DTSTAMP:20261203T024532Z
+UID:0d14022745ac19dabd01@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/knowing-how-to-use-essential-diy-tools/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/knowing-how-to-use-
+ essential-diy-tools/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make a leather belt @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261203T180000
+DTEND;TZID=America/Montreal:20261203T210000
+DTSTAMP:20261203T024532Z
+UID:2c51e0b507e98c22d006@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/crafts/making-a-leather-belt/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/making-a-leather-belt/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pastry workshop – Mastering the art of viennoiserie: Croissant\,
+  chocolatine and raisin bread @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T090000
+DTEND;TZID=America/Montreal:20261204T110000
+DTSTAMP:20261203T024532Z
+UID:cf1d162d608048d41365@mtl-events
+DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/formation-patisserie-mastering-viennoiserie-croissant-chocola
+ tine-raisin-bread/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/formation-patisserie-m
+ astering-viennoiserie-croissant-chocolatine-raisin-bread/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Create a solid perfume to suit you @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T090000
+DTEND;TZID=America/Montreal:20261204T120000
+DTSTAMP:20261203T024532Z
+UID:ae156e29767fb41caf20@mtl-events
+DESCRIPTION:Les Affûtés\n$95 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cosmetic/create-solid-perfume/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cosmetic/create-solid-perfume/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:How to properly insulate your home (without breaking the bank) @ L
+ es Affûtés
+DTSTART;TZID=America/Montreal:20261204T100000
+DTEND;TZID=America/Montreal:20261204T130000
+DTSTAMP:20261203T024532Z
+UID:8a022d9079f59d96243a@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/how-to-properly-insulate-home/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/how-to-properly-ins
+ ulate-home/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Midi Chic Express: Choux de Bruxelles au bacon fumé et fromage bl
  eu @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261204T120000
 DTEND;TZID=America/Montreal:20261204T130000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:ad29fb673e06a2201550@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$50\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/2471/30min-de-cours-de-cuisine-30-min-de-degustation-1h-de-plais
@@ -19,10 +105,148 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/2471/30min-de-cours-de-
  cuisine-30-min-de-degustation-1h-de-plaisir/63306
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Introduction to pattern reading @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T140000
+DTEND;TZID=America/Montreal:20261204T170000
+DTSTAMP:20261203T024532Z
+UID:b9556ca5be7a101d25fc@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/needle-fabric/introduction-to-pattern-making-reading-and-adapting-a-se
+ wing-pattern/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/needle-fabric/introduction-to-
+ pattern-making-reading-and-adapting-a-sewing-pattern/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to welding – Making a creative sculpture @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261204T140000
+DTEND;TZID=America/Montreal:20261204T170000
+DTSTAMP:20261203T024532Z
+UID:7e7750e5c8ba48ed336c@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/introduction-welding-creative-sculpture/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/introduction-welding-
+ creative-sculpture/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to mosaic – Create your own mirror @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T140000
+DTEND;TZID=America/Montreal:20261204T170000
+DTSTAMP:20261203T024532Z
+UID:9a2e018f1109083c3b6e@mtl-events
+DESCRIPTION:Les Affûtés\n$85 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/initiation-mosaic-create-mirror/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/initiation-mosaic-creat
+ e-mirror/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to dot painting for a relaxing\, zen moment @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261204T140000
+DTEND;TZID=America/Montreal:20261204T170000
+DTSTAMP:20261203T024532Z
+UID:d8ad3bb0660fb76a3373@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/decorative-art/introduction-to-dot-painting-for-a-relaxing-zen-moment/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/decorative-art/introduction-to
+ -dot-painting-for-a-relaxing-zen-moment/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Learn how to repair your clothes @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T180000
+DTEND;TZID=America/Montreal:20261204T210000
+DTSTAMP:20261203T024532Z
+UID:974b92141eec2c4cda8b@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/learn-how-to-repair-your-clothes/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/learn-how-to-repair-y
+ our-clothes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:How to repair dry walls like a professional @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T180000
+DTEND;TZID=America/Montreal:20261204T210000
+DTSTAMP:20261203T024532Z
+UID:201cc4af8553f215eb82@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/repair-dry-walls-like-professional/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/repair-dry-walls-li
+ ke-professional/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make a wooden Christmas tree @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T180000
+DTEND;TZID=America/Montreal:20261204T210000
+DTSTAMP:20261203T024532Z
+UID:d78843aafa0c0938bc3e@mtl-events
+DESCRIPTION:Les Affûtés\n$139 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/seasonal-christmas/make-wooden-christmas-tree/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/seasonal-christmas/make-wooden
+ -christmas-tree/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to mosaic – making a trivet @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T180000
+DTEND;TZID=America/Montreal:20261204T210000
+DTSTAMP:20261203T024532Z
+UID:c09a9635b2eba5a84e38@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/introduction-to-mosaic-making-trivet/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/introduction-to-mosaic-
+ making-trivet/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bagel making – Mastering a Montreal classic and cream cheese @ L
+ es Affûtés
+DTSTART;TZID=America/Montreal:20261204T180000
+DTEND;TZID=America/Montreal:20261204T210000
+DTSTAMP:20261203T024532Z
+UID:f9bb519a6cc4145171cc@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/bagel-making-cream-cheese/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/bagel-making-cream-che
+ ese/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to gold leaf gilding – Make a frame or Christmas or
+ naments @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261204T180000
+DTEND;TZID=America/Montreal:20261204T213000
+DTSTAMP:20261203T024532Z
+UID:9e130f31fac1335fcb29@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/decorative-art/introduction-to-gold-leaf-gilding-create-a-gold-leaf-pi
+ cture-frame/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/decorative-art/introduction-to
+ -gold-leaf-gilding-create-a-gold-leaf-picture-frame/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own sled @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261205T090000
+DTEND;TZID=America/Montreal:20261205T130000
+DTSTAMP:20261203T024532Z
+UID:c95b15d639522f087392@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/seasonal-winter/carpentry-gliding-make-your-sled/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/seasonal-winter/carpentry-glid
+ ing-make-your-sled/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Pâtisserie: Biscuit roulé chocolat @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T093000
 DTEND;TZID=America/Montreal:20261205T123000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:d23db993acf1d8f4ee12@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/15940/apprendre-a-faire-vos-buchettes-de-noel/62913
@@ -35,7 +259,7 @@ SUMMARY:FREE · Atelier création de nid (complet / sold out) @ Other city
   venues
 DTSTART;TZID=America/Montreal:20261205T100000
 DTEND;TZID=America/Montreal:20261205T110000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:ddfacd9ea7cdc9f8c884@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/atelie
  r-creation-de-nid-121239
@@ -43,10 +267,74 @@ LOCATION:Centre Sanaaq
 URL:https://montreal.ca/evenements/atelier-creation-de-nid-121239
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Introduction to interior design: Matching colors and materials @ L
+ es Affûtés
+DTSTART;TZID=America/Montreal:20261205T100000
+DTEND;TZID=America/Montreal:20261205T130000
+DTSTAMP:20261203T024532Z
+UID:35c5970170609b47dc8c@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/introduction-to-interior-design-the-layouts/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/renovation/introduction-to-int
+ erior-design-the-layouts/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own wooden serving tray @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261205T100000
+DTEND;TZID=America/Montreal:20261205T130000
+DTSTAMP:20261203T024532Z
+UID:2d63ca45f278cc6cda90@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/woodworking/make-your-wooden-serving-tray/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/woodworking/make-your-wooden-s
+ erving-tray/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mastering lacto-fermentation – How to make your own ketchup\, ki
+ mchi and fermented carrots? @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261205T100000
+DTEND;TZID=America/Montreal:20261205T130000
+DTSTAMP:20261203T024532Z
+UID:fc2e46b1191de9cd75dc@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/introduction-lacto-fermentation-making-own-ketchup-kimchi-ferm
+ ented-carrots/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/introduction-lacto-fer
+ mentation-making-own-ketchup-kimchi-fermented-carrots/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Creative pyrography – Make your own Christmas decorations @ Les 
+ Affûtés
+DTSTART;TZID=America/Montreal:20261205T100000
+DTEND;TZID=America/Montreal:20261205T130000
+DTSTAMP:20261203T024532Z
+UID:2d458f0967fa1eca63fd@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/creative-pyrography-make-your-own-christmas-decorations/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/creative-pyrography-mak
+ e-your-own-christmas-decorations/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Understanding how to alter a garment @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261205T100000
+DTEND;TZID=America/Montreal:20261205T130000
+DTSTAMP:20261203T024532Z
+UID:07abac5e5776ae62a933@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/repair/understanding-alter-garment/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/repair/understanding-alter-gar
+ ment/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:100% Terroir: Pina Tropicale @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T120000
 DTEND;TZID=America/Montreal:20261205T140000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:62c41152e31b8163fb7e@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20036/100-terroir-avec-la-distillerie-blue-pearl/63070
@@ -59,7 +347,7 @@ SUMMARY:FREE · Atelier de confection de couronne de Noël @ Other city ve
  nues
 DTSTART;TZID=America/Montreal:20261205T130000
 DTEND;TZID=America/Montreal:20261205T153000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:b6724db457192ee6518d@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/atelie
  r-de-confection-de-couronne-de-noel-121720
@@ -72,7 +360,7 @@ SUMMARY:Les Fameux Tapas Chics: Beignet passion\, ananas caramélisé au r
  hum\, sucre glace @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T140000
 DTEND;TZID=America/Montreal:20261205T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:431a102d907df0b75057@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20732/un-verre-de-vin-ou-de-bulles-offert/63245
@@ -81,10 +369,63 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/20732/un-verre-de-vin-o
  u-de-bulles-offert/63245
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Making your own pizza: Kneading\, baking\, proofing\, sauce @ Les 
+ Affûtés
+DTSTART;TZID=America/Montreal:20261205T140000
+DTEND;TZID=America/Montreal:20261205T173000
+DTSTAMP:20261203T024532Z
+UID:fbe7db12f04cd8da3dd5@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/cooking-homemade-pizza-making-dough-and-tomato-sauce/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-homemade-pizza
+ -making-dough-and-tomato-sauce/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Master recipes for sweet and savoury scones – Make your own mapl
+ e butter @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261205T140000
+DTEND;TZID=America/Montreal:20261205T170000
+DTSTAMP:20261203T024532Z
+UID:9a5c8fedf5eeea725758@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/master-recipes-sweet-savoury-scones-make-maple-butter/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/master-recipes-sweet-s
+ avoury-scones-make-maple-butter/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Understanding how to use and maintain a sewing machine @ Les Affû
+ tés
+DTSTART;TZID=America/Montreal:20261205T140000
+DTEND;TZID=America/Montreal:20261205T170000
+DTSTAMP:20261203T024532Z
+UID:17775277c11adac47fed@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/repair/understanding-how-use-maintain-sewing-machine/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/repair/understanding-how-use-m
+ aintain-sewing-machine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Upholstery course – Master the essential techniques for your pro
+ ject @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261205T140000
+DTEND;TZID=America/Montreal:20261205T170000
+DTSTAMP:20261203T024532Z
+UID:85198d8c0c91fb35336f@mtl-events
+DESCRIPTION:Les Affûtés\n$259 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/crafts/upholstery-course-master-the-essential-techniques-for-your-pro
+ ject/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/upholstery-course-maste
+ r-the-essential-techniques-for-your-project/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:100% Terroir: Pina Tropicale @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T150000
 DTEND;TZID=America/Montreal:20261205T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:60193a0a9d7bdb6c765f@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20036/100-terroir-avec-la-distillerie-blue-pearl/63072
@@ -96,7 +437,7 @@ BEGIN:VEVENT
 SUMMARY:Samedi Daiquiri !!: Tropicana Mood ! @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T153000
 DTEND;TZID=America/Montreal:20261205T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:052e379dc31ef12042e3@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$55\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20214/le-samedi-cest-cocktail-party-au-rhum/63106
@@ -108,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:Atelier De Danse Waacking: Nubian Néné @ 100Lux
 DTSTART;TZID=America/Montreal:20261205T160000
 DTEND;TZID=America/Montreal:20261205T173000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:f4f5a320b3ef613dc87d@mtl-events
 DESCRIPTION:100Lux\nhttps://www.rave.ca/en/event/57505/
 LOCATION:100Lux
@@ -118,7 +459,7 @@ BEGIN:VEVENT
 SUMMARY:100% Terroir: Pina Tropicale @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T180000
 DTEND;TZID=America/Montreal:20261205T200000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:c3efe72b9b9b310e8870@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20036/100-terroir-avec-la-distillerie-blue-pearl/63074
@@ -132,7 +473,7 @@ SUMMARY:Produit D'Exception À L'Honneur !: Brioche fondante à la vanille
  teliers & Saveurs
 DTSTART;TZID=America/Montreal:20261205T180000
 DTEND;TZID=America/Montreal:20261205T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:c9b6de67fb533017ce23@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$165\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20929/le-foie-gras-cuisinez-ce-merveilleux-produit-dans-un-deli
@@ -143,11 +484,38 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/20929/le-foie-gras-cuis
  ec-3-verres-de-vin/62951
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Discover the flavors of Vietnam through Phở soup (Tonkinese) @ L
+ es Affûtés
+DTSTART;TZID=America/Montreal:20261205T180000
+DTEND;TZID=America/Montreal:20261205T213000
+DTSTAMP:20261203T024532Z
+UID:a9dcf4b5a1f934611901@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/discover-the-flavors-of-vietnam-through-pho-soup-tonkinese/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/discover-the-flavors-o
+ f-vietnam-through-pho-soup-tonkinese/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bakery workshop – Mastering the art of bread-making: kneading\, 
+ shaping and fermentation @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261206T090000
+DTEND;TZID=America/Montreal:20261206T110000
+DTSTAMP:20261203T024532Z
+UID:1d09809cb9c29f03e09b@mtl-events
+DESCRIPTION:Les Affûtés\n$209 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/bakery-training-mastering-bread-making-kneading-shaping-ferme
+ ntation/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/bakery-training-master
+ ing-bread-making-kneading-shaping-fermentation/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Pâtisserie: Macarons Noix de coco\, ganache chocolat noir @ At
  eliers & Saveurs
 DTSTART;TZID=America/Montreal:20261206T093000
 DTEND;TZID=America/Montreal:20261206T123000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:a909e550c99a56eab4b2@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$105\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/15049/les-macarons-pour-emporter/63027
@@ -156,11 +524,62 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/15049/les-macarons-pour
  -emporter/63027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Woodturning training – Turning a bowl and a soup plate @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261206T100000
+DTEND;TZID=America/Montreal:20261206T163000
+DTSTAMP:20261203T024532Z
+UID:74f3462b978b1ad1733f@mtl-events
+DESCRIPTION:Les Affûtés\n$219 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/wood-lathe/woodturning-training-turning-bowl-plate/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/wood-lathe/woodturning-trainin
+ g-turning-bowl-plate/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training – How to make your own butcher’s block from end grain
+  wood @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261206T100000
+DTEND;TZID=America/Montreal:20261206T120000
+DTSTAMP:20261203T024532Z
+UID:85e005177abbdd5951c2@mtl-events
+DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/woodworking/training-make-your-butchers-block-end-grain-wood/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/woodworking/training-make-your
+ -butchers-block-end-grain-wood/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own solid wood frames @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261206T140000
+DTEND;TZID=America/Montreal:20261206T170000
+DTSTAMP:20261203T024532Z
+UID:0d93277414f12bc368f8@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-your-own-solid-wood-frames/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/make-your-own-solid-w
+ ood-frames/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mastering the art of preservation: Making jams\, jellies and syrup
+ s @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261206T140000
+DTEND;TZID=America/Montreal:20261206T170000
+DTSTAMP:20261203T024532Z
+UID:02ff74c8a9fe8b3eaa67@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/mastering-art-preservation-making-jams-jellies-syrups/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/mastering-art-preserva
+ tion-making-jams-jellies-syrups/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Les Cocktails Classiques Historiques !: Pornstar Martini @ Atelier
  s & Saveurs
 DTSTART;TZID=America/Montreal:20261206T143000
 DTEND;TZID=America/Montreal:20261206T163000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:c158e078b68fe3bfa391@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$70\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/21693/les-cocktails-classiques-3-cocktails-historiques/63076
@@ -173,7 +592,7 @@ SUMMARY:Le Menu Gourmand: Financier\, crème citron\, rosace de meringue b
  rulée\, zestes de citron @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261206T153000
 DTEND;TZID=America/Montreal:20261206T183000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:f9372e946d8aba82afe5@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/23360/laissez-vous-entrainer-dans-lunivers-de-votre-chef-et-rea
@@ -189,7 +608,7 @@ SUMMARY:Produit D'Exception À L'Honneur !: Pain perdu au jasmin\, sauce c
  s & Saveurs
 DTSTART;TZID=America/Montreal:20261206T180000
 DTEND;TZID=America/Montreal:20261206T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:e70265abbc57cf51595d@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$120\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21108/le-canard-cuisinez-ce-merveilleux-produit-dans-un-delicie
@@ -203,7 +622,7 @@ SUMMARY:Collection Voyage: Voyage en ESPAGNE et au PORTUGAL ! @ Ateliers &
   Saveurs
 DTSTART;TZID=America/Montreal:20261206T180000
 DTEND;TZID=America/Montreal:20261206T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:fcd7b3413d599a58a48e@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$95\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/6148/voyage-en-espagne-et-au-portugal/63038
@@ -212,11 +631,196 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/6148/voyage-en-espagne-
  et-au-portugal/63038
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Plan and prepare your meals for the week – (Meal Prep) @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261206T180000
+DTEND;TZID=America/Montreal:20261206T210000
+DTSTAMP:20261203T024532Z
+UID:df6d98de529dbf548e3f@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/meal-prep/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/meal-prep/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vietnamese cuisine – Cooking classic dishes: fresh spring rolls
+ \, Bò Bún\, and Bánh Mì @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261206T180000
+DTEND;TZID=America/Montreal:20261206T210000
+DTSTAMP:20261203T024532Z
+UID:cf35340fc7cde397f93b@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/vietnamese-cuisine-cooking-classic-dishes-fresh-spring-rolls-b
+ o-bun-and-banh-mi/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/vietnamese-cuisine-coo
+ king-classic-dishes-fresh-spring-rolls-bo-bun-and-banh-mi/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tiling like a pro @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T100000
+DTEND;TZID=America/Montreal:20261207T130000
+DTSTAMP:20261203T024532Z
+UID:0276a1df51df4230e9eb@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/renovation/tiling-like-a-pros/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/tiling-like-a-pros/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Asian cooking techniques: making dumplings and gyozas @ Les Affût
+ és
+DTSTART;TZID=America/Montreal:20261207T100000
+DTEND;TZID=America/Montreal:20261207T130000
+DTSTAMP:20261203T024532Z
+UID:c92eb7d5fc53055510a3@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/cooking-making-dumplings-gyozas/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-making-dumplin
+ gs-gyozas/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sewing stretch fabrics without stretching your patience @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261207T100000
+DTEND;TZID=America/Montreal:20261207T130000
+DTSTAMP:20261203T024532Z
+UID:b38f3d99b320b865c8fd@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/needle-fabric/sewing-stretch-fabrics/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/needle-fabric/sewing-stretch-f
+ abrics/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to interior design: optimization of spaces @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261207T140000
+DTEND;TZID=America/Montreal:20261207T170000
+DTSTAMP:20261203T024532Z
+UID:c5b22678a20ef0c830fc@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/introduction-interior-design-optimization-spaces/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/renovation/introduction-interi
+ or-design-optimization-spaces/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Understanding how to use and maintain a sewing machine @ Les Affû
+ tés
+DTSTART;TZID=America/Montreal:20261207T140000
+DTEND;TZID=America/Montreal:20261207T170000
+DTSTAMP:20261203T024532Z
+UID:9fd0933e5b3ff55b7069@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/repair/understanding-how-use-maintain-sewing-machine/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/repair/understanding-how-use-m
+ aintain-sewing-machine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Formulate your personalized facial care routine @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T140000
+DTEND;TZID=America/Montreal:20261207T170000
+DTSTAMP:20261203T024532Z
+UID:aff07f2f1db728c35a81@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cosmetic/facial-care-routine/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cosmetic/facial-care-routine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to sushi: Making maki\, nigiri and california rolls @
+  Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T143000
+DTEND;TZID=America/Montreal:20261207T173000
+DTSTAMP:20261203T024532Z
+UID:16955a3e207b33a1f0f0@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/cooking-make-sushi-like-a-chef/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-make-sushi-lik
+ e-a-chef/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to making your own soap @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T180000
+DTEND;TZID=America/Montreal:20261207T210000
+DTSTAMP:20261203T024532Z
+UID:02fe3b925e68d05b94cc@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-your-own-soap/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/make-your-own-soap/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Learn to paint interior walls @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T180000
+DTEND;TZID=America/Montreal:20261207T210000
+DTSTAMP:20261203T024532Z
+UID:6ac10b826713b55e456d@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/learn-to-paint-interior-walls/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/renovation/learn-to-paint-inte
+ rior-walls/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Creating a terrarium of cacti and succulents @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T180000
+DTEND;TZID=America/Montreal:20261207T210000
+DTSTAMP:20261203T024532Z
+UID:b43bde7b6a15db1074f8@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/horticulture/creating-a-terrarium-of-cacti-and-succulents/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/horticulture/creating-a-terrar
+ ium-of-cacti-and-succulents/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Discover welding by making a steel candlestick @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T180000
+DTEND;TZID=America/Montreal:20261207T210000
+DTSTAMP:20261203T024532Z
+UID:271ca69207979df048e5@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/welding/discover-welding-candlestick/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/welding/discover-welding-candl
+ estick/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training – Discover the world of papermaking – Make your own m
+ old and deckle\, and handmade paper @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T180000
+DTEND;TZID=America/Montreal:20261207T200000
+DTSTAMP:20261203T024532Z
+UID:b8a4ce1b23ebb54cbeb6@mtl-events
+DESCRIPTION:Les Affûtés\n$189 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/circular/training-papermaking-mold-deckle-handmade-paper/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/training-papermaking-
+ mold-deckle-handmade-paper/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Building a miniature house: a Christmas special @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261207T180000
+DTEND;TZID=America/Montreal:20261207T210000
+DTSTAMP:20261203T024532Z
+UID:57ee430e3ccc339b930b@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/building-a-miniature-house/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/building-a-miniature-
+ house/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Atelier culinaire pour personnes aînées @ Other city ven
  ues
 DTSTART;TZID=America/Montreal:20261208T100000
 DTEND;TZID=America/Montreal:20261208T130000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:ee7fbe5c1ed25afa0ae2@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/atelie
  r-culinaire-pour-personnes-ainees-118076
@@ -225,11 +829,23 @@ URL:https://montreal.ca/evenements/atelier-culinaire-pour-personnes-ainees
  -118076
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Building a gypsum wall @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T100000
+DTEND;TZID=America/Montreal:20261208T130000
+DTSTAMP:20261203T024532Z
+UID:db1674441f380d23bbd8@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/building-a-gypsum-wall/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/building-a-gypsum-w
+ all/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Atelier d'écriture : le chocolat comme déclencheur d'emp
  athie et d'écriture @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261208T101500
 DTEND;TZID=America/Montreal:20261208T120000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:c926fdfd0d02028f884f@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-le-chocolat-comme-declencheur-dempathie-et-decriture
@@ -239,11 +855,147 @@ URL:https://montreal.ca/evenements/atelier-decriture-le-chocolat-comme-dec
  lencheur-dempathie-et-decriture-119777
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:How to repair dry walls like a professional @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T140000
+DTEND;TZID=America/Montreal:20261208T170000
+DTSTAMP:20261203T024532Z
+UID:ad03b4d2c9f495a806f5@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/repair-dry-walls-like-professional/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/repair-dry-walls-li
+ ke-professional/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Learn how to restore wooden furniture @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T140000
+DTEND;TZID=America/Montreal:20261208T170000
+DTSTAMP:20261203T024532Z
+UID:b82a951309eb397a7937@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/restore-wooden-furniture-finishing-products/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/restore-wooden-furn
+ iture-finishing-products/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own handmade candles @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T180000
+DTEND;TZID=America/Montreal:20261208T210000
+DTSTAMP:20261203T024532Z
+UID:933ac00c0d7a9ab658ed@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-handmade-candles/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/make-handmade-candles
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Create your entryway shelf in solid wood @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T180000
+DTEND;TZID=America/Montreal:20261208T213000
+DTSTAMP:20261203T024532Z
+UID:eb02ec54f202e7b8638f@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/create-entryway-shelf-solid-wood/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/create-entryway-shelf
+ -solid-wood/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Canning: learning to preserve food (pickling\, sterilization\, can
+ ning) @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T180000
+DTEND;TZID=America/Montreal:20261208T210000
+DTSTAMP:20261203T024532Z
+UID:b4a3e34d212094be1bae@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/cooking-learning-preserve-food-canning/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-learning-prese
+ rve-food-canning/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lebanese cooking technique: Taouk chicken\, dips\, and zaatar chip
+ s @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T180000
+DTEND;TZID=America/Montreal:20261208T210000
+DTSTAMP:20261203T024532Z
+UID:1ce5426b48a0c96d7748@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/lebanese-cooking/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/lebanese-cooking/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sew the fleece of your dreams @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261208T180000
+DTEND;TZID=America/Montreal:20261208T220000
+DTSTAMP:20261203T024532Z
+UID:c3dc4da423c4101c19c4@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/sewing/sew-the-fleece/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/sewing/sew-the-fleece/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soap making level 2 – (re)discovering ancestral soaps @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261209T100000
+DTEND;TZID=America/Montreal:20261209T130000
+DTSTAMP:20261203T024532Z
+UID:8780ac6af9013a1eb7d1@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/soap-making-level-2-discovering-ancestral-soaps/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/soap-making-level-2-d
+ iscovering-ancestral-soaps/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making a solid wood articulated mobile @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T130000
+DTEND;TZID=America/Montreal:20261209T160000
+DTSTAMP:20261203T024532Z
+UID:58cf1110a8ea4882fa98@mtl-events
+DESCRIPTION:Les Affûtés\n$95 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/woodworking/making-a-solid-wood-articulated-mobile/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/woodworking/making-a-solid-woo
+ d-articulated-mobile/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making a textured silver ring @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T133000
+DTEND;TZID=America/Montreal:20261209T170000
+DTSTAMP:20261203T024532Z
+UID:bdbf1ea9923f20107fcf@mtl-events
+DESCRIPTION:Les Affûtés\n$149 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/crafts/initiation-a-la-joaillerie-make-a-customizable-textured-ring-i
+ n-sterling-silver/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/initiation-a-la-joaille
+ rie-make-a-customizable-textured-ring-in-sterling-silver/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cooking with Québec products: Mushrooms and forest berries\, pudd
+ ing cake @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T133000
+DTEND;TZID=America/Montreal:20261209T163000
+DTSTAMP:20261203T024532Z
+UID:0e8048c54ce877060e3e@mtl-events
+DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/cooking-quebec-products-mushrooms-forest-berries-pudding-cake
+ /
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-quebec-product
+ s-mushrooms-forest-berries-pudding-cake/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Atelier d'écriture (adultes) @ Bibliothèques de Montréa
  l
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T190000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:9a2659256851eacc6f2f@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-adultes-117499
@@ -251,11 +1003,107 @@ LOCATION:Bibliothèque de Côte-des-Neiges
 URL:https://montreal.ca/evenements/atelier-decriture-adultes-117499
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Carving level I – Sculpting your spoon @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T180000
+DTEND;TZID=America/Montreal:20261209T213000
+DTSTAMP:20261203T024532Z
+UID:fd1ec78995a7625caee8@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hair care – make your own duo of solid shampoo and conditioner @
+  Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T180000
+DTEND;TZID=America/Montreal:20261209T210000
+DTSTAMP:20261203T024532Z
+UID:501c01c6dcfdb14d2c0b@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/hair-make-solid-shampoo-conditioner/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/hair-make-solid-shamp
+ oo-conditioner/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make a wooden Christmas tree @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T180000
+DTEND;TZID=America/Montreal:20261209T210000
+DTSTAMP:20261203T024532Z
+UID:e43d55911c5db17bd1ee@mtl-events
+DESCRIPTION:Les Affûtés\n$139 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/seasonal-christmas/make-wooden-christmas-tree/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/seasonal-christmas/make-wooden
+ -christmas-tree/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pâtisserie – Mastering the art of macaroons – Ganache\, macar
+ onage\, baking @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T180000
+DTEND;TZID=America/Montreal:20261209T213000
+DTSTAMP:20261203T024532Z
+UID:e5cabb7d6f3571850087@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/pastry-making-macarons/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/pastry-making-macarons
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making pretzels and stollen – Kneading\, fermenting and baking b
+ read @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T180000
+DTEND;TZID=America/Montreal:20261209T213000
+DTSTAMP:20261203T024532Z
+UID:0f91e3bd64221bec0940@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/cooking-making-pretzels-stollen/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-making-pretzel
+ s-stollen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Building a miniature house: a Christmas special @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261209T180000
+DTEND;TZID=America/Montreal:20261209T210000
+DTSTAMP:20261203T024532Z
+UID:134052481e3bd4666e1a@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/building-a-miniature-house/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/building-a-miniature-
+ house/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soiree Salsa - Cours & Social @ Petite Révolution
+DTSTART;TZID=America/Montreal:20261209T183000
+DTEND;TZID=America/Montreal:20261209T213000
+DTSTAMP:20261203T024532Z
+UID:a4bd6e63cbc649d6135d@mtl-events
+DESCRIPTION:Petite Révolution\n$10\nhttps://www.eventbrite.ca/e/soiree-sa
+ lsa-cours-social-tickets-1310356314009
+LOCATION:1245 Rue Saint-André
+URL:https://www.eventbrite.ca/e/soiree-salsa-cours-social-tickets-13103563
+ 14009
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to basketry – Making a basket pouch @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T090000
+DTEND;TZID=America/Montreal:20261210T123000
+DTSTAMP:20261203T024532Z
+UID:5a797872ba79681e07c5@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/basketry/introduction-to-basketry-making-basket-pouch/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/basketry/introduction-to-baske
+ try-making-basket-pouch/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Nourrir le cachalot : ateliers d’écriture créative (co
  mplet / sold out) @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261210T103000
 DTEND;TZID=America/Montreal:20261210T120000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:4a57e69b8e4fbb5a9e1e@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/nourrir-le-cachalot-ateliers-decriture-creative-115893
@@ -264,11 +1112,209 @@ URL:https://montreal.ca/evenements/nourrir-le-cachalot-ateliers-decriture-
  creative-115893
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Patisserie – Perfectly prepare classic pastries (chocolate mouss
+ e\, madeleine\, financier) @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T133000
+DTEND;TZID=America/Montreal:20261210T163000
+DTSTAMP:20261203T024532Z
+UID:a5cb9e3c5f26a6f89b66@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/making-chocolate-mousse-madeleine-financier-2/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/making-chocolate-mouss
+ e-madeleine-financier-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Become a sausage chef\, from grinder to smoker @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T133000
+DTEND;TZID=America/Montreal:20261210T170000
+DTSTAMP:20261203T024532Z
+UID:ba5267af5ebf4ef51b52@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/make-sausages-grinding-stuffing-smoking/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/make-sausages-grinding
+ -stuffing-smoking/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to basketry – Making a lunch basket @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T140000
+DTEND;TZID=America/Montreal:20261210T170000
+DTSTAMP:20261203T024532Z
+UID:7b8a68a2b674a8ed0216@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/basketry/introduction-basketry-making-lunch-basket/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/basketry/introduction-basketry
+ -making-lunch-basket/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wool felting – making a Christmas ornament @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T140000
+DTEND;TZID=America/Montreal:20261210T170000
+DTSTAMP:20261203T024532Z
+UID:becef6d7af1d6f44b2d6@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/wool-felting-making-a-christmas-ornament/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/wool-felting-making-a-c
+ hristmas-ornament/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to knitting (without forgetting stitches) @ Les Affû
+ tés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T210000
+DTSTAMP:20261203T024532Z
+UID:4cab5fc92c81655c9f8f@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/introduction-to-knitting/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/introduction-to-knittin
+ g/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to turning: Making a Soliflor @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T213000
+DTSTAMP:20261203T024532Z
+UID:20f7ae17f3abcc66c676@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/introduction-wood-turning-making-soliflor/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/introduction-wood-tur
+ ning-making-soliflor/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own solid wood plant stand @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T213000
+DTSTAMP:20261203T024532Z
+UID:f1154bc16f18375fbc08@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-solid-wood-plant-stand/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/make-solid-wood-plant
+ -stand/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The fundamentals of electrode welding @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T210000
+DTSTAMP:20261203T024532Z
+UID:e0aae42cdb2c48b30e79@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/welding/the-fundamentals-of-electrode-welding/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/welding/the-fundamentals-of-el
+ ectrode-welding/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cheese making: Mozzarella\, stracciatella and butter @ Les Affût
+ és
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T213000
+DTSTAMP:20261203T024532Z
+UID:f44a0535ffd99d51442a@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/cooking-cheese-making-stracciatella-burrata-and-butter/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-cheese-making-
+ stracciatella-burrata-and-butter/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Linocut – create your own gift wrap @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T213000
+DTSTAMP:20261203T024532Z
+UID:2d79f974237f82baa747@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/linocut-create-your-own-gift-wrap/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/linocut-create-your-o
+ wn-gift-wrap/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Propagating\, training\, and understanding the art of bonsai @ Les
+  Affûtés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T210000
+DTSTAMP:20261203T024532Z
+UID:f370546b6013aa2ac057@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/horticulture/propagating-training-and-understanding-the-art-of-bonsai
+ /
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/horticulture/propagating-train
+ ing-and-understanding-the-art-of-bonsai/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Screen printing from A to Z – Become self-sufficient and print y
+ our ideas @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261210T180000
+DTEND;TZID=America/Montreal:20261210T213000
+DTSTAMP:20261203T024532Z
+UID:dd6fd9f7c4ec2908652d@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/screen-printing-a-z/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/screen-printing-a-
+ z/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Decorate Your Cookies Like on TV @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T100000
+DTEND;TZID=America/Montreal:20261211T130000
+DTSTAMP:20261203T024532Z
+UID:994445d118a63d86b1b1@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/decorate-cookies/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/decorate-cookies/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sewing workshop – Sewing a hoodie @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T130000
+DTEND;TZID=America/Montreal:20261211T170000
+DTSTAMP:20261203T024532Z
+UID:b99cec1b779c87eff438@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/needle-fabric/sewing-workshop-sewing-a-hoodie/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/needle-fabric/sewing-workshop-
+ sewing-a-hoodie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making an adjustable sterling silver ring @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T133000
+DTEND;TZID=America/Montreal:20261211T163000
+DTSTAMP:20261203T024532Z
+UID:f90b88929ab5a43f75e8@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/crafts/introduction-jewelry-making-adjustable-sterling-silver-ring/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/introduction-jewelry-ma
+ king-adjustable-sterling-silver-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Discover plant and floral printing on fabric (eco-print) @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261211T133000
+DTEND;TZID=America/Montreal:20261211T170000
+DTSTAMP:20261203T024532Z
+UID:e3d089724457b8a0b06c@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/decorative-art/plant-floral-printing-fabric-eco-print/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/decorative-art/plant-floral-pr
+ inting-fabric-eco-print/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Atelier d’écriture optimiste @ Bibliothèques de Montr
  éal
 DTSTART;TZID=America/Montreal:20261211T140000
 DTEND;TZID=America/Montreal:20261211T153000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:51ac6e3ad784b979cca6@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-optimiste-117551
@@ -276,11 +1322,160 @@ LOCATION:Bibliothèque de Saint-Léonard
 URL:https://montreal.ca/evenements/atelier-decriture-optimiste-117551
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Create Your Own Holiday Yule Log – Rolled Sponge Cake\, Praline 
+ Crunch & Ganache @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T140000
+DTEND;TZID=America/Montreal:20261211T173000
+DTSTAMP:20261203T024532Z
+UID:68043cb7081098e3bfa7@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/making-own-yule-logs-ganache-glaze-decoration/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/making-own-yule-logs-g
+ anache-glaze-decoration/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Building a gypsum wall @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T140000
+DTEND;TZID=America/Montreal:20261211T170000
+DTSTAMP:20261203T024532Z
+UID:08b6de7c4f58866ed48e@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/building-a-gypsum-wall/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/building-a-gypsum-w
+ all/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Discover the world of Japanese tea and sweets: Mochi and Matcha @ 
+ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T140000
+DTEND;TZID=America/Montreal:20261211T170000
+DTSTAMP:20261203T024532Z
+UID:b1e49e87b6031288315e@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/mochi-and-matcha/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/mochi-and-matcha/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tiling like a pro @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T210000
+DTSTAMP:20261203T024532Z
+UID:35aef8e9e6ec05d59bc0@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/renovation/tiling-like-a-pros/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/tiling-like-a-pros/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to silkscreen printing and bookbinding – Making not
+ ebooks @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T213000
+DTSTAMP:20261203T024532Z
+UID:fa3dabb69a0516d9e05d@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/introduction-to-silkscreen-printing-and-bookbinding-making
+ -notebooks/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/introduction-to-si
+ lkscreen-printing-and-bookbinding-making-notebooks/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Discover knife sharpening @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T210000
+DTSTAMP:20261203T024532Z
+UID:e92dfcffdf888a68b3a3@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/discover-knife-sharpening/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/discover-knife-sharpeni
+ ng/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bodywork – Rust repair and finishing @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T210000
+DTSTAMP:20261203T024532Z
+UID:cedc38d7507ba6859839@mtl-events
+DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/welding/bodywork-rust-repair/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/welding/bodywork-rust-repair/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Woodlathe – Making a Christmas ornament @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T213000
+DTSTAMP:20261203T024532Z
+UID:245555e0832f50242d0e@mtl-events
+DESCRIPTION:Les Affûtés\n$85 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/seasonal-christmas/introduction-to-turning-making-christmas-ornament/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/seasonal-christmas/introductio
+ n-to-turning-making-christmas-ornament/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making a wall-mounted coat rack with retractable wooden hooks @ Le
+ s Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T210000
+DTSTAMP:20261203T024532Z
+UID:498927c8512525d09efc@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/circular/making-a-wall-mounted-coat-rack-with-retractable-wooden-hook
+ s/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/making-a-wall-mounted
+ -coat-rack-with-retractable-wooden-hooks/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Understanding how to alter a garment @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261211T180000
+DTEND;TZID=America/Montreal:20261211T210000
+DTSTAMP:20261203T024532Z
+UID:219919bc95c1b5bd93fb@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/repair/understanding-alter-garment/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/repair/understanding-alter-gar
+ ment/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bakery workshop – Mastering the art of bread-making: kneading\, 
+ shaping and fermentation @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T090000
+DTEND;TZID=America/Montreal:20261212T110000
+DTSTAMP:20261203T024532Z
+UID:b80d92f26a4043946ade@mtl-events
+DESCRIPTION:Les Affûtés\n$209 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/bakery-training-mastering-bread-making-kneading-shaping-ferme
+ ntation/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/bakery-training-master
+ ing-bread-making-kneading-shaping-fermentation/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Turning your fountain pen @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T093000
+DTEND;TZID=America/Montreal:20261212T130000
+DTSTAMP:20261203T024532Z
+UID:f8908768af531016673f@mtl-events
+DESCRIPTION:Les Affûtés\n$129 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/wood-lathe/twist-your-fountain-pen/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/wood-lathe/twist-your-fountain
+ -pen/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Ateliers de cartes de Noël à l'aquarelle @ Other city ve
  nues
 DTSTART;TZID=America/Montreal:20261212T100000
 DTEND;TZID=America/Montreal:20261212T133000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:326eaa2dc5879244d4c4@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/atelie
  rs-de-cartes-de-noel-laquarelle-116913
@@ -289,11 +1484,60 @@ URL:https://montreal.ca/evenements/ateliers-de-cartes-de-noel-laquarelle-1
  16913
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Anchor anything to a wall @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T100000
+DTEND;TZID=America/Montreal:20261212T130000
+DTSTAMP:20261203T024532Z
+UID:2b1cf0256c059fc061bc@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/anchor-anything-in-a-wall/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/renovation/anchor-anything-in-
+ a-wall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make a wooden Christmas tree @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T100000
+DTEND;TZID=America/Montreal:20261212T130000
+DTSTAMP:20261203T024532Z
+UID:3977f44dafb5612b1b29@mtl-events
+DESCRIPTION:Les Affûtés\n$139 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/seasonal-christmas/make-wooden-christmas-tree/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/seasonal-christmas/make-wooden
+ -christmas-tree/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pâtisserie – Mastering the art of macaroons – Ganache\, macar
+ onage\, baking @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T100000
+DTEND;TZID=America/Montreal:20261212T133000
+DTSTAMP:20261203T024532Z
+UID:1ab0e117a533491ff14e@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/pastry-making-macarons/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/pastry-making-macarons
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carving decorative plant propagators in solid wood @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T100000
+DTEND;TZID=America/Montreal:20261212T130000
+DTSTAMP:20261203T024532Z
+UID:d6f29d7b2b4526d1c92c@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/learn-to-carve-decorative-wooden-plant-propagators/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/learn-to-carve-decora
+ tive-wooden-plant-propagators/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chef\, Tu M'Inspires: Crème de tiramisu comme un vacherin\, fruit
  s et coulis de fruits rouges @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261212T103000
 DTEND;TZID=America/Montreal:20261212T130000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:f1d1fdf2243b2af09486@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$80\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/23401/un-midi-parfait-60-min-de-cours-de-cuisine-60-min-de-degus
@@ -307,7 +1551,7 @@ SUMMARY:FREE · Carnet 04 : Atelier de gravure avec Lucie Palombi @ Maison
  s de la culture
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T143000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:a3dd85433d9c4f391528@mtl-events
 DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ca
  rnet-04-atelier-de-gravure-avec-lucie-palombi-120408
@@ -320,7 +1564,7 @@ SUMMARY:FREE · Atelier d’écriture d’une lettre au Père Noël et dé
  coration de biscuits. @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T150000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:00f7d28ce927991707df@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-dune-lettre-au-pere-noel-et-decoration-de-biscuits-1
@@ -334,7 +1578,7 @@ SUMMARY:FREE · Entre trames : visite guidée et atelier créatif @ Other
  city venues
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T153000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:b72f33a4259cbfcdbe43@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/entre-
  trames-visite-guidee-et-atelier-creatif-122796
@@ -347,7 +1591,7 @@ SUMMARY:Les Fameux Tapas Chics: Halloumi grillé\, sauce vierge de tomates
   cerises à l'olive noire\, crème de poivron rouge @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:ca65b4df375755434016@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21527/un-verre-de-vin-ou-de-bulles-offert/63034
@@ -360,7 +1604,7 @@ SUMMARY:Les Fameux Tapas Chics: Brownie double chocolat et pacane\, carame
  l au beurre salé @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261212T140000
 DTEND;TZID=America/Montreal:20261212T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:963c0d157078e977fdd0@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/22294/un-verre-de-vin-ou-de-bulles-offert/63249
@@ -369,11 +1613,23 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/22294/un-verre-de-vin-o
  u-de-bulles-offert/63249
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Discover the mysteries of film photography @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T140000
+DTEND;TZID=America/Montreal:20261212T170000
+DTSTAMP:20261203T024532Z
+UID:99eee306c8477c07d98a@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/decouvre-les-mysteres-de-la-photo-argentique/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/decouvre-les-myste
+ res-de-la-photo-argentique/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Atelier d’écriture en anglais pour les jeunes @ Bibliot
  hèques de Montréal
 DTSTART;TZID=America/Montreal:20261212T150000
 DTEND;TZID=America/Montreal:20261212T160000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:6034ea704d6eb6f7bfa4@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-en-anglais-pour-les-jeunes-118439
@@ -385,7 +1641,7 @@ BEGIN:VEVENT
 SUMMARY:Samedi Daiquiri !!: Saveurs des iles... @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261212T153000
 DTEND;TZID=America/Montreal:20261212T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:45f61a0eae791582f33f@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$55\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20695/le-samedi-cest-cocktail-party-au-rhum/63107
@@ -394,10 +1650,49 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/20695/le-samedi-cest-co
  cktail-party-au-rhum/63107
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Learn beading techniques on a loom @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T180000
+DTEND;TZID=America/Montreal:20261212T210000
+DTSTAMP:20261203T024532Z
+UID:aa6064a238e4d3d4ba03@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/learn-beading-techniques-loom/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/learn-beading-technique
+ s-loom/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to gold leaf gilding – Make a frame or Christmas or
+ naments @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261212T180000
+DTEND;TZID=America/Montreal:20261212T213000
+DTSTAMP:20261203T024532Z
+UID:cd577674ab06720575e0@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/decorative-art/introduction-to-gold-leaf-gilding-create-a-gold-leaf-pi
+ cture-frame/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/decorative-art/introduction-to
+ -gold-leaf-gilding-create-a-gold-leaf-picture-frame/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festive Bakery Training – Discover the Art of Flavored Breads @ 
+ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T090000
+DTEND;TZID=America/Montreal:20261213T110000
+DTSTAMP:20261203T024532Z
+UID:2d80c54dfc30aef081a8@mtl-events
+DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/festive-bakery-flavored-breads-2/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/festive-bakery-flavore
+ d-breads-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Pâtisserie: Biscuit roulé chocolat @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261213T093000
 DTEND;TZID=America/Montreal:20261213T123000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:d6d2fcd41260de7cc973@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/15940/apprendre-a-faire-vos-buchettes-de-noel/63045
@@ -406,12 +1701,49 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/15940/apprendre-a-faire
  -vos-buchettes-de-noel/63045
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The art of espresso coffee and latte – Discover the secrets and 
+ techniques of barista craft @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T093000
+DTEND;TZID=America/Montreal:20261213T130000
+DTSTAMP:20261203T024532Z
+UID:7e70c13b43011331962d@mtl-events
+DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/introduction-to-the-art-of-espresso/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/introduction-to-the-ar
+ t-of-espresso/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wood training – Making your own adirondack chair @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T100000
+DTEND;TZID=America/Montreal:20261213T120000
+DTSTAMP:20261203T024532Z
+UID:a920f8eaf7167ed7f30f@mtl-events
+DESCRIPTION:Les Affûtés\n$239 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/woodworking/wood-training-making-adirondack-chair/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/woodworking/wood-training-maki
+ ng-adirondack-chair/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Labo-fûté – Woodturning lathe – Free project @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T100000
+DTEND;TZID=America/Montreal:20261213T130000
+DTSTAMP:20261203T024532Z
+UID:06ac39e83f0a9a1ed5cc@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/labs/labo-fute-woodturning-lathe-free-project/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/labs/labo-fute-woodturning-lat
+ he-free-project/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Les Fameux Tapas Chics: Carpaccio de saumon fumé minute\, aigrele
  tte au citron\, granola maison et vinaigrette à la mangue @ Ateliers & Sa
  veurs
 DTSTART;TZID=America/Montreal:20261213T113000
 DTEND;TZID=America/Montreal:20261213T143000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:51632bd2a3772559c1c6@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21608/un-verre-de-vin-ou-de-bulles-offert/63251
@@ -420,11 +1752,23 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/21608/un-verre-de-vin-o
  u-de-bulles-offert/63251
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Welding – Making your own metal shelf @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T130000
+DTEND;TZID=America/Montreal:20261213T170000
+DTSTAMP:20261203T024532Z
+UID:3677af53d2e3e4030ba1@mtl-events
+DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/welding/welding-making-metal-shelf/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/welding/welding-making-metal-s
+ helf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cuisine Du Monde: Pouding Chômeur au sirop d’érable\, sorbet\,
   fruits rouges @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T170000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:a162c65aea9ee9247d09@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21599/tapas-chics-du-quebec/63047
@@ -433,10 +1777,48 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/21599/tapas-chics-du-qu
  ebec/63047
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Making a Japanese apron @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T140000
+DTEND;TZID=America/Montreal:20261213T170000
+DTSTAMP:20261203T024532Z
+UID:280be1f200fba0fc893f@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/sewing/making-japanese-apron/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/sewing/making-japanese-apron/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mastering lacto-fermentation – How to make your own ketchup\, ki
+ mchi and fermented carrots? @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T140000
+DTEND;TZID=America/Montreal:20261213T170000
+DTSTAMP:20261203T024532Z
+UID:16b3eae69271560298df@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/introduction-lacto-fermentation-making-own-ketchup-kimchi-ferm
+ ented-carrots/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/introduction-lacto-fer
+ mentation-making-own-ketchup-kimchi-fermented-carrots/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Learn how to illustrate characters and portraits using watercolors
+  and a pencil @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T140000
+DTEND;TZID=America/Montreal:20261213T170000
+DTSTAMP:20261203T024532Z
+UID:09ddf18bcd89cdc3ffa4@mtl-events
+DESCRIPTION:Les Affûtés\n$98 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/illustrate-characters-portraits-watercolors/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/illustrate-charact
+ ers-portraits-watercolors/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:100% Terroir: Lore vert @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261213T143000
 DTEND;TZID=America/Montreal:20261213T163000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:96cd111c836bbdb8797d@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/22400/100-terroir-avec-la-distillerie-lore-legends-de-levis/6308
@@ -450,7 +1832,7 @@ SUMMARY:Cuisine Du Monde: Crema Catalana\, zestes de citron\, cannelle\, c
  aramélisée au sucre roux @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261213T153000
 DTEND;TZID=America/Montreal:20261213T183000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:cb09f7d757477a39711b@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/13913/escapade-en-espagne-une-incontournable-cuisine-remplie-de
@@ -464,7 +1846,7 @@ SUMMARY:Menu Chic Et Accord Mets/Vins: Iles flottantes aux pralines roses
  \, caramel au beurre salé @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261213T180000
 DTEND;TZID=America/Montreal:20261213T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:21f65d2dddeb73c31e58@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$140\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20889/savourez-un-menu-en-3-services-chacun-accompagne-dun-vin-
@@ -479,7 +1861,7 @@ SUMMARY:L’Authenticité Du Fait Maison: Pizza toute garnie @ Ateliers &
  Saveurs
 DTSTART;TZID=America/Montreal:20261213T180000
 DTEND;TZID=America/Montreal:20261213T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:d6f1717d5a7ce915d244@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/23504/apprenez-a-faire-vos-pizzas-maison-un-verre-de-vin-ou-de-
@@ -489,11 +1871,100 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/23504/apprenez-a-faire-
  vos-pizzas-maison-un-verre-de-vin-ou-de-bulles-offert/63278
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Create Your Own Holiday Yule Log – Rolled Sponge Cake\, Praline 
+ Crunch & Ganache @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T180000
+DTEND;TZID=America/Montreal:20261213T213000
+DTSTAMP:20261203T024532Z
+UID:c92b580a38b35e7f494a@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/making-own-yule-logs-ganache-glaze-decoration/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/making-own-yule-logs-g
+ anache-glaze-decoration/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Have fun with glass mosaic tiles by creating a luminous decoration
+  @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261213T180000
+DTEND;TZID=America/Montreal:20261213T210000
+DTSTAMP:20261203T024532Z
+UID:d8f25a584c1639a931e1@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/glass-mosaic-luminous-decoration/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/glass-mosaic-luminous
+ -decoration/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Labo-Fûtés – Sewing – Free project @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T100000
+DTEND;TZID=America/Montreal:20261214T130000
+DTSTAMP:20261203T024532Z
+UID:7c67b7e9f8692d11d565@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/labs/labo-futes-sewing-free-project/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/labs/labo-futes-sewing-free-pr
+ oject/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making a textured silver ring @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T133000
+DTEND;TZID=America/Montreal:20261214T170000
+DTSTAMP:20261203T024532Z
+UID:79753759250da7b67ae4@mtl-events
+DESCRIPTION:Les Affûtés\n$149 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/crafts/initiation-a-la-joaillerie-make-a-customizable-textured-ring-i
+ n-sterling-silver/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/crafts/initiation-a-la-joaille
+ rie-make-a-customizable-textured-ring-in-sterling-silver/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to woodworking machines – Cutting with a bench saw 
+ @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T140000
+DTEND;TZID=America/Montreal:20261214T170000
+DTSTAMP:20261203T024532Z
+UID:8703dc6cf816344415ec@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/woodworking/course-sawbench-router-training/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/woodworking/course-sawbench-ro
+ uter-training/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to pattern reading @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T140000
+DTEND;TZID=America/Montreal:20261214T170000
+DTSTAMP:20261203T024532Z
+UID:abaa23262c8d20e5ee66@mtl-events
+DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/needle-fabric/introduction-to-pattern-making-reading-and-adapting-a-se
+ wing-pattern/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/needle-fabric/introduction-to-
+ pattern-making-reading-and-adapting-a-sewing-pattern/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mastering concrete – Everything you need to know about its prepa
+ ration\, uses\, and pouring @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T140000
+DTEND;TZID=America/Montreal:20261214T170000
+DTSTAMP:20261203T024532Z
+UID:8fd1dd3a61044adc067e@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/mastering-concrete/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/mastering-concrete/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le Menu Gourmand: Comme une omelette norvégienne\, chocolat\, van
  ille\, flambé Grand Marnier @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261214T180000
 DTEND;TZID=America/Montreal:20261214T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:1d135233ee9a80e7b70f@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19193/recevoir-comme-un-chef-a-la-maison-un-verre-de-bulles-off
@@ -507,7 +1978,7 @@ SUMMARY:Le Menu Gourmand: Choux de Bruxelles au bacon fumé et fromage ble
  u @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261214T180000
 DTEND;TZID=America/Montreal:20261214T210000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:bbb98468d6ce162a2a2a@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19734/recevoir-comme-un-chef-a-la-maison/63786
@@ -516,11 +1987,87 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/19734/recevoir-comme-un
  -chef-a-la-maison/63786
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:How to repair dry walls like a professional @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T210000
+DTSTAMP:20261203T024532Z
+UID:c698676c01c3fe7d9f3f@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/renovation/repair-dry-walls-like-professional/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/renovation/repair-dry-walls-li
+ ke-professional/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own sled @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T220000
+DTSTAMP:20261203T024532Z
+UID:02441ea98500c3302f99@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/seasonal-winter/carpentry-gliding-make-your-sled/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/seasonal-winter/carpentry-glid
+ ing-make-your-sled/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to horticulture – maintaining and repotting plants 
+ @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T210000
+DTSTAMP:20261203T024532Z
+UID:f5db511eec6f606ff9c9@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/introduction-horticulture-maintaining-houseplants/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/introduction-horticultu
+ re-maintaining-houseplants/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to welding – Making a creative sculpture @ Les Aff
+ ûtés
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T210000
+DTSTAMP:20261203T024532Z
+UID:f374e92ec538e14e0d74@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/introduction-welding-creative-sculpture/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/introduction-welding-
+ creative-sculpture/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making your own solid wood reading cabinet @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T220000
+DTSTAMP:20261203T024532Z
+UID:2c10e37407041dc7ed01@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/circular/making-solid-wood-reading-cabinet/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/making-solid-wood-rea
+ ding-cabinet/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Abstract painting – transforming chaos into a colorful work of a
+ rt @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T210000
+DTSTAMP:20261203T024532Z
+UID:c8f7321fe4eb9a4e829e@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/abstract-painting-transforming-chaos-into-a-colorful-work-
+ of-art/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/abstract-painting-
+ transforming-chaos-into-a-colorful-work-of-art/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Ateliers d’écriture autobiographique : Mémoire sensori
  elle @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261215T110000
 DTEND;TZID=America/Montreal:20261215T130000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:fe4e6bb2ce220517af12@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/ateliers-decriture-autobiographique-memoire-sensorielle-116672
@@ -529,10 +2076,48 @@ URL:https://montreal.ca/evenements/ateliers-decriture-autobiographique-mem
  oire-sensorielle-116672
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Pâtisserie – Mastering the art of macaroons – Ganache\, macar
+ onage\, baking @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T130000
+DTEND;TZID=America/Montreal:20261215T163000
+DTSTAMP:20261203T024532Z
+UID:01184bf185c6418ab8d3@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/pastry-making-macarons/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/pastry-making-macarons
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Create your entryway shelf in solid wood @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T140000
+DTEND;TZID=America/Montreal:20261215T173000
+DTSTAMP:20261203T024532Z
+UID:10be497ee85a5341d03c@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/create-entryway-shelf-solid-wood/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/create-entryway-shelf
+ -solid-wood/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Creative pyrography – Make your own Christmas decorations @ Les 
+ Affûtés
+DTSTART;TZID=America/Montreal:20261215T140000
+DTEND;TZID=America/Montreal:20261215T170000
+DTSTAMP:20261203T024532Z
+UID:59c97a69869297e7b002@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/creative-pyrography-make-your-own-christmas-decorations/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/crafts/creative-pyrography-mak
+ e-your-own-christmas-decorations/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:100% Terroir: Ça pique sur Cabot ... @ Ateliers & Saveurs
 DTSTART;TZID=America/Montreal:20261215T180000
 DTEND;TZID=America/Montreal:20261215T200000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:ac40814817e33809f8a6@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/17662/100-terroir-avec-la-distillerie-cirka/63136
@@ -541,14 +2126,250 @@ URL:https://www.ateliersetsaveurs.com/cours/detail/17662/100-terroir-avec-
  la-distillerie-cirka/63136
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Introduction to woodworking machines – Cutting\, drilling and sa
+ nding @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T210000
+DTSTAMP:20261203T024532Z
+UID:c00f27324fec79bea9bc@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/woodworking/wood-introduction-1-learning-woodworking-machines-cut-dril
+ l-sand/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/woodworking/wood-introduction-
+ 1-learning-woodworking-machines-cut-drill-sand/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Woodlathe – Making a Christmas ornament @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T213000
+DTSTAMP:20261203T024532Z
+UID:b681fec52df49cfb8963@mtl-events
+DESCRIPTION:Les Affûtés\n$85 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/seasonal-christmas/introduction-to-turning-making-christmas-ornament/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/seasonal-christmas/introductio
+ n-to-turning-making-christmas-ornament/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making homemade charcuterie: filet mignon\, terrine and sausage @ 
+ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T210000
+DTSTAMP:20261203T024532Z
+UID:e6a997b26f5408ddabd3@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-saus
+ age/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemad
+ e-charcuterie-filet-mignon-terrine-sausage/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Linocut – create your own gift wrap @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T213000
+DTSTAMP:20261203T024532Z
+UID:babc534a0bdc59e6cae0@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/linocut-create-your-own-gift-wrap/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/linocut-create-your-o
+ wn-gift-wrap/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portuguese cooking techniques: Pork and clams alentejana\, feijoad
+ a and pasteis de nata @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T213000
+DTSTAMP:20261203T024532Z
+UID:2eca8ea5d036c5d4e092@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/portuguese-cooking-techniques-pork-clams-alentejana-feijoada-
+ pasteis-de-nata/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cooking/portuguese-cooking-tec
+ hniques-pork-clams-alentejana-feijoada-pasteis-de-nata/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Create your own balms and oils to treat little aches and pains @ L
+ es Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T210000
+DTSTAMP:20261203T024532Z
+UID:9d5f23119746f049baf0@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cosmetic/balms-oils-herbalism/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cosmetic/balms-oils-herbalism/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Create your colorful and personalized earrings using polymer clay 
+ @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T210000
+DTSTAMP:20261203T024532Z
+UID:f884e3b64650804571f4@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/decorative-art/create-your-colorful-and-personalized-earrings-using-po
+ lymer-clay/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/decorative-art/create-your-col
+ orful-and-personalized-earrings-using-polymer-clay/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Screen printing from A to Z – Become self-sufficient and print y
+ our ideas @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T100000
+DTEND;TZID=America/Montreal:20261216T133000
+DTSTAMP:20261203T024532Z
+UID:862f831c0f52762fb061@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/screen-printing-a-z/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/screen-printing-a-
+ z/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring watercolor painting to immortalize travel memories @ Les
+  Affûtés
+DTSTART;TZID=America/Montreal:20261216T100000
+DTEND;TZID=America/Montreal:20261216T130000
+DTSTAMP:20261203T024532Z
+UID:7f5b4c12ccd319748ca0@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/graphic-art/watercolor-painting-travel-memories/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/graphic-art/watercolor-paintin
+ g-travel-memories/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make a cutting board @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T130000
+DTEND;TZID=America/Montreal:20261216T160000
+DTSTAMP:20261203T024532Z
+UID:ed30ec3e8522822780dd@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-a-cutting-board/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/circular/make-a-cutting-board/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crafting a brunch for a festive morning @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T140000
+DTEND;TZID=America/Montreal:20261216T170000
+DTSTAMP:20261203T024532Z
+UID:6e919bae0767c9238044@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cooking/brunch/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/brunch/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Atelier d'initiation au chocolat @ Other city venues
 DTSTART;TZID=America/Montreal:20261216T180000
 DTEND;TZID=America/Montreal:20261216T193000
-DTSTAMP:20261202T235435Z
+DTSTAMP:20261203T024532Z
 UID:91511f078e2705ca62ea@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/atelie
  r-dinitiation-au-chocolat-118605
 LOCATION:Centre Sanaaq
 URL:https://montreal.ca/evenements/atelier-dinitiation-au-chocolat-118605
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to making your own soap @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261203T024532Z
+UID:c265ab258949d2169a7c@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-your-own-soap/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/make-your-own-soap/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make your own solid wood frames @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261203T024532Z
+UID:aff020dddd766d84027b@mtl-events
+DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/make-your-own-solid-wood-frames/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/make-your-own-solid-w
+ ood-frames/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Introduction to epoxy resin – make 3 trinket dishes @ Les Affût
+ és
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261203T024532Z
+UID:38dcc53794d4b75346c7@mtl-events
+DESCRIPTION:Les Affûtés\n$95 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/crafts/introduction-epoxy-resin-make-trinket-dishes/
+LOCATION:Les Affûtés
+URL:https://www.les-affutes.ca/en/workshops/crafts/introduction-epoxy-resi
+ n-make-trinket-dishes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The fundamentals of electrode welding @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261203T024532Z
+UID:34aaddce24c4660d8e76@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/welding/the-fundamentals-of-electrode-welding/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/welding/the-fundamentals-of-el
+ ectrode-welding/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Indian cooking technique\, thali: Naan bread\, roasting and cold e
+ mulsion @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T213000
+DTSTAMP:20261203T024532Z
+UID:30900c81d75ac3b36a9d@mtl-events
+DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
+ hops/cooking/cooking-indian-cooking-technique-thali-naan-bread-roasting-co
+ ld-emulsion/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/cooking/cooking-indian-cooking
+ -technique-thali-naan-bread-roasting-cold-emulsion/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Making your own body creams and lotions @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261203T024532Z
+UID:a3e256c075f11d61bfbf@mtl-events
+DESCRIPTION:Les Affûtés\n$85 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/cosmetic/body-cream-lotion/
+LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
+URL:https://www.les-affutes.ca/en/workshops/cosmetic/body-cream-lotion/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Building a miniature house: a Christmas special @ Les Affûtés
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261203T024532Z
+UID:f04c3369a3b2446afbeb@mtl-events
+DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
+ ops/circular/building-a-miniature-house/
+LOCATION:Les Affûtés Village\, 1385 rue Ontario E
+URL:https://www.les-affutes.ca/en/workshops/circular/building-a-miniature-
+ house/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soiree Bachata @ Petite Révolution
+DTSTART;TZID=America/Montreal:20261220T170000
+DTEND;TZID=America/Montreal:20261220T200000
+DTSTAMP:20261203T024532Z
+UID:ecfd3dcbac85ba20f8db@mtl-events
+DESCRIPTION:Petite Révolution\n$13\nhttps://www.eventbrite.ca/e/soiree-ba
+ chata-tickets-1981361133487
+LOCATION:1245 Rue Saint-André
+URL:https://www.eventbrite.ca/e/soiree-bachata-tickets-1981361133487
 END:VEVENT
 END:VCALENDAR

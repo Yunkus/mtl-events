@@ -1,6 +1,10 @@
 {
 "1 Hotel Toronto": "2026-12-02",
 "100Lux": "2026-11-27",
+"1245 Rue Saint-André": [
+45.51603,
+-73.55707
+],
 "15 Ontario Street East": "2026-11-27",
 "2000 Av. Northcliffe, Montréal, QC H4A 3K5, Canada": [
 45.47345,
@@ -9,6 +13,14 @@
 "2023 boul. Saint-Laurent": [
 45.5117,
 -73.56722
+],
+"3509 Boul. Saint-Laurent": [
+45.51339,
+-73.57103
+],
+"3817 R. Saint-Denis": [
+45.51955,
+-73.57286
 ],
 "4 Origines (Pointe-St-Charles), 1304 Saint-Patrick St. Montreal QC": [
 45.48824,
@@ -485,6 +497,10 @@
 45.52343,
 -73.58311
 ],
+"Les Affûtés": [
+45.53092,
+-73.6104
+],
 "Les Sans Taverne, 1900 rue LeBer": "2026-11-27",
 "Location TBA": "2026-11-27",
 "Lord William Pub": [
@@ -503,6 +519,7 @@
 45.43341,
 -73.68952
 ],
+"M Montreal Hostel Bar": "2026-12-02",
 "MEM - Centre des mémoires montréalaises": "2026-11-26",
 "MTELUS, 59, rue Sainte-Catherine Est": [
 45.51061,
