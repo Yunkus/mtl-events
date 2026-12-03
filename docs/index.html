@@ -48,6 +48,13 @@
   }
   ::placeholder { color: var(--cloud-dim); }
   * { box-sizing: border-box; }
+  /* the glass arrow cursor (rim solid, centre see-through); hotspot at the tip. Text fields keep the I-beam. */
+  /* (a browser that can't read image-set here just shows its normal cursor) */
+  :root { --cur: image-set(url("cursor-32.png") 1x, url("cursor-64.png") 2x) 1 1, auto;
+          --cur-click: var(--cur); }
+  html, body { cursor: var(--cur); }
+  a, button, label, summary, select, [role="button"], [role="tab"], input[type=checkbox], input[type=date] { cursor: var(--cur-click); }
+  input[type=search], input[type=text], textarea { cursor: text; }
   body { margin: 0; color: var(--text); min-height: 100vh;
          background: radial-gradient(120% 60% at 50% 0%, rgba(255, 176, 0, .07), transparent 60%), var(--bg);
          font: 16px/1.45 var(--sans); }
@@ -67,7 +74,7 @@
   .brand > div { min-width: 0; flex: 1; }
   @media (max-width: 560px) { .logo { height: 64px; margin: -2px 0; } .wordmark { width: 100%; } }
   /* tap the logo and a soft ripple runs out from its centre: small swells that fade */
-  .logo { cursor: pointer; -webkit-tap-highlight-color: transparent; transform-origin: 50% 50%; }
+  .logo { cursor: var(--cur-click); -webkit-tap-highlight-color: transparent; transform-origin: 50% 50%; }
   .logo.jiggle { animation: jiggle .8s ease-in-out; }
   @keyframes jiggle {
     0%   { transform: scale(1, 1); }
@@ -82,13 +89,13 @@
   .meta { color: var(--muted); font-size: 14px; }
   .band .meta { color: var(--band-muted); }
   .btn { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 8px;
-         padding: 7px 12px; font: inherit; font-size: 13px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+         padding: 7px 12px; font: inherit; font-size: 13px; cursor: var(--cur-click); text-decoration: none; white-space: nowrap; }
   .btn.primary { background: linear-gradient(180deg, var(--amber), #f09a00); border-color: var(--amber-dark); color: var(--on-accent); font-weight: 600; }
   .band .btn.primary, .bar .btn.primary { background: linear-gradient(180deg, var(--amber), #f09a00); border-color: var(--amber-dark); color: var(--band-primary-text); }
   .band .btn:not(.primary), .bar .btn:not(.primary) { background: transparent; color: var(--band-text); border-color: var(--band-line); }
   .band .btn:not(.primary):hover, .bar .btn:not(.primary):hover { border-color: var(--band-text); }
   .tabs { display: flex; gap: 4px; margin: 18px 0 0; flex-wrap: wrap; }
-  .tab { border: 0; background: none; color: var(--band-muted); font: 400 16px/1.2 var(--serif); cursor: pointer; white-space: nowrap;
+  .tab { border: 0; background: none; color: var(--band-muted); font: 400 16px/1.2 var(--serif); cursor: var(--cur-click); white-space: nowrap;
          padding: 9px 12px; border-radius: 8px 8px 0 0; }
   .tab:hover { color: var(--band-text); }
   .tab[aria-selected="true"] { color: var(--amber); background: var(--bg); box-shadow: inset 0 2px 0 var(--amber); }   /* folder tab joining the page */
@@ -97,7 +104,7 @@
   .chips:empty { display: none; }
   /* venue chips: filled with a dark-amber edge when picked (then only picked ones show), faint outline otherwise */
   .chip { border: 1px solid var(--black-line); background: transparent; color: var(--muted); border-radius: 999px; padding: 4px 10px;
-          font: inherit; font-size: 13px; cursor: pointer; }
+          font: inherit; font-size: 13px; cursor: var(--cur-click); }
   .chip[aria-pressed="true"] { background: var(--chip); border-color: var(--amber-dark); color: var(--text); }
   .chip .n { font-weight: 400; margin-left: 4px; }
   .chip.bad { text-decoration: line-through; opacity: .55; }
@@ -130,7 +137,7 @@
   .ev.movie { grid-template-columns: 1fr; }
   .ev.on { background: var(--picked-row); }
   .ev time { font-variant-numeric: tabular-nums; color: var(--text); font-size: 15px; padding-top: 1px; }
-  .ev input[type=checkbox] { width: 18px; height: 18px; margin: 2px 0 0 2px; accent-color: var(--pick); cursor: pointer; }
+  .ev input[type=checkbox] { width: 18px; height: 18px; margin: 2px 0 0 2px; accent-color: var(--pick); cursor: var(--cur-click); }
   .ev .t { color: var(--text); text-decoration: none; font-weight: 600; }
   .ev a.t:hover { color: var(--accent-ink); }
   .ev .where { color: var(--muted); font-size: 14px; }
@@ -139,7 +146,7 @@
           color: var(--free); background: var(--free-bg); border-radius: 4px; padding: 1px 6px; }
   .times { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
   .times button { font: inherit; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--text); background: var(--surface);
-                  border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+                  border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: var(--cur-click); }
   .times button:hover { border-color: var(--accent); }
   .times button[aria-pressed="true"] { background: var(--chip-on); border-color: var(--chip-on); color: var(--chip-on-text); font-weight: 600; }
   .hint { color: var(--muted); font-size: 13px; margin-top: 4px; }
@@ -163,7 +170,7 @@
   .toast.show { opacity: 1; }
 
   /* ---- thumbnails on every row */
-  .ev { grid-template-columns: 26px 64px 1fr 64px; cursor: pointer; }
+  .ev { grid-template-columns: 26px 64px 1fr 64px; cursor: var(--cur-click); }
   .ev.wide { grid-template-columns: 26px 110px 1fr 64px; }
   .ev.movie { grid-template-columns: 1fr 48px; }
   .ev:hover { background: rgba(255, 255, 255, .025); }
@@ -172,7 +179,7 @@
            border: 1px solid var(--line); display: block; }
   .ev.movie .thumb { width: 48px; height: 70px; }
   .thumb.none { background: linear-gradient(135deg, var(--black-2), #1f1a12); }
-  .ev .t { cursor: pointer; }
+  .ev .t { cursor: var(--cur-click); }
   .badge { display: inline-block; vertical-align: 2px; margin-left: 6px; font-size: 11px; font-weight: 700; letter-spacing: .05em;
            border-radius: 4px; padding: 1px 6px; }
   .badge.new { color: var(--black); background: var(--amber); }
@@ -182,7 +189,7 @@
   .picks { margin-top: 22px; }
   .picks h2 { font: 700 19px/1.2 var(--sans); color: var(--amber); margin: 0 0 10px; }
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
-  .card { position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 5; cursor: pointer;
+  .card { position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 5; cursor: var(--cur-click);
           border: 1px solid var(--line); background: var(--surface); }
   .card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
   .card:hover img { transform: scale(1.04); }
@@ -215,7 +222,7 @@
   .dlisten { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 12px; font-size: 13px; color: var(--muted); }
   .dlisten a { color: var(--amber); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
   .dclose { position: absolute; top: 10px; right: 10px; z-index: 2; background: rgba(0,0,0,.7); color: var(--text);
-            border: 1px solid var(--line); border-radius: 999px; width: 34px; height: 34px; font-size: 18px; cursor: pointer; }
+            border: 1px solid var(--line); border-radius: 999px; width: 34px; height: 34px; font-size: 18px; cursor: var(--cur-click); }
 
   /* ---- no image (or it failed to load): amber-on-black art, picked by genre, with the venue's name */
   .art { position: relative; overflow: hidden; display: flex; align-items: flex-end; color: var(--cloud);
@@ -276,7 +283,7 @@
   /* ---- filters fold into one button (closed until tapped); it lists what's switched on */
   .filterbtn { display: flex; width: 100%; justify-content: space-between; align-items: center; margin: 14px 0 0;
                background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
-               padding: 10px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+               padding: 10px 12px; font: inherit; font-size: 14px; cursor: var(--cur-click); }
   .filterbtn .on.none { color: var(--muted); }
   .filterbtn .on { color: var(--amber); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: 10px; }
   .chips:not(.open) .chiprow { display: none; }
@@ -287,7 +294,7 @@
   .searchrow .search { margin: 0; flex: 1; min-width: 0; }
   @media (max-width: 640px) { .searchrow { margin-top: 8px; } }
   .seg { display: inline-flex; border: 1px solid var(--amber-dark); border-radius: 8px; overflow: hidden; flex: none; }
-  .seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px; padding: 8px 14px; cursor: pointer; }
+  .seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px; padding: 8px 14px; cursor: var(--cur-click); }
   .seg button + button { border-left: 1px solid var(--amber-dark); }
   .seg button[aria-pressed="true"] { background: var(--amber); color: var(--black); }
   #mapwrap { margin-top: 14px; }
@@ -313,7 +320,7 @@
   .mpop .msub { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
   .mpop .mday { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; margin: 8px 0 2px; }
   .mrow { display: block; width: 100%; text-align: left; border: 0; border-top: 1px solid var(--line); background: none;
-          color: var(--text); font: inherit; padding: 7px 0; cursor: pointer; }
+          color: var(--text); font: inherit; padding: 7px 0; cursor: var(--cur-click); }
   .mrow:hover .mt { color: var(--amber); }
   .mrow .mt { font-weight: 600; font-size: 14px; }
   .mrow .mm { color: var(--muted); font-size: 12px; }
