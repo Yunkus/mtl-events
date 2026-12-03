@@ -14,11 +14,15 @@ for _ in range(24):            # ~96px at full size: the rim stays solid
 inner = inner.filter(ImageFilter.GaussianBlur(6)).resize(im.size, Image.BICUBIC)
 # keep bright bits (highlights, bubbles, sparkles) solid even inside
 lum = im.convert("L").point(lambda v: 0 if v < 120 else min(255, (v - 120) * 3))
-CENTRE = 0.70                  # alpha of the see-through middle (1 = solid)
+CENTRE = 0.85                  # alpha of the see-through middle (1 = solid)
+AMBER, WARM = (255, 176, 0), 0.40   # how far the middle's colour moves toward the site's amber
 fade = inner.point(lambda v: int(255 - v * (1 - CENTRE)))          # 255 at the rim, ~107 in the middle
 keep = ImageChops.lighter(fade, lum)
 alpha = ImageChops.multiply(a, keep)
-out = im.copy(); out.putalpha(alpha)
+# warm the dark middle toward the site's amber (the rim keeps its own colours)
+amber = Image.new("RGB", im.size, AMBER)
+tint = Image.composite(Image.blend(im.convert("RGB"), amber, WARM), im.convert("RGB"), inner)
+out = tint.convert("RGBA"); out.putalpha(alpha)
 out = out.crop(out.getchannel("A").getbbox())
 print("cropped", out.size)
 w, h = out.size; side = max(w, h)
