@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05T13:28-05:00",
+ "generated": "2026-12-05T20:56-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 426
+   "count": 434
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 434
+   "count": 437
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -34,7 +34,7 @@
   "classical": {
    "title": "Montreal Classical",
    "feed": "classical.ics",
-   "count": 296
+   "count": 297
   },
   "city": {
    "title": "Montreal City",
@@ -44,7 +44,7 @@
   "classes": {
    "title": "Montreal Classes",
    "feed": "classes.ics",
-   "count": 204
+   "count": 197
   },
   "movies": {
    "title": "Montreal Film",
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 1,
+   "zero_streak": 2,
    "zero_alerted": false
   },
   "Casa del Popolo": {
@@ -87,17 +87,17 @@
   },
   "Vino Disco": {
    "ok": true,
-   "count": 7,
+   "count": 6,
    "tab": "music",
-   "last_count": 7,
+   "last_count": 6,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Bar Datcha": {
    "ok": true,
-   "count": 9,
+   "count": 8,
    "tab": "music",
-   "last_count": 9,
+   "last_count": 8,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -106,7 +106,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 17,
+   "zero_streak": 18,
    "zero_alerted": true
   },
   "Dièse Onze": {
@@ -119,9 +119,9 @@
   },
   "Bistro à Jojo": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "tab": "jazz",
-   "last_count": 36,
+   "last_count": 37,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -135,9 +135,9 @@
   },
   "Bootlegger": {
    "ok": true,
-   "count": 12,
+   "count": 13,
    "tab": "bars",
-   "last_count": 12,
+   "last_count": 13,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 17,
+   "zero_streak": 18,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -191,17 +191,17 @@
   },
   "Stereo": {
    "ok": true,
-   "count": 8,
+   "count": 7,
    "tab": "music",
-   "last_count": 8,
+   "last_count": 7,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Salon Daomé": {
    "ok": true,
-   "count": 11,
+   "count": 10,
    "tab": "music",
-   "last_count": 11,
+   "last_count": 10,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -239,9 +239,9 @@
   },
   "Laugh It Off": {
    "ok": true,
-   "count": 23,
+   "count": 24,
    "tab": "bars",
-   "last_count": 23,
+   "last_count": 24,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 87,
+   "zero_streak": 88,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,15 +290,15 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 40,
+   "zero_streak": 41,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 0,
+   "zero_streak": 1,
    "zero_alerted": false
   },
   "Quai des Brumes": {
@@ -319,9 +319,9 @@
   },
   "Blue Room": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "tab": "music",
-   "last_count": 4,
+   "last_count": 3,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 77,
+   "zero_streak": 78,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -338,7 +338,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 3,
+   "zero_streak": 4,
    "zero_alerted": false
   },
   "McCord After Hours": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -367,17 +367,17 @@
   },
   "Ateliers & Saveurs": {
    "ok": true,
-   "count": 33,
+   "count": 31,
    "tab": "classes",
-   "last_count": 33,
+   "last_count": 31,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Les Affûtés": {
    "ok": true,
-   "count": 152,
+   "count": 147,
    "tab": "classes",
-   "last_count": 152,
+   "last_count": 147,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -399,9 +399,9 @@
   },
   "Système": {
    "ok": true,
-   "count": 16,
+   "count": 15,
    "tab": "music",
-   "last_count": 16,
+   "last_count": 15,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -418,14 +418,14 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 87,
+   "zero_streak": 88,
    "zero_alerted": true
   },
   "Rave.ca": {
    "ok": true,
-   "count": 120,
+   "count": 129,
    "tab": "music",
-   "last_count": 120,
+   "last_count": 129,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 14,
+   "zero_streak": 15,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 23,
+   "zero_streak": 24,
    "zero_alerted": true
   },
   "La Récré": {
@@ -458,7 +458,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 17,
+   "zero_streak": 18,
    "zero_alerted": true
   },
   "Trivia Nights": {
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 77,
+   "zero_streak": 78,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -591,9 +591,9 @@
   },
   "Salle Bourgie": {
    "ok": true,
-   "count": 79,
+   "count": 80,
    "tab": "classical",
-   "last_count": 79,
+   "last_count": 80,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -704,29 +704,6 @@
    "added": ""
   },
   {
-   "source": "Quai des Brumes",
-   "title": "5@7 Cabaret folk",
-   "start": "2026-12-05T17:00:00-05:00",
-   "url": "https://quaidesbrumes.ca/evenements/57-cabaret-folk/",
-   "end": null,
-   "location": "Quai des Brumes, 4481 Saint-Denis",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Folk & Country"
-   ],
-   "image": "",
-   "lat": 45.52392,
-   "lng": -73.58251,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "2e6a5904287ac8e1368a",
-   "added": "2026-12-02"
-  },
-  {
    "source": "Kabinet",
    "title": "Devo B",
    "start": "2026-12-05T19:00:00-05:00",
@@ -813,31 +790,6 @@
    "added": ""
   },
   {
-   "source": "Vino Disco",
-   "title": "Groovy Castle & Friends (EXTENDED 6AM)",
-   "start": "2026-12-05T20:00:00-05:00",
-   "url": "https://ra.co/events/2594388",
-   "end": "2026-12-06T06:00:00-05:00",
-   "location": "Vino Disco",
-   "kind": "",
-   "free": false,
-   "price": "$15",
-   "price_lo": 15.0,
-   "genres": [
-    "House",
-    "Disco",
-    "Electronic"
-   ],
-   "image": "img/96e9d3fb4e16a9c6.webp",
-   "lat": 45.50915,
-   "lng": -73.56287,
-   "hood": "Quartier des spectacles",
-   "all_day": false,
-   "tab": "music",
-   "id": "4e79004ffbdc6a5456c7",
-   "added": ""
-  },
-  {
    "source": "Le Verre Bouteille",
    "title": "Les Madriers",
    "start": "2026-12-05T20:00:00-05:00",
@@ -906,6 +858,33 @@
    "id": "042255d055a86ef20e07",
    "about": "Casi Opeia + NPNP (Instrument Premiere) + YlangYlang ('Will to Love' Album\n\nLaunch)\n\nSaturday, December 5th\n\nDoors at 8pm / Show at 8:30pm\n\n$15, NOTAFLOF\n\nAt Error 403 (Text 613.447.6528 for address)\n\nSOURCE:\n\nmontreal.askapunk.net",
    "added": "2026-11-27"
+  },
+  {
+   "source": "Vino Disco",
+   "title": "Groovy Castle & Friends (EXTENDED 6AM)",
+   "start": "2026-12-05T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57592/",
+   "end": "2026-12-06T06:00:00-05:00",
+   "location": "Vino Disco, 1192 St Laurent Blvd",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "House",
+    "Disco",
+    "Electronic"
+   ],
+   "image": "",
+   "lat": 45.50915,
+   "lng": -73.56287,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "4ebfaee6cbecf0368eb2",
+   "about": "clubs",
+   "added": "2026-12-05"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -1004,50 +983,30 @@
   },
   {
    "source": "Ausgang Plaza",
-   "title": "DE LA HOUSE & BALLROOM4COMMUNITY présentent Amarji King, MOON, Ekitwanda & G MAKO",
+   "title": "De La House & Ballroom4community Présentent Amarji King, Moon, Ekitwanda & G Mako",
    "start": "2026-12-05T21:00:00-05:00",
-   "url": "https://ra.co/events/2584824",
+   "url": "https://www.rave.ca/en/event/57506/",
    "end": "2026-12-06T03:00:00-05:00",
-   "location": "Ausgang Plaza",
+   "location": "Ausgang Plaza, 6524 Rue St-Hubert",
    "kind": "",
-   "free": false,
-   "price": "$30",
-   "price_lo": 29.95,
+   "free": null,
+   "price": "",
+   "price_lo": null,
    "genres": [
     "House",
     "Electronic",
     "Dance"
    ],
-   "image": "img/7ffb67b690c0b790.webp",
+   "image": "",
    "lat": 45.53635,
    "lng": -73.60385,
    "hood": "Little Italy",
+   "via": "Rave.ca",
    "all_day": false,
    "tab": "music",
-   "id": "c85c36a39c2aa4c64cca",
+   "id": "1ec952b7b016fe263240",
    "about": "La basse à fond et une saupoudrée de crash, un party à la saveur de la scène underground de ballroom. Le line up de feu est garanti de vous faire bouger! Une seule mission partagée, garder le plancher de danse enflammé.\n\nClub sounds, ballroom beats et plus encore – venez vous libérer, danser et suer.\n\nDance party avec mini kiki ball dans la soirée!",
-   "added": ""
-  },
-  {
-   "source": "Quai des Brumes",
-   "title": "SLOCHE PIQUANTE – Sauce Piquante Soundsystem + Gioco + Maï",
-   "start": "2026-12-05T21:00:00-05:00",
-   "url": "https://quaidesbrumes.ca/evenements/sloche-piquante-sauce-piquante-soundsystem-gioco-mai/",
-   "end": null,
-   "location": "Quai des Brumes, 4481 Saint-Denis",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "",
-   "lat": 45.52392,
-   "lng": -73.58251,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "4aa85a38c7dbca7a45b8",
-   "added": "2026-12-02"
+   "added": "2026-12-05"
   },
   {
    "source": "Casa del Popolo",
@@ -1068,55 +1027,6 @@
    "all_day": false,
    "tab": "music",
    "id": "a9091e13faa9fca99454",
-   "added": ""
-  },
-  {
-   "source": "Bar Datcha",
-   "title": "CLASS OF 2095 - DJ Cinéma Quartier Latin, HEY: ALBERT, HALO, .ape, No Police",
-   "start": "2026-12-05T22:00:00-05:00",
-   "url": "https://ra.co/events/2584285",
-   "end": "2026-12-06T03:00:00-05:00",
-   "location": "Bar Datcha",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Afro & Latin",
-    "Electronic"
-   ],
-   "image": "img/d3deed28349c2b80.webp",
-   "lat": 45.52188,
-   "lng": -73.59365,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "1352a6f0ebe9b387db14",
-   "added": ""
-  },
-  {
-   "source": "Stereo",
-   "title": "Ferias x Turbo: DNA",
-   "start": "2026-12-05T22:00:00-05:00",
-   "url": "https://ra.co/events/2583372",
-   "end": "2026-12-06T22:00:00-05:00",
-   "location": "Stereo",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "House",
-    "Electronic"
-   ],
-   "image": "img/f50abc6490c8310d.webp",
-   "lat": 45.51594,
-   "lng": -73.55814,
-   "hood": "Village",
-   "all_day": false,
-   "tab": "music",
-   "id": "bc55b9f5a8a49bbbcb68",
-   "about": "a gr8big ferias x turbo family gathering to wind down the year.\n\n24 hours in one of the world’s most storied clubs.\n\ndecember 5 > 6.",
    "added": ""
   },
   {
@@ -1143,56 +1053,6 @@
    "added": ""
   },
   {
-   "source": "Blue Room",
-   "title": "Perpetual By: Underpulse",
-   "start": "2026-12-05T22:00:00-05:00",
-   "url": "https://ra.co/events/2596465",
-   "end": "2026-12-06T03:00:00-05:00",
-   "location": "Blue Room",
-   "kind": "",
-   "free": false,
-   "price": "$15",
-   "price_lo": 15.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/7d23018b104cf905.webp",
-   "lat": 45.51657,
-   "lng": -73.57904,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "3b436154f1a8efffacf1",
-   "about": "Underpulse Presents : Perpetual\n\nA sacred space for house\n\nSaturday, December 5 Blue Room\n\n- Chinamito opens the night\n\n- Duza, special guest.\n\n- Camilo closes.\n\nTwo from the roster, one guest\n\nHouse all night.\n\nTixs out soon !\n\nSee you at Blue",
-   "added": "2026-11-30"
-  },
-  {
-   "source": "Système",
-   "title": "Akpossoul, MINZI ROBERTA, Gone Deville",
-   "start": "2026-12-05T22:00:00-05:00",
-   "url": "https://ra.co/events/2584827",
-   "end": "2026-12-06T04:00:00-05:00",
-   "location": "Système",
-   "kind": "",
-   "free": false,
-   "price": "$20",
-   "price_lo": 19.91,
-   "genres": [
-    "House",
-    "Afro & Latin",
-    "Electronic"
-   ],
-   "image": "img/95b7cc7a299116bf.webp",
-   "lat": 45.54052,
-   "lng": -73.6125,
-   "hood": "Petite-Patrie",
-   "all_day": false,
-   "tab": "music",
-   "id": "043c55f6ee8e501c1917",
-   "about": "Une rencontre entre house, Afro House, Afro Tech et sonorités globales.\n\n3 univers singuliers réunis autour d’une même obsession : le dancefloor.\n\nDes grooves profonds et soulful d’Akpossoul, aux sélections éclectiques et immersives de Minzi, en passant par l’Afro Tech, la deep house et les textures mélodiques de Gone Deville, la soirée promet un voyage musical aussi organique qu’électronique.",
-   "added": ""
-  },
-  {
    "source": "Cabaret Berlin",
    "title": "Daddy",
    "start": "2026-12-05T22:00:00-05:00",
@@ -1214,6 +1074,54 @@
    "id": "457805cb742e066d7309",
    "about": "Daddy lance la saison des fêtes! Lutins sexy en prime 😘\n\nIan Jackman, Plastik Patrik en ouverture\n\nHouse, Disco, Gay anthems\n\nDaddy\n\nSamedi 5 décembre\n\nCabaret Berlin\n\n1982 Ste-Catherine Est\n\nPS Daddy aime tout le monde 🏳️‍🌈🏳️‍⚧️🤎\n\nvestiaire inc.",
    "added": "2026-11-27"
+  },
+  {
+   "source": "Blue Room",
+   "title": "Perpetual By: Underpulse",
+   "start": "2026-12-05T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57632/",
+   "end": "2026-12-06T03:00:00-05:00",
+   "location": "Blue Room, Bar Champs, 3956 Boul. Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "",
+   "lat": 45.51657,
+   "lng": -73.57904,
+   "hood": "Plateau",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "4f3918e702e43a98427c",
+   "about": "Underpulse Presents : Perpetual\n\nA sacred space for house\n\nSaturday, December 5 Blue Room\n\n- Chinamito opens the night\n\n- Duza, special guest.\n\n- Camilo closes.\n\nTwo from the roster, one guest\n\nHouse all night.\n\nTixs out soon !\n\nSee you at Blue",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Datcha",
+   "title": "CLASS OF 2095 - DJ Cinéma Quartier Latin, HEY: ALBERT, HALO, .ape, No Police",
+   "start": "2026-12-05T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57483/",
+   "end": "2026-12-06T03:00:00-05:00",
+   "location": "Datcha Music: Room 1: Albert (Canada, Ontario, Ottawa) Halo (USA, California, San Diego)",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Afro & Latin",
+    "Electronic"
+   ],
+   "image": "",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "b90aa387100ccd982a40",
+   "about": "concerts",
+   "added": "2026-12-05"
   },
   {
    "source": "Esc",
@@ -1265,28 +1173,76 @@
    "added": "2026-12-03"
   },
   {
-   "source": "Salon Daomé",
-   "title": "Luc Raymond, Soundshaper, Michael Terzian",
-   "start": "2026-12-05T22:30:00-05:00",
-   "url": "https://ra.co/events/2595074",
-   "end": "2026-12-06T05:00:00-05:00",
-   "location": "Salon Daomé",
+   "source": "Stereo",
+   "title": "Ferias X Turbo: DNA",
+   "start": "2026-12-05T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57475/",
+   "end": "2026-12-06T22:00:00-05:00",
+   "location": "Stereo, 858 Sainte-Catherine St E",
    "kind": "",
-   "free": false,
-   "price": "$13",
-   "price_lo": 13.0,
+   "free": null,
+   "price": "",
+   "price_lo": null,
    "genres": [
     "House",
     "Electronic"
    ],
-   "image": "img/a39540fce3baf26f.webp",
+   "image": "",
+   "lat": 45.51594,
+   "lng": -73.55814,
+   "hood": "Village",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "ec85ce9ebae81a69fb62",
+   "about": "a gr8big ferias x turbo family gathering to wind down the year.\n\n24 hours in one of the world’s most storied clubs.\n\ndecember 5 > 6.",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Système MTL",
+   "title": "Akpossoul, MINZI ROBERTA, Gone Deville",
+   "start": "2026-12-05T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57245/",
+   "end": "2026-12-06T04:00:00-05:00",
+   "location": "Système MTL, 7119 Rue St-Hubert",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "lat": 45.54052,
+   "lng": -73.6125,
+   "hood": "Petite-Patrie",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "389de889a77aed06a983",
+   "about": "Une rencontre entre house, Afro House, Afro Tech et sonorités globales.\n\n3 univers singuliers réunis autour d’une même obsession : le dancefloor.\n\nDes grooves profonds et soulful d’Akpossoul, aux sélections éclectiques et immersives de Minzi, en passant par l’Afro Tech, la deep house et les textures mélodiques de Gone Deville, la soirée promet un voyage musical aussi organique qu’électronique.",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Salon Daome",
+   "title": "Luc Raymond, Soundshaper, Michael Terzian",
+   "start": "2026-12-05T22:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/57603/",
+   "end": "2026-12-06T05:00:00-05:00",
+   "location": "Salon Daome, 141 Avenue du Mont-Royal E",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
    "lat": 45.52007,
    "lng": -73.58583,
    "hood": "Plateau",
+   "via": "Rave.ca",
    "all_day": false,
    "tab": "music",
-   "id": "27efc952fbd87c435b11",
-   "added": "2026-11-26"
+   "id": "7dee37c3c5b7f969e146",
+   "about": "clubs",
+   "added": "2026-12-05"
   },
   {
    "source": "Les Sans Taverne",
@@ -1956,6 +1912,26 @@
    "added": "2026-12-02"
   },
   {
+   "source": "World Creation Studio",
+   "title": "Final-bounce-V9-ft_Priori",
+   "start": "2026-12-09T18:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/57673/",
+   "end": "2026-12-09T22:30:00-05:00",
+   "location": "World Creation Studio",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "39ce84eab592e4b88787",
+   "about": "[EN]\n\nFor our December edition of final-bounce, we welcome Montréal producer and mixing engineer Priori (Francis Latreille) for a conversation exploring his creative process, approach to music production, and experiences working across solo and collaborative projects.",
+   "added": "2026-12-05"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "C-IMPACT/DJ DONINI/HOT HOUSE",
    "start": "2026-12-09T20:00:00-05:00",
@@ -2559,6 +2535,31 @@
    "tab": "music",
    "id": "1cf89707b14c418bdfe6",
    "added": ""
+  },
+  {
+   "source": "Rocket Science Room",
+   "title": "Leftfield Encounters 002",
+   "start": "2026-12-11T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57666/",
+   "end": "2026-12-11T23:59:00-05:00",
+   "location": "Rocket Science Room, 170 Rue Jean-Talon O #204",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.53259,
+   "lng": -73.61992,
+   "hood": "Little Italy",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "838a01ec68d1be79b521",
+   "about": "concerts",
+   "added": "2026-12-05"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -3370,6 +3371,29 @@
    "added": "2026-12-03"
   },
   {
+   "source": "Esc",
+   "title": "Lanorth X Esc",
+   "start": "2026-12-12T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57670/",
+   "end": "2026-12-13T06:00:00-05:00",
+   "location": "Esc, 2023 St Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "lat": 45.50888,
+   "lng": -73.68752,
+   "hood": "Saint-Laurent",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "8d9e31d92b68a6d0b163",
+   "about": "SATURDAY DECEMBER 12. AT ESC\n\nVJ: EZUR\n\n*ESC, 2023 st-laurent, H2X 2T3, Montreal, QC\n\n18+ ONLY\n\nRSVP ON ESC APP\n\nFULL BAR INSIDE - EXTENDED BAR HOURS\n\nBig thanks to Pabst Canada for sponsoring our event",
+   "added": "2026-12-05"
+  },
+  {
    "source": "Le Ministère",
    "title": "Dubwise Meeting #10: Yarra Sound Invites Dan I, Imperial Sound Army (It)",
    "start": "2026-12-12T22:00:00-05:00",
@@ -3417,7 +3441,7 @@
   },
   {
    "source": "NWHR",
-   "title": "Arder: Markus Suckut",
+   "title": "NWHR INVITES: Markus Suckut (DE), Dylan Cherry, Manolow",
    "start": "2026-12-12T22:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57071/",
    "end": "2026-12-13T08:00:00-05:00",
@@ -3784,6 +3808,27 @@
    "tab": "music",
    "id": "22678e216b9148efa2a2",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Quai des Brumes",
+   "title": "Kallisto",
+   "start": "2026-12-13T21:00:00-05:00",
+   "url": "https://quaidesbrumes.ca/evenements/kallisto-4/",
+   "end": null,
+   "location": "Quai des Brumes, 4481 Saint-Denis",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "lat": 45.52392,
+   "lng": -73.58251,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "music",
+   "id": "a38648a11ddb29d4e70d",
+   "added": "2026-12-05"
   },
   {
    "source": "Turbo Haüs",
@@ -5541,6 +5586,31 @@
    "added": ""
   },
   {
+   "source": "Quai Des Brumes",
+   "title": "Kon-Fusion Alex Paquette",
+   "start": "2026-12-26T21:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57664/",
+   "end": null,
+   "location": "Quai Des Brumes, 4481 St-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$5",
+   "price_lo": 5.0,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.52392,
+   "lng": -73.58251,
+   "hood": "Plateau",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "451b6557b9a7c3d3e4fb",
+   "about": "Portes: 20h\n\nShow: 21h\n\n---\n\nLe 26 décembre dès 21 h, venez boucler l'année en beauté au Quai des Brumes !\n\nPour cette soirée explosive, le collectif montréalais Kon-Fusion unit ses\n\nrythmes cumbia, ska et punk au « reggae nordique » festif et engagé d'Alex\n\nPaquette. Danse, cuivres endiablés et solidarité seront au rendez-vous !\n\nEn prime, obtenez 5 $ de rabais à la porte en apportant un jouet qui sera remis…",
+   "added": "2026-12-05"
+  },
+  {
    "source": "Blue Room",
    "title": "OSMOSIS VOL.1",
    "start": "2026-12-26T22:00:00-05:00",
@@ -5586,6 +5656,29 @@
    "tab": "music",
    "id": "cf8949839b18bd37cf29",
    "added": ""
+  },
+  {
+   "source": "NWHR",
+   "title": "NWHR Speakeasy",
+   "start": "2026-12-26T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57669/",
+   "end": "2026-12-27T06:00:00-05:00",
+   "location": "NWHR, 1055 St Laurent Blvd",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "lat": 45.50843,
+   "lng": -73.56008,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "0d8bdd908fdf11da8a08",
+   "about": "NO PICTURES, NO VIDEOS. Violation of this rule will result in immediate expulsion without warning.\n\n+++++++++++++++…",
+   "added": "2026-12-05"
   },
   {
    "source": "Salon Daomé",
@@ -6039,6 +6132,31 @@
    "added": "2026-12-03"
   },
   {
+   "source": "Théâtre Paradoxe",
+   "title": "Cirque De Boudoir Presents: CARNAVALESQUE New Year's Eve 2027",
+   "start": "2026-12-31T21:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57671/",
+   "end": "2027-01-01T03:00:00-05:00",
+   "location": "Théâtre Paradoxe, 5959 Bd Monk",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Holiday Season"
+   ],
+   "image": "",
+   "lat": 45.45878,
+   "lng": -73.59667,
+   "hood": "Côte-Saint-Paul",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "5e837bbf15325201d02c",
+   "about": "Montreal's Most Provocative New Year's Eve Circus Party in a gorgeous CHURCH venue!\n\nMontreal's Most Provocative Thematic New Year's Eve Celebration is Cirque De Boudoir's: CARNAVALESQUE 2027!\n\nHappening in our stunning CHURCH venue (Theatre Paradoxe), this is THE New Year's Eve event not too miss!",
+   "added": "2026-12-05"
+  },
+  {
    "source": "SAT",
    "title": "SAT NYE 2026 (ALL NIGHT)",
    "start": "2026-12-31T22:00:00-05:00",
@@ -6159,6 +6277,54 @@
    "id": "1124e6c6d9c224bb15dc",
    "about": "a ferias new year.\n\nmusique par famille + amis.",
    "added": ""
+  },
+  {
+   "source": "Rave.ca",
+   "title": "Nye - Homeby6 Rave",
+   "start": "2026-12-31T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57674/",
+   "end": "2027-01-01T06:00:00-05:00",
+   "location": "Location TBA",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "204de7539d8b3be150ea",
+   "about": "HOMEBY6 NEW YEAR'S EVE RAVE\n\nDECEMBER 31\n\n10-06AM\n\n2DANCEFLOOR &+\n\n(BASEMENT)\n\nMIETTE\n\nESME\n\nOSSIFER\n\nNASTYGLOSS\n\n(GALLERY)\n\nMINZI ROBERTA\n\nG L O W Z I\n\nDJ HERMANO\n\n18+\n\nEVERYONE IS WELCOMED\n\nRESPECT IS MANDATORY\n\nALL SALES ARE FINAL\n\nLUV\n\nHB6",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Bâtiment 7",
+   "title": "⧖⧗✧ Nouvel An - BSX - NYE 2027 ✧⧗⧖",
+   "start": "2026-12-31T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57675/",
+   "end": "2027-01-01T06:00:00-05:00",
+   "location": "Bâtiment 7, 1900 Rue le Ber",
+   "kind": "",
+   "free": false,
+   "price": "$35–50",
+   "price_lo": 35.0,
+   "genres": [
+    "Live Music",
+    "Holiday Season"
+   ],
+   "image": "",
+   "lat": 45.48102,
+   "lng": -73.55232,
+   "hood": "Pointe-Saint-Charles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "c0932897a3e476cc4fd2",
+   "about": "(English below)\n\nBASSIX SOUND SYSTEM PRÉSENTE:\n\nNOUVEL AN BASSIX 2027\n\nInvités:\n\nDARK ROOM COLLECTIVE\n\nDINZY\n\nBassix Crew:\n\nPROPAGANJA\n\nSNOWPHISH\n\nPYROTRICH\n\nSASQ\n\nSEQUEL\n\nVisuels par:\n\nNULL:VOID…",
+   "added": "2026-12-05"
   },
   {
    "source": "Entrepôts Dominion",
@@ -6534,6 +6700,27 @@
    "tab": "music",
    "id": "15d7566aa682a05369d4",
    "added": ""
+  },
+  {
+   "source": "Quai des Brumes",
+   "title": "Rachel Dara + Loche Nisse Monster + Niivi",
+   "start": "2027-01-09T21:00:00-05:00",
+   "url": "https://quaidesbrumes.ca/evenements/rachel-dara-loche-nisse-monster-niivi-2/",
+   "end": null,
+   "location": "Quai des Brumes, 4481 Saint-Denis",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "lat": 45.52392,
+   "lng": -73.58251,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "music",
+   "id": "b17b13d5123efb216d25",
+   "added": "2026-12-05"
   },
   {
    "source": "SAT",
@@ -11417,6 +11604,31 @@
    "added": "2026-12-02"
   },
   {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-06T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-07T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "0cabcd154efc4d6e9dba",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-12-05"
+  },
+  {
    "source": "Brutopia",
    "title": "Open Mic with FUZION",
    "start": "2026-12-06T22:00:00-05:00",
@@ -13494,31 +13706,6 @@
    "added": ""
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-11T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-12T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "3d807e8741391dc467ec",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-29"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-11T21:00:00-05:00",
@@ -14028,6 +14215,31 @@
    "tab": "bars",
    "id": "7c7b1931ef1837c30eab",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-13T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-14T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "5cb456ddda6a7b38f66c",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-12-05"
   },
   {
    "source": "Brutopia",
@@ -16084,31 +16296,6 @@
    "added": ""
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-18T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-19T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "fa5974cce4e868a8a02a",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-29"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-18T21:00:00-05:00",
@@ -16594,6 +16781,31 @@
    "tab": "bars",
    "id": "0cf43007a749b322209a",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-20T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-21T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "ba688dad916d14b41b58",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-12-05"
   },
   {
    "source": "Brutopia",
@@ -18650,31 +18862,6 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Bootlegger",
-   "title": "Friday & Saturday DJ Nights",
-   "start": "2026-12-25T21:00:00-05:00",
-   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
-   "end": "2026-12-26T02:00:00-05:00",
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/0db915462424798a.webp",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "9711cc65a8e8fb05ab7d",
-   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
-   "added": "2026-11-29"
-  },
-  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Le Date Karaoke",
    "start": "2026-12-25T21:00:00-05:00",
@@ -18783,6 +18970,31 @@
    "tab": "bars",
    "id": "95274115522716d27157",
    "added": "2026-11-29"
+  },
+  {
+   "source": "Bistro à Jojo",
+   "title": "Mick Martel",
+   "start": "2026-12-26T17:00:00-05:00",
+   "url": "",
+   "end": "2026-12-26T21:00:00-05:00",
+   "location": "Bistro à Jojo, 1627 rue St-Denis",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.51589,
+   "lng": -73.56645,
+   "hood": "Quartier Latin",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "fe4f59683ceaa758ebd2",
+   "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
+   "added": "2026-12-05"
   },
   {
    "source": "Jam-In",
@@ -19088,6 +19300,31 @@
    "tab": "bars",
    "id": "804476ad6ae85f71bc35",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Bootlegger",
+   "title": "Friday & Saturday DJ Nights",
+   "start": "2026-12-27T21:00:00-05:00",
+   "url": "https://barbootlegger.com/event/friday-saturday-dj-nights-at-bootlegger/",
+   "end": "2026-12-28T02:00:00-05:00",
+   "location": "Bootlegger, 3481 boul. Saint-Laurent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/0db915462424798a.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "66365a619bf13854bc02",
+   "about": "DJ nights every Friday and Saturday from 9 PM at Bootlegger on the Plateau Mont-Royal. Free entry, guest DJs, signature cocktails and food.",
+   "added": "2026-12-05"
   },
   {
    "source": "Brutopia",
@@ -21324,6 +21561,30 @@
    "tab": "bars",
    "id": "0134bf4dbe76063659fd",
    "added": "2026-12-04"
+  },
+  {
+   "source": "Laugh It Off",
+   "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
+   "start": "2027-02-03T20:00:00-05:00",
+   "url": "https://www.eventbrite.ca/e/wednesday-night-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-2003265394722",
+   "end": "2027-02-03T21:30:00-05:00",
+   "location": "Lord William Pub",
+   "kind": "",
+   "free": false,
+   "price": "$8–14",
+   "price_lo": 7.66,
+   "genres": [
+    "Comedy"
+   ],
+   "image": "img/ca53140060bd1360.webp",
+   "lat": 45.48691,
+   "lng": -73.56703,
+   "hood": "Griffintown",
+   "group": "Open Mic",
+   "all_day": false,
+   "tab": "bars",
+   "id": "df07126c6256058259b0",
+   "added": "2026-12-05"
   },
   {
    "source": "La Part des Anges",
@@ -23691,7 +23952,7 @@
   },
   {
    "source": "Fais-moi l'art",
-   "title": "Peinture Afro-Hivernal: All My Niggas Abstract (AMNA) — Malcom Odd",
+   "title": "All my niggas abstract — Malcom Odd",
    "start": "2026-12-04",
    "url": "https://www.faismoilart.org/en-cours",
    "end": "2026-12-19",
@@ -30421,6 +30682,28 @@
   },
   {
    "source": "Salle Bourgie",
+   "title": "Pierre-Mercure Festival: Centenary Pierre Mercure on the Screen",
+   "start": "2027-02-20T14:00:00-05:00",
+   "url": "https://www.mbam.qc.ca/en/activities/pierre-mercure-festival-centenary-pierre-mercure-on-the-screen/",
+   "end": null,
+   "location": "Bourgie Hall, 1339 rue Sherbrooke O",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/e4dd284c0ba54772.webp",
+   "lat": 45.4987,
+   "lng": -73.5789,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "93394d8fa3edbc1a141f",
+   "about": "In the 1950s and 1960s Mercure made remarkable contributions to Radio-Canada television service. The Cinéma du Musée presents an exclusive screening of two episodes of L’Heure du concert: Maurice Ravel’s lyric fantasy L’Enfant et les sortilèges and R. Murray Schafer’s opera Toi/Loving.",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Salle Bourgie",
    "title": "Mercure Remix",
    "start": "2027-02-21T14:30:00-05:00",
    "url": "https://www.mbam.qc.ca/en/activities/mercure-remix/",
@@ -34715,27 +34998,6 @@
    "added": ""
   },
   {
-   "source": "Other city venues",
-   "title": "Créer une courte bande dessinée",
-   "start": "2026-12-05T15:00:00-05:00",
-   "url": "https://montreal.ca/evenements/creer-une-courte-bande-dessinee-97096",
-   "end": "2026-12-05T16:00:00-05:00",
-   "location": "Benny Fab",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/0ae8994de84ef843.webp",
-   "all_day": false,
-   "tab": "city",
-   "id": "5bfee1863c8802565ab0",
-   "about": "Plongez dans l'univers de la bande dessinée!",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Maisons de la culture",
    "title": "Archipel - L’Illusion, Théâtre de marionnettes",
    "start": "2026-12-05T15:00:00-05:00",
@@ -34758,6 +35020,27 @@
    "id": "8969c605090a09e68316",
    "about": "Venez voir une pièce de théâtre cosmique, qui vous emmènera à la découverte d'êtres fabuleux!",
    "added": ""
+  },
+  {
+   "source": "Other city venues",
+   "title": "Créer une courte bande dessinée",
+   "start": "2026-12-05T15:00:00-05:00",
+   "url": "https://montreal.ca/evenements/creer-une-courte-bande-dessinee-97096",
+   "end": "2026-12-05T16:00:00-05:00",
+   "location": "Benny Fab",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/0ae8994de84ef843.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "5bfee1863c8802565ab0",
+   "about": "Plongez dans l'univers de la bande dessinée!",
+   "added": "2026-11-26"
   },
   {
    "source": "Maisons de la culture",
@@ -35001,6 +35284,31 @@
   },
   {
    "source": "Maisons de la culture",
+   "title": "Célébrations 30e saison - Quatuor Molinari",
+   "start": "2026-12-06T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/celebrations-30e-saison-quatuor-molinari-119480",
+   "end": "2026-12-06T15:30:00-05:00",
+   "location": "Maison de la culture du Plateau-Mont-Royal",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Classical & Choral",
+    "Live Music"
+   ],
+   "image": "img/8f94505e6b9c2690.webp",
+   "lat": 45.52488,
+   "lng": -73.58246,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "city",
+   "id": "5e5fffe4dcde8ae9a4f9",
+   "about": "Retrouvez le Quatuor Molinari pour cette répétition publique du concert qui soulignera la 30 e saison d'activités du quatuor.",
+   "added": ""
+  },
+  {
+   "source": "Maisons de la culture",
    "title": "Visite guidée de l'exposition Revoir et relire avec Mimi et Jeanne d'Ève K Tremblay",
    "start": "2026-12-06T14:00:00-05:00",
    "url": "https://montreal.ca/evenements/visite-guidee-de-lexposition-revoir-et-relire-avec-mimi-et-jeanne-deve-k-tremblay-119303",
@@ -35044,31 +35352,6 @@
    "id": "11168fbb434aeda405d2",
    "about": "Seule sur scène, entourée d’instruments à cordes, Elinor Frey nous invite à découvrir leur personnalité distincte et leurs couleurs tout en relatant l’histoire de chacun d’eux.",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Maisons de la culture",
-   "title": "Célébrations 30e saison - Quatuor Molinari",
-   "start": "2026-12-06T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/celebrations-30e-saison-quatuor-molinari-119480",
-   "end": "2026-12-06T15:30:00-05:00",
-   "location": "Maison de la culture du Plateau-Mont-Royal",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Classical & Choral",
-    "Live Music"
-   ],
-   "image": "img/8f94505e6b9c2690.webp",
-   "lat": 45.52488,
-   "lng": -73.58246,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "city",
-   "id": "5e5fffe4dcde8ae9a4f9",
-   "about": "Retrouvez le Quatuor Molinari pour cette répétition publique du concert qui soulignera la 30 e saison d'activités du quatuor.",
-   "added": ""
   },
   {
    "source": "Other city venues",
@@ -36640,6 +36923,30 @@
    "added": "2026-11-29"
   },
   {
+   "source": "Bibliothèques de Montréal",
+   "title": "Projection-discussion : La richesse des ordures",
+   "start": "2026-12-13T14:00:00-05:00",
+   "url": "https://montreal.ca/evenements/projection-discussion-la-richesse-des-ordures-115120",
+   "end": "2026-12-13T16:00:00-05:00",
+   "location": "Bibliothèque Père-Ambroise",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Film"
+   ],
+   "image": "img/789b5da35f111dd6.webp",
+   "lat": 45.52279,
+   "lng": -73.56268,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "727af3ce6195a64c6e58",
+   "about": "Projection du nouveau documentaire La richesse des ordures de Dominic Simard, suivie d'un échange en présence du réalisateur.",
+   "added": "2026-11-29"
+  },
+  {
    "source": "Maisons de la culture",
    "title": "Canzona Furioso - Théâtre de l'Œil",
    "start": "2026-12-13T14:00:00-05:00",
@@ -36703,30 +37010,6 @@
    "tab": "city",
    "id": "47f5ac58d278f9bab003",
    "about": "Ce rendez-vous musical pour les enfants laisse place aux chansons mélodieuses, aux histoires et aux échanges dans cette confrérie de lutins.",
-   "added": "2026-11-29"
-  },
-  {
-   "source": "Bibliothèques de Montréal",
-   "title": "Projection-discussion : La richesse des ordures",
-   "start": "2026-12-13T14:00:00-05:00",
-   "url": "https://montreal.ca/evenements/projection-discussion-la-richesse-des-ordures-115120",
-   "end": "2026-12-13T16:00:00-05:00",
-   "location": "Bibliothèque Père-Ambroise",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Film"
-   ],
-   "image": "img/789b5da35f111dd6.webp",
-   "lat": 45.52279,
-   "lng": -73.56268,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "727af3ce6195a64c6e58",
-   "about": "Projection du nouveau documentaire La richesse des ordures de Dominic Simard, suivie d'un échange en présence du réalisateur.",
    "added": "2026-11-29"
   },
   {
@@ -37882,100 +38165,6 @@
    "added": "2026-11-26"
   },
   {
-   "source": "Les Affûtés",
-   "title": "Making your own pizza: Kneading, baking, proofing, sauce",
-   "start": "2026-12-05T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-homemade-pizza-making-dough-and-tomato-sauce/",
-   "end": "2026-12-05T17:30:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/1f4b332bb35b16af.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "fbe7db12f04cd8da3dd5",
-   "about": "Cooking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Master recipes for sweet and savoury scones – Make your own maple butter",
-   "start": "2026-12-05T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/master-recipes-sweet-savoury-scones-make-maple-butter/",
-   "end": "2026-12-05T17:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/7242a9754b914f38.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "9a5c8fedf5eeea725758",
-   "about": "Cooking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Understanding how to use and maintain a sewing machine",
-   "start": "2026-12-05T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/repair/understanding-how-use-maintain-sewing-machine/",
-   "end": "2026-12-05T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$89 + tax",
-   "price_lo": 89.0,
-   "genres": [],
-   "image": "img/de06a98eefa09282.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "17775277c11adac47fed",
-   "about": "Reparation Sewing",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Upholstery course – Master the essential techniques for your project",
-   "start": "2026-12-05T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/crafts/upholstery-course-master-the-essential-techniques-for-your-project/",
-   "end": "2026-12-05T17:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$259 + tax",
-   "price_lo": 259.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/5d2f6fc4fb95a806.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "85198d8c0c91fb35336f",
-   "about": "Crafts Needle & Fabric",
-   "added": "2026-12-02"
-  },
-  {
    "source": "100Lux",
    "title": "Atelier De Danse Waacking: Nubian Néné",
    "start": "2026-12-05T16:00:00-05:00",
@@ -37997,32 +38186,6 @@
    "id": "f4f5a320b3ef613dc87d",
    "about": "Plongez dans l’univers du waacking aux côtés de Nubian Néné pour un atelier à l'Espace Sans Luxe, dédié à l’expression, au groove et à la liberté de mouvement. Au programme : introduction aux techniques et la musicalité, attitude et exploration de votre propre style, dans une ambiance bienveillante et énergique.",
    "added": "2026-11-27"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Discover the flavors of Vietnam through Phở soup (Tonkinese)",
-   "start": "2026-12-05T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/discover-the-flavors-of-vietnam-through-pho-soup-tonkinese/",
-   "end": "2026-12-05T21:30:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Disco",
-    "Electronic",
-    "Food & Drink"
-   ],
-   "image": "img/5549858285bc5f6a.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "a9dcf4b5a1f934611901",
-   "about": "Cooking",
-   "added": "2026-12-02"
   },
   {
    "source": "Les Affûtés",
@@ -38069,104 +38232,6 @@
    "tab": "classes",
    "id": "74f3462b978b1ad1733f",
    "about": "Wood lathe",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Mastering the art of preservation: Making jams, jellies and syrups",
-   "start": "2026-12-06T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/mastering-art-preservation-making-jams-jellies-syrups/",
-   "end": "2026-12-06T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/8b58773e66ad1a2e.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "02ff74c8a9fe8b3eaa67",
-   "about": "Cooking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Produit D'Exception À L'Honneur !: Pain perdu au jasmin, sauce caramel au beurre salé et pépites de foie gras, zeste d'orange",
-   "start": "2026-12-06T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/21108/le-canard-cuisinez-ce-merveilleux-produit-dans-un-delicieux-menu-tapas/62953",
-   "end": "2026-12-06T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$120",
-   "price_lo": 120.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/067171f4dbdfa09a.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "e70265abbc57cf51595d",
-   "about": "Régalez-vous avec notre cours de cuisine produit d'exception à l'honneur ! le 06 décembre 18:00 à 21:00.",
-   "added": "2026-11-27"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Collection Voyage: Voyage en ESPAGNE et au PORTUGAL !",
-   "start": "2026-12-06T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/6148/voyage-en-espagne-et-au-portugal/63038",
-   "end": "2026-12-06T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Plateau Mont-Royal",
-   "kind": "Wine tasting",
-   "free": false,
-   "price": "$95",
-   "price_lo": 95.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/94c186c9b9420a68.webp",
-   "lat": 45.52163,
-   "lng": -73.59011,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "classes",
-   "id": "fcd7b3413d599a58a48e",
-   "about": "Régalez-vous avec notre dégustation de vin collection voyage le 06 décembre 18:00 à 21:00.",
-   "added": "2026-11-27"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Plan and prepare your meals for the week – (Meal Prep)",
-   "start": "2026-12-06T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/meal-prep/",
-   "end": "2026-12-06T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/b07bdd69e88842e1.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "df6d98de529dbf548e3f",
-   "about": "Cooking",
    "added": "2026-12-02"
   },
   {
@@ -38835,7 +38900,8 @@
    "price": "$99 + tax",
    "price_lo": 99.0,
    "genres": [
-    "Holiday Season"
+    "Holiday Season",
+    "Art & Workshops"
    ],
    "image": "",
    "lat": 45.52342,
@@ -38844,7 +38910,7 @@
    "all_day": false,
    "tab": "classes",
    "id": "fd1ec78995a7625caee8",
-   "about": "Seasonal - Christmas Woodworking",
+   "about": "Crafts Decorative art Needle & Fabric Seasonal - Christmas",
    "added": "2026-12-02"
   },
   {
@@ -39750,7 +39816,7 @@
    "all_day": false,
    "tab": "classes",
    "id": "1d002c7ec6404a557b69",
-   "about": "Circular Economy Renovation Reparation",
+   "about": "Circular Economy Decorative art",
    "added": "2026-12-04"
   },
   {
@@ -40872,30 +40938,6 @@
    "tab": "classes",
    "id": "c00f27324fec79bea9bc",
    "about": "Woodworking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Woodlathe – Making a Christmas ornament",
-   "start": "2026-12-15T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/seasonal-christmas/introduction-to-turning-making-christmas-ornament/",
-   "end": "2026-12-15T21:30:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$85 + tax",
-   "price_lo": 85.0,
-   "genres": [
-    "Holiday Season"
-   ],
-   "image": "img/e537afa255232084.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "b681fec52df49cfb8963",
-   "about": "Seasonal - Christmas Wood lathe",
    "added": "2026-12-02"
   },
   {
@@ -42530,6 +42572,54 @@
    "added": "2026-12-05"
   },
   {
+   "source": "Les Affûtés",
+   "title": "Make your own sweatshirt",
+   "start": "2026-12-19T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/needle-fabric/create-your-sweatshirt/",
+   "end": "2026-12-19T17:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/5c45bf47494adb01.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "9983d223d428fe636e33",
+   "about": "Needle & Fabric Sewing",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Explore Jean-Talon market and cook up holiday flavours",
+   "start": "2026-12-19T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/market-escape-meet-producers-cook-local-ingredients/",
+   "end": "2026-12-19T16:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$199 + tax",
+   "price_lo": 199.0,
+   "genres": [
+    "Holiday Season",
+    "Markets & Fairs",
+    "Food & Drink"
+   ],
+   "image": "img/93810ad6a0023280.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "7901b6ef45df7f8b74e0",
+   "about": "Cooking",
+   "added": "2026-12-05"
+  },
+  {
    "source": "Ateliers & Saveurs",
    "title": "Samedi Daiquiri !!: Saveurs des iles...",
    "start": "2026-12-19T15:30:00-05:00",
@@ -42651,6 +42741,31 @@
    "tab": "classes",
    "id": "ff7cf0ad0e5d25de9958",
    "about": "Régalez-vous avec notre cours de cocktail 100% terroir le 19 décembre 18:00 à 20:00.",
+   "added": "2026-12-05"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Create Your Own Holiday Yule Log – Rolled Sponge Cake, Praline Crunch & Ganache",
+   "start": "2026-12-19T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/making-own-yule-logs-ganache-glaze-decoration/",
+   "end": "2026-12-19T21:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Holiday Season",
+    "Food & Drink"
+   ],
+   "image": "img/3cae77030abf312d.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "96f94662695a04865cdb",
+   "about": "Cooking Seasonal - Christmas",
    "added": "2026-12-05"
   },
   {
