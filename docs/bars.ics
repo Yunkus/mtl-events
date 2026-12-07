@@ -5,113 +5,10 @@ X-WR-CALNAME:Montreal Bar
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:Weekly Sunday Irish Trad Session (Trad Jam) @ Jam-In
-DTSTART;TZID=America/Montreal:20261206T150000
-DTEND;TZID=America/Montreal:20261206T180000
-DTSTAMP:20261207T020802Z
-UID:24c5171dfa430e57f366@mtl-events
-DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
-LOCATION:Ceol le Cairde\, 206 Rue Bernard O
-URL:https://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Music Open Mic at Bar La Marche A Cote @ Music Open Mics
-DTSTART;TZID=America/Montreal:20261206T180000
-DTEND;TZID=America/Montreal:20261206T210000
-DTSTAMP:20261207T020802Z
-UID:6fe5a27d3e5c7b1ba660@mtl-events
-DESCRIPTION:Music Open Mics\nFree
-LOCATION:Bar La Marche A Cote\, 5043 Rue Saint-Denis Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open Mic avec Joanna & Judikaël @ Jam-In
-DTSTART;TZID=America/Montreal:20261206T183000
-DTEND;TZID=America/Montreal:20261206T213000
-DTSTAMP:20261207T020802Z
-UID:17169a25ec85ec7f0912@mtl-events
-DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
-LOCATION:Café des Habitudes\, 1104 Rue Saint-Zotique Est
-URL:https://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Music Open Mic at Bar de Courcelle @ Music Open Mics
-DTSTART;TZID=America/Montreal:20261206T190000
-DTEND;TZID=America/Montreal:20261206T220000
-DTSTAMP:20261207T020802Z
-UID:071dfe7d21440f3964af@mtl-events
-DESCRIPTION:Music Open Mics\nFree
-LOCATION:Bar de Courcelle\, 4685 Rue Notre-Dame Ouest Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Trivia Night at Typhoon Lounge @ Trivia Nights
-DTSTART;TZID=America/Montreal:20261206T193000
-DTEND;TZID=America/Montreal:20261206T223000
-DTSTAMP:20261207T020802Z
-UID:eab10a4a11024459d904@mtl-events
-DESCRIPTION:Trivia Nights\nFree
-LOCATION:Typhoon Lounge\, 5752 Av de Monkland Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Trivia Night at Pub Bishop & Bagg @ Trivia Nights
-DTSTART;TZID=America/Montreal:20261206T193000
-DTEND;TZID=America/Montreal:20261206T223000
-DTSTAMP:20261207T020802Z
-UID:01c97af80961d73773ea@mtl-events
-DESCRIPTION:Trivia Nights
-LOCATION:Pub Bishop & Bagg\, 52 Saint Viateur St. West Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Trivia Night at Grumpys Bar @ Trivia Nights
-DTSTART;TZID=America/Montreal:20261206T200000
-DTEND;TZID=America/Montreal:20261206T230000
-DTSTAMP:20261207T020802Z
-UID:5bded4b94257272d556b@mtl-events
-DESCRIPTION:Trivia Nights\nFree
-LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Comedy Open Mic at Bar Bifteck St-Laurent @ Comedy Open Mics
-DTSTART;TZID=America/Montreal:20261206T200000
-DTEND;TZID=America/Montreal:20261206T230000
-DTSTAMP:20261207T020802Z
-UID:bf7bf1643a81134b8898@mtl-events
-DESCRIPTION:Comedy Open Mics
-LOCATION:Bar Bifteck St-Laurent\, 3702 Boul. Saint-Laurent Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Comedy Open Mic at The Wiggle Room @ Comedy Open Mics
-DTSTART;TZID=America/Montreal:20261206T200000
-DTEND;TZID=America/Montreal:20261206T230000
-DTSTAMP:20261207T020802Z
-UID:684555be89e2e8b79a9c@mtl-events
-DESCRIPTION:Comedy Open Mics\nFree
-LOCATION:The Wiggle Room\, 3874 St Laurent Blvd Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Music Open Mic at La Cale - pub zero dechet @ Music Open M
- ics
-DTSTART;TZID=America/Montreal:20261206T200000
-DTEND;TZID=America/Montreal:20261206T230000
-DTSTAMP:20261207T020802Z
-UID:d8446a5b8566b962735d@mtl-events
-DESCRIPTION:Music Open Mics\nFree
-LOCATION:La Cale - pub zero dechet\, 6839 Rue Saint-Hubert Montreal QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Open Mic with FUZION @ Brutopia
-DTSTART;TZID=America/Montreal:20261206T220000
-DTEND;TZID=America/Montreal:20261207T010000
-DTSTAMP:20261207T020802Z
-UID:dd05d9fca42ace8e368d@mtl-events
-DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
-LOCATION:Brutopia\, 1219 rue Crescent
-URL:https://www.brutopia.net/entertainment
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Mick Martel @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261207T170000
 DTEND;TZID=America/Montreal:20261208T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7a3089182e1db669b388@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -120,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar Social Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2d57c0893af528bcc9ba@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar Social Verdun\, 3819 Rue Wellington Montreal QC
@@ -129,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Phoenix Books @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6fa240ed250b87ee6af9@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Phoenix Books\, 5928 Rue Sherbrooke Ouest Montreal QC
@@ -138,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Chez Baptiste @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d030512a58a870502222@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Chez Baptiste\, 1045 Mont-Royal Ave E Montreal QC
@@ -147,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar La Succursale @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:09e02a6d7d123251a940@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar La Succursale\, 3188 Rue Masson Montreal QC
@@ -156,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barrelmans @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ef816ee4b83a946c16a2@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barrelmans\, 410 Rue Saint-Pierre Montreal QC
@@ -165,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Le Vestiaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3740c46884ea62953c39@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Le Vestiaire\, 6634 Rue St-Hubert Montreal QC
@@ -174,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Lord William Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d07aa7a52104a4844507@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Lord William Pub\, 265 Rue des Seigneurs Montreal QC
@@ -183,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at McKibbin's (St-Laurent) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:428b45c3c264f724aa52@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:McKibbin's (St-Laurent)\, 3515 Boul. Saint-Laurent Montreal QC
@@ -192,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Nestor @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T190000
 DTEND;TZID=America/Montreal:20261207T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:259b7ed0fe87c74fcd7a@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Nestor\, 6289 Rue St-Hubert Montreal QC
@@ -201,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Burgundy Lion @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T193000
 DTEND;TZID=America/Montreal:20261207T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ed0bbdbde857be6fd03d@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -210,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Blind Pig @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T193000
 DTEND;TZID=America/Montreal:20261207T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:40e120defadb0164e7e2@mtl-events
 DESCRIPTION:Trivia Nights\n$5
 LOCATION:Bar Blind Pig\, 3882 Ontario St E Montreal QC
@@ -219,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barfly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T193000
 DTEND;TZID=America/Montreal:20261207T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f95d100cc502450bc19e@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barfly\, 4062 Boul. Saint-Laurent Montreal QC
@@ -228,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub McCarold @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T193000
 DTEND;TZID=America/Montreal:20261207T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1b4d18256849200ee04b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub McCarold\, 5400 Chem. de la Côte-des-Neiges Montreal QC
@@ -237,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Wolf & Workman @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T193000
 DTEND;TZID=America/Montreal:20261207T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:042f123bc148f2087c1e@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Wolf & Workman\, 139 Saint-Paul St W Montreal QC
@@ -247,7 +144,7 @@ SUMMARY:The Canal Comedy Show in Montreal | MONDAY Pro Stand-Up Comedy @ L
  augh It Off
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:5fe8b544d4a55c837f99@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/the-canal-
  comedy-show-in-montreal-monday-pro-stand-up-comedy-tickets-1996655730037
@@ -259,7 +156,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at McKibbin’s @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3235639190c3bb22272d@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:McKibbin’s\, 1426 Bishop St Montreal QC
@@ -268,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Le Fouvrac @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:15d79fde51ea139db060@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Le Fouvrac\, 1404 Rue Fleury E Montreal QC
@@ -278,7 +175,7 @@ SUMMARY:FREE · Comedy Open Mic at Taverne le Chic Regal @ Comedy Open Mic
  s
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1bfe8f6ac3184f7d140d@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Taverne le Chic Regal\, 2567 Rue Centre Montreal QC
@@ -287,7 +184,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Café Campus @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bf5c74496fcc65f788e1@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Café Campus\, 57 Rue Prince-Arthur E Montreal QC
@@ -296,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Billy Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fb74e0f9329ecfa5285b@mtl-events
 DESCRIPTION:Jam-In\nFree\nhttps://www.jam-in.net/events/guRWxqSASBxS3j2ULz
  bo
@@ -307,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at The Old Dublin Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261207T200000
 DTEND;TZID=America/Montreal:20261207T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ff07f127ce52c916d7e1@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:The Old Dublin Pub\, 636 Rue Cathcart Montreal QC
@@ -316,7 +213,7 @@ BEGIN:VEVENT
 SUMMARY:Lundis Jazz Vocal! @ Jam-In
 DTSTART;TZID=America/Montreal:20261207T203000
 DTEND;TZID=America/Montreal:20261207T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:436e692538541a587824@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/2XQY4fTcUFSaKszFWuvD
 LOCATION:L'Entracte\, 1112 Rue Sainte-Catherine Ouest
@@ -326,7 +223,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Monday Madness Trivia with The Green Phantom @ Brutopia
 DTSTART;TZID=America/Montreal:20261207T220000
 DTEND;TZID=America/Montreal:20261208T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4fba0a3c2298d080428d@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -336,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Hurley's Irish Pub @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261207T223000
 DTEND;TZID=America/Montreal:20261208T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0a5779e9a334a9c6220b@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -345,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Jazz Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261207T223000
 DTEND;TZID=America/Montreal:20261208T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:def444b175c00bcfd3aa@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/97ekwbh1VPWpBNmHoLgb
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -355,7 +252,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Caleb Taylor @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261208T170000
 DTEND;TZID=America/Montreal:20261209T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fdd3587630805f5a9b40@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -364,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar K Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261208T170000
 DTEND;TZID=America/Montreal:20261208T200000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:19c1271c8f3f2671d28e@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar K Karaoke\, 2110 Rue Crescent Montreal QC
@@ -373,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at 4 Origines (Pointe-St-Charles) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261208T190000
 DTEND;TZID=America/Montreal:20261208T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b22ccda22724218d2d0f@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:4 Origines (Pointe-St-Charles)\, 1304 Saint-Patrick St. Montreal 
@@ -383,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261208T190000
 DTEND;TZID=America/Montreal:20261208T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4eaa94c462d4cb1ef0dc@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -392,7 +289,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Maison Publique McLean's @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261208T190000
 DTEND;TZID=America/Montreal:20261208T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:89821d84ea393bde33bd@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Maison Publique McLean's\, 1420 Peel St Montreal QC
@@ -402,7 +299,7 @@ SUMMARY:Trivia Night at Origine Brass (4 Origines\, Dorval) @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261208T190000
 DTEND;TZID=America/Montreal:20261208T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:08e4ff040dabe3c2959b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Origine Brass (4 Origines\, Dorval)\, 2220 Boul Hymus Dorval QC
@@ -411,7 +308,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at MVP Resto-Bar Sportif @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261208T193000
 DTEND;TZID=America/Montreal:20261208T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:62eb5168536bdfe790eb@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:MVP Resto-Bar Sportif\, 200 Rue Sainte-Catherine E Montreal QC
@@ -420,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Memento! @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261208T193000
 DTEND;TZID=America/Montreal:20261208T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4f0a0ff55d9306e65487@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Memento!\, 2471 Rue Saint-Patrick Montreal QC
@@ -430,7 +327,7 @@ SUMMARY:MARDI Soirée Standup Pro | Le Main Spectacle d'Humour à Montréa
  l @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261208T200000
 DTEND;TZID=America/Montreal:20261208T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:732c42a62a13da95a322@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/mardi-soir
  ee-standup-pro-le-main-spectacle-dhumour-a-montreal-tickets-2004341742106
@@ -442,7 +339,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Comedy Nest @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261208T200000
 DTEND;TZID=America/Montreal:20261208T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8657b72b0dab9ff38ba3@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Comedy Nest\, 2313 Sainte-Catherine St. West 3rd Floor Montre
@@ -452,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at STUDIO CAGIBI @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261208T200000
 DTEND;TZID=America/Montreal:20261208T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c46ba92674439e64751a@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -461,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at STUDIO CAGIBI @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261208T200000
 DTEND;TZID=America/Montreal:20261208T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3368cb26f5aa16f84569@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -470,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Turbo Haus @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261208T200000
 DTEND;TZID=America/Montreal:20261208T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:69dc302e7406a0821cfb@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Turbo Haus\, 2040 Rue Saint-Denis Montreal QC
@@ -479,7 +376,7 @@ BEGIN:VEVENT
 SUMMARY:PALA Jam @ Le Belmont
 DTSTART;TZID=America/Montreal:20261208T203000
 DTEND;TZID=America/Montreal:20261208T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7d68dc6520e45b1d3485@mtl-events
 DESCRIPTION:Le Belmont\n$5
 LOCATION:Le Belmont\, 4483 boul. Saint-Laurent
@@ -489,7 +386,7 @@ SUMMARY:FREE · Comedy Open Mic at Théâtre Sainte-Catherine @ Comedy Ope
  n Mics
 DTSTART;TZID=America/Montreal:20261208T210000
 DTEND;TZID=America/Montreal:20261209T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bca6e679c918b03f6e97@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Théâtre Sainte-Catherine\, 264 Rue Sainte-Catherine E Montreal 
@@ -499,7 +396,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Barfly @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261208T213000
 DTEND;TZID=America/Montreal:20261209T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a13fdca6701a16c95cae@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Barfly\, 4062A Boulevard Saint-Laurent Montreal QC
@@ -508,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Latin jazz jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261208T213000
 DTEND;TZID=America/Montreal:20261209T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:17b0a450e9f2ff1a76e4@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/OeElQuMNTPtPEk1RKULI
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -518,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Honey Martin @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261208T213000
 DTEND;TZID=America/Montreal:20261209T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:cc132ad5634e44e25ff3@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Honey Martin\, 5916 Sherbrooke St W Montreal QC
@@ -527,7 +424,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Grumpys Bar @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261208T223000
 DTEND;TZID=America/Montreal:20261209T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ab59d9c962ec56016ed1@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -536,7 +433,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alan Springer @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:88372943b83a4954b4bc@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -545,7 +442,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Louks Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T190000
 DTEND;TZID=America/Montreal:20261209T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:5807d735f3169255ad88@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Louks Pub\, 1345 Rue Notre Dame Montreal QC
@@ -554,7 +451,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Waverly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T190000
 DTEND;TZID=America/Montreal:20261209T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:17ff3d49e8c0d50cf393@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Waverly\, 5550 Boul. Saint-Laurent Montreal QC
@@ -563,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T190000
 DTEND;TZID=America/Montreal:20261209T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b89f1d7324f8e861abf3@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -572,7 +469,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Microbrasserie Folklore @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T190000
 DTEND;TZID=America/Montreal:20261209T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:34cfe0f8629f2dd3c7a6@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Microbrasserie Folklore\, 133 Labrosse Ave Pointe-Claire QC
@@ -581,7 +478,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at The Wheel Club @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:42361cbf4e7c6ef555d4@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:The Wheel Club\, 3373 Cavendish Blvd Montreal QC
@@ -590,7 +487,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at PGSS Inc. Thomson House @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:88a172c9ea50eb3701b9@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:PGSS Inc. Thomson House\, 3650 Rue McTavish Montreal QC
@@ -599,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Benelux Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:cbfde732aa413a3f46bb@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Benelux Verdun\, 4026 Rue Wellington Montreal QC
@@ -609,7 +506,7 @@ SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
  intown @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:cbd63bf6a65b664ac581@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
  ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200326
@@ -622,7 +519,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at La Petite Grenouille @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e89a893a8465cf0b5353@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:La Petite Grenouille\, 3435 St Laurent Blvd Montreal QC
@@ -631,7 +528,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Brasserie Dieu Du Ciel @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1da86df26985e7aef5ab@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Brasserie Dieu Du Ciel\, 21 Av. Laurier O Montreal QC
@@ -640,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Bar Le Ritz PDB @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:613606638ef30a906f94@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon O Montreal QC
@@ -650,7 +547,7 @@ SUMMARY:FREE · Comedy Open Mic at Upstairs Jazz Bar & Grill @ Comedy Open
   Mics
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c05b3de405cfc90ee5b6@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Upstairs Jazz Bar & Grill\, 1254 Mackay St Montreal QC
@@ -659,7 +556,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Burgundy Lion @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:233e51e5eb7f779ef039@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -668,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Hurley's Irish Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1006f8c15405c188ec40@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -677,7 +574,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Kellys Orchard @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4de286f0169827c448b3@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Kellys Orchard\, 88 Ave Donegani Pointe-Claire QC
@@ -686,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Orchard Pub & Grill @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261209T200000
 DTEND;TZID=America/Montreal:20261209T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7383bc3119a14f5cd7f3@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Orchard Pub & Grill\, 5563 Monkland Ave Montreal QC
@@ -696,7 +593,7 @@ SUMMARY:FREE · Music Open Mic at Bar L'Hemisphère Gauche @ Music Open Mi
  cs
 DTSTART;TZID=America/Montreal:20261209T203000
 DTEND;TZID=America/Montreal:20261209T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1971b08a43230140d223@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar L'Hemisphère Gauche\, 221 Rue Beaubien E Montreal QC
@@ -705,7 +602,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Bud Rice @ Brutopia
 DTSTART;TZID=America/Montreal:20261209T220000
 DTEND;TZID=America/Montreal:20261210T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:eb0e984f31f422144697@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -715,7 +612,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Grumpy's Bar @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261209T220000
 DTEND;TZID=America/Montreal:20261210T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1ef7a9d13c6ebd72569b@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Grumpy's Bar\, 1242 Rue Bishop Montreal QC
@@ -724,7 +621,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alex Laverdière @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d401d85f1851db20467d@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -733,7 +630,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Mariposa Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261210T180000
 DTEND;TZID=America/Montreal:20261210T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fdeee75f1efb19c63abc@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Mariposa Cafe\, 5562 Chemin Upper Lachine Montreal QC
@@ -742,7 +639,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Shaika Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261210T190000
 DTEND;TZID=America/Montreal:20261210T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:cdbfab7b514142f6d0bf@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Shaika Cafe\, 5526 Rue Sherbrooke Ouest Montreal QC
@@ -752,7 +649,7 @@ SUMMARY:FREE · Trivia Night at Ye Olde Orchard Pub and Grill @ Trivia Nig
  hts
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d97fe502aaaaee59c11f@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Ye Olde Orchard Pub and Grill\, 1189 Rue de la Montagne Montreal 
@@ -763,7 +660,7 @@ SUMMARY:FREE · Trivia Night at Broue Pub Brouhaha Ahuntsic @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:344fcd0e2d0f23fb8b75@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Broue Pub Brouhaha Ahuntsic\, 10295 Av. Papineau Montreal QC
@@ -772,7 +669,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Turbo Haüs @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8919fa08ebb1e448caf7@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Turbo Haüs\, 2040 R. Saint-Denis Montreal QC
@@ -781,7 +678,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar Le Ritz PDB @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:53943f4e901fd5ddc653@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon Ouest Montreal QC
@@ -790,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at The Wheel Club @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2e5e769324ccf49a2275@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:The Wheel Club\, 3373 Boulevard Cavendish Montreal QC
@@ -799,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:#LeCypher - Live Hip-Hop Thursdays @ Jam-In
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4678b4dcdcd8998a8120@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/CR8MweeamFwazva6AWkk
 LOCATION:LeCypherX\, 356 Avenue du Mont-Royal E
@@ -809,7 +706,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Madame Smith @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261210T203000
 DTEND;TZID=America/Montreal:20261210T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3637f4fdbc0fa292f8e4@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Madame Smith\, 4061 Rue Ontario E Montreal QC
@@ -818,7 +715,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Cafe Campus @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261210T210000
 DTEND;TZID=America/Montreal:20261211T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a50205e4b739a9a8ccec@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Cafe Campus\, 57 Rue Prince Arthur E Montreal QC
@@ -827,7 +724,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at L'Astral 2000 @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261210T210000
 DTEND;TZID=America/Montreal:20261211T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b7ebab6c53b5e92ddf47@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:L'Astral 2000\, 1845 Rue Ontario E Montreal QC
@@ -836,7 +733,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mike Hand @ Brutopia
 DTSTART;TZID=America/Montreal:20261210T220000
 DTEND;TZID=America/Montreal:20261211T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:70c3b9cefa57fca3014e@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -846,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Brasserie des Patriotes @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261210T220000
 DTEND;TZID=America/Montreal:20261211T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:32e9f855594304a1d0fc@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Brasserie des Patriotes\, 3363 Rue Ontario E Montreal QC
@@ -855,7 +752,7 @@ BEGIN:VEVENT
 SUMMARY:Music Open Mic at Le Bleury Bar a Vinyle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261210T220000
 DTEND;TZID=America/Montreal:20261211T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ad5a0399557a2d6eb2b6@mtl-events
 DESCRIPTION:Music Open Mics
 LOCATION:Le Bleury Bar a Vinyle\, 2109 Bleury Montreal QC
@@ -864,7 +761,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Mic Karaoke Lounge @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T150000
 DTEND;TZID=America/Montreal:20261211T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:cf493dc209a60c5c6fa4@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Mic Karaoke Lounge\, 1695 Boulevard De Maisonneuve Ouest Montr
@@ -874,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mick Martel @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3fcb6a17c6a5a892d13b@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -883,7 +780,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at CEO Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T180000
 DTEND;TZID=America/Montreal:20261211T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d7565c701e1ee2e4388e@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:CEO Karaoke\, 1008 Rue Clark Montreal QC
@@ -892,7 +789,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at La Tetro Coop @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6cc796def3adad9f20c5@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:La Tetro Coop\, 8628 Rue Hochelaga Montreal QC
@@ -901,7 +798,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Karaoke Bar 3 Minots @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f1600300064bb3220780@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Karaoke Bar 3 Minots\, 3812 Boulevard Saint-Laurent Montreal QC
@@ -910,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Zoe Karaoke & Cocktails @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T200000
 DTEND;TZID=America/Montreal:20261211T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:958df47ac2f3873f3059@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Zoe Karaoke & Cocktails\, 3296 Rue Jean-Talon E Montreal QC
@@ -919,7 +816,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Friday & Saturday DJ Nights @ Bootlegger
 DTSTART;TZID=America/Montreal:20261211T210000
 DTEND;TZID=America/Montreal:20261212T020000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3d807e8741391dc467ec@mtl-events
 DESCRIPTION:Bootlegger\nFree\nhttps://barbootlegger.com/event/friday-satur
  day-dj-nights-at-bootlegger/
@@ -931,7 +828,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Date Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T210000
 DTEND;TZID=America/Montreal:20261212T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7569a63f9e90d69eda56@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Date Karaoke\, 1218 Rue Sainte-Catherine E Montreal QC
@@ -940,7 +837,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Au Vieux St-Hubert @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T210000
 DTEND;TZID=America/Montreal:20261212T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:01ce2655dc1388aa2e7c@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Au Vieux St-Hubert\, 1241 Rue St-Hubert Montreal QC
@@ -949,7 +846,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Normandie @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T210000
 DTEND;TZID=America/Montreal:20261212T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:489ee2c4cab0b13124d9@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Normandie\, 1295 Rue Atateken Montreal QC
@@ -958,7 +855,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Ten to MIdnight @ Brutopia
 DTSTART;TZID=America/Montreal:20261211T220000
 DTEND;TZID=America/Montreal:20261212T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e7cc5bb4c50d87a2547a@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -968,7 +865,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Bar La Remise @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261211T220000
 DTEND;TZID=America/Montreal:20261212T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:33e610f1923fe5697571@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Bar La Remise\, 540 Rue Boucher Montreal QC
@@ -977,7 +874,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Pang Pang Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261212T150000
 DTEND;TZID=America/Montreal:20261212T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a709a1f83b6ebf795d3d@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Pang Pang Karaoke\, 1226 Rue Mackay Montreal QC
@@ -986,7 +883,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Stef Dumont @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261212T170000
 DTEND;TZID=America/Montreal:20261212T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:dfa97742fb40c6296432@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -996,7 +893,7 @@ SUMMARY:SAMEDI HochelaGAG Comédie | Spectacle d'humour à Montréal @ Lau
  gh It Off
 DTSTART;TZID=America/Montreal:20261212T200000
 DTEND;TZID=America/Montreal:20261212T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:59478af2f4bb2c31b007@mtl-events
 DESCRIPTION:Laugh It Off\n$20–26\nhttps://www.eventbrite.ca/e/samedi-hoc
  helagag-comedie-spectacle-dhumour-a-montreal-12-decembre-tickets-200456967
@@ -1009,7 +906,7 @@ BEGIN:VEVENT
 SUMMARY:Jam Sessions du Barde Herboriste @ Jam-In
 DTSTART;TZID=America/Montreal:20261212T200000
 DTEND;TZID=America/Montreal:20261212T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:20d6b81700e22c80a203@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/KtvDVK3xN1AFn0vfTAq9
 LOCATION:Le Barde Herboriste\, 4603 Boul. Saint-Laurent
@@ -1019,7 +916,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Friday & Saturday DJ Nights @ Bootlegger
 DTSTART;TZID=America/Montreal:20261212T210000
 DTEND;TZID=America/Montreal:20261213T020000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:63692c8a8b8a269636a9@mtl-events
 DESCRIPTION:Bootlegger\nFree\nhttps://barbootlegger.com/event/friday-satur
  day-dj-nights-at-bootlegger/
@@ -1031,7 +928,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Paolo Stante Band @ Brutopia
 DTSTART;TZID=America/Montreal:20261212T220000
 DTEND;TZID=America/Montreal:20261213T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8613577b3f64ad66f706@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -1041,7 +938,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Sunday Irish Trad Session (Trad Jam) @ Jam-In
 DTSTART;TZID=America/Montreal:20261213T150000
 DTEND;TZID=America/Montreal:20261213T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4255924de2ab796daad8@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
 LOCATION:Ceol le Cairde\, 206 Rue Bernard O
@@ -1051,7 +948,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mélanie Charrier @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f5040f38c62294ebcd9c@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -1060,7 +957,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar La Marche A Cote @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261213T180000
 DTEND;TZID=America/Montreal:20261213T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fc022730557aa98b84be@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar La Marche A Cote\, 5043 Rue Saint-Denis Montreal QC
@@ -1069,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:Open Mic avec Joanna & Judikaël @ Jam-In
 DTSTART;TZID=America/Montreal:20261213T183000
 DTEND;TZID=America/Montreal:20261213T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:80962b31a57ce729a735@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
 LOCATION:Café des Habitudes\, 1104 Rue Saint-Zotique Est
@@ -1079,7 +976,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar de Courcelle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261213T190000
 DTEND;TZID=America/Montreal:20261213T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d98b9c304517b5b872ce@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar de Courcelle\, 4685 Rue Notre-Dame Ouest Montreal QC
@@ -1088,7 +985,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Typhoon Lounge @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261213T193000
 DTEND;TZID=America/Montreal:20261213T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3e2ed292134b808a7229@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Typhoon Lounge\, 5752 Av de Monkland Montreal QC
@@ -1097,7 +994,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Bishop & Bagg @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261213T193000
 DTEND;TZID=America/Montreal:20261213T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:420bca247c158c57562b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Bishop & Bagg\, 52 Saint Viateur St. West Montreal QC
@@ -1106,7 +1003,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Grumpys Bar @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261213T200000
 DTEND;TZID=America/Montreal:20261213T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a87eea7fee40488c0626@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -1115,7 +1012,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Open Mic at Bar Bifteck St-Laurent @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261213T200000
 DTEND;TZID=America/Montreal:20261213T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9d3483ed617d330800f8@mtl-events
 DESCRIPTION:Comedy Open Mics
 LOCATION:Bar Bifteck St-Laurent\, 3702 Boul. Saint-Laurent Montreal QC
@@ -1124,7 +1021,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Wiggle Room @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261213T200000
 DTEND;TZID=America/Montreal:20261213T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2e71dc8eb85c439f48ff@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Wiggle Room\, 3874 St Laurent Blvd Montreal QC
@@ -1134,7 +1031,7 @@ SUMMARY:FREE · Music Open Mic at La Cale - pub zero dechet @ Music Open M
  ics
 DTSTART;TZID=America/Montreal:20261213T200000
 DTEND;TZID=America/Montreal:20261213T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7c7b1931ef1837c30eab@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:La Cale - pub zero dechet\, 6839 Rue Saint-Hubert Montreal QC
@@ -1143,7 +1040,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Open Mic with Chris Clarke @ Brutopia
 DTSTART;TZID=America/Montreal:20261213T220000
 DTEND;TZID=America/Montreal:20261214T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6c9242c66428d830984c@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -1153,7 +1050,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mick Martel @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261214T170000
 DTEND;TZID=America/Montreal:20261215T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:10ccc906887e351e52a0@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -1162,7 +1059,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar Social Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:053962798fa4e80861af@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar Social Verdun\, 3819 Rue Wellington Montreal QC
@@ -1171,7 +1068,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Phoenix Books @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6a245f65f20dd4d2ee05@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Phoenix Books\, 5928 Rue Sherbrooke Ouest Montreal QC
@@ -1180,7 +1077,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Chez Baptiste @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:34a0a916de57747b5337@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Chez Baptiste\, 1045 Mont-Royal Ave E Montreal QC
@@ -1189,7 +1086,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar La Succursale @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1d4cb49a0ed498a188b8@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar La Succursale\, 3188 Rue Masson Montreal QC
@@ -1198,7 +1095,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barrelmans @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2545949f4a1cf8db939e@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barrelmans\, 410 Rue Saint-Pierre Montreal QC
@@ -1207,7 +1104,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Le Vestiaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8dfd45063ba43ee5c9c7@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Le Vestiaire\, 6634 Rue St-Hubert Montreal QC
@@ -1216,7 +1113,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Lord William Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:10906f9e420e417671c1@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Lord William Pub\, 265 Rue des Seigneurs Montreal QC
@@ -1225,7 +1122,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at McKibbin's (St-Laurent) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b5279669b0cbe84449d8@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:McKibbin's (St-Laurent)\, 3515 Boul. Saint-Laurent Montreal QC
@@ -1234,7 +1131,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Nestor @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T190000
 DTEND;TZID=America/Montreal:20261214T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:dbbaaeff590fea5ce018@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Nestor\, 6289 Rue St-Hubert Montreal QC
@@ -1243,7 +1140,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Burgundy Lion @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:568b18a079b3a1e74151@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -1252,7 +1149,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Blind Pig @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e75a981ff6f8bbe0fefa@mtl-events
 DESCRIPTION:Trivia Nights\n$5
 LOCATION:Bar Blind Pig\, 3882 Ontario St E Montreal QC
@@ -1261,7 +1158,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barfly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fca7976dc16a7c03bfbb@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barfly\, 4062 Boul. Saint-Laurent Montreal QC
@@ -1270,7 +1167,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub McCarold @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0b4e24bdef17a888c5d9@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub McCarold\, 5400 Chem. de la Côte-des-Neiges Montreal QC
@@ -1279,7 +1176,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Wolf & Workman @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8d92b88e2f30452ff030@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Wolf & Workman\, 139 Saint-Paul St W Montreal QC
@@ -1288,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at McKibbin’s @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T200000
 DTEND;TZID=America/Montreal:20261214T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a7bcbc4ceba9ae85252e@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:McKibbin’s\, 1426 Bishop St Montreal QC
@@ -1297,7 +1194,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Le Fouvrac @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T200000
 DTEND;TZID=America/Montreal:20261214T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:89e61351ab3735cce037@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Le Fouvrac\, 1404 Rue Fleury E Montreal QC
@@ -1307,7 +1204,7 @@ SUMMARY:FREE · Comedy Open Mic at Taverne le Chic Regal @ Comedy Open Mic
  s
 DTSTART;TZID=America/Montreal:20261214T200000
 DTEND;TZID=America/Montreal:20261214T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ae53077a52943094d1cc@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Taverne le Chic Regal\, 2567 Rue Centre Montreal QC
@@ -1316,7 +1213,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Café Campus @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261214T200000
 DTEND;TZID=America/Montreal:20261214T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4bcf1b30de5f8ffbe8c2@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Café Campus\, 57 Rue Prince-Arthur E Montreal QC
@@ -1325,7 +1222,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Billy Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261214T200000
 DTEND;TZID=America/Montreal:20261214T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b1c0052732d670c79be5@mtl-events
 DESCRIPTION:Jam-In\nFree\nhttps://www.jam-in.net/events/guRWxqSASBxS3j2ULz
  bo
@@ -1336,7 +1233,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at The Old Dublin Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261214T200000
 DTEND;TZID=America/Montreal:20261214T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:315c7c61d38f4121d153@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:The Old Dublin Pub\, 636 Rue Cathcart Montreal QC
@@ -1345,7 +1242,7 @@ BEGIN:VEVENT
 SUMMARY:Lundis Jazz Vocal! @ Jam-In
 DTSTART;TZID=America/Montreal:20261214T203000
 DTEND;TZID=America/Montreal:20261214T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ca479e7f619adaeb1932@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/2XQY4fTcUFSaKszFWuvD
 LOCATION:L'Entracte\, 1112 Rue Sainte-Catherine Ouest
@@ -1355,7 +1252,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Monday Madness Trivia with The Green Phantom @ Brutopia
 DTSTART;TZID=America/Montreal:20261214T220000
 DTEND;TZID=America/Montreal:20261215T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f7f04ecdc793833bd587@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -1365,7 +1262,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Hurley's Irish Pub @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261214T223000
 DTEND;TZID=America/Montreal:20261215T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:11a3a949324654e441ed@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -1374,7 +1271,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Jazz Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261214T223000
 DTEND;TZID=America/Montreal:20261215T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f42a83f801a22748487c@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/97ekwbh1VPWpBNmHoLgb
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -1384,7 +1281,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alec McElcheran @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261215T170000
 DTEND;TZID=America/Montreal:20261216T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b88abde917a665e4003e@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -1393,7 +1290,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar K Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261215T170000
 DTEND;TZID=America/Montreal:20261215T200000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2d5e6939c07821ed424e@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar K Karaoke\, 2110 Rue Crescent Montreal QC
@@ -1402,7 +1299,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at 4 Origines (Pointe-St-Charles) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261215T190000
 DTEND;TZID=America/Montreal:20261215T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:efc9793f2f9e6ac724f8@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:4 Origines (Pointe-St-Charles)\, 1304 Saint-Patrick St. Montreal 
@@ -1412,7 +1309,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261215T190000
 DTEND;TZID=America/Montreal:20261215T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e31d4ad78c59813abac3@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -1421,7 +1318,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Maison Publique McLean's @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261215T190000
 DTEND;TZID=America/Montreal:20261215T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a0a4a55b1c682a124118@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Maison Publique McLean's\, 1420 Peel St Montreal QC
@@ -1431,7 +1328,7 @@ SUMMARY:Trivia Night at Origine Brass (4 Origines\, Dorval) @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261215T190000
 DTEND;TZID=America/Montreal:20261215T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b70b54c30519c889659d@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Origine Brass (4 Origines\, Dorval)\, 2220 Boul Hymus Dorval QC
@@ -1440,7 +1337,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at MVP Resto-Bar Sportif @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261215T193000
 DTEND;TZID=America/Montreal:20261215T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4cef78a1d0152bd6ddee@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:MVP Resto-Bar Sportif\, 200 Rue Sainte-Catherine E Montreal QC
@@ -1449,7 +1346,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Memento! @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261215T193000
 DTEND;TZID=America/Montreal:20261215T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a5c4dc0146416642431c@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Memento!\, 2471 Rue Saint-Patrick Montreal QC
@@ -1459,7 +1356,7 @@ SUMMARY:TUESDAY Night Pro Stand-Up Comedy | The Main Comedy Night in Montr
  eal @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261215T200000
 DTEND;TZID=America/Montreal:20261215T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f91def58dfb250b4522e@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/tuesday-ni
  ght-pro-stand-up-comedy-the-main-comedy-night-in-montreal-tickets-20040358
@@ -1472,7 +1369,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Comedy Nest @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261215T200000
 DTEND;TZID=America/Montreal:20261215T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8d96613c45b6dc9d5a00@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Comedy Nest\, 2313 Sainte-Catherine St. West 3rd Floor Montre
@@ -1482,7 +1379,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at STUDIO CAGIBI @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261215T200000
 DTEND;TZID=America/Montreal:20261215T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9278edbc84d77fcb2dee@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -1491,7 +1388,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at STUDIO CAGIBI @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261215T200000
 DTEND;TZID=America/Montreal:20261215T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e03348ef2f89a844a0dc@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -1500,7 +1397,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Turbo Haus @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261215T200000
 DTEND;TZID=America/Montreal:20261215T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:5cbe66f906adeb6c3c14@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Turbo Haus\, 2040 Rue Saint-Denis Montreal QC
@@ -1510,7 +1407,7 @@ SUMMARY:FREE · Comedy Open Mic at Théâtre Sainte-Catherine @ Comedy Ope
  n Mics
 DTSTART;TZID=America/Montreal:20261215T210000
 DTEND;TZID=America/Montreal:20261216T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:18396faa0abcd67b3f95@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Théâtre Sainte-Catherine\, 264 Rue Sainte-Catherine E Montreal 
@@ -1520,7 +1417,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Barfly @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261215T213000
 DTEND;TZID=America/Montreal:20261216T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f1bdbd85abdfa3bc0e41@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Barfly\, 4062A Boulevard Saint-Laurent Montreal QC
@@ -1529,7 +1426,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Latin jazz jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261215T213000
 DTEND;TZID=America/Montreal:20261216T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:939adf7172bc56cb95cc@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/OeElQuMNTPtPEk1RKULI
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -1539,7 +1436,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Honey Martin @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261215T213000
 DTEND;TZID=America/Montreal:20261216T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0b92ea08aaf93556e3a1@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Honey Martin\, 5916 Sherbrooke St W Montreal QC
@@ -1548,7 +1445,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Grumpys Bar @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261215T223000
 DTEND;TZID=America/Montreal:20261216T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f1347b8bb42e1d194ea0@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -1557,7 +1454,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alan Springer @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261216T170000
 DTEND;TZID=America/Montreal:20261216T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4c64f8b478b084b04a17@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -1566,7 +1463,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Louks Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T190000
 DTEND;TZID=America/Montreal:20261216T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:65e34816c7bef4772de5@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Louks Pub\, 1345 Rue Notre Dame Montreal QC
@@ -1575,7 +1472,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Waverly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T190000
 DTEND;TZID=America/Montreal:20261216T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:19898e063392b2089df8@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Waverly\, 5550 Boul. Saint-Laurent Montreal QC
@@ -1584,7 +1481,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T190000
 DTEND;TZID=America/Montreal:20261216T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f7ad985e157492454ef8@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -1593,7 +1490,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Microbrasserie Folklore @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T190000
 DTEND;TZID=America/Montreal:20261216T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:92f1b2eb9acf528b34eb@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Microbrasserie Folklore\, 133 Labrosse Ave Pointe-Claire QC
@@ -1602,7 +1499,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at The Wheel Club @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T193000
 DTEND;TZID=America/Montreal:20261216T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:660380ce975054dd4270@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:The Wheel Club\, 3373 Cavendish Blvd Montreal QC
@@ -1611,7 +1508,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at PGSS Inc. Thomson House @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T193000
 DTEND;TZID=America/Montreal:20261216T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7f2309903cc3c9472a3f@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:PGSS Inc. Thomson House\, 3650 Rue McTavish Montreal QC
@@ -1620,7 +1517,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Benelux Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261216T193000
 DTEND;TZID=America/Montreal:20261216T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c6c4a9d0d0cdbb4135b1@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Benelux Verdun\, 4026 Rue Wellington Montreal QC
@@ -1630,7 +1527,7 @@ SUMMARY:Spectacle d’humour MERCREDI à Montréal | Open mic à Griffinto
  wn @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:31c3341b9906bd0222ad@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/spectacle-d
  humour-mercredi-a-montreal-open-mic-a-griffintown-16-dec-tickets-200349098
@@ -1643,7 +1540,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at La Petite Grenouille @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:82a32d5fe0eab59ffbbf@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:La Petite Grenouille\, 3435 St Laurent Blvd Montreal QC
@@ -1652,7 +1549,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Brasserie Dieu Du Ciel @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e5482c1ab59227b0b609@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Brasserie Dieu Du Ciel\, 21 Av. Laurier O Montreal QC
@@ -1661,7 +1558,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Bar Le Ritz PDB @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8035853886e1f07d52a1@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon O Montreal QC
@@ -1671,7 +1568,7 @@ SUMMARY:FREE · Comedy Open Mic at Upstairs Jazz Bar & Grill @ Comedy Open
   Mics
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:63d9813c9468e3097ec2@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Upstairs Jazz Bar & Grill\, 1254 Mackay St Montreal QC
@@ -1680,7 +1577,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Burgundy Lion @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3d12e162e71d6c3a7c49@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -1689,7 +1586,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Hurley's Irish Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:330d83da42881301cccc@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -1698,7 +1595,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Kellys Orchard @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b581dc34d25df0f0f2d3@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Kellys Orchard\, 88 Ave Donegani Pointe-Claire QC
@@ -1707,7 +1604,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Orchard Pub & Grill @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6a8fafe87dfd2080d6fe@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Orchard Pub & Grill\, 5563 Monkland Ave Montreal QC
@@ -1717,7 +1614,7 @@ SUMMARY:FREE · Music Open Mic at Bar L'Hemisphère Gauche @ Music Open Mi
  cs
 DTSTART;TZID=America/Montreal:20261216T203000
 DTEND;TZID=America/Montreal:20261216T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c266b13e9a40e1e86ac1@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar L'Hemisphère Gauche\, 221 Rue Beaubien E Montreal QC
@@ -1726,7 +1623,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · CHAZ @ Brutopia
 DTSTART;TZID=America/Montreal:20261216T220000
 DTEND;TZID=America/Montreal:20261217T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8178c6256ba91d97073c@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -1736,7 +1633,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Grumpy's Bar @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261216T220000
 DTEND;TZID=America/Montreal:20261217T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7189ecdb2dfd940c6548@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Grumpy's Bar\, 1242 Rue Bishop Montreal QC
@@ -1745,7 +1642,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mélanie Charrier @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261217T170000
 DTEND;TZID=America/Montreal:20261217T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8436738f9c88b5412dc6@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -1754,7 +1651,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Mariposa Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261217T180000
 DTEND;TZID=America/Montreal:20261217T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:46d2c530605a18a2fb4d@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Mariposa Cafe\, 5562 Chemin Upper Lachine Montreal QC
@@ -1763,7 +1660,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Shaika Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261217T190000
 DTEND;TZID=America/Montreal:20261217T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e64aa0b7a848879d50ff@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Shaika Cafe\, 5526 Rue Sherbrooke Ouest Montreal QC
@@ -1773,7 +1670,7 @@ SUMMARY:FREE · Jam Jazz avec Melody & the Mellow Tones ! @ Le Verre Boute
  ille
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f4afaf1a2edb49b3891d@mtl-events
 DESCRIPTION:Le Verre Bouteille\nFree\nhttps://verrebouteille.com/showInfo.
  php?id=463
@@ -1785,7 +1682,7 @@ SUMMARY:FREE · Trivia Night at Ye Olde Orchard Pub and Grill @ Trivia Nig
  hts
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9b89188d6f94b2c8a588@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Ye Olde Orchard Pub and Grill\, 1189 Rue de la Montagne Montreal 
@@ -1796,7 +1693,7 @@ SUMMARY:FREE · Trivia Night at Broue Pub Brouhaha Ahuntsic @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bdbb8631d89a8a980f62@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Broue Pub Brouhaha Ahuntsic\, 10295 Av. Papineau Montreal QC
@@ -1805,7 +1702,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Turbo Haüs @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f4189ce928ffbcde55f2@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Turbo Haüs\, 2040 R. Saint-Denis Montreal QC
@@ -1814,7 +1711,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar Le Ritz PDB @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d3522bf1601127e94a51@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon Ouest Montreal QC
@@ -1823,7 +1720,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at The Wheel Club @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:075ccfd6892d07c05fdc@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:The Wheel Club\, 3373 Boulevard Cavendish Montreal QC
@@ -1832,7 +1729,7 @@ BEGIN:VEVENT
 SUMMARY:#LeCypher - Live Hip-Hop Thursdays @ Jam-In
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:86eab78e8568ef6c2f47@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/CR8MweeamFwazva6AWkk
 LOCATION:LeCypherX\, 356 Avenue du Mont-Royal E
@@ -1842,7 +1739,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Madame Smith @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261217T203000
 DTEND;TZID=America/Montreal:20261217T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ed31f3ae9bf3e26c31ed@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Madame Smith\, 4061 Rue Ontario E Montreal QC
@@ -1851,7 +1748,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Cafe Campus @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261217T210000
 DTEND;TZID=America/Montreal:20261218T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6730c5991fb339019c02@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Cafe Campus\, 57 Rue Prince Arthur E Montreal QC
@@ -1860,7 +1757,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at L'Astral 2000 @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261217T210000
 DTEND;TZID=America/Montreal:20261218T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:befa231133fe35bc762c@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:L'Astral 2000\, 1845 Rue Ontario E Montreal QC
@@ -1869,7 +1766,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Erik Fines @ Brutopia
 DTSTART;TZID=America/Montreal:20261217T220000
 DTEND;TZID=America/Montreal:20261218T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:406d7a366d40920c4e82@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -1879,7 +1776,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Brasserie des Patriotes @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261217T220000
 DTEND;TZID=America/Montreal:20261218T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0c36e66553aa25556f49@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Brasserie des Patriotes\, 3363 Rue Ontario E Montreal QC
@@ -1888,7 +1785,7 @@ BEGIN:VEVENT
 SUMMARY:Music Open Mic at Le Bleury Bar a Vinyle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261217T220000
 DTEND;TZID=America/Montreal:20261218T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c1f2ebbeb7a02ea498b5@mtl-events
 DESCRIPTION:Music Open Mics
 LOCATION:Le Bleury Bar a Vinyle\, 2109 Bleury Montreal QC
@@ -1897,7 +1794,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Mic Karaoke Lounge @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T150000
 DTEND;TZID=America/Montreal:20261218T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:68cbe0a705c350197647@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Mic Karaoke Lounge\, 1695 Boulevard De Maisonneuve Ouest Montr
@@ -1907,7 +1804,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Andrée Dupré Duo @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261218T170000
 DTEND;TZID=America/Montreal:20261218T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:45271122a0add4263492@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -1916,7 +1813,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at CEO Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T180000
 DTEND;TZID=America/Montreal:20261218T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:eabdda575bd37d845e0e@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:CEO Karaoke\, 1008 Rue Clark Montreal QC
@@ -1925,7 +1822,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at La Tetro Coop @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T190000
 DTEND;TZID=America/Montreal:20261218T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c70e8e29a6efaf003843@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:La Tetro Coop\, 8628 Rue Hochelaga Montreal QC
@@ -1934,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Karaoke Bar 3 Minots @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T190000
 DTEND;TZID=America/Montreal:20261218T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0e360251486942018b92@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Karaoke Bar 3 Minots\, 3812 Boulevard Saint-Laurent Montreal QC
@@ -1943,7 +1840,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Zoe Karaoke & Cocktails @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4ab420b9f36ca6d96632@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Zoe Karaoke & Cocktails\, 3296 Rue Jean-Talon E Montreal QC
@@ -1952,7 +1849,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Friday & Saturday DJ Nights @ Bootlegger
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261219T020000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fa5974cce4e868a8a02a@mtl-events
 DESCRIPTION:Bootlegger\nFree\nhttps://barbootlegger.com/event/friday-satur
  day-dj-nights-at-bootlegger/
@@ -1964,7 +1861,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Date Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261219T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e7950f5426b5bfea2c9a@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Date Karaoke\, 1218 Rue Sainte-Catherine E Montreal QC
@@ -1973,7 +1870,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Au Vieux St-Hubert @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261219T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:29b1da4d47aa7401aa87@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Au Vieux St-Hubert\, 1241 Rue St-Hubert Montreal QC
@@ -1982,7 +1879,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Normandie @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261219T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7b3312e75286dd6ecb99@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Normandie\, 1295 Rue Atateken Montreal QC
@@ -1991,7 +1888,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Jamazon Prime @ Brutopia
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:13345e5ad3f0ae19390e@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -2001,7 +1898,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Bar La Remise @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c083740f333e17e520e1@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Bar La Remise\, 540 Rue Boucher Montreal QC
@@ -2010,7 +1907,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Pang Pang Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261219T150000
 DTEND;TZID=America/Montreal:20261219T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4e41d18fee4c7d9666d2@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Pang Pang Karaoke\, 1226 Rue Mackay Montreal QC
@@ -2019,7 +1916,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Caleb Taylor @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261219T170000
 DTEND;TZID=America/Montreal:20261219T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:de2481dbea28f224f52e@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2028,7 +1925,7 @@ BEGIN:VEVENT
 SUMMARY:Jam Sessions du Barde Herboriste @ Jam-In
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261219T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d5c11d67d010d2711ab0@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/KtvDVK3xN1AFn0vfTAq9
 LOCATION:Le Barde Herboriste\, 4603 Boul. Saint-Laurent
@@ -2038,7 +1935,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Friday & Saturday DJ Nights @ Bootlegger
 DTSTART;TZID=America/Montreal:20261219T210000
 DTEND;TZID=America/Montreal:20261220T020000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f60844fcbfb2cb073a9f@mtl-events
 DESCRIPTION:Bootlegger\nFree\nhttps://barbootlegger.com/event/friday-satur
  day-dj-nights-at-bootlegger/
@@ -2050,7 +1947,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le Cypher X @ Brutopia
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:87624661d30f8cf3f9d9@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -2060,7 +1957,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Sunday Irish Trad Session (Trad Jam) @ Jam-In
 DTSTART;TZID=America/Montreal:20261220T150000
 DTEND;TZID=America/Montreal:20261220T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d0779342093b490a6b40@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
 LOCATION:Ceol le Cairde\, 206 Rue Bernard O
@@ -2070,7 +1967,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alec McElcheran @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261220T170000
 DTEND;TZID=America/Montreal:20261220T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d79b1be7b955a2fcd63b@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2079,7 +1976,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar La Marche A Cote @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261220T180000
 DTEND;TZID=America/Montreal:20261220T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2695e3d999e20cedc5c6@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar La Marche A Cote\, 5043 Rue Saint-Denis Montreal QC
@@ -2088,7 +1985,7 @@ BEGIN:VEVENT
 SUMMARY:Open Mic avec Joanna & Judikaël @ Jam-In
 DTSTART;TZID=America/Montreal:20261220T183000
 DTEND;TZID=America/Montreal:20261220T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ff05fc056a0e92e6742b@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
 LOCATION:Café des Habitudes\, 1104 Rue Saint-Zotique Est
@@ -2098,7 +1995,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar de Courcelle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261220T190000
 DTEND;TZID=America/Montreal:20261220T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:11903af80642ece0f2ac@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar de Courcelle\, 4685 Rue Notre-Dame Ouest Montreal QC
@@ -2107,7 +2004,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Typhoon Lounge @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261220T193000
 DTEND;TZID=America/Montreal:20261220T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e93fd069339179b60a2b@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Typhoon Lounge\, 5752 Av de Monkland Montreal QC
@@ -2116,7 +2013,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Bishop & Bagg @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261220T193000
 DTEND;TZID=America/Montreal:20261220T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8b722cde58ff42a1ffb0@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Bishop & Bagg\, 52 Saint Viateur St. West Montreal QC
@@ -2125,7 +2022,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Grumpys Bar @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261220T200000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:5281efa4f3894fdac302@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -2134,7 +2031,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Open Mic at Bar Bifteck St-Laurent @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261220T200000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f603bb84b057db0307f0@mtl-events
 DESCRIPTION:Comedy Open Mics
 LOCATION:Bar Bifteck St-Laurent\, 3702 Boul. Saint-Laurent Montreal QC
@@ -2143,7 +2040,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Wiggle Room @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261220T200000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:af54c412f726d63bf739@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Wiggle Room\, 3874 St Laurent Blvd Montreal QC
@@ -2153,7 +2050,7 @@ SUMMARY:FREE · Music Open Mic at La Cale - pub zero dechet @ Music Open M
  ics
 DTSTART;TZID=America/Montreal:20261220T200000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0cf43007a749b322209a@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:La Cale - pub zero dechet\, 6839 Rue Saint-Hubert Montreal QC
@@ -2162,7 +2059,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Open Mic with Emma @ Brutopia
 DTSTART;TZID=America/Montreal:20261220T220000
 DTEND;TZID=America/Montreal:20261221T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b3f0f9608ec4a7a4eefc@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -2172,7 +2069,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mick Martel @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261221T170000
 DTEND;TZID=America/Montreal:20261222T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c0a0affb7c261e77d57c@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2181,7 +2078,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar Social Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:041ccd3cbadd4940d59f@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar Social Verdun\, 3819 Rue Wellington Montreal QC
@@ -2190,7 +2087,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Phoenix Books @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2c40a9e50cad24c10e34@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Phoenix Books\, 5928 Rue Sherbrooke Ouest Montreal QC
@@ -2199,7 +2096,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Chez Baptiste @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e7737a019edea8de3c91@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Chez Baptiste\, 1045 Mont-Royal Ave E Montreal QC
@@ -2208,7 +2105,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar La Succursale @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3ad427a5b5664ad2dae9@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar La Succursale\, 3188 Rue Masson Montreal QC
@@ -2217,7 +2114,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barrelmans @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4102a5dd051ac3ee3f8f@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barrelmans\, 410 Rue Saint-Pierre Montreal QC
@@ -2226,7 +2123,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Le Vestiaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d47864fffde937af3c7b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Le Vestiaire\, 6634 Rue St-Hubert Montreal QC
@@ -2235,7 +2132,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Lord William Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:34a54996464bfff09ef3@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Lord William Pub\, 265 Rue des Seigneurs Montreal QC
@@ -2244,7 +2141,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at McKibbin's (St-Laurent) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0aa1a2aa06fe0898b64a@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:McKibbin's (St-Laurent)\, 3515 Boul. Saint-Laurent Montreal QC
@@ -2253,7 +2150,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Nestor @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T190000
 DTEND;TZID=America/Montreal:20261221T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7725b1ae8db013bef275@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Nestor\, 6289 Rue St-Hubert Montreal QC
@@ -2262,7 +2159,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Burgundy Lion @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T193000
 DTEND;TZID=America/Montreal:20261221T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4afd01ca486e85ca846f@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -2271,7 +2168,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Blind Pig @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T193000
 DTEND;TZID=America/Montreal:20261221T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7fb92854235134f55225@mtl-events
 DESCRIPTION:Trivia Nights\n$5
 LOCATION:Bar Blind Pig\, 3882 Ontario St E Montreal QC
@@ -2280,7 +2177,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barfly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T193000
 DTEND;TZID=America/Montreal:20261221T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:67ae2058356def9b7797@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barfly\, 4062 Boul. Saint-Laurent Montreal QC
@@ -2289,7 +2186,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub McCarold @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T193000
 DTEND;TZID=America/Montreal:20261221T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2d0d7558deddabf0723a@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub McCarold\, 5400 Chem. de la Côte-des-Neiges Montreal QC
@@ -2298,7 +2195,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Wolf & Workman @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T193000
 DTEND;TZID=America/Montreal:20261221T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2530d16bdf149bd7d65e@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Wolf & Workman\, 139 Saint-Paul St W Montreal QC
@@ -2307,7 +2204,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at McKibbin’s @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:75606e8cc97d3deb04b1@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:McKibbin’s\, 1426 Bishop St Montreal QC
@@ -2316,7 +2213,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Le Fouvrac @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3a8352381fe2969525a6@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Le Fouvrac\, 1404 Rue Fleury E Montreal QC
@@ -2326,7 +2223,7 @@ SUMMARY:FREE · Comedy Open Mic at Taverne le Chic Regal @ Comedy Open Mic
  s
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9ef063e507be8cee32ad@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Taverne le Chic Regal\, 2567 Rue Centre Montreal QC
@@ -2335,7 +2232,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Café Campus @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1a19433a2e4843161659@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Café Campus\, 57 Rue Prince-Arthur E Montreal QC
@@ -2344,7 +2241,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Billy Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:edc13a4c302e02dd5d7a@mtl-events
 DESCRIPTION:Jam-In\nFree\nhttps://www.jam-in.net/events/guRWxqSASBxS3j2ULz
  bo
@@ -2355,7 +2252,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at The Old Dublin Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:04624e4c0729a666a49a@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:The Old Dublin Pub\, 636 Rue Cathcart Montreal QC
@@ -2364,7 +2261,7 @@ BEGIN:VEVENT
 SUMMARY:Lundis Jazz Vocal! @ Jam-In
 DTSTART;TZID=America/Montreal:20261221T203000
 DTEND;TZID=America/Montreal:20261221T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:64e248015e137ae4ac32@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/2XQY4fTcUFSaKszFWuvD
 LOCATION:L'Entracte\, 1112 Rue Sainte-Catherine Ouest
@@ -2374,7 +2271,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Monday Madness Trivia with The Green Phantom @ Brutopia
 DTSTART;TZID=America/Montreal:20261221T220000
 DTEND;TZID=America/Montreal:20261222T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9668e2a0408f79927848@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -2384,7 +2281,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Hurley's Irish Pub @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261221T223000
 DTEND;TZID=America/Montreal:20261222T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:41307c85937c8b79ce3f@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -2393,7 +2290,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Jazz Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261221T223000
 DTEND;TZID=America/Montreal:20261222T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d542401544ec41ec79fd@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/97ekwbh1VPWpBNmHoLgb
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -2403,7 +2300,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Fredy Freedom @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261222T170000
 DTEND;TZID=America/Montreal:20261223T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:89f7a5ece68515685dd4@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2412,7 +2309,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar K Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261222T170000
 DTEND;TZID=America/Montreal:20261222T200000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b03bb50b41b8e7bb1bc4@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar K Karaoke\, 2110 Rue Crescent Montreal QC
@@ -2421,7 +2318,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at 4 Origines (Pointe-St-Charles) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261222T190000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c8c3b9a734c32ca721c0@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:4 Origines (Pointe-St-Charles)\, 1304 Saint-Patrick St. Montreal 
@@ -2431,7 +2328,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261222T190000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d1dbb84a913ef286c3cf@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -2440,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Maison Publique McLean's @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261222T190000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c3d6594ee1c43e6bc362@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Maison Publique McLean's\, 1420 Peel St Montreal QC
@@ -2450,7 +2347,7 @@ SUMMARY:Trivia Night at Origine Brass (4 Origines\, Dorval) @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261222T190000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a91e4629ce02bafc8444@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Origine Brass (4 Origines\, Dorval)\, 2220 Boul Hymus Dorval QC
@@ -2459,7 +2356,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at MVP Resto-Bar Sportif @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261222T193000
 DTEND;TZID=America/Montreal:20261222T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:098f29272c4f900294e2@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:MVP Resto-Bar Sportif\, 200 Rue Sainte-Catherine E Montreal QC
@@ -2468,7 +2365,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Memento! @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261222T193000
 DTEND;TZID=America/Montreal:20261222T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7ed8b211be013b47f904@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Memento!\, 2471 Rue Saint-Patrick Montreal QC
@@ -2477,7 +2374,7 @@ BEGIN:VEVENT
 SUMMARY:Shake It Off | Standup Comedy & Dancing @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261222T200000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:480dbf289ddbd95bbb04@mtl-events
 DESCRIPTION:Laugh It Off\n$20–26\nhttps://www.eventbrite.ca/e/shake-it-o
  ff-standup-comedy-dancing-at-savoir-faire-montreal-tickets-2004940228194
@@ -2489,7 +2386,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Comedy Nest @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261222T200000
 DTEND;TZID=America/Montreal:20261222T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0481548a9fe8e8b418f7@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Comedy Nest\, 2313 Sainte-Catherine St. West 3rd Floor Montre
@@ -2499,7 +2396,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at STUDIO CAGIBI @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261222T200000
 DTEND;TZID=America/Montreal:20261222T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:59b4aeb484584504a5a2@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -2508,7 +2405,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at STUDIO CAGIBI @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261222T200000
 DTEND;TZID=America/Montreal:20261222T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:551ff0697a830117a150@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -2517,7 +2414,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Turbo Haus @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261222T200000
 DTEND;TZID=America/Montreal:20261222T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8374c020deeb0c01c6e6@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Turbo Haus\, 2040 Rue Saint-Denis Montreal QC
@@ -2526,7 +2423,7 @@ BEGIN:VEVENT
 SUMMARY:PALA Jam @ Le Belmont
 DTSTART;TZID=America/Montreal:20261222T203000
 DTEND;TZID=America/Montreal:20261222T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c40bd02947b7516f5ff0@mtl-events
 DESCRIPTION:Le Belmont\n$5
 LOCATION:Le Belmont\, 4483 boul. Saint-Laurent
@@ -2536,7 +2433,7 @@ SUMMARY:FREE · Comedy Open Mic at Théâtre Sainte-Catherine @ Comedy Ope
  n Mics
 DTSTART;TZID=America/Montreal:20261222T210000
 DTEND;TZID=America/Montreal:20261223T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:473ca472b63f1f2013fa@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Théâtre Sainte-Catherine\, 264 Rue Sainte-Catherine E Montreal 
@@ -2546,7 +2443,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Barfly @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261222T213000
 DTEND;TZID=America/Montreal:20261223T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0d0ea095f9bf3c03a992@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Barfly\, 4062A Boulevard Saint-Laurent Montreal QC
@@ -2555,7 +2452,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Latin jazz jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261222T213000
 DTEND;TZID=America/Montreal:20261223T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c9bf93ce2ac5e8d15c22@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/OeElQuMNTPtPEk1RKULI
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -2565,7 +2462,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Honey Martin @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261222T213000
 DTEND;TZID=America/Montreal:20261223T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:443da9bee64977d57509@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Honey Martin\, 5916 Sherbrooke St W Montreal QC
@@ -2574,7 +2471,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Grumpys Bar @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261222T223000
 DTEND;TZID=America/Montreal:20261223T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:989edeb0e85394662203@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -2583,7 +2480,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Alex Laverdière @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261223T170000
 DTEND;TZID=America/Montreal:20261223T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:05f263a58d42e6eec3b0@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2592,7 +2489,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Louks Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T190000
 DTEND;TZID=America/Montreal:20261223T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2403f1b1c0f0ac31abaa@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Louks Pub\, 1345 Rue Notre Dame Montreal QC
@@ -2601,7 +2498,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Waverly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T190000
 DTEND;TZID=America/Montreal:20261223T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9b850773cc2220b59799@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Waverly\, 5550 Boul. Saint-Laurent Montreal QC
@@ -2610,7 +2507,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T190000
 DTEND;TZID=America/Montreal:20261223T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:af549631fcc6947f94e1@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -2619,7 +2516,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Microbrasserie Folklore @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T190000
 DTEND;TZID=America/Montreal:20261223T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b79d09009b0bf1383f66@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Microbrasserie Folklore\, 133 Labrosse Ave Pointe-Claire QC
@@ -2628,7 +2525,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at The Wheel Club @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T193000
 DTEND;TZID=America/Montreal:20261223T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fbe082ba70f5db2dde38@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:The Wheel Club\, 3373 Cavendish Blvd Montreal QC
@@ -2637,7 +2534,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at PGSS Inc. Thomson House @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T193000
 DTEND;TZID=America/Montreal:20261223T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c0bd9b5419a3f44cd4eb@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:PGSS Inc. Thomson House\, 3650 Rue McTavish Montreal QC
@@ -2646,7 +2543,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Benelux Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261223T193000
 DTEND;TZID=America/Montreal:20261223T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3be0af75025814d6fabe@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Benelux Verdun\, 4026 Rue Wellington Montreal QC
@@ -2656,7 +2553,7 @@ SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
  intown @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:63c7e970e9b72333665d@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
  ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200441
@@ -2669,7 +2566,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at La Petite Grenouille @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:dca869ba2c5a9d3e43ec@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:La Petite Grenouille\, 3435 St Laurent Blvd Montreal QC
@@ -2678,7 +2575,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Brasserie Dieu Du Ciel @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9d8c94699398899a97d2@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Brasserie Dieu Du Ciel\, 21 Av. Laurier O Montreal QC
@@ -2687,7 +2584,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Bar Le Ritz PDB @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1f5090041e295166348a@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon O Montreal QC
@@ -2697,7 +2594,7 @@ SUMMARY:FREE · Comedy Open Mic at Upstairs Jazz Bar & Grill @ Comedy Open
   Mics
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bf4684a1bcf14bb83ccf@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Upstairs Jazz Bar & Grill\, 1254 Mackay St Montreal QC
@@ -2706,7 +2603,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Burgundy Lion @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f28e6d03883094890345@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -2715,7 +2612,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Hurley's Irish Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:26e4d30cfbbf4df9ef99@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -2724,7 +2621,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Kellys Orchard @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c4f787112580681da437@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Kellys Orchard\, 88 Ave Donegani Pointe-Claire QC
@@ -2733,7 +2630,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Orchard Pub & Grill @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:69d7da5412004ee9a9a2@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Orchard Pub & Grill\, 5563 Monkland Ave Montreal QC
@@ -2743,7 +2640,7 @@ SUMMARY:FREE · Music Open Mic at Bar L'Hemisphère Gauche @ Music Open Mi
  cs
 DTSTART;TZID=America/Montreal:20261223T203000
 DTEND;TZID=America/Montreal:20261223T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d042c7912fa374dbf987@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar L'Hemisphère Gauche\, 221 Rue Beaubien E Montreal QC
@@ -2752,7 +2649,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Reid Thomas @ Brutopia
 DTSTART;TZID=America/Montreal:20261223T220000
 DTEND;TZID=America/Montreal:20261224T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d51d1f30b4a4f8d37147@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -2762,7 +2659,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Grumpy's Bar @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261223T220000
 DTEND;TZID=America/Montreal:20261224T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:51e1ebcf8ed1de871b6e@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Grumpy's Bar\, 1242 Rue Bishop Montreal QC
@@ -2771,7 +2668,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Fredy Freedom @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261224T170000
 DTEND;TZID=America/Montreal:20261224T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7a687406d651a104a58d@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2780,7 +2677,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Mariposa Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261224T180000
 DTEND;TZID=America/Montreal:20261224T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:934f197b38c7e3922017@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Mariposa Cafe\, 5562 Chemin Upper Lachine Montreal QC
@@ -2789,7 +2686,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Shaika Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261224T190000
 DTEND;TZID=America/Montreal:20261224T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d38eaf463f48cd050caa@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Shaika Cafe\, 5526 Rue Sherbrooke Ouest Montreal QC
@@ -2799,7 +2696,7 @@ SUMMARY:FREE · Trivia Night at Ye Olde Orchard Pub and Grill @ Trivia Nig
  hts
 DTSTART;TZID=America/Montreal:20261224T200000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:162e387fa77eb3c782f7@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Ye Olde Orchard Pub and Grill\, 1189 Rue de la Montagne Montreal 
@@ -2810,7 +2707,7 @@ SUMMARY:FREE · Trivia Night at Broue Pub Brouhaha Ahuntsic @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261224T200000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:52ff0e96ad7ff17b0f11@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Broue Pub Brouhaha Ahuntsic\, 10295 Av. Papineau Montreal QC
@@ -2819,7 +2716,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Turbo Haüs @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261224T200000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4387a9157230cfde21af@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Turbo Haüs\, 2040 R. Saint-Denis Montreal QC
@@ -2828,7 +2725,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar Le Ritz PDB @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261224T200000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d9040af104875d660c50@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon Ouest Montreal QC
@@ -2837,7 +2734,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at The Wheel Club @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261224T200000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3a7661d40564cf151993@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:The Wheel Club\, 3373 Boulevard Cavendish Montreal QC
@@ -2846,7 +2743,7 @@ BEGIN:VEVENT
 SUMMARY:#LeCypher - Live Hip-Hop Thursdays @ Jam-In
 DTSTART;TZID=America/Montreal:20261224T200000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:2a297814b2b8078d79c2@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/CR8MweeamFwazva6AWkk
 LOCATION:LeCypherX\, 356 Avenue du Mont-Royal E
@@ -2856,7 +2753,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Madame Smith @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261224T203000
 DTEND;TZID=America/Montreal:20261224T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:eeb25464918b899a2f84@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Madame Smith\, 4061 Rue Ontario E Montreal QC
@@ -2865,7 +2762,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Cafe Campus @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261224T210000
 DTEND;TZID=America/Montreal:20261225T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:df52d4c6ea7ddfa032ec@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Cafe Campus\, 57 Rue Prince Arthur E Montreal QC
@@ -2874,7 +2771,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at L'Astral 2000 @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261224T210000
 DTEND;TZID=America/Montreal:20261225T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9998f53a536079bc9175@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:L'Astral 2000\, 1845 Rue Ontario E Montreal QC
@@ -2883,7 +2780,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Jordan Lazar @ Brutopia
 DTSTART;TZID=America/Montreal:20261224T220000
 DTEND;TZID=America/Montreal:20261225T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e6ae9c9de54dd2d2fb42@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -2893,7 +2790,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Brasserie des Patriotes @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261224T220000
 DTEND;TZID=America/Montreal:20261225T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9c8d06d3921b93358c76@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Brasserie des Patriotes\, 3363 Rue Ontario E Montreal QC
@@ -2902,7 +2799,7 @@ BEGIN:VEVENT
 SUMMARY:Music Open Mic at Le Bleury Bar a Vinyle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261224T220000
 DTEND;TZID=America/Montreal:20261225T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:392aea684f2f3ef8d97e@mtl-events
 DESCRIPTION:Music Open Mics
 LOCATION:Le Bleury Bar a Vinyle\, 2109 Bleury Montreal QC
@@ -2911,7 +2808,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Mic Karaoke Lounge @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T150000
 DTEND;TZID=America/Montreal:20261225T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ad60c2906c179c8779c3@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Mic Karaoke Lounge\, 1695 Boulevard De Maisonneuve Ouest Montr
@@ -2921,7 +2818,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mick Martel @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261225T170000
 DTEND;TZID=America/Montreal:20261225T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:21f2859650c85a62a264@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -2930,7 +2827,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at CEO Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T180000
 DTEND;TZID=America/Montreal:20261225T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e6914af497e20cf3ed53@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:CEO Karaoke\, 1008 Rue Clark Montreal QC
@@ -2939,7 +2836,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at La Tetro Coop @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T190000
 DTEND;TZID=America/Montreal:20261225T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ba019514cbcb1ca189d5@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:La Tetro Coop\, 8628 Rue Hochelaga Montreal QC
@@ -2948,7 +2845,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Karaoke Bar 3 Minots @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T190000
 DTEND;TZID=America/Montreal:20261225T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:02044981c06881e83532@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Karaoke Bar 3 Minots\, 3812 Boulevard Saint-Laurent Montreal QC
@@ -2957,7 +2854,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Zoe Karaoke & Cocktails @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T200000
 DTEND;TZID=America/Montreal:20261225T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9e18bf7a02e12d8d1a19@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Zoe Karaoke & Cocktails\, 3296 Rue Jean-Talon E Montreal QC
@@ -2966,7 +2863,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Friday & Saturday DJ Nights @ Bootlegger
 DTSTART;TZID=America/Montreal:20261225T210000
 DTEND;TZID=America/Montreal:20261226T020000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9711cc65a8e8fb05ab7d@mtl-events
 DESCRIPTION:Bootlegger\nFree\nhttps://barbootlegger.com/event/friday-satur
  day-dj-nights-at-bootlegger/
@@ -2978,7 +2875,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Date Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T210000
 DTEND;TZID=America/Montreal:20261226T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:06b59a2b2e2adcc65b84@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Date Karaoke\, 1218 Rue Sainte-Catherine E Montreal QC
@@ -2987,7 +2884,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Au Vieux St-Hubert @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T210000
 DTEND;TZID=America/Montreal:20261226T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7fe50f2565cb696b3152@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Au Vieux St-Hubert\, 1241 Rue St-Hubert Montreal QC
@@ -2996,7 +2893,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Normandie @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T210000
 DTEND;TZID=America/Montreal:20261226T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bada3ceded3d73424c71@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Normandie\, 1295 Rue Atateken Montreal QC
@@ -3005,7 +2902,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Bar La Remise @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261225T220000
 DTEND;TZID=America/Montreal:20261226T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f9b06da8061ae14687ae@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Bar La Remise\, 540 Rue Boucher Montreal QC
@@ -3014,7 +2911,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Pang Pang Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261226T150000
 DTEND;TZID=America/Montreal:20261226T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:95274115522716d27157@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Pang Pang Karaoke\, 1226 Rue Mackay Montreal QC
@@ -3023,7 +2920,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Mick Martel @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261226T170000
 DTEND;TZID=America/Montreal:20261226T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fe4f59683ceaa758ebd2@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -3032,7 +2929,7 @@ BEGIN:VEVENT
 SUMMARY:Jam Sessions du Barde Herboriste @ Jam-In
 DTSTART;TZID=America/Montreal:20261226T200000
 DTEND;TZID=America/Montreal:20261226T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4d7a601c9559870cc47d@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/KtvDVK3xN1AFn0vfTAq9
 LOCATION:Le Barde Herboriste\, 4603 Boul. Saint-Laurent
@@ -3042,7 +2939,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Friday & Saturday DJ Nights @ Bootlegger
 DTSTART;TZID=America/Montreal:20261226T210000
 DTEND;TZID=America/Montreal:20261227T020000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c093babc6586f7a18ae0@mtl-events
 DESCRIPTION:Bootlegger\nFree\nhttps://barbootlegger.com/event/friday-satur
  day-dj-nights-at-bootlegger/
@@ -3054,7 +2951,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Bar Star @ Brutopia
 DTSTART;TZID=America/Montreal:20261226T220000
 DTEND;TZID=America/Montreal:20261227T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:10ebc667bad4609b5395@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -3064,7 +2961,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Sunday Irish Trad Session (Trad Jam) @ Jam-In
 DTSTART;TZID=America/Montreal:20261227T150000
 DTEND;TZID=America/Montreal:20261227T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3c042cc6e63d9d20415b@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
 LOCATION:Ceol le Cairde\, 206 Rue Bernard O
@@ -3074,7 +2971,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Pat Loiselle @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261227T170000
 DTEND;TZID=America/Montreal:20261227T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:93ad3a86beca92ab2202@mtl-events
 DESCRIPTION:Bistro à Jojo\nFree
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -3083,7 +2980,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar La Marche A Cote @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261227T180000
 DTEND;TZID=America/Montreal:20261227T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:feb281d5a2d326ad9bea@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar La Marche A Cote\, 5043 Rue Saint-Denis Montreal QC
@@ -3092,7 +2989,7 @@ BEGIN:VEVENT
 SUMMARY:Open Mic avec Joanna & Judikaël @ Jam-In
 DTSTART;TZID=America/Montreal:20261227T183000
 DTEND;TZID=America/Montreal:20261227T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:778f97a7dba6ee902728@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
 LOCATION:Café des Habitudes\, 1104 Rue Saint-Zotique Est
@@ -3102,7 +2999,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar de Courcelle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261227T190000
 DTEND;TZID=America/Montreal:20261227T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:87a1faf3e1e9945821cc@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar de Courcelle\, 4685 Rue Notre-Dame Ouest Montreal QC
@@ -3111,7 +3008,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Typhoon Lounge @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261227T193000
 DTEND;TZID=America/Montreal:20261227T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0a784c65c14f926e0ba7@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Typhoon Lounge\, 5752 Av de Monkland Montreal QC
@@ -3120,7 +3017,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Bishop & Bagg @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261227T193000
 DTEND;TZID=America/Montreal:20261227T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a5974ada8bcc92faa19a@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Bishop & Bagg\, 52 Saint Viateur St. West Montreal QC
@@ -3129,7 +3026,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Grumpys Bar @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261227T200000
 DTEND;TZID=America/Montreal:20261227T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0fee5cd6f5e3196d9580@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -3138,7 +3035,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Open Mic at Bar Bifteck St-Laurent @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261227T200000
 DTEND;TZID=America/Montreal:20261227T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:efbe7d72180a4fd9effc@mtl-events
 DESCRIPTION:Comedy Open Mics
 LOCATION:Bar Bifteck St-Laurent\, 3702 Boul. Saint-Laurent Montreal QC
@@ -3147,7 +3044,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Wiggle Room @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261227T200000
 DTEND;TZID=America/Montreal:20261227T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:be1141e90ff8dd068d04@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Wiggle Room\, 3874 St Laurent Blvd Montreal QC
@@ -3157,7 +3054,7 @@ SUMMARY:FREE · Music Open Mic at La Cale - pub zero dechet @ Music Open M
  ics
 DTSTART;TZID=America/Montreal:20261227T200000
 DTEND;TZID=America/Montreal:20261227T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:804476ad6ae85f71bc35@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:La Cale - pub zero dechet\, 6839 Rue Saint-Hubert Montreal QC
@@ -3166,17 +3063,26 @@ BEGIN:VEVENT
 SUMMARY:FREE · Open Mic with Mike Hand @ Brutopia
 DTSTART;TZID=America/Montreal:20261227T220000
 DTEND;TZID=America/Montreal:20261228T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bcb36e472c941772eeff@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
 URL:https://www.brutopia.net/entertainment
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE · Mick Martel @ Bistro à Jojo
+DTSTART;TZID=America/Montreal:20261228T170000
+DTEND;TZID=America/Montreal:20261229T000000
+DTSTAMP:20261207T232211Z
+UID:a45eae2481229eb295c6@mtl-events
+DESCRIPTION:Bistro à Jojo\nFree
+LOCATION:Bistro à Jojo\, 1627 rue St-Denis
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Bar Social Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9f40ce6873bfa68c5d78@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar Social Verdun\, 3819 Rue Wellington Montreal QC
@@ -3185,7 +3091,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Phoenix Books @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:97beff88765d4b82dbfe@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Phoenix Books\, 5928 Rue Sherbrooke Ouest Montreal QC
@@ -3194,7 +3100,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Chez Baptiste @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:af5d12c36ddd8693770b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Chez Baptiste\, 1045 Mont-Royal Ave E Montreal QC
@@ -3203,7 +3109,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar La Succursale @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7000aaa9ec4963f6557a@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar La Succursale\, 3188 Rue Masson Montreal QC
@@ -3212,7 +3118,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barrelmans @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bcfe167fb76b3bf7a92f@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barrelmans\, 410 Rue Saint-Pierre Montreal QC
@@ -3221,7 +3127,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Le Vestiaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b10ecd5889a97e92b19e@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Le Vestiaire\, 6634 Rue St-Hubert Montreal QC
@@ -3230,7 +3136,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Lord William Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e9da17c9dc3fc81e6f56@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Lord William Pub\, 265 Rue des Seigneurs Montreal QC
@@ -3239,7 +3145,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at McKibbin's (St-Laurent) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fac19d38e27cb44caa92@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:McKibbin's (St-Laurent)\, 3515 Boul. Saint-Laurent Montreal QC
@@ -3248,7 +3154,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Nestor @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T190000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:bf9ba048875be81d8253@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Nestor\, 6289 Rue St-Hubert Montreal QC
@@ -3257,7 +3163,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Burgundy Lion @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T193000
 DTEND;TZID=America/Montreal:20261228T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a31aac6facd4dbd8df7c@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -3266,7 +3172,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Blind Pig @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T193000
 DTEND;TZID=America/Montreal:20261228T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ca5ba5179a264b4fdf1a@mtl-events
 DESCRIPTION:Trivia Nights\n$5
 LOCATION:Bar Blind Pig\, 3882 Ontario St E Montreal QC
@@ -3275,7 +3181,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Barfly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T193000
 DTEND;TZID=America/Montreal:20261228T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:60df09a57bd6ad3a426b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Barfly\, 4062 Boul. Saint-Laurent Montreal QC
@@ -3284,7 +3190,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub McCarold @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T193000
 DTEND;TZID=America/Montreal:20261228T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:946440528e1ce2f1f94d@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub McCarold\, 5400 Chem. de la Côte-des-Neiges Montreal QC
@@ -3293,7 +3199,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Pub Wolf & Workman @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T193000
 DTEND;TZID=America/Montreal:20261228T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1a1815f2a4128a7455a7@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Pub Wolf & Workman\, 139 Saint-Paul St W Montreal QC
@@ -3303,7 +3209,7 @@ SUMMARY:FREE · MONDAY Stand-Up Comedy Show | FREE Comedy Show in Montreal
   @ Laugh It Off
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:13471164f7f464e551af@mtl-events
 DESCRIPTION:Laugh It Off\nFree\nhttps://www.eventbrite.ca/e/monday-stand-u
  p-comedy-show-free-comedy-show-in-montreal-tickets-2004273653451
@@ -3315,7 +3221,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at McKibbin’s @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e5236eaedd1d8174292f@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:McKibbin’s\, 1426 Bishop St Montreal QC
@@ -3324,7 +3230,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Le Fouvrac @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ae3780fbf7a27a4a3583@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Le Fouvrac\, 1404 Rue Fleury E Montreal QC
@@ -3334,7 +3240,7 @@ SUMMARY:FREE · Comedy Open Mic at Taverne le Chic Regal @ Comedy Open Mic
  s
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:dccc2c6a731fe70874e6@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Taverne le Chic Regal\, 2567 Rue Centre Montreal QC
@@ -3343,7 +3249,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Café Campus @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:03e744e395ca328551c2@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Café Campus\, 57 Rue Prince-Arthur E Montreal QC
@@ -3352,7 +3258,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Billy Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7ccf7ee0d8a02c5aae65@mtl-events
 DESCRIPTION:Jam-In\nFree\nhttps://www.jam-in.net/events/guRWxqSASBxS3j2ULz
  bo
@@ -3363,7 +3269,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at The Old Dublin Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261228T200000
 DTEND;TZID=America/Montreal:20261228T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:106bcc870c4f44b89f14@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:The Old Dublin Pub\, 636 Rue Cathcart Montreal QC
@@ -3372,7 +3278,7 @@ BEGIN:VEVENT
 SUMMARY:Lundis Jazz Vocal! @ Jam-In
 DTSTART;TZID=America/Montreal:20261228T203000
 DTEND;TZID=America/Montreal:20261228T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:3df53d6b556c3016a929@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/2XQY4fTcUFSaKszFWuvD
 LOCATION:L'Entracte\, 1112 Rue Sainte-Catherine Ouest
@@ -3382,7 +3288,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Monday Madness Trivia with The Green Phantom @ Brutopia
 DTSTART;TZID=America/Montreal:20261228T220000
 DTEND;TZID=America/Montreal:20261229T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:af8eeb1fb1b01322f97a@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -3392,7 +3298,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Hurley's Irish Pub @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261228T223000
 DTEND;TZID=America/Montreal:20261229T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:93335ab9e05ba528c819@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -3401,7 +3307,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Jazz Jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261228T223000
 DTEND;TZID=America/Montreal:20261229T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1f2707d98f06223d9bdc@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/97ekwbh1VPWpBNmHoLgb
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -3411,7 +3317,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar K Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261229T170000
 DTEND;TZID=America/Montreal:20261229T200000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9e58ebbbc129b1c42ce5@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar K Karaoke\, 2110 Rue Crescent Montreal QC
@@ -3420,7 +3326,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at 4 Origines (Pointe-St-Charles) @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261229T190000
 DTEND;TZID=America/Montreal:20261229T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:815838fcdc13a6b8439b@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:4 Origines (Pointe-St-Charles)\, 1304 Saint-Patrick St. Montreal 
@@ -3430,7 +3336,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261229T190000
 DTEND;TZID=America/Montreal:20261229T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:604fff616efd683ad66b@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -3439,7 +3345,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Maison Publique McLean's @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261229T190000
 DTEND;TZID=America/Montreal:20261229T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:22f421601d18e2b070fa@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Maison Publique McLean's\, 1420 Peel St Montreal QC
@@ -3449,7 +3355,7 @@ SUMMARY:Trivia Night at Origine Brass (4 Origines\, Dorval) @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261229T190000
 DTEND;TZID=America/Montreal:20261229T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0c3b09e44b473d95a4e2@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Origine Brass (4 Origines\, Dorval)\, 2220 Boul Hymus Dorval QC
@@ -3458,7 +3364,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at MVP Resto-Bar Sportif @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261229T193000
 DTEND;TZID=America/Montreal:20261229T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:8c90640ae1b40ec11ff8@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:MVP Resto-Bar Sportif\, 200 Rue Sainte-Catherine E Montreal QC
@@ -3467,7 +3373,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Memento! @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261229T193000
 DTEND;TZID=America/Montreal:20261229T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9bb29eb4b65005f70020@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Memento!\, 2471 Rue Saint-Patrick Montreal QC
@@ -3476,7 +3382,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at The Comedy Nest @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261229T200000
 DTEND;TZID=America/Montreal:20261229T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:926edd8a985ef056e45a@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:The Comedy Nest\, 2313 Sainte-Catherine St. West 3rd Floor Montre
@@ -3486,7 +3392,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at STUDIO CAGIBI @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261229T200000
 DTEND;TZID=America/Montreal:20261229T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:48995963cca4e09c8fd6@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -3495,7 +3401,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at STUDIO CAGIBI @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261229T200000
 DTEND;TZID=America/Montreal:20261229T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:be8d30f7da00a44fec73@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:STUDIO CAGIBI\, 3675 Rue Saint-Dominique Montreal QC
@@ -3504,7 +3410,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Turbo Haus @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261229T200000
 DTEND;TZID=America/Montreal:20261229T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:93b537014f4df7223466@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Turbo Haus\, 2040 Rue Saint-Denis Montreal QC
@@ -3514,7 +3420,7 @@ SUMMARY:FREE · Comedy Open Mic at Théâtre Sainte-Catherine @ Comedy Ope
  n Mics
 DTSTART;TZID=America/Montreal:20261229T210000
 DTEND;TZID=America/Montreal:20261230T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:fb971ec3c99b9b221154@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Théâtre Sainte-Catherine\, 264 Rue Sainte-Catherine E Montreal 
@@ -3524,7 +3430,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Barfly @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261229T213000
 DTEND;TZID=America/Montreal:20261230T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7865eb33dd562851ce73@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Barfly\, 4062A Boulevard Saint-Laurent Montreal QC
@@ -3533,7 +3439,7 @@ BEGIN:VEVENT
 SUMMARY:Barbossa Latin jazz jam @ Jam-In
 DTSTART;TZID=America/Montreal:20261229T213000
 DTEND;TZID=America/Montreal:20261230T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1ef244525626f7d06abc@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/OeElQuMNTPtPEk1RKULI
 LOCATION:Barbossa\, 3956 A Boul. Saint-Laurent
@@ -3543,7 +3449,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Honey Martin @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261229T213000
 DTEND;TZID=America/Montreal:20261230T003000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4f6e7bd122be0c478d4a@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Honey Martin\, 5916 Sherbrooke St W Montreal QC
@@ -3552,7 +3458,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Grumpys Bar @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261229T223000
 DTEND;TZID=America/Montreal:20261230T013000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:6a9bc5d3c99ef6de03cf@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
@@ -3561,7 +3467,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Louks Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T190000
 DTEND;TZID=America/Montreal:20261230T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:23fac455cc353a72a9bd@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Louks Pub\, 1345 Rue Notre Dame Montreal QC
@@ -3570,7 +3476,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Bar Waverly @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T190000
 DTEND;TZID=America/Montreal:20261230T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1d28f57f2ec0ef1e9b2c@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Bar Waverly\, 5550 Boul. Saint-Laurent Montreal QC
@@ -3579,7 +3485,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at L'Adversaire @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T190000
 DTEND;TZID=America/Montreal:20261230T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:a5a4c7698e0a42024c95@mtl-events
 DESCRIPTION:Trivia Nights\n$3
 LOCATION:L'Adversaire\, 4303 Rue Sainte-Catherine E Montreal QC
@@ -3588,7 +3494,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Microbrasserie Folklore @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T190000
 DTEND;TZID=America/Montreal:20261230T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:37f9713758499e771ca9@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Microbrasserie Folklore\, 133 Labrosse Ave Pointe-Claire QC
@@ -3597,7 +3503,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at The Wheel Club @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T193000
 DTEND;TZID=America/Montreal:20261230T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:57d7f4540ba6f3b5e9de@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:The Wheel Club\, 3373 Cavendish Blvd Montreal QC
@@ -3606,7 +3512,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at PGSS Inc. Thomson House @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T193000
 DTEND;TZID=America/Montreal:20261230T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ffb89395a36608eb0ea5@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:PGSS Inc. Thomson House\, 3650 Rue McTavish Montreal QC
@@ -3615,7 +3521,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Benelux Verdun @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261230T193000
 DTEND;TZID=America/Montreal:20261230T223000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:822bd4ad5a1e6ed450a0@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Benelux Verdun\, 4026 Rue Wellington Montreal QC
@@ -3624,7 +3530,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at La Petite Grenouille @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7436af3359f829494221@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:La Petite Grenouille\, 3435 St Laurent Blvd Montreal QC
@@ -3633,7 +3539,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Brasserie Dieu Du Ciel @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e57eabfddd5f2c27d9dd@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Brasserie Dieu Du Ciel\, 21 Av. Laurier O Montreal QC
@@ -3642,7 +3548,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Bar Le Ritz PDB @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ad01c7947b34f7e6ea6e@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon O Montreal QC
@@ -3652,7 +3558,7 @@ SUMMARY:FREE · Comedy Open Mic at Upstairs Jazz Bar & Grill @ Comedy Open
   Mics
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4cd2c774c52639593834@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Upstairs Jazz Bar & Grill\, 1254 Mackay St Montreal QC
@@ -3661,7 +3567,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Burgundy Lion @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:926a2f070bd4fe8c2f1d@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Burgundy Lion\, 2496 R. Notre Dame O Montreal QC
@@ -3670,7 +3576,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Hurley's Irish Pub @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:63ad937071c652c06014@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Hurley's Irish Pub\, 1225 Rue Crescent Montreal QC
@@ -3679,7 +3585,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Kellys Orchard @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:183f6b9dc02d8d27c4d2@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Kellys Orchard\, 88 Ave Donegani Pointe-Claire QC
@@ -3688,7 +3594,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Orchard Pub & Grill @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:eb280cabf941adf58259@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Orchard Pub & Grill\, 5563 Monkland Ave Montreal QC
@@ -3698,7 +3604,7 @@ SUMMARY:FREE · Music Open Mic at Bar L'Hemisphère Gauche @ Music Open Mi
  cs
 DTSTART;TZID=America/Montreal:20261230T203000
 DTEND;TZID=America/Montreal:20261230T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ce95cdef08ac0a66e7aa@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Bar L'Hemisphère Gauche\, 221 Rue Beaubien E Montreal QC
@@ -3707,7 +3613,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Doc Livingstone @ Brutopia
 DTSTART;TZID=America/Montreal:20261230T220000
 DTEND;TZID=America/Montreal:20261231T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b46d9b7fded4f5db996e@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -3717,7 +3623,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Grumpy's Bar @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261230T220000
 DTEND;TZID=America/Montreal:20261231T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e5d295a679a5802af8ee@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Grumpy's Bar\, 1242 Rue Bishop Montreal QC
@@ -3726,7 +3632,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Mariposa Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261231T180000
 DTEND;TZID=America/Montreal:20261231T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:aa8d455a87cac596d599@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Mariposa Cafe\, 5562 Chemin Upper Lachine Montreal QC
@@ -3735,17 +3641,28 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at Shaika Cafe @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261231T190000
 DTEND;TZID=America/Montreal:20261231T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ace03a07a7917fb8b96c@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:Shaika Cafe\, 5526 Rue Sherbrooke Ouest Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NEW YEAR’S EVE 2027 | CELEBRATE WITH US! @ Bootlegger
+DTSTART;TZID=America/Montreal:20261231T200000
+DTEND;TZID=America/Montreal:20270101T030000
+DTSTAMP:20261207T232211Z
+UID:24ac7d173d7c017dd26d@mtl-events
+DESCRIPTION:Bootlegger\nhttps://barbootlegger.com/event/new-years-eve-2027
+ -celebrate-with-us/
+LOCATION:Bootlegger\, 3481 boul. Saint-Laurent
+URL:https://barbootlegger.com/event/new-years-eve-2027-celebrate-with-us/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FREE · Trivia Night at Ye Olde Orchard Pub and Grill @ Trivia Nig
  hts
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b816fa441f3b05ed2757@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Ye Olde Orchard Pub and Grill\, 1189 Rue de la Montagne Montreal 
@@ -3756,7 +3673,7 @@ SUMMARY:FREE · Trivia Night at Broue Pub Brouhaha Ahuntsic @ Trivia Night
  s
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c60ef43f2e0737a81087@mtl-events
 DESCRIPTION:Trivia Nights\nFree
 LOCATION:Broue Pub Brouhaha Ahuntsic\, 10295 Av. Papineau Montreal QC
@@ -3765,7 +3682,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Comedy Open Mic at Turbo Haüs @ Comedy Open Mics
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:36a7b15f94d368bb48b5@mtl-events
 DESCRIPTION:Comedy Open Mics\nFree
 LOCATION:Turbo Haüs\, 2040 R. Saint-Denis Montreal QC
@@ -3774,7 +3691,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Bar Le Ritz PDB @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1d5134fb6122195aba02@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Bar Le Ritz PDB\, 179 Rue Jean-Talon Ouest Montreal QC
@@ -3783,7 +3700,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Music Open Mic at The Wheel Club @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:85b726b2a87896a666b2@mtl-events
 DESCRIPTION:Music Open Mics\nFree
 LOCATION:The Wheel Club\, 3373 Boulevard Cavendish Montreal QC
@@ -3792,7 +3709,7 @@ BEGIN:VEVENT
 SUMMARY:#LeCypher - Live Hip-Hop Thursdays @ Jam-In
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1665ac75330295dac053@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/CR8MweeamFwazva6AWkk
 LOCATION:LeCypherX\, 356 Avenue du Mont-Royal E
@@ -3802,7 +3719,7 @@ BEGIN:VEVENT
 SUMMARY:Trivia Night at Madame Smith @ Trivia Nights
 DTSTART;TZID=America/Montreal:20261231T203000
 DTEND;TZID=America/Montreal:20261231T233000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:5dee125b583f10d37993@mtl-events
 DESCRIPTION:Trivia Nights
 LOCATION:Madame Smith\, 4061 Rue Ontario E Montreal QC
@@ -3811,7 +3728,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Cafe Campus @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261231T210000
 DTEND;TZID=America/Montreal:20270101T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:89c0885345e511f370b2@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Cafe Campus\, 57 Rue Prince Arthur E Montreal QC
@@ -3820,7 +3737,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at L'Astral 2000 @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261231T210000
 DTEND;TZID=America/Montreal:20270101T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:5719b7469ec9ad6e86a5@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:L'Astral 2000\, 1845 Rue Ontario E Montreal QC
@@ -3830,7 +3747,7 @@ SUMMARY:FREE · Brutopia's New Year Eve Bash featuring West Over Clarke @
  Brutopia
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:d2654f24e7bcd096b7e5@mtl-events
 DESCRIPTION:Brutopia\nFree\nhttps://www.brutopia.net/entertainment
 LOCATION:Brutopia\, 1219 rue Crescent
@@ -3840,7 +3757,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Brasserie des Patriotes @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:02bd9b5b453a99039324@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Brasserie des Patriotes\, 3363 Rue Ontario E Montreal QC
@@ -3849,7 +3766,7 @@ BEGIN:VEVENT
 SUMMARY:Music Open Mic at Le Bleury Bar a Vinyle @ Music Open Mics
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b60ab302b2b777cd4a29@mtl-events
 DESCRIPTION:Music Open Mics
 LOCATION:Le Bleury Bar a Vinyle\, 2109 Bleury Montreal QC
@@ -3858,7 +3775,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Mic Karaoke Lounge @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T150000
 DTEND;TZID=America/Montreal:20270101T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:1265afabc54a33177326@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Mic Karaoke Lounge\, 1695 Boulevard De Maisonneuve Ouest Montr
@@ -3868,7 +3785,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at CEO Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T180000
 DTEND;TZID=America/Montreal:20270101T210000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:4a8fafe8692c721e3e60@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:CEO Karaoke\, 1008 Rue Clark Montreal QC
@@ -3877,7 +3794,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at La Tetro Coop @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T190000
 DTEND;TZID=America/Montreal:20270101T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f5c1bc79a2685719b55a@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:La Tetro Coop\, 8628 Rue Hochelaga Montreal QC
@@ -3886,7 +3803,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Karaoke Bar 3 Minots @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T190000
 DTEND;TZID=America/Montreal:20270101T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b0cd1704a57dffe45cab@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Karaoke Bar 3 Minots\, 3812 Boulevard Saint-Laurent Montreal QC
@@ -3895,7 +3812,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Zoe Karaoke & Cocktails @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T200000
 DTEND;TZID=America/Montreal:20270101T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:adba8821deada902e95c@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Zoe Karaoke & Cocktails\, 3296 Rue Jean-Talon E Montreal QC
@@ -3904,7 +3821,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Le Date Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T210000
 DTEND;TZID=America/Montreal:20270102T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9ab1bc71b6a622cbfe49@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Le Date Karaoke\, 1218 Rue Sainte-Catherine E Montreal QC
@@ -3913,7 +3830,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Au Vieux St-Hubert @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T210000
 DTEND;TZID=America/Montreal:20270102T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:15b5eb08cc45326298e7@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Au Vieux St-Hubert\, 1241 Rue St-Hubert Montreal QC
@@ -3922,7 +3839,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Normandie @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T210000
 DTEND;TZID=America/Montreal:20270102T000000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:41c14ff0bf623b34597f@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Normandie\, 1295 Rue Atateken Montreal QC
@@ -3931,7 +3848,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Taverne Bar La Remise @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270101T220000
 DTEND;TZID=America/Montreal:20270102T010000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:42cf6f2ec73bb9006069@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Taverne Bar La Remise\, 540 Rue Boucher Montreal QC
@@ -3940,7 +3857,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Karaoke Night at Pang Pang Karaoke @ Karaoke Nights
 DTSTART;TZID=America/Montreal:20270102T150000
 DTEND;TZID=America/Montreal:20270102T180000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7fc7ab96d503a5bc4220@mtl-events
 DESCRIPTION:Karaoke Nights\nFree
 LOCATION:Pang Pang Karaoke\, 1226 Rue Mackay Montreal QC
@@ -3949,18 +3866,111 @@ BEGIN:VEVENT
 SUMMARY:Jam Sessions du Barde Herboriste @ Jam-In
 DTSTART;TZID=America/Montreal:20270102T200000
 DTEND;TZID=America/Montreal:20270102T230000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:c4922988c4a9936ccd61@mtl-events
 DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/KtvDVK3xN1AFn0vfTAq9
 LOCATION:Le Barde Herboriste\, 4603 Boul. Saint-Laurent
 URL:https://www.jam-in.net/events/KtvDVK3xN1AFn0vfTAq9
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weekly Sunday Irish Trad Session (Trad Jam) @ Jam-In
+DTSTART;TZID=America/Montreal:20270103T150000
+DTEND;TZID=America/Montreal:20270103T180000
+DTSTAMP:20261207T232211Z
+UID:88a2de987dbb7d040cc0@mtl-events
+DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
+LOCATION:Ceol le Cairde\, 206 Rue Bernard O
+URL:https://www.jam-in.net/events/AanNd6JbWzqs6fge08fK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Music Open Mic at Bar La Marche A Cote @ Music Open Mics
+DTSTART;TZID=America/Montreal:20270103T180000
+DTEND;TZID=America/Montreal:20270103T210000
+DTSTAMP:20261207T232211Z
+UID:288439f6dfa8825ac952@mtl-events
+DESCRIPTION:Music Open Mics\nFree
+LOCATION:Bar La Marche A Cote\, 5043 Rue Saint-Denis Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open Mic avec Joanna & Judikaël @ Jam-In
+DTSTART;TZID=America/Montreal:20270103T183000
+DTEND;TZID=America/Montreal:20270103T213000
+DTSTAMP:20261207T232211Z
+UID:edebe92d47fa1f21edab@mtl-events
+DESCRIPTION:Jam-In\nhttps://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
+LOCATION:Café des Habitudes\, 1104 Rue Saint-Zotique Est
+URL:https://www.jam-in.net/events/yH6Pmualqv3gxCZo5HZd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Music Open Mic at Bar de Courcelle @ Music Open Mics
+DTSTART;TZID=America/Montreal:20270103T190000
+DTEND;TZID=America/Montreal:20270103T220000
+DTSTAMP:20261207T232211Z
+UID:4c20d5233b6fe0694b1d@mtl-events
+DESCRIPTION:Music Open Mics\nFree
+LOCATION:Bar de Courcelle\, 4685 Rue Notre-Dame Ouest Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Trivia Night at Typhoon Lounge @ Trivia Nights
+DTSTART;TZID=America/Montreal:20270103T193000
+DTEND;TZID=America/Montreal:20270103T223000
+DTSTAMP:20261207T232211Z
+UID:138aae485258f48aae07@mtl-events
+DESCRIPTION:Trivia Nights\nFree
+LOCATION:Typhoon Lounge\, 5752 Av de Monkland Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trivia Night at Pub Bishop & Bagg @ Trivia Nights
+DTSTART;TZID=America/Montreal:20270103T193000
+DTEND;TZID=America/Montreal:20270103T223000
+DTSTAMP:20261207T232211Z
+UID:c3f63def9fa88f11fe67@mtl-events
+DESCRIPTION:Trivia Nights
+LOCATION:Pub Bishop & Bagg\, 52 Saint Viateur St. West Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Trivia Night at Grumpys Bar @ Trivia Nights
+DTSTART;TZID=America/Montreal:20270103T200000
+DTEND;TZID=America/Montreal:20270103T230000
+DTSTAMP:20261207T232211Z
+UID:3587a4281df865f4fb00@mtl-events
+DESCRIPTION:Trivia Nights\nFree
+LOCATION:Grumpys Bar\, 1242 R. Bishop Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Open Mic at Bar Bifteck St-Laurent @ Comedy Open Mics
+DTSTART;TZID=America/Montreal:20270103T200000
+DTEND;TZID=America/Montreal:20270103T230000
+DTSTAMP:20261207T232211Z
+UID:03601a442134c3edb863@mtl-events
+DESCRIPTION:Comedy Open Mics
+LOCATION:Bar Bifteck St-Laurent\, 3702 Boul. Saint-Laurent Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Comedy Open Mic at The Wiggle Room @ Comedy Open Mics
+DTSTART;TZID=America/Montreal:20270103T200000
+DTEND;TZID=America/Montreal:20270103T230000
+DTSTAMP:20261207T232211Z
+UID:8605f0ecff4e4e701db3@mtl-events
+DESCRIPTION:Comedy Open Mics\nFree
+LOCATION:The Wiggle Room\, 3874 St Laurent Blvd Montreal QC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Music Open Mic at La Cale - pub zero dechet @ Music Open M
+ ics
+DTSTART;TZID=America/Montreal:20270103T200000
+DTEND;TZID=America/Montreal:20270103T230000
+DTSTAMP:20261207T232211Z
+UID:ff9cdf7cbba2e8739430@mtl-events
+DESCRIPTION:Music Open Mics\nFree
+LOCATION:La Cale - pub zero dechet\, 6839 Rue Saint-Hubert Montreal QC
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Canal Comedy Show in Montreal | MONDAY Pro Stand-Up Comedy @ L
  augh It Off
 DTSTART;TZID=America/Montreal:20270104T200000
 DTEND;TZID=America/Montreal:20270104T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:ee98d2b8f385411032e8@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/the-canal-
  comedy-show-in-montreal-monday-pro-stand-up-comedy-tickets-2005095870725
@@ -3973,7 +3983,7 @@ SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
  intown @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270106T200000
 DTEND;TZID=America/Montreal:20270106T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:b3fbe621a4d7acdba804@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
  ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200326
@@ -3987,7 +3997,7 @@ SUMMARY:MARDI Soirée Standup Pro | Le Main Spectacle d'Humour à Montréa
  l @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270112T200000
 DTEND;TZID=America/Montreal:20270112T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7758de034d6085642911@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/mardi-soir
  ee-standup-pro-le-main-spectacle-dhumour-a-montreal-tickets-2004341752136
@@ -4000,7 +4010,7 @@ SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
  intown @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270113T200000
 DTEND;TZID=America/Montreal:20270113T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:eff52acd9e17801286cf@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
  ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200326
@@ -4014,7 +4024,7 @@ SUMMARY:TUESDAY Night Pro Stand-Up Comedy | The Main Comedy Night in Montr
  eal @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270119T200000
 DTEND;TZID=America/Montreal:20270119T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:28e44a8c31db9e275a36@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/tuesday-ni
  ght-pro-stand-up-comedy-the-main-comedy-night-in-montreal-tickets-20046920
@@ -4028,7 +4038,7 @@ SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
  intown @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270120T200000
 DTEND;TZID=America/Montreal:20270120T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:f4a087bb84c1cf832abc@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
  ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200326
@@ -4042,7 +4052,7 @@ SUMMARY:FREE · MONDAY Stand-Up Comedy Show | FREE Comedy Show in Montreal
   @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270125T200000
 DTEND;TZID=America/Montreal:20270125T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:24d84e135e43ae41a608@mtl-events
 DESCRIPTION:Laugh It Off\nFree\nhttps://www.eventbrite.ca/e/monday-stand-u
  p-comedy-show-free-comedy-show-in-montreal-tickets-1992134101725
@@ -4055,7 +4065,7 @@ SUMMARY:MARDI Soirée Standup Pro | Le Main Spectacle d'Humour à Montréa
  l @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270126T200000
 DTEND;TZID=America/Montreal:20270126T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:7b76b77af433adc1220c@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/mardi-soir
  ee-standup-pro-le-main-spectacle-dhumour-a-montreal-tickets-2004692102042
@@ -4068,7 +4078,7 @@ SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
  intown @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270127T200000
 DTEND;TZID=America/Montreal:20270127T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:e5f87aef081675915b41@mtl-events
 DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
  ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200326
@@ -4082,7 +4092,7 @@ SUMMARY:The Canal Comedy Show in Montreal | MONDAY Pro Stand-Up Comedy @ L
  augh It Off
 DTSTART;TZID=America/Montreal:20270201T200000
 DTEND;TZID=America/Montreal:20270201T213000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:9099bddcd8faedc4e93f@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/the-canal-
  comedy-show-in-montreal-monday-pro-stand-up-comedy-tickets-2005095877746
@@ -4095,7 +4105,7 @@ SUMMARY:TUESDAY Night Pro Stand-Up Comedy | The Main Comedy Night in Montr
  eal @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270202T200000
 DTEND;TZID=America/Montreal:20270202T220000
-DTSTAMP:20261207T020802Z
+DTSTAMP:20261207T232211Z
 UID:0134bf4dbe76063659fd@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/tuesday-ni
  ght-pro-stand-up-comedy-the-main-comedy-night-in-montreal-tickets-20046920
@@ -4105,17 +4115,16 @@ URL:https://www.eventbrite.ca/e/tuesday-night-pro-stand-up-comedy-the-main
  -comedy-night-in-montreal-tickets-2004692065934
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griff
- intown @ Laugh It Off
+SUMMARY:Spectacle d’humour MERCREDI à Montréal | Open mic à Griffinto
+ wn @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270203T200000
 DTEND;TZID=America/Montreal:20270203T213000
-DTSTAMP:20261207T020802Z
-UID:df07126c6256058259b0@mtl-events
-DESCRIPTION:Laugh It Off\n$8–14\nhttps://www.eventbrite.ca/e/wednesday-n
- ight-comedy-show-in-montreal-open-mic-comedy-in-griffintown-tickets-200326
- 5394722
+DTSTAMP:20261207T232211Z
+UID:efc60fc87da54295a67f@mtl-events
+DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/spectacle-
+ dhumour-mercredi-a-montreal-open-mic-a-griffintown-tickets-2004622063555
 LOCATION:Lord William Pub
-URL:https://www.eventbrite.ca/e/wednesday-night-comedy-show-in-montreal-op
- en-mic-comedy-in-griffintown-tickets-2003265394722
+URL:https://www.eventbrite.ca/e/spectacle-dhumour-mercredi-a-montreal-open
+ -mic-a-griffintown-tickets-2004622063555
 END:VEVENT
 END:VCALENDAR
