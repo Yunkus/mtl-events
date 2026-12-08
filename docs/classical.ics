@@ -5,46 +5,10 @@ X-WR-CALNAME:Montreal Classical
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:FREE · Master's Recital: Chunyu Yang\, soprano @ McGill Schulich
-DTSTART;TZID=America/Montreal:20261207T170000
-DTEND;TZID=America/Montreal:20261207T183000
-DTSTAMP:20261207T232211Z
-UID:9c6f3d1bea0469093aee@mtl-events
-DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
- ent/masters-recital-chunyu-yang-soprano-375057
-LOCATION:Schulich School of Music\, McGill (555 rue Sherbrooke O)
-URL:https://www.mcgill.ca/music/channels/event/masters-recital-chunyu-yang
- -soprano-375057
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Master's Recital: Tiffany Yeung\, violin @ McGill Schulich
-DTSTART;TZID=America/Montreal:20261207T171500
-DTEND;TZID=America/Montreal:20261207T184500
-DTSTAMP:20261207T232211Z
-UID:5c379a04ee564892288b@mtl-events
-DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
- ent/masters-recital-tiffany-yeung-violin-375881
-LOCATION:Schulich School of Music\, McGill (555 rue Sherbrooke O)
-URL:https://www.mcgill.ca/music/channels/event/masters-recital-tiffany-yeu
- ng-violin-375881
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Doctoral Recital: Xinyu Xiong\, piano @ McGill Schulich
-DTSTART;TZID=America/Montreal:20261207T193000
-DTEND;TZID=America/Montreal:20261207T210000
-DTSTAMP:20261207T232211Z
-UID:84f4e578162beaf11c4d@mtl-events
-DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
- ent/doctoral-recital-xinyu-xiong-piano-375879
-LOCATION:Schulich School of Music\, McGill (555 rue Sherbrooke O)
-URL:https://www.mcgill.ca/music/channels/event/doctoral-recital-xinyu-xion
- g-piano-375879
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Bachelor's Recital: Jisu Yeum\, piano @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261208T170000
 DTEND;TZID=America/Montreal:20261208T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1b26a4fc6e490d04b88b@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/bachelors-recital-jisu-yeum-piano-375856
@@ -56,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:Nagano Conducts Bach’s Christmas Oratorio @ Place des Arts
 DTSTART;TZID=America/Montreal:20261208T193000
 DTEND;TZID=America/Montreal:20261208T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:319164c521a1c0b9c94d@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/nagano-c
  onducts-bach-christmas-oratorio
@@ -65,22 +29,10 @@ URL:https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-o
  ratorio
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Trio Fibonacci - Kinder Surprise @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20261209T193000
-DTEND;TZID=America/Montreal:20261209T223000
-DTSTAMP:20261207T232211Z
-UID:38662897db9630b4e855@mtl-events
-DESCRIPTION:Salle Bourgie\n$45\nhttps://www.mbam.qc.ca/en/activities/trio-
- fibonacci---kinder-surprise-1/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/trio-fibonacci---kinder-surprise-
- 1/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Schulich@Bon-Pasteur | Coming Home @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:905cdf9e5782b16affaf@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulichbon-pasteur-coming-home-373915
@@ -92,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Nagano Conducts Bach’s Christmas Oratorio @ Place des Arts
 DTSTART;TZID=America/Montreal:20261209T193000
 DTEND;TZID=America/Montreal:20261209T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6fe276f185c424650024@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/nagano-c
  onducts-bach-christmas-oratorio
@@ -105,7 +57,7 @@ SUMMARY:FREE · Master's Recital: Jorge Ancheyta\, guitar @ McGill Schulic
  h
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d4b1a604369fa5b9a166@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-jorge-ancheyta-guitar-374882
@@ -117,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:2026–2027 Golden Violin Award: Semifinal @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261210T190000
 DTEND;TZID=America/Montreal:20261210T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9704c69f5c6c79994bbc@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/20
  26-2027-golden-violin-award-semifinal-373938
@@ -129,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:Andrew Wan and Charles Richard-Hamelin @ Salle Bourgie
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:66ad705c8d18655fce76@mtl-events
 DESCRIPTION:Salle Bourgie\n$75\nhttps://www.mbam.qc.ca/en/activities/andre
  w-wan-and-charles-richard-hamelin/
@@ -141,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:Allegra Chamber Music Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b2cd7d5a43596b6ccb7a@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/al
  legra-chamber-music-concert-374892
@@ -153,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:The Best of Bach with Latry @ Place des Arts
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:bffc5a43c3351d5be237@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/the-best
  -of-bach-with-latry
@@ -164,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Doctoral Recital: Itamar Prag\, piano @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261210T200000
 DTEND;TZID=America/Montreal:20261210T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:39917e274e448900c6de@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/doctoral-recital-itamar-prag-piano-375859
@@ -177,7 +129,7 @@ SUMMARY:FREE · Master's Recital: Simon Proulx\, clarinet @ McGill Schulic
  h
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:834c2f120f7b97f24f91@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-simon-proulx-clarinet-374814
@@ -190,7 +142,7 @@ SUMMARY:FREE · Bachelor's Recital: Valeria Yegupov\, soprano @ McGill Sch
  ulich
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e8b28e9b2b52cf838c3a@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/bachelors-recital-valeria-yegupov-soprano-375861
@@ -202,7 +154,7 @@ BEGIN:VEVENT
 SUMMARY:Viennese Tradition @ Salle Bourgie
 DTSTART;TZID=America/Montreal:20261211T183000
 DTEND;TZID=America/Montreal:20261211T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6937c7ceeec496fccf4d@mtl-events
 DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/vienn
  ese-tradition/
@@ -213,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:2026–2027 Wirth Vocal Prize: Semifinal @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:674b40e17fe8f8683927@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/20
  26-2027-wirth-vocal-prize-semifinal-373944
@@ -225,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:live@CIRMMT | Rigour + Play @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261211T193000
 DTEND;TZID=America/Montreal:20261211T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5677a0ced64c208f526a@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/li
  vecirmmt-rigour-play-373949
@@ -237,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:Handel’s Messiah @ Place des Arts
 DTSTART;TZID=America/Montreal:20261211T193000
 DTEND;TZID=America/Montreal:20261211T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e2c5a10ae2dc736ca6b1@mtl-events
 DESCRIPTION:Place des Arts\n$40–125\nhttps://www.placedesarts.com/en/eve
  nt/handels-messiah
@@ -249,7 +201,7 @@ SUMMARY:FREE · Master's Recital: Benjamin Pastrana Mankovitz\, double bas
  s @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261212T170000
 DTEND;TZID=America/Montreal:20261212T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6283b331d63fe287fae0@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-benjamin-pastrana-mankovitz-double-bass-375117
@@ -262,7 +214,7 @@ SUMMARY:FREE · Bachelor's Recital: Jessica Dubuc Palumbi\, voice @ McGill
   Schulich
 DTSTART;TZID=America/Montreal:20261212T170000
 DTEND;TZID=America/Montreal:20261212T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2f377f11e61c82451daf@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/bachelors-recital-jessica-dubuc-palumbi-voice-375862
@@ -274,7 +226,7 @@ BEGIN:VEVENT
 SUMMARY:2026–2027 Golden Violin Award: Final @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261212T190000
 DTEND;TZID=America/Montreal:20261212T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b2a4542e8db0e075c990@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/20
  26-2027-golden-violin-award-final-373951
@@ -286,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Lúnasa: An Irish Christmas @ Salle Bourgie
 DTSTART;TZID=America/Montreal:20261212T193000
 DTEND;TZID=America/Montreal:20261212T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:c0d0329fc2c6034f96b2@mtl-events
 DESCRIPTION:Salle Bourgie\n$65\nhttps://www.mbam.qc.ca/en/activities/lunas
  a-an-irish-christmas/
@@ -297,7 +249,7 @@ BEGIN:VEVENT
 SUMMARY:Requiem de Brahms @ Place des Arts
 DTSTART;TZID=America/Montreal:20261212T193000
 DTEND;TZID=America/Montreal:20261212T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2cc2a4f1f92181e997b0@mtl-events
 DESCRIPTION:Place des Arts\n$59–150\nhttps://www.placedesarts.com/en/eve
  nt/requiem-de-brahms-orchestre-philharmonique-choeur-melomanes
@@ -309,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:2026–2027 Wirth Vocal Prize: Final @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261213T140000
 DTEND;TZID=America/Montreal:20261213T160000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:df75a0df6a21f7a1e2f4@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/20
  26-2027-wirth-vocal-prize-final-373953
@@ -321,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with the Sun King @ Salle Bourgie
 DTSTART;TZID=America/Montreal:20261213T143000
 DTEND;TZID=America/Montreal:20261213T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:74abf4de71fa1f5c5d93@mtl-events
 DESCRIPTION:Salle Bourgie\n$65\nhttps://www.mbam.qc.ca/en/activities/chris
  tmas-with-the-sun-king---2-concerts-1/
@@ -333,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:Jubilate Deo omnis terra! @ Place des Arts
 DTSTART;TZID=America/Montreal:20261213T150000
 DTEND;TZID=America/Montreal:20261213T180000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9b9b24820ab60e5b139a@mtl-events
 DESCRIPTION:Place des Arts\n$44–48\nhttps://www.placedesarts.com/en/even
  t/jubilate-deo-omnis-terra
@@ -345,7 +297,7 @@ SUMMARY:FREE · Master's Recital: Lisa Tulliez Gattegno\, baroque cello @
  McGill Schulich
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f4312e445737ada3ad5c@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-lisa-tulliez-gattegno-baroque-cello-374893
@@ -357,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with the Sun King @ Salle Bourgie
 DTSTART;TZID=America/Montreal:20261213T193000
 DTEND;TZID=America/Montreal:20261213T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:aad83537f8f3ff813c6e@mtl-events
 DESCRIPTION:Salle Bourgie\n$65\nhttps://www.mbam.qc.ca/en/activities/chris
  tmas-with-the-sun-king---2-concerts-1/
@@ -370,7 +322,7 @@ SUMMARY:FREE · Master's Recital: Victorio Sirugo\, piano @ McGill Schulic
  h
 DTSTART;TZID=America/Montreal:20261213T200000
 DTEND;TZID=America/Montreal:20261213T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1551d5d61a868e7b09b3@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-victorio-sirugo-piano-375177
@@ -382,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Master's Recital: Annis Lee\, violin @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261215T160000
 DTEND;TZID=America/Montreal:20261215T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a011e425da77e8e0b7f3@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-annis-lee-violin-374791
@@ -394,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Bachelor's Recital: Jenny Zhang\, piano @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261215T183000
 DTEND;TZID=America/Montreal:20261215T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:01885c9f1aa85ea06769@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/bachelors-recital-jenny-zhang-piano-375865
@@ -406,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Master's Recital: Zoe SirLouis\, bassoon @ McGill Schulich
 DTSTART;TZID=America/Montreal:20261216T170000
 DTEND;TZID=America/Montreal:20261216T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:258ab1f66f9cc09ab486@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-zoe-sirlouis-bassoon-374898
@@ -418,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:Marc Hanania | Piano Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20261217T190000
 DTEND;TZID=America/Montreal:20261217T220000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:71b6b26b959613a91275@mtl-events
 DESCRIPTION:Place des Arts\n$48–74\nhttps://www.placedesarts.com/en/even
  t/marc-hanania-piano-concert
@@ -429,7 +381,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Traditions: Le Vent du Nord @ Place des Arts
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:7c5600ea4acb5c4b4660@mtl-events
 DESCRIPTION:Place des Arts\n$92–177\nhttps://www.placedesarts.com/en/eve
  nt/le-vent-du-nord-osm
@@ -440,7 +392,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Melodies @ Place des Arts
 DTSTART;TZID=America/Montreal:20261219T193000
 DTEND;TZID=America/Montreal:20261219T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8268761a89d8cdc40f43@mtl-events
 DESCRIPTION:Place des Arts\n$80–111\nhttps://www.placedesarts.com/en/eve
  nt/holiday-melodies
@@ -451,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Melodies @ Place des Arts
 DTSTART;TZID=America/Montreal:20261220T110000
 DTEND;TZID=America/Montreal:20261220T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9f2399b061fdb6a86b88@mtl-events
 DESCRIPTION:Place des Arts\n$80–155\nhttps://www.placedesarts.com/en/eve
  nt/holiday-melodies
@@ -462,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Melodies @ Place des Arts
 DTSTART;TZID=America/Montreal:20261220T150000
 DTEND;TZID=America/Montreal:20261220T180000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e790f6929e0e284b8c73@mtl-events
 DESCRIPTION:Place des Arts\n$111\nhttps://www.placedesarts.com/en/event/ho
  liday-melodies
@@ -473,7 +425,7 @@ BEGIN:VEVENT
 SUMMARY:À la messe de minuit @ Place des Arts
 DTSTART;TZID=America/Montreal:20261221T193000
 DTEND;TZID=America/Montreal:20261221T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:92eff886335e5e8a499d@mtl-events
 DESCRIPTION:Place des Arts\n$110–120\nhttps://www.placedesarts.com/en/ev
  ent/a-la-messe-de-minuit
@@ -484,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:A Charlie Brown Christmas – Symphonic Tribute @ Place des Arts
 DTSTART;TZID=America/Montreal:20261222T190000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ebd241c87eecb487b516@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/noel-de-
  charlie-brown-symphonique
@@ -496,7 +448,7 @@ BEGIN:VEVENT
 SUMMARY:Salute to Vienna New Year’s Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270101T143000
 DTEND;TZID=America/Montreal:20270101T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:7b07d6bcb968e5377441@mtl-events
 DESCRIPTION:Place des Arts\n$70–125\nhttps://www.placedesarts.com/en/eve
  nt/salute-vienna-new-years-concert-0
@@ -508,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:OSM × Cirque du Soleil: The Musical Experience @ Place des Arts
 DTSTART;TZID=America/Montreal:20270106T200000
 DTEND;TZID=America/Montreal:20270106T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e99f6b6a9c2b79ab9608@mtl-events
 DESCRIPTION:Place des Arts\n$172–287\nhttps://www.placedesarts.com/en/ev
  ent/osm-cirque-du-soleil
@@ -520,7 +472,7 @@ SUMMARY:Research Alive | Pop music from 1000 years ago: Throat singing and
   original instruments from Inner Mongolia @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270107T170000
 DTEND;TZID=America/Montreal:20270107T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:84ddb668b89127423977@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/re
  search-alive-pop-music-1000-years-ago-throat-singing-and-original-instrume
@@ -533,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:Avatar: The Last Airbender in Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270107T193000
 DTEND;TZID=America/Montreal:20270107T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:005c3a83e7ed0107a90c@mtl-events
 DESCRIPTION:Place des Arts\n$85–145\nhttps://www.placedesarts.com/en/eve
  nt/avatar-last-airbender-en-concert
@@ -544,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:OSM × Cirque du Soleil: The Musical Experience @ Place des Arts
 DTSTART;TZID=America/Montreal:20270107T200000
 DTEND;TZID=America/Montreal:20270107T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2b447d844af3682b0c0d@mtl-events
 DESCRIPTION:Place des Arts\n$172–241\nhttps://www.placedesarts.com/en/ev
  ent/osm-cirque-du-soleil
@@ -556,7 +508,7 @@ SUMMARY:The Lord of the Rings: The Return of the King – In Concert @ Pla
  ce des Arts
 DTSTART;TZID=America/Montreal:20270108T193000
 DTEND;TZID=America/Montreal:20270108T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:14558c5fbb71c9fe0bb2@mtl-events
 DESCRIPTION:Place des Arts\n$90–187\nhttps://www.placedesarts.com/en/eve
  nt/lord-rings-return-king-concert
@@ -568,9 +520,9 @@ SUMMARY:The Lord of the Rings: The Return of the King – In Concert @ Pla
  ce des Arts
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:981327d11378ebeeec02@mtl-events
-DESCRIPTION:Place des Arts\n$110–187\nhttps://www.placedesarts.com/en/ev
+DESCRIPTION:Place des Arts\n$100–187\nhttps://www.placedesarts.com/en/ev
  ent/lord-rings-return-king-concert
 LOCATION:Salle Wilfrid-Pelletier\, Place des Arts
 URL:https://www.placedesarts.com/en/event/lord-rings-return-king-concert
@@ -580,9 +532,9 @@ SUMMARY:The Lord of the Rings: The Return of the King – In Concert @ Pla
  ce des Arts
 DTSTART;TZID=America/Montreal:20270110T140000
 DTEND;TZID=America/Montreal:20270110T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2ad86308baff63fe7a10@mtl-events
-DESCRIPTION:Place des Arts\n$110–187\nhttps://www.placedesarts.com/en/ev
+DESCRIPTION:Place des Arts\n$100–187\nhttps://www.placedesarts.com/en/ev
  ent/lord-rings-return-king-concert
 LOCATION:Salle Wilfrid-Pelletier\, Place des Arts
 URL:https://www.placedesarts.com/en/event/lord-rings-return-king-concert
@@ -591,7 +543,7 @@ BEGIN:VEVENT
 SUMMARY:Renée Fleming: Voice of Nature @ Place des Arts
 DTSTART;TZID=America/Montreal:20270112T193000
 DTEND;TZID=America/Montreal:20270112T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:61a3355ddffa3e6859e1@mtl-events
 DESCRIPTION:Place des Arts\n$52–287\nhttps://www.placedesarts.com/en/eve
  nt/renee-fleming-voice-of-nature
@@ -602,7 +554,7 @@ BEGIN:VEVENT
 SUMMARY:Renée Fleming: Voice of Nature @ Place des Arts
 DTSTART;TZID=America/Montreal:20270113T193000
 DTEND;TZID=America/Montreal:20270113T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:74ce0cd3915df53220c9@mtl-events
 DESCRIPTION:Place des Arts\n$52–241\nhttps://www.placedesarts.com/en/eve
  nt/renee-fleming-voice-of-nature
@@ -613,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:Hallelujah - Timeless melodies for the soul @ Place des Arts
 DTSTART;TZID=America/Montreal:20270115T193000
 DTEND;TZID=America/Montreal:20270115T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ad12c93e6a7677b57120@mtl-events
 DESCRIPTION:Place des Arts\n$36–65\nhttps://www.placedesarts.com/en/even
  t/hallelujah-timeless-melodies-soul
@@ -626,7 +578,7 @@ SUMMARY:FREE · Master's Recital: Connor Siekman\, wind band conductor @ M
  cGill Schulich
 DTSTART;TZID=America/Montreal:20270115T200000
 DTEND;TZID=America/Montreal:20270115T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:73a8573b724dd746eccf@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-connor-siekman-wind-band-conductor-374883
@@ -638,7 +590,7 @@ BEGIN:VEVENT
 SUMMARY:Lalo and Debussy: Iberian Brilliance @ Place des Arts
 DTSTART;TZID=America/Montreal:20270116T143000
 DTEND;TZID=America/Montreal:20270116T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:0e14a32d3772a2421f37@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/lalo-and-debussy-iberian-brilliance
@@ -651,7 +603,7 @@ SUMMARY:Schulich in Concert | Beethoven\, familiar and surprising @ McGill
   Schulich
 DTSTART;TZID=America/Montreal:20270116T193000
 DTEND;TZID=America/Montreal:20270116T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:4753a8edfeca813ac0e4@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-beethoven-familiar-and-surprising-374024
@@ -663,7 +615,7 @@ BEGIN:VEVENT
 SUMMARY:Words and Music | Le souffle de Boréas @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270117T140000
 DTEND;TZID=America/Montreal:20270117T153000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f3e1513856ee0e50821c@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/wo
  rds-and-music-le-souffle-de-boreas-374025
@@ -676,7 +628,7 @@ SUMMARY:FREE · Master's Recital: Denis Falardeau\, wind band conductor @
  McGill Schulich
 DTSTART;TZID=America/Montreal:20270117T140000
 DTEND;TZID=America/Montreal:20270117T153000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e82133bfcac08e8fe8cb@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-denis-falardeau-wind-band-conductor-374855
@@ -685,21 +637,10 @@ URL:https://www.mcgill.ca/music/channels/event/masters-recital-denis-falar
  deau-wind-band-conductor-374855
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Soleil de minuit @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270117T143000
-DTEND;TZID=America/Montreal:20270117T173000
-DTSTAMP:20261207T232211Z
-UID:88937a27b890fac7c632@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/solei
- l-de-minuit/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/soleil-de-minuit/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Doctoral Recital: Chris Peng\, piano @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270118T170000
 DTEND;TZID=America/Montreal:20270118T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b8928c2cba1fd420fb35@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/doctoral-recital-chris-peng-piano-375680
@@ -708,21 +649,10 @@ URL:https://www.mcgill.ca/music/channels/event/doctoral-recital-chris-peng
  -piano-375680
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Piano’s Romantic Soul @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270119T193000
-DTEND;TZID=America/Montreal:20270119T223000
-DTSTAMP:20261207T232211Z
-UID:ad34ba6730fdad6def08@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/the-p
- ianos-romantic-soul/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/the-pianos-romantic-soul/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Metropolis in Cine-Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270119T193000
 DTEND;TZID=America/Montreal:20270119T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ef268fb0c743d6a32a8b@mtl-events
 DESCRIPTION:Place des Arts\n$113–147\nhttps://www.placedesarts.com/en/ev
  ent/metropolis-in-cine-concert
@@ -734,7 +664,7 @@ SUMMARY:Research Alive | Wonders of Rome: The Toccatas of Giovanni Kapsper
  ger and Girolamo Frescobaldi @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270120T170000
 DTEND;TZID=America/Montreal:20270120T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:05a229bafe58189de90d@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/re
  search-alive-wonders-rome-toccatas-giovanni-kapsperger-and-girolamo-fresco
@@ -744,22 +674,10 @@ URL:https://www.mcgill.ca/music/channels/event/research-alive-wonders-rome
  -toccatas-giovanni-kapsperger-and-girolamo-frescobaldi-374027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tormento Seicento: The Italian Baroque @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270120T193000
-DTEND;TZID=America/Montreal:20270120T223000
-DTSTAMP:20261207T232211Z
-UID:540949013b3562eb71c5@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/torme
- nto-seicento-the-italian-baroque/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/tormento-seicento-the-italian-bar
- oque/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Your Symphonic Essentials @ Place des Arts
 DTSTART;TZID=America/Montreal:20270121T193000
 DTEND;TZID=America/Montreal:20270121T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:7a7444ab546c83fae020@mtl-events
 DESCRIPTION:Place des Arts\n$34–92\nhttps://www.placedesarts.com/en/even
  t/your-symphonic-essentials
@@ -771,7 +689,7 @@ SUMMARY:McGill Contemporary Music Ensemble | Between worlds\, Entre mondes
   @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270122T193000
 DTEND;TZID=America/Montreal:20270122T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:3d2b315fd8e4a218f591@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-contemporary-music-ensemble-between-worlds-entre-mondes-374028
@@ -780,32 +698,10 @@ URL:https://www.mcgill.ca/music/channels/event/mcgill-contemporary-music-e
  nsemble-between-worlds-entre-mondes-374028
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Parisian Belle Époque: Violin and Piano @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270123T193000
-DTEND;TZID=America/Montreal:20270123T223000
-DTSTAMP:20261207T232211Z
-UID:3e43a01e411c99fe6c9e@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/treas
- ures-of-the-belle-epoque/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/treasures-of-the-belle-epoque/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kronos Plays Glass! @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270124T143000
-DTEND;TZID=America/Montreal:20270124T173000
-DTSTAMP:20261207T232211Z
-UID:ded830ec30db42a0efc5@mtl-events
-DESCRIPTION:Salle Bourgie\n$75\nhttps://www.mbam.qc.ca/en/activities/krono
- s-plays-glass/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/kronos-plays-glass/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Hockey Sweater @ Place des Arts
 DTSTART;TZID=America/Montreal:20270124T143000
 DTEND;TZID=America/Montreal:20270124T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9c7800811a1209cbc053@mtl-events
 DESCRIPTION:Place des Arts\n$41–53\nhttps://www.placedesarts.com/en/even
  t/the-hockey-sweater
@@ -813,21 +709,10 @@ LOCATION:Maison symphonique\, Place des Arts
 URL:https://www.placedesarts.com/en/event/the-hockey-sweater
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philip Glass for Voice @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270126T193000
-DTEND;TZID=America/Montreal:20270126T223000
-DTSTAMP:20261207T232211Z
-UID:30ff69f2e261edf6f1d4@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/phili
- p-glass-for-voice/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/philip-glass-for-voice/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Der Rosenkavalier @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270128T190000
 DTEND;TZID=America/Montreal:20270128T220000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a7a2864cdebd836d6755@mtl-events
 DESCRIPTION:Opéra de Montréal\n$92\nhttps://operademontreal.com/en/progr
  ams/der-rosenkavalier
@@ -838,7 +723,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Noon-Hour Organ Series @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270129T123000
 DTEND;TZID=America/Montreal:20270129T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:69b15a3af94022b0f42e@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-noon-hour-organ-series-374029
@@ -847,22 +732,10 @@ URL:https://www.mcgill.ca/music/channels/event/mcgill-noon-hour-organ-seri
  es-374029
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philip Glass and Les Violons du Roy @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270129T193000
-DTEND;TZID=America/Montreal:20270129T223000
-DTSTAMP:20261207T232211Z
-UID:85d8d41e3a9790c761d3@mtl-events
-DESCRIPTION:Salle Bourgie\n$75\nhttps://www.mbam.qc.ca/en/activities/phili
- p-glass-and-les-violons-du-roy/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/philip-glass-and-les-violons-du-r
- oy/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:McGill Chamber Winds Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270129T200000
 DTEND;TZID=America/Montreal:20270129T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:4541cc33bfa69561f990@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-chamber-winds-concert-375664
@@ -874,7 +747,7 @@ BEGIN:VEVENT
 SUMMARY:How to Train Your Dragon 2 in Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270130T140000
 DTEND;TZID=America/Montreal:20270130T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b42c4f434d42b843ba3e@mtl-events
 DESCRIPTION:Place des Arts\n$55–120\nhttps://www.placedesarts.com/en/eve
  nt/how-train-your-dragon-2-in-concert
@@ -886,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:Verdi: La Traviata in Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270130T193000
 DTEND;TZID=America/Montreal:20270130T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b2f2685f0ea1ed5ebc99@mtl-events
 DESCRIPTION:Place des Arts\n$80–150\nhttps://www.placedesarts.com/en/eve
  nt/verdi-traviata-concert
@@ -897,7 +770,7 @@ BEGIN:VEVENT
 SUMMARY:Der Rosenkavalier @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270131T140000
 DTEND;TZID=America/Montreal:20270131T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b582507fac5bbe09901c@mtl-events
 DESCRIPTION:Opéra de Montréal\n$92\nhttps://operademontreal.com/en/progr
  ams/der-rosenkavalier
@@ -909,7 +782,7 @@ SUMMARY:Schulich in Concert | Mozart in Beethoven's Hands @ McGill Schulic
  h
 DTSTART;TZID=America/Montreal:20270131T140000
 DTEND;TZID=America/Montreal:20270131T153000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f59488da7a896ddfde94@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-mozart-beethovens-hands-375900
@@ -918,44 +791,10 @@ URL:https://www.mcgill.ca/music/channels/event/schulich-concert-mozart-bee
  thovens-hands-375900
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philip Glass’s Twenty Etudes for Piano @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270131T143000
-DTEND;TZID=America/Montreal:20270131T173000
-DTSTAMP:20261207T232211Z
-UID:9cb1bb68b8567ba79cef@mtl-events
-DESCRIPTION:Salle Bourgie\n$37\nhttps://www.mbam.qc.ca/en/activities/phili
- p-glasss-twenty-etudes-for-piano/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/philip-glasss-twenty-etudes-for-p
- iano/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Piano Romances @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270201T193000
-DTEND;TZID=America/Montreal:20270201T223000
-DTSTAMP:20261207T232211Z
-UID:21133db07ec238790d4a@mtl-events
-DESCRIPTION:Salle Bourgie\n$75\nhttps://www.mbam.qc.ca/en/activities/piano
- -romances/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/piano-romances/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Les Idées heureuses - RSVP! @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270202T193000
-DTEND;TZID=America/Montreal:20270202T223000
-DTSTAMP:20261207T232211Z
-UID:e8c77df60ed2ce5c20e0@mtl-events
-DESCRIPTION:Salle Bourgie\n$32–65\nhttps://www.mbam.qc.ca/en/activities/
- les-idees-heureuses---rsvp-1/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/les-idees-heureuses---rsvp-1/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Nordic Journey with Osmo Vänskä @ Place des Arts
 DTSTART;TZID=America/Montreal:20270203T193000
 DTEND;TZID=America/Montreal:20270203T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8095a54f6a4037b32447@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/nordic-journey-with-osmo-vanska
@@ -966,7 +805,7 @@ BEGIN:VEVENT
 SUMMARY:Nordic Journey with Osmo Vänskä @ Place des Arts
 DTSTART;TZID=America/Montreal:20270204T103000
 DTEND;TZID=America/Montreal:20270204T133000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f6cd4b4a9f3d27f27934@mtl-events
 DESCRIPTION:Place des Arts\n$34–103\nhttps://www.placedesarts.com/en/eve
  nt/nordic-journey-with-osmo-vanska-matinee
@@ -979,7 +818,7 @@ SUMMARY:Opera McGill and McGill Symphony Orchestra | Così fan tutte @ McG
  ill Schulich
 DTSTART;TZID=America/Montreal:20270204T193000
 DTEND;TZID=America/Montreal:20270204T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1c9e0bc783c8abae2960@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/op
  era-mcgill-and-mcgill-symphony-orchestra-cosi-fan-tutte-374076
@@ -991,7 +830,7 @@ BEGIN:VEVENT
 SUMMARY:Nordic Journey with Osmo Vänskä @ Place des Arts
 DTSTART;TZID=America/Montreal:20270204T193000
 DTEND;TZID=America/Montreal:20270204T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:857bc9b869eb883ea6da@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/nordic-journey-with-osmo-vanska
@@ -1002,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Noon-Hour Organ Series @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270205T123000
 DTEND;TZID=America/Montreal:20270205T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8c7f0faf14caab1a2103@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-noon-hour-organ-series-374079
@@ -1015,7 +854,7 @@ SUMMARY:McGill Baroque Orchestra | To Rome with Love: Concertos by Arcange
  lo Corelli and his students @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270205T193000
 DTEND;TZID=America/Montreal:20270205T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e8e318be2195283583c6@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-baroque-orchestra-rome-love-concertos-arcangelo-corelli-and-his-stude
@@ -1029,7 +868,7 @@ SUMMARY:Opera McGill and McGill Symphony Orchestra | Così fan tutte @ McG
  ill Schulich
 DTSTART;TZID=America/Montreal:20270205T193000
 DTEND;TZID=America/Montreal:20270205T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:bf0e4526511fd61bbc12@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/op
  era-mcgill-and-mcgill-symphony-orchestra-cosi-fan-tutte-374077
@@ -1041,7 +880,7 @@ BEGIN:VEVENT
 SUMMARY:Brahms - Mendelssohn @ Place des Arts
 DTSTART;TZID=America/Montreal:20270205T193000
 DTEND;TZID=America/Montreal:20270205T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d90ffa20edda5acd58f1@mtl-events
 DESCRIPTION:Place des Arts\n$72–100\nhttps://www.placedesarts.com/en/eve
  nt/brahms-mendelssohn
@@ -1053,7 +892,7 @@ SUMMARY:Opera McGill and McGill Symphony Orchestra | Così fan tutte @ McG
  ill Schulich
 DTSTART;TZID=America/Montreal:20270206T140000
 DTEND;TZID=America/Montreal:20270206T160000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:90286bd32db0f3396e54@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/op
  era-mcgill-and-mcgill-symphony-orchestra-cosi-fan-tutte-374078
@@ -1065,7 +904,7 @@ BEGIN:VEVENT
 SUMMARY:Words and Music | Childhood\, Song\, and Memory @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270206T193000
 DTEND;TZID=America/Montreal:20270206T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1a9cf691fbac86b6e329@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/wo
  rds-and-music-childhood-song-and-memory-374081
@@ -1077,7 +916,7 @@ BEGIN:VEVENT
 SUMMARY:The Legacy of Devaux\, Bonds and Fauré @ Place des Arts
 DTSTART;TZID=America/Montreal:20270207T143000
 DTEND;TZID=America/Montreal:20270207T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:47eaf161098b6887add4@mtl-events
 DESCRIPTION:Place des Arts\n$34–103\nhttps://www.placedesarts.com/en/eve
  nt/the-legacy-of-devaux-bonds-and-faure
@@ -1086,23 +925,10 @@ URL:https://www.placedesarts.com/en/event/the-legacy-of-devaux-bonds-and-f
  aure
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gala des Prix Opus presented by Power Corporation of Canada @ Sall
- e Bourgie
-DTSTART;TZID=America/Montreal:20270207T150000
-DTEND;TZID=America/Montreal:20270207T180000
-DTSTAMP:20261207T232211Z
-UID:c6749b349e4718f56f77@mtl-events
-DESCRIPTION:Salle Bourgie\n$90\nhttps://www.mbam.qc.ca/en/activities/gala-
- des-prix-opus-presented-by-power-corporation-of-canada/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/gala-des-prix-opus-presented-by-p
- ower-corporation-of-canada/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cappella Antica | Autour de Charpentier @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270208T193000
 DTEND;TZID=America/Montreal:20270208T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:de9fc18d1993d972c2bc@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ca
  ppella-antica-autour-de-charpentier-374083
@@ -1114,7 +940,7 @@ BEGIN:VEVENT
 SUMMARY:Schulich@COC @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270209T120000
 DTEND;TZID=America/Montreal:20270209T133000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:48aab267d64fc44c7594@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulichcoc-374084
@@ -1122,22 +948,11 @@ LOCATION:Schulich School of Music\, McGill (555 rue Sherbrooke O)
 URL:https://www.mcgill.ca/music/channels/event/schulichcoc-374084
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pictures at an Exhibition @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270209T193000
-DTEND;TZID=America/Montreal:20270209T223000
-DTSTAMP:20261207T232211Z
-UID:a5998d5aed3ed0490faf@mtl-events
-DESCRIPTION:Salle Bourgie\n$37\nhttps://www.mbam.qc.ca/en/activities/pictu
- res-at-an-exhibition/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/pictures-at-an-exhibition/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Research Alive | The Mandé Kumbengo: Understanding West African i
  nstruments and grooves @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270210T170000
 DTEND;TZID=America/Montreal:20270210T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b422f3c54642232dfeb7@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/re
  search-alive-mande-kumbengo-understanding-west-african-instruments-and-gro
@@ -1151,7 +966,7 @@ SUMMARY:2026–2027 McGill Concerto Competition | Strings\, Harp\, Guitar
  @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270210T190000
 DTEND;TZID=America/Montreal:20270210T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:530a6bb687e8b8368a78@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/20
  26-2027-mcgill-concerto-competition-strings-harp-guitar-374085
@@ -1160,21 +975,10 @@ URL:https://www.mcgill.ca/music/channels/event/2026-2027-mcgill-concerto-c
  ompetition-strings-harp-guitar-374085
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Takács Quartet @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270210T193000
-DTEND;TZID=America/Montreal:20270210T223000
-DTSTAMP:20261207T232211Z
-UID:3be3811b2814a8342cb4@mtl-events
-DESCRIPTION:Salle Bourgie\n$65\nhttps://www.mbam.qc.ca/en/activities/takac
- s-quartet/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/takacs-quartet/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Shostakovich’s Symphony no. 8: Drama Unveiled @ Place des Arts
 DTSTART;TZID=America/Montreal:20270210T193000
 DTEND;TZID=America/Montreal:20270210T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:77680e91d3177fa7c5f5@mtl-events
 DESCRIPTION:Place des Arts\n$40–199\nhttps://www.placedesarts.com/en/eve
  nt/shostakovich-symphony-no-8-drama-unveiled
@@ -1183,22 +987,11 @@ URL:https://www.placedesarts.com/en/event/shostakovich-symphony-no-8-drama
  -unveiled
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les chemins qui montent @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270211T193000
-DTEND;TZID=America/Montreal:20270211T223000
-DTSTAMP:20261207T232211Z
-UID:92b8b1f91e9218f0b20e@mtl-events
-DESCRIPTION:Salle Bourgie\n$37\nhttps://www.mbam.qc.ca/en/activities/les-c
- hemins-qui-montent/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/les-chemins-qui-montent/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Schulich in Concert | Lassana Diabaté and Friends @ McGill Schuli
  ch
 DTSTART;TZID=America/Montreal:20270211T193000
 DTEND;TZID=America/Montreal:20270211T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:96198d952e89bc3da1b4@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-lassana-diabate-and-friends-374173
@@ -1210,7 +1003,7 @@ BEGIN:VEVENT
 SUMMARY:Shostakovich’s Symphony no. 8: Drama Unveiled @ Place des Arts
 DTSTART;TZID=America/Montreal:20270211T193000
 DTEND;TZID=America/Montreal:20270211T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:487aff89fd92cd8d8494@mtl-events
 DESCRIPTION:Place des Arts\n$40–199\nhttps://www.placedesarts.com/en/eve
  nt/shostakovich-symphony-no-8-drama-unveiled
@@ -1222,7 +1015,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Noon-Hour Organ Series @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270212T123000
 DTEND;TZID=America/Montreal:20270212T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d73838983256e412ade6@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-noon-hour-organ-series-374086
@@ -1231,21 +1024,10 @@ URL:https://www.mcgill.ca/music/channels/event/mcgill-noon-hour-organ-seri
  es-374086
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Virtuoso Mandolin @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270212T193000
-DTEND;TZID=America/Montreal:20270212T223000
-DTSTAMP:20261207T232211Z
-UID:ab349f253483f4faeae2@mtl-events
-DESCRIPTION:Salle Bourgie\n$75\nhttps://www.mbam.qc.ca/en/activities/the-v
- irtuoso-mandolin/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/the-virtuoso-mandolin/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:live@CIRMMT | Expanded Transforming Patterns @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270212T193000
 DTEND;TZID=America/Montreal:20270212T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:62427710cc1013bf1c6f@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/li
  vecirmmt-expanded-transforming-patterns-374087
@@ -1257,7 +1039,7 @@ BEGIN:VEVENT
 SUMMARY:Bugs Bunny at the Symphony @ Place des Arts
 DTSTART;TZID=America/Montreal:20270212T193000
 DTEND;TZID=America/Montreal:20270212T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:3658c0ca83cf0e6fb275@mtl-events
 DESCRIPTION:Place des Arts\n$80–127\nhttps://www.placedesarts.com/en/eve
  nt/bugs-bunny-at-the-symphony
@@ -1268,7 +1050,7 @@ BEGIN:VEVENT
 SUMMARY:Bugs Bunny at the Symphony @ Place des Arts
 DTSTART;TZID=America/Montreal:20270213T140000
 DTEND;TZID=America/Montreal:20270213T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:baf7618efe4155389249@mtl-events
 DESCRIPTION:Place des Arts\n$80–127\nhttps://www.placedesarts.com/en/eve
  nt/bugs-bunny-at-the-symphony
@@ -1279,7 +1061,7 @@ BEGIN:VEVENT
 SUMMARY:Richard Strauss: A Life in Music @ Place des Arts
 DTSTART;TZID=America/Montreal:20270213T143000
 DTEND;TZID=America/Montreal:20270213T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b923ff80bcb09a230306@mtl-events
 DESCRIPTION:Place des Arts\n$40–201\nhttps://www.placedesarts.com/en/eve
  nt/richard-strauss-a-life-in-music
@@ -1287,22 +1069,10 @@ LOCATION:Maison symphonique\, Place des Arts
 URL:https://www.placedesarts.com/en/event/richard-strauss-a-life-in-music
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Schubert and Reger: Light and Shadow @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270214T143000
-DTEND;TZID=America/Montreal:20270214T173000
-DTSTAMP:20261207T232211Z
-UID:d0343f24f5eb337971c1@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/schub
- ert-and-reger-light-and-shadow/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/schubert-and-reger-light-and-shad
- ow/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NieR:Orchestra Concert 12026 [YoRHa] @ Place des Arts
 DTSTART;TZID=America/Montreal:20270214T150000
 DTEND;TZID=America/Montreal:20270214T180000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:3fcf8cee86d1d796af90@mtl-events
 DESCRIPTION:Place des Arts\n$80–150\nhttps://www.placedesarts.com/en/eve
  nt/nierorchestra-concert-12026-yorha
@@ -1311,22 +1081,10 @@ URL:https://www.placedesarts.com/en/event/nierorchestra-concert-12026-yorh
  a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Master Class - Mireille Lebel voice @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270215T110000
-DTEND;TZID=America/Montreal:20270215T140000
-DTSTAMP:20261207T232211Z
-UID:30b7d5b64817297a3a5d@mtl-events
-DESCRIPTION:Salle Bourgie\n$10\nhttps://www.mbam.qc.ca/en/activities/maste
- r-class-mireille-lebel-voice-1/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/master-class-mireille-lebel-voice
- -1/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:2026–2027 McGill Concerto Competition | Piano @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270217T190000
 DTEND;TZID=America/Montreal:20270217T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:24ed8de5a19a9dbed1f5@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/20
  26-2027-mcgill-concerto-competition-piano-374089
@@ -1338,7 +1096,7 @@ BEGIN:VEVENT
 SUMMARY:Schulich@Bon-Pasteur @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270217T193000
 DTEND;TZID=America/Montreal:20270217T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b40159075e53a589601e@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulichbon-pasteur-374090
@@ -1349,7 +1107,7 @@ BEGIN:VEVENT
 SUMMARY:The Anna Lapwood Phenomenon @ Place des Arts
 DTSTART;TZID=America/Montreal:20270217T193000
 DTEND;TZID=America/Montreal:20270217T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:15ba2d6e638d2f6030d8@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/the-anna
  -lapwood-phenomenon
@@ -1360,7 +1118,7 @@ BEGIN:VEVENT
 SUMMARY:Schulich in Concert | Trio Noir @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270218T193000
 DTEND;TZID=America/Montreal:20270218T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:aedf397819141ded3b5f@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-trio-noir-374107
@@ -1372,7 +1130,7 @@ BEGIN:VEVENT
 SUMMARY:Duo Goni–Perretta @ Place des Arts
 DTSTART;TZID=America/Montreal:20270218T193000
 DTEND;TZID=America/Montreal:20270218T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:27c63b0971cc1d07f4a6@mtl-events
 DESCRIPTION:Place des Arts\n$50\nhttps://www.placedesarts.com/en/event/duo
  -goni-perretta
@@ -1383,7 +1141,7 @@ BEGIN:VEVENT
 SUMMARY:The Anna Lapwood Phenomenon @ Place des Arts
 DTSTART;TZID=America/Montreal:20270218T193000
 DTEND;TZID=America/Montreal:20270218T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:566059357854a6c6c516@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/the-anna
  -lapwood-phenomenon
@@ -1394,7 +1152,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Noon-Hour Organ Series @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270219T123000
 DTEND;TZID=America/Montreal:20270219T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2b742778c351bb4fc30c@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-noon-hour-organ-series-374108
@@ -1403,23 +1161,10 @@ URL:https://www.mcgill.ca/music/channels/event/mcgill-noon-hour-organ-seri
  es-374108
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pierre-Mercure Festival: Centenary Lecture and Concert @ Salle Bou
- rgie
-DTSTART;TZID=America/Montreal:20270219T193000
-DTEND;TZID=America/Montreal:20270219T223000
-DTSTAMP:20261207T232211Z
-UID:9b8b7268c01f6aa8d425@mtl-events
-DESCRIPTION:Salle Bourgie\n$50\nhttps://www.mbam.qc.ca/en/activities/pierr
- e-mercure-festival-centenary-lecture-and-concert/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/pierre-mercure-festival-centenary
- -lecture-and-concert/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:McGill Wind Orchestra | Powerful Voices @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270219T193000
 DTEND;TZID=America/Montreal:20270219T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:846270d048acafbd3b27@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-wind-orchestra-powerful-voices-374110
@@ -1431,7 +1176,7 @@ BEGIN:VEVENT
 SUMMARY:Bach’s St Matthew Passion @ Place des Arts
 DTSTART;TZID=America/Montreal:20270219T193000
 DTEND;TZID=America/Montreal:20270219T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b55fc06de4a8a5e8fa44@mtl-events
 DESCRIPTION:Place des Arts\n$40–125\nhttps://www.placedesarts.com/en/eve
  nt/bachs-st-matthew-passion
@@ -1439,34 +1184,10 @@ LOCATION:Maison symphonique\, Place des Arts
 URL:https://www.placedesarts.com/en/event/bachs-st-matthew-passion
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pierre-Mercure Festival: Centenary Pierre Mercure on the Screen @ 
- Salle Bourgie
-DTSTART;TZID=America/Montreal:20270220T140000
-DTEND;TZID=America/Montreal:20270220T170000
-DTSTAMP:20261207T232211Z
-UID:93394d8fa3edbc1a141f@mtl-events
-DESCRIPTION:Salle Bourgie\nhttps://www.mbam.qc.ca/en/activities/pierre-mer
- cure-festival-centenary-pierre-mercure-on-the-screen/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/pierre-mercure-festival-centenary
- -pierre-mercure-on-the-screen/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mercure Remix @ Salle Bourgie
-DTSTART;TZID=America/Montreal:20270221T143000
-DTEND;TZID=America/Montreal:20270221T173000
-DTSTAMP:20261207T232211Z
-UID:a9ec93b5f463775074d7@mtl-events
-DESCRIPTION:Salle Bourgie\n$37\nhttps://www.mbam.qc.ca/en/activities/mercu
- re-remix/
-LOCATION:Bourgie Hall\, 1339 rue Sherbrooke O
-URL:https://www.mbam.qc.ca/en/activities/mercure-remix/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Voice Class Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270221T200000
 DTEND;TZID=America/Montreal:20270221T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a4e91fbbf4ede745a462@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/voice-class-concert-375286
@@ -1477,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:Quick Study Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270222T200000
 DTEND;TZID=America/Montreal:20270222T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:cddbee4f8956c288f786@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/qu
  ick-study-concert-374750
@@ -1488,7 +1209,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Master's Recital: David Nicolle\, voice @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270222T200000
 DTEND;TZID=America/Montreal:20270222T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:7fb08b1c9ad040e3ffc2@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-david-nicolle-voice-375869
@@ -1501,7 +1222,7 @@ SUMMARY:FREE · Master's Recital: Wanning He\, orchestral conducting @ McG
  ill Schulich
 DTSTART;TZID=America/Montreal:20270224T200000
 DTEND;TZID=America/Montreal:20270224T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:864d337fdd98d7d613e5@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-wanning-he-orchestral-conducting-375907
@@ -1513,7 +1234,7 @@ BEGIN:VEVENT
 SUMMARY:Schulich in Concert | Synth\, Sample & Syntax @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270225T193000
 DTEND;TZID=America/Montreal:20270225T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:75677e95e26a6c9420d0@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-synth-sample-syntax-374112
@@ -1525,7 +1246,7 @@ BEGIN:VEVENT
 SUMMARY:Pastorals: Beethoven and New Canadian Creations @ Place des Arts
 DTSTART;TZID=America/Montreal:20270225T193000
 DTEND;TZID=America/Montreal:20270225T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6db2ee0a0268a7c46a35@mtl-events
 DESCRIPTION:Place des Arts\n$38–229\nhttps://www.placedesarts.com/en/eve
  nt/pastorals-beethoven-and-new-canadian-creations
@@ -1537,7 +1258,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Noon-Hour Organ Series @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270226T123000
 DTEND;TZID=America/Montreal:20270226T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8206107b7c562fc7dc9f@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-noon-hour-organ-series-374113
@@ -1550,7 +1271,7 @@ SUMMARY:FREE · Master's Recital: Richard Saber\, choral conducting @ McGi
  ll Schulich
 DTSTART;TZID=America/Montreal:20270226T190000
 DTEND;TZID=America/Montreal:20270226T203000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:01675a6ea99d2439a248@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-richard-saber-choral-conducting-375911
@@ -1563,7 +1284,7 @@ SUMMARY:McGill Contemporary Music Ensemble | Sugarcoating @ McGill Schulic
  h
 DTSTART;TZID=America/Montreal:20270226T193000
 DTEND;TZID=America/Montreal:20270226T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:cc83ab046848004e3bc7@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-contemporary-music-ensemble-sugarcoating-374115
@@ -1575,7 +1296,7 @@ BEGIN:VEVENT
 SUMMARY:Simon Boisseau @ Place des Arts
 DTSTART;TZID=America/Montreal:20270228T160000
 DTEND;TZID=America/Montreal:20270228T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:53d2801cf697f21a2617@mtl-events
 DESCRIPTION:Place des Arts\n$42\nhttps://www.placedesarts.com/en/event/sim
  on-boisseau
@@ -1586,7 +1307,7 @@ BEGIN:VEVENT
 SUMMARY:From Yes to Genesis — On the Organ @ Place des Arts
 DTSTART;TZID=America/Montreal:20270305T200000
 DTEND;TZID=America/Montreal:20270305T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:50e2d567dfe86b560639@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/from-yes
  -to-genesis-on-the-organ
@@ -1598,7 +1319,7 @@ SUMMARY:Schulich in Concert | Hortense Cartier-Bresson\, piano @ McGill Sc
  hulich
 DTSTART;TZID=America/Montreal:20270307T150000
 DTEND;TZID=America/Montreal:20270307T163000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:50c986b046f109ad27f6@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-hortense-cartier-bresson-piano-374001
@@ -1611,7 +1332,7 @@ SUMMARY:Harry Potter and the Philosopher’s Stone™ In Concert @ Place d
  es Arts
 DTSTART;TZID=America/Montreal:20270312T193000
 DTEND;TZID=America/Montreal:20270312T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:de25295e5020ddd57e88@mtl-events
 DESCRIPTION:Place des Arts\n$80–127\nhttps://www.placedesarts.com/en/eve
  nt/harry-potter-philosophers-stone-in-concert
@@ -1624,7 +1345,7 @@ SUMMARY:Harry Potter and the Philosopher’s Stone™ In Concert @ Place d
  es Arts
 DTSTART;TZID=America/Montreal:20270313T140000
 DTEND;TZID=America/Montreal:20270313T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6234d06251286fc32ec6@mtl-events
 DESCRIPTION:Place des Arts\n$80–127\nhttps://www.placedesarts.com/en/eve
  nt/harry-potter-philosophers-stone-in-concert
@@ -1636,7 +1357,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Symphony Orchestra @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270313T193000
 DTEND;TZID=America/Montreal:20270313T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:07f4bd9bed201ce3ce92@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-symphony-orchestra-374003
@@ -1649,7 +1370,7 @@ SUMMARY:Harry Potter and the Philosopher’s Stone™ In Concert @ Place d
  es Arts
 DTSTART;TZID=America/Montreal:20270313T193000
 DTEND;TZID=America/Montreal:20270313T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:00747ff5741a1807704f@mtl-events
 DESCRIPTION:Place des Arts\n$80–127\nhttps://www.placedesarts.com/en/eve
  nt/harry-potter-philosophers-stone-in-concert
@@ -1661,7 +1382,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Symphony Orchestra @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270314T140000
 DTEND;TZID=America/Montreal:20270314T153000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1fb042024c783fad8114@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-symphony-orchestra-374131
@@ -1674,7 +1395,7 @@ SUMMARY:FREE · Doctoral Recital: Matthew Yeuk Kiu Wong\, piano @ McGill S
  chulich
 DTSTART;TZID=America/Montreal:20270314T173000
 DTEND;TZID=America/Montreal:20270314T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:afde2169f843a08043f9@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/doctoral-recital-matthew-yeuk-kiu-wong-piano-375876
@@ -1686,7 +1407,7 @@ BEGIN:VEVENT
 SUMMARY:Dvořák's New World Symphony @ Place des Arts
 DTSTART;TZID=America/Montreal:20270317T193000
 DTEND;TZID=America/Montreal:20270317T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:fe72ef7b0e79845716c7@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/journey-to-the-new-world
@@ -1697,7 +1418,7 @@ BEGIN:VEVENT
 SUMMARY:Dvořák's New World Symphony @ Place des Arts
 DTSTART;TZID=America/Montreal:20270318T193000
 DTEND;TZID=America/Montreal:20270318T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f0d66a6933384713778d@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/journey-to-the-new-world
@@ -1709,7 +1430,7 @@ SUMMARY:FREE · Master's Recital: Sonja Sward\, french horn @ McGill Schul
  ich
 DTSTART;TZID=America/Montreal:20270319T170000
 DTEND;TZID=America/Montreal:20270319T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:364064b3ab031386288a@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-sonja-sward-french-horn-375909
@@ -1721,7 +1442,7 @@ BEGIN:VEVENT
 SUMMARY:CIRMMT Welcomes | What a wonderful space @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270319T193000
 DTEND;TZID=America/Montreal:20270319T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:eb25b20e6b6e70adf461@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ci
  rmmt-welcomes-what-wonderful-space-374006
@@ -1733,7 +1454,7 @@ BEGIN:VEVENT
 SUMMARY:Schulich in Concert | Darrell Green Presents @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270319T193000
 DTEND;TZID=America/Montreal:20270319T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:de53c8439ba698b5b8f9@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-darrell-green-presents-374005
@@ -1745,7 +1466,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Baroque Orchestra | Mozart à Paris @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270319T193000
 DTEND;TZID=America/Montreal:20270319T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a3f1c462fae6ddc0b5c0@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-baroque-orchestra-mozart-paris-374007
@@ -1758,7 +1479,7 @@ SUMMARY:Opera McGill and Schulich Singers | Considering Matthew Shepard @
  McGill Schulich
 DTSTART;TZID=America/Montreal:20270319T193000
 DTEND;TZID=America/Montreal:20270319T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:77a67a281cb57a2b6380@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/op
  era-mcgill-and-schulich-singers-considering-matthew-shepard-374009
@@ -1770,7 +1491,7 @@ BEGIN:VEVENT
 SUMMARY:John Williams and Rachmaninoff @ Place des Arts
 DTSTART;TZID=America/Montreal:20270319T193000
 DTEND;TZID=America/Montreal:20270319T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b158d2608d8a481fa06c@mtl-events
 DESCRIPTION:Place des Arts\n$38–229\nhttps://www.placedesarts.com/en/eve
  nt/john-williams-and-rachmaninoff
@@ -1781,7 +1502,7 @@ BEGIN:VEVENT
 SUMMARY:Les Choristes in Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270320T140000
 DTEND;TZID=America/Montreal:20270320T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2415fc311a7ef561935d@mtl-events
 DESCRIPTION:Place des Arts\n$58–147\nhttps://www.placedesarts.com/en/eve
  nt/les-choristes
@@ -1793,7 +1514,7 @@ SUMMARY:Schulich in Concert | Beyond the Horizon: Explorations for Solo Do
  uble Bass @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270320T193000
 DTEND;TZID=America/Montreal:20270320T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:dba1f50e494aae718cf2@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulich-concert-beyond-horizon-explorations-solo-double-bass-374011
@@ -1806,7 +1527,7 @@ SUMMARY:Opera McGill and Schulich Singers | Considering Matthew Shepard @
  McGill Schulich
 DTSTART;TZID=America/Montreal:20270320T193000
 DTEND;TZID=America/Montreal:20270320T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5bee3e2c756ba08eae18@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/op
  era-mcgill-and-schulich-singers-considering-matthew-shepard-374010
@@ -1819,7 +1540,7 @@ SUMMARY:Research Alive | The Language of Bebop: Morphology\, syntax\, and
  meaning in Charlie Parker's improvisations @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270324T170000
 DTEND;TZID=America/Montreal:20270324T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:834413c26720b7fe7534@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/re
  search-alive-language-bebop-morphology-syntax-and-meaning-charlie-parkers-
@@ -1833,7 +1554,7 @@ SUMMARY:One more time | Electro-symphonic tribute to Daft Punk @ Place des
   Arts
 DTSTART;TZID=America/Montreal:20270324T190000
 DTEND;TZID=America/Montreal:20270324T220000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:30bd1eb16c6a52110948@mtl-events
 DESCRIPTION:Place des Arts\n$75–135\nhttps://www.placedesarts.com/en/eve
  nt/one-more-time-symphonic-tribute-daft-punk
@@ -1846,7 +1567,7 @@ SUMMARY:Labadie Conducts Mendelssohn’s “Italian” Symphony @ Place de
  s Arts
 DTSTART;TZID=America/Montreal:20270324T193000
 DTEND;TZID=America/Montreal:20270324T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:0311bae75dfc1ebcd465@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/labadie-conducts-mendelssohn-italian-symphony
@@ -1859,7 +1580,7 @@ SUMMARY:Labadie Conducts Mendelssohn’s “Italian” Symphony @ Place de
  s Arts
 DTSTART;TZID=America/Montreal:20270325T103000
 DTEND;TZID=America/Montreal:20270325T133000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d95684fcc1ff51cb3d96@mtl-events
 DESCRIPTION:Place des Arts\n$34–103\nhttps://www.placedesarts.com/en/eve
  nt/labadie-conducts-mendelssohn-italian-symphony-matinee
@@ -1871,7 +1592,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Piano Class Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270325T170000
 DTEND;TZID=America/Montreal:20270325T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9b369f6fcba80c00019f@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/piano-class-concert-375568
@@ -1883,7 +1604,7 @@ SUMMARY:FREE · Master's Recital: Abigail Walton\, percussion @ McGill Sch
  ulich
 DTSTART;TZID=America/Montreal:20270325T170000
 DTEND;TZID=America/Montreal:20270325T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ac22e7bd09656722db15@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-abigail-walton-percussion-375874
@@ -1895,7 +1616,7 @@ BEGIN:VEVENT
 SUMMARY:Atys @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270325T193000
 DTEND;TZID=America/Montreal:20270325T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:da97051b06f390584449@mtl-events
 DESCRIPTION:Opéra de Montréal\n$35\nhttps://operademontreal.com/en/progr
  ams/atys-dawe-jasmin
@@ -1906,7 +1627,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Wind Orchestra | Songs in the Garden @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270325T193000
 DTEND;TZID=America/Montreal:20270325T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:51b38df7f392a770a856@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-wind-orchestra-songs-garden-374013
@@ -1919,7 +1640,7 @@ SUMMARY:Labadie Conducts Mendelssohn’s “Italian” Symphony @ Place de
  s Arts
 DTSTART;TZID=America/Montreal:20270325T193000
 DTEND;TZID=America/Montreal:20270325T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:0f5a4743dbcdec361d24@mtl-events
 DESCRIPTION:Place des Arts\n$34–103\nhttps://www.placedesarts.com/en/eve
  nt/labadie-conducts-mendelssohn-italian-symphony-condensed-program
@@ -1932,7 +1653,7 @@ SUMMARY:FREE · Master's Recital: Olly Bangia\, percussion @ McGill Schuli
  ch
 DTSTART;TZID=America/Montreal:20270325T200000
 DTEND;TZID=America/Montreal:20270325T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:35178169702840f663d1@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/masters-recital-olly-bangia-percussion-375906
@@ -1944,7 +1665,7 @@ BEGIN:VEVENT
 SUMMARY:Atys @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270326T193000
 DTEND;TZID=America/Montreal:20270326T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:0d2a40f00fa00902cc16@mtl-events
 DESCRIPTION:Opéra de Montréal\n$35\nhttps://operademontreal.com/en/progr
  ams/atys-dawe-jasmin
@@ -1955,7 +1676,7 @@ BEGIN:VEVENT
 SUMMARY:Atys @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270327T193000
 DTEND;TZID=America/Montreal:20270327T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:39ef2e871c179bf82089@mtl-events
 DESCRIPTION:Opéra de Montréal\n$35\nhttps://operademontreal.com/en/progr
  ams/atys-dawe-jasmin
@@ -1967,7 +1688,7 @@ SUMMARY:FREE · Doctoral Recital: Katherine Mayba\, soprano @ McGill Schul
  ich
 DTSTART;TZID=America/Montreal:20270330T190000
 DTEND;TZID=America/Montreal:20270330T203000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:87a1a2bf522c8bd439bf@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/doctoral-recital-katherine-mayba-soprano-375409
@@ -1979,7 +1700,7 @@ BEGIN:VEVENT
 SUMMARY:Schulich@Bon-Pasteur @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270331T193000
 DTEND;TZID=America/Montreal:20270331T210000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a8c755983631c4840171@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulichbon-pasteur-374014
@@ -1990,9 +1711,9 @@ BEGIN:VEVENT
 SUMMARY:Math Duff and the OSM @ Place des Arts
 DTSTART;TZID=America/Montreal:20270331T200000
 DTEND;TZID=America/Montreal:20270331T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:cf882f59fff81cd15510@mtl-events
-DESCRIPTION:Place des Arts\n$124–159\nhttps://www.placedesarts.com/en/ev
+DESCRIPTION:Place des Arts\n$124–172\nhttps://www.placedesarts.com/en/ev
  ent/math-duff-osm
 LOCATION:Maison symphonique\, Place des Arts
 URL:https://www.placedesarts.com/en/event/math-duff-osm
@@ -2001,7 +1722,7 @@ BEGIN:VEVENT
 SUMMARY:Math Duff and the OSM @ Place des Arts
 DTSTART;TZID=America/Montreal:20270401T200000
 DTEND;TZID=America/Montreal:20270401T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:dfe8e5fdec672785c655@mtl-events
 DESCRIPTION:Place des Arts\n$98–172\nhttps://www.placedesarts.com/en/eve
  nt/math-duff-osm
@@ -2012,7 +1733,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Sonata Class Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270402T160000
 DTEND;TZID=America/Montreal:20270402T183000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:75c3f2ca46a282a6d14a@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/sonata-class-concert-375206
@@ -2023,7 +1744,7 @@ BEGIN:VEVENT
 SUMMARY:Cappella Antica | Mit Fried und Freud @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270402T193000
 DTEND;TZID=America/Montreal:20270402T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:18d3fe32a55d06f670dc@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ca
  ppella-antica-mit-fried-und-freud-374035
@@ -2036,7 +1757,7 @@ SUMMARY:Grand Concert Fantastique : Du Cinéma à la Scène @ Place des Ar
  ts
 DTSTART;TZID=America/Montreal:20270403T190000
 DTEND;TZID=America/Montreal:20270403T220000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:4c906e635ae24a9c7075@mtl-events
 DESCRIPTION:Place des Arts\n$57\nhttps://www.placedesarts.com/en/event/gra
  nd-concert-fantastique-cinema-scene
@@ -2048,7 +1769,7 @@ BEGIN:VEVENT
 SUMMARY:Enigmatic Variations @ Place des Arts
 DTSTART;TZID=America/Montreal:20270404T150000
 DTEND;TZID=America/Montreal:20270404T180000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:bc7feed629e5557553a8@mtl-events
 DESCRIPTION:Place des Arts\n$38–229\nhttps://www.placedesarts.com/en/eve
  nt/enigmatic-variations
@@ -2060,7 +1781,7 @@ SUMMARY:McGill Concert Choir\, University Chorus\, and McGill Camerata | M
  cGill Sings: A celebration of choral music! @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270407T193000
 DTEND;TZID=America/Montreal:20270407T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5f912c0f9504fcf27abf@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-concert-choir-university-chorus-and-mcgill-camerata-mcgill-sings-cele
@@ -2074,7 +1795,7 @@ BEGIN:VEVENT
 SUMMARY:Musical 5 à 7 | Baroque Happy Hour @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270408T170000
 DTEND;TZID=America/Montreal:20270408T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1a1294a10bf244ca8dc8@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mu
  sical-5-7-baroque-happy-hour-374043
@@ -2086,7 +1807,7 @@ BEGIN:VEVENT
 SUMMARY:Three Pianos Playing Mozart @ Place des Arts
 DTSTART;TZID=America/Montreal:20270408T193000
 DTEND;TZID=America/Montreal:20270408T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5b8d6137ef9972d97c98@mtl-events
 DESCRIPTION:Place des Arts\n$40–205\nhttps://www.placedesarts.com/en/eve
  nt/three-pianos-playing-mozart
@@ -2097,7 +1818,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Symphony Orchestra @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270409T193000
 DTEND;TZID=America/Montreal:20270409T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1ff1370ee5b24f0e8b55@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-symphony-orchestra-374045
@@ -2110,7 +1831,7 @@ SUMMARY:Notre-Dame de Paris: The Greatest Hits in Symphonic Concert @ Plac
  e des Arts
 DTSTART;TZID=America/Montreal:20270409T193000
 DTEND;TZID=America/Montreal:20270409T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:4aa97bdf52cea49b0391@mtl-events
 DESCRIPTION:Place des Arts\n$90–140\nhttps://www.placedesarts.com/en/eve
  nt/notre-dame-de-paris-symphonic
@@ -2121,7 +1842,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Symphony Orchestra @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270410T140000
 DTEND;TZID=America/Montreal:20270410T160000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:aa07f7a0a4e577c7547e@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-symphony-orchestra-374047
@@ -2134,7 +1855,7 @@ SUMMARY:Notre-Dame de Paris: The Greatest Hits in Symphonic Concert @ Plac
  e des Arts
 DTSTART;TZID=America/Montreal:20270410T140000
 DTEND;TZID=America/Montreal:20270410T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a49a81eb47be5281cdd4@mtl-events
 DESCRIPTION:Place des Arts\n$90–140\nhttps://www.placedesarts.com/en/eve
  nt/notre-dame-de-paris-symphonic
@@ -2146,7 +1867,7 @@ SUMMARY:Notre-Dame de Paris: The Greatest Hits in Symphonic Concert @ Plac
  e des Arts
 DTSTART;TZID=America/Montreal:20270410T193000
 DTEND;TZID=America/Montreal:20270410T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:cd37d1096199b28870b5@mtl-events
 DESCRIPTION:Place des Arts\n$90–140\nhttps://www.placedesarts.com/en/eve
  nt/notre-dame-de-paris-symphonic
@@ -2158,7 +1879,7 @@ SUMMARY:Notre-Dame de Paris: The Greatest Hits in Symphonic Concert @ Plac
  e des Arts
 DTSTART;TZID=America/Montreal:20270411T140000
 DTEND;TZID=America/Montreal:20270411T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a0f0e1bfaf2c5709554a@mtl-events
 DESCRIPTION:Place des Arts\n$90–150\nhttps://www.placedesarts.com/en/eve
  nt/notre-dame-de-paris-symphonic
@@ -2169,7 +1890,7 @@ BEGIN:VEVENT
 SUMMARY:Three Pianos Playing Mozart @ Place des Arts
 DTSTART;TZID=America/Montreal:20270411T143000
 DTEND;TZID=America/Montreal:20270411T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:7cd8dc15654fa6853a39@mtl-events
 DESCRIPTION:Place des Arts\n$40–205\nhttps://www.placedesarts.com/en/eve
  nt/three-pianos-playing-mozart
@@ -2180,7 +1901,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Flute Class Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270411T170000
 DTEND;TZID=America/Montreal:20270411T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a4d388a90c30a0e3832b@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/flute-class-concert-374937
@@ -2191,7 +1912,7 @@ BEGIN:VEVENT
 SUMMARY:Three Pianos Playing Mozart @ Place des Arts
 DTSTART;TZID=America/Montreal:20270411T193000
 DTEND;TZID=America/Montreal:20270411T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:da01d58ff98c1fac6f96@mtl-events
 DESCRIPTION:Place des Arts\n$40–205\nhttps://www.placedesarts.com/en/eve
  nt/three-pianos-playing-mozart
@@ -2202,7 +1923,7 @@ BEGIN:VEVENT
 SUMMARY:Payare Conducts Mozart’s Great Mass in C Minor @ Place des Arts
 DTSTART;TZID=America/Montreal:20270414T193000
 DTEND;TZID=America/Montreal:20270414T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ee9d9b48d2c8f8251a1a@mtl-events
 DESCRIPTION:Place des Arts\n$40–199\nhttps://www.placedesarts.com/en/eve
  nt/payare-conducts-mozart-great-mass-in-c-minor
@@ -2214,7 +1935,7 @@ BEGIN:VEVENT
 SUMMARY:Don Giovanni — Mozart’s Masterpiece @ Place des Arts
 DTSTART;TZID=America/Montreal:20270415T193000
 DTEND;TZID=America/Montreal:20270415T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:dd162da49ced65c0c5be@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/don-giovanni-mozart-masterpiece
@@ -2225,7 +1946,7 @@ BEGIN:VEVENT
 SUMMARY:Don Giovanni — Mozart’s Masterpiece @ Place des Arts
 DTSTART;TZID=America/Montreal:20270417T143000
 DTEND;TZID=America/Montreal:20270417T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:77d169f06402d21b5184@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/don-giovanni-mozart-masterpiece
@@ -2234,10 +1955,10 @@ URL:https://www.placedesarts.com/en/event/don-giovanni-mozart-masterpiece
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Schulich@Bon-Pasteur @ McGill Schulich
-DTSTART;TZID=America/Montreal:20270418T193000
-DTEND;TZID=America/Montreal:20270418T213000
-DTSTAMP:20261207T232211Z
-UID:0de17dfa5cb43cad974c@mtl-events
+DTSTART;TZID=America/Montreal:20270418T150000
+DTEND;TZID=America/Montreal:20270418T170000
+DTSTAMP:20261208T213923Z
+UID:b0556f3a90756d6fcb6a@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/sc
  hulichbon-pasteur-374057
 LOCATION:Schulich School of Music\, McGill (555 rue Sherbrooke O)
@@ -2247,7 +1968,7 @@ BEGIN:VEVENT
 SUMMARY:María Dueñas\, Yannick and Saint-Saëns @ Place des Arts
 DTSTART;TZID=America/Montreal:20270422T193000
 DTEND;TZID=America/Montreal:20270422T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6ea4639c5e0f79d85c03@mtl-events
 DESCRIPTION:Place des Arts\n$38–149\nhttps://www.placedesarts.com/en/eve
  nt/maria-duenas-yannick-and-saint-saens
@@ -2259,7 +1980,7 @@ BEGIN:VEVENT
 SUMMARY:Sacred Italy from Vivaldi to Puccini @ Place des Arts
 DTSTART;TZID=America/Montreal:20270424T193000
 DTEND;TZID=America/Montreal:20270424T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:41ecfc8da8d9c3901883@mtl-events
 DESCRIPTION:Place des Arts\n$59\nhttps://www.placedesarts.com/en/event/sac
  red-italy-from-vivaldi-to-puccini
@@ -2271,7 +1992,7 @@ BEGIN:VEVENT
 SUMMARY:Marc‑André Hamelin Revisits Gershwin @ Place des Arts
 DTSTART;TZID=America/Montreal:20270428T193000
 DTEND;TZID=America/Montreal:20270428T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:fac4f7c6bb15d7df036a@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/marc-andre-hamelin-revisits-gershwin
@@ -2283,7 +2004,7 @@ BEGIN:VEVENT
 SUMMARY:Dance Away with Piazzolla @ Place des Arts
 DTSTART;TZID=America/Montreal:20270429T200000
 DTEND;TZID=America/Montreal:20270429T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d8a725c95219a7eb164c@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/dance-away-with-piazzolla
@@ -2294,7 +2015,7 @@ BEGIN:VEVENT
 SUMMARY:live@CIRMMT | In situ @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270430T193000
 DTEND;TZID=America/Montreal:20270430T213000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:c53ac338c6a98693e421@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/li
  vecirmmt-situ-374062
@@ -2305,7 +2026,7 @@ BEGIN:VEVENT
 SUMMARY:Rigoletto @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270501T193000
 DTEND;TZID=America/Montreal:20270501T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:3ad1fd9569d7d2b10ddb@mtl-events
 DESCRIPTION:Opéra de Montréal\n$39\nhttps://operademontreal.com/en/progr
  ams/rigoletto
@@ -2316,7 +2037,7 @@ BEGIN:VEVENT
 SUMMARY:Didon et Énée @ Place des Arts
 DTSTART;TZID=America/Montreal:20270501T193000
 DTEND;TZID=America/Montreal:20270501T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e2a94fda375f598c7760@mtl-events
 DESCRIPTION:Place des Arts\n$110–120\nhttps://www.placedesarts.com/en/ev
  ent/didon-et-enee
@@ -2327,7 +2048,7 @@ BEGIN:VEVENT
 SUMMARY:Marc‑André Hamelin Revisits Gershwin @ Place des Arts
 DTSTART;TZID=America/Montreal:20270502T143000
 DTEND;TZID=America/Montreal:20270502T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:c425deee68576dc05196@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/marc-andre-hamelin-revisits-gershwin
@@ -2339,7 +2060,7 @@ BEGIN:VEVENT
 SUMMARY:Rigoletto @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270504T193000
 DTEND;TZID=America/Montreal:20270504T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:146daa2060ffbeb4f1b9@mtl-events
 DESCRIPTION:Opéra de Montréal\n$39\nhttps://operademontreal.com/en/progr
  ams/rigoletto
@@ -2350,7 +2071,7 @@ BEGIN:VEVENT
 SUMMARY:Concours Final | Piano Edition @ Place des Arts
 DTSTART;TZID=America/Montreal:20270504T193000
 DTEND;TZID=America/Montreal:20270504T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2062da113d72b2c66f26@mtl-events
 DESCRIPTION:Place des Arts\n$30–148\nhttps://www.placedesarts.com/en/eve
  nt/cmim-final-mozart-round
@@ -2361,7 +2082,7 @@ BEGIN:VEVENT
 SUMMARY:Concours Final | Piano Edition @ Place des Arts
 DTSTART;TZID=America/Montreal:20270504T193000
 DTEND;TZID=America/Montreal:20270504T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:820dd9eb3f3124bef6f4@mtl-events
 DESCRIPTION:Place des Arts\n$30–148\nhttps://www.placedesarts.com/en/eve
  nt/cmim-grand-final
@@ -2372,7 +2093,7 @@ BEGIN:VEVENT
 SUMMARY:Concours Final | Piano Edition @ Place des Arts
 DTSTART;TZID=America/Montreal:20270504T193000
 DTEND;TZID=America/Montreal:20270504T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:272bde673c310c474695@mtl-events
 DESCRIPTION:Place des Arts\n$30–148\nhttps://www.placedesarts.com/en/eve
  nt/piano-edition-cmim
@@ -2383,7 +2104,7 @@ BEGIN:VEVENT
 SUMMARY:Bach: Between Shadow and Light @ Place des Arts
 DTSTART;TZID=America/Montreal:20270504T200000
 DTEND;TZID=America/Montreal:20270504T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8398f90a7aeaf22b7e9b@mtl-events
 DESCRIPTION:Place des Arts\n$60\nhttps://www.placedesarts.com/en/event/bac
  h-between-shadow-and-light
@@ -2394,7 +2115,7 @@ BEGIN:VEVENT
 SUMMARY:Concours Final | Piano Edition @ Place des Arts
 DTSTART;TZID=America/Montreal:20270505T193000
 DTEND;TZID=America/Montreal:20270505T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:55595d82610576ddbb18@mtl-events
 DESCRIPTION:Place des Arts\n$30–148\nhttps://www.placedesarts.com/en/eve
  nt/cmim-final-mozart-round
@@ -2405,7 +2126,7 @@ BEGIN:VEVENT
 SUMMARY:Concours Final | Piano Edition @ Place des Arts
 DTSTART;TZID=America/Montreal:20270505T193000
 DTEND;TZID=America/Montreal:20270505T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:c3a70acb0f87a754de38@mtl-events
 DESCRIPTION:Place des Arts\n$30–148\nhttps://www.placedesarts.com/en/eve
  nt/cmim-grand-final
@@ -2416,7 +2137,7 @@ BEGIN:VEVENT
 SUMMARY:Concours Final | Piano Edition @ Place des Arts
 DTSTART;TZID=America/Montreal:20270505T193000
 DTEND;TZID=America/Montreal:20270505T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:36240fd194cd32cecdb7@mtl-events
 DESCRIPTION:Place des Arts\n$30–148\nhttps://www.placedesarts.com/en/eve
  nt/piano-edition-cmim
@@ -2427,7 +2148,7 @@ BEGIN:VEVENT
 SUMMARY:Bach: Between Shadow and Light @ Place des Arts
 DTSTART;TZID=America/Montreal:20270505T200000
 DTEND;TZID=America/Montreal:20270505T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f23c3ad9a1a1d6c968a3@mtl-events
 DESCRIPTION:Place des Arts\n$60\nhttps://www.placedesarts.com/en/event/bac
  h-between-shadow-and-light
@@ -2438,7 +2159,7 @@ BEGIN:VEVENT
 SUMMARY:Rigoletto @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270506T193000
 DTEND;TZID=America/Montreal:20270506T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f44b64bb55b62526111d@mtl-events
 DESCRIPTION:Opéra de Montréal\n$39\nhttps://operademontreal.com/en/progr
  ams/rigoletto
@@ -2449,7 +2170,7 @@ BEGIN:VEVENT
 SUMMARY:Coulisses et confettis @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270508T094500
 DTEND;TZID=America/Montreal:20270508T124500
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:bc363b982e3e6b044674@mtl-events
 DESCRIPTION:Opéra de Montréal\nhttps://operademontreal.com/en/programs/c
  oulisses-et-confettis
@@ -2460,7 +2181,7 @@ BEGIN:VEVENT
 SUMMARY:Rachmaninov: Piano Concerto No. 2 and The Bells @ Place des Arts
 DTSTART;TZID=America/Montreal:20270508T193000
 DTEND;TZID=America/Montreal:20270508T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:bb0169a914516204a67d@mtl-events
 DESCRIPTION:Place des Arts\n$59–150\nhttps://www.placedesarts.com/en/eve
  nt/rachmaninov-piano-concerto-the-bells
@@ -2472,7 +2193,7 @@ BEGIN:VEVENT
 SUMMARY:Rigoletto @ Opéra de Montréal
 DTSTART;TZID=America/Montreal:20270509T140000
 DTEND;TZID=America/Montreal:20270509T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:aa22d47a4ba17639b974@mtl-events
 DESCRIPTION:Opéra de Montréal\n$39\nhttps://operademontreal.com/en/progr
  ams/rigoletto
@@ -2483,7 +2204,7 @@ BEGIN:VEVENT
 SUMMARY:Meeting of Titans: Bruckner and Mehta @ Place des Arts
 DTSTART;TZID=America/Montreal:20270511T193000
 DTEND;TZID=America/Montreal:20270511T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:20faa9ff3659366a2a79@mtl-events
 DESCRIPTION:Place des Arts\n$52–241\nhttps://www.placedesarts.com/en/eve
  nt/meeting-of-titans-bruckner-and-mehta
@@ -2495,7 +2216,7 @@ BEGIN:VEVENT
 SUMMARY:Classics from Mozart to Stravinsky @ Place des Arts
 DTSTART;TZID=America/Montreal:20270515T150000
 DTEND;TZID=America/Montreal:20270515T180000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:423b6dfaf5f43c98e727@mtl-events
 DESCRIPTION:Place des Arts\n$38–229\nhttps://www.placedesarts.com/en/eve
  nt/classics-from-mozart-to-stravinsky
@@ -2508,7 +2229,7 @@ SUMMARY:Richard Strauss: Symphonic Imagination – Program 1 @ Place des A
  rts
 DTSTART;TZID=America/Montreal:20270519T193000
 DTEND;TZID=America/Montreal:20270519T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a8923ae5b51814d94c9d@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/richard-strauss-symphonic-imagination-program-1
@@ -2520,7 +2241,7 @@ BEGIN:VEVENT
 SUMMARY:Richard Strauss: Symphonic Imagination @ Place des Arts
 DTSTART;TZID=America/Montreal:20270520T103000
 DTEND;TZID=America/Montreal:20270520T133000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5344ec64b7070fcdb4f4@mtl-events
 DESCRIPTION:Place des Arts\n$34–103\nhttps://www.placedesarts.com/en/eve
  nt/richard-strauss-symphonic-imagination-matinee
@@ -2533,7 +2254,7 @@ SUMMARY:Richard Strauss: Symphonic Imagination – Program 2 @ Place des A
  rts
 DTSTART;TZID=America/Montreal:20270520T193000
 DTEND;TZID=America/Montreal:20270520T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:727cda93f9d99daadef2@mtl-events
 DESCRIPTION:Place des Arts\n$40–193\nhttps://www.placedesarts.com/en/eve
  nt/richard-strauss-symphonic-imagination-program-2
@@ -2545,7 +2266,7 @@ BEGIN:VEVENT
 SUMMARY:Star Wars: The Empire Strikes Back – In Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270521T193000
 DTEND;TZID=America/Montreal:20270521T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:cc9ff2465059e14929f5@mtl-events
 DESCRIPTION:Place des Arts\n$90–145\nhttps://www.placedesarts.com/en/eve
  nt/star-wars-the-empire-strikes-back-in-concert
@@ -2557,7 +2278,7 @@ BEGIN:VEVENT
 SUMMARY:Star Wars: The Empire Strikes Back – In Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270522T140000
 DTEND;TZID=America/Montreal:20270522T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d7b9e83700a5141e62a9@mtl-events
 DESCRIPTION:Place des Arts\n$90–145\nhttps://www.placedesarts.com/en/eve
  nt/star-wars-the-empire-strikes-back-in-concert
@@ -2569,7 +2290,7 @@ BEGIN:VEVENT
 SUMMARY:Star Wars: The Empire Strikes Back – In Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270522T193000
 DTEND;TZID=America/Montreal:20270522T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ca1d89c23fdf516fd000@mtl-events
 DESCRIPTION:Place des Arts\n$90–145\nhttps://www.placedesarts.com/en/eve
  nt/star-wars-the-empire-strikes-back-in-concert
@@ -2581,7 +2302,7 @@ BEGIN:VEVENT
 SUMMARY:Beethoven's Ode to Joy — The Season Finale! @ Place des Arts
 DTSTART;TZID=America/Montreal:20270525T193000
 DTEND;TZID=America/Montreal:20270525T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9156285d16bb64160880@mtl-events
 DESCRIPTION:Place des Arts\n$52–247\nhttps://www.placedesarts.com/en/eve
  nt/lopez-and-beethoven
@@ -2592,7 +2313,7 @@ BEGIN:VEVENT
 SUMMARY:Beethoven's Ode to Joy — The Season Finale! @ Place des Arts
 DTSTART;TZID=America/Montreal:20270526T193000
 DTEND;TZID=America/Montreal:20270526T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:699a0d703cec838e3f87@mtl-events
 DESCRIPTION:Place des Arts\n$52–247\nhttps://www.placedesarts.com/en/eve
  nt/lopez-and-beethoven
@@ -2603,7 +2324,7 @@ BEGIN:VEVENT
 SUMMARY:Beethoven's Ode to Joy — The Season Finale! @ Place des Arts
 DTSTART;TZID=America/Montreal:20270528T193000
 DTEND;TZID=America/Montreal:20270528T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a703d495a425ae881427@mtl-events
 DESCRIPTION:Place des Arts\n$52–247\nhttps://www.placedesarts.com/en/eve
  nt/lopez-and-beethoven
@@ -2614,7 +2335,7 @@ BEGIN:VEVENT
 SUMMARY:Ferland symphonique @ Place des Arts
 DTSTART;TZID=America/Montreal:20270602T200000
 DTEND;TZID=America/Montreal:20270602T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ee0a049036e0166499ca@mtl-events
 DESCRIPTION:Place des Arts\n$73–183\nhttps://www.placedesarts.com/en/eve
  nt/ferland-symphonique
@@ -2625,7 +2346,7 @@ BEGIN:VEVENT
 SUMMARY:Ferland symphonique @ Place des Arts
 DTSTART;TZID=America/Montreal:20270603T200000
 DTEND;TZID=America/Montreal:20270603T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2a25b20363e1113c1771@mtl-events
 DESCRIPTION:Place des Arts\n$73–183\nhttps://www.placedesarts.com/en/eve
  nt/ferland-symphonique
@@ -2636,7 +2357,7 @@ BEGIN:VEVENT
 SUMMARY:Ferland symphonique @ Place des Arts
 DTSTART;TZID=America/Montreal:20270604T200000
 DTEND;TZID=America/Montreal:20270604T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b553fd5d9ee5fdb8d815@mtl-events
 DESCRIPTION:Place des Arts\n$73–183\nhttps://www.placedesarts.com/en/eve
  nt/ferland-symphonique
@@ -2647,7 +2368,7 @@ BEGIN:VEVENT
 SUMMARY:Ferland symphonique @ Place des Arts
 DTSTART;TZID=America/Montreal:20270605T143000
 DTEND;TZID=America/Montreal:20270605T173000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ae468bc83c073bac4eec@mtl-events
 DESCRIPTION:Place des Arts\n$73–153\nhttps://www.placedesarts.com/en/eve
  nt/ferland-symphonique
@@ -2658,7 +2379,7 @@ BEGIN:VEVENT
 SUMMARY:Ferland symphonique @ Place des Arts
 DTSTART;TZID=America/Montreal:20270605T200000
 DTEND;TZID=America/Montreal:20270605T230000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9b4f31e9a1f86b40c1c1@mtl-events
 DESCRIPTION:Place des Arts\n$73–183\nhttps://www.placedesarts.com/en/eve
  nt/ferland-symphonique
@@ -2669,7 +2390,7 @@ BEGIN:VEVENT
 SUMMARY:Requiem de Verdi @ Place des Arts
 DTSTART;TZID=America/Montreal:20270607T193000
 DTEND;TZID=America/Montreal:20270607T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b4add9e78ed0333a99fc@mtl-events
 DESCRIPTION:Place des Arts\n$66–153\nhttps://www.placedesarts.com/en/eve
  nt/requiem-de-verdi-spnm
@@ -2680,7 +2401,7 @@ BEGIN:VEVENT
 SUMMARY:Beethoven Forever! @ Place des Arts
 DTSTART;TZID=America/Montreal:20270608T193000
 DTEND;TZID=America/Montreal:20270608T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:10e78596fad1f9ba49bc@mtl-events
 DESCRIPTION:Place des Arts\n$79–96\nhttps://www.placedesarts.com/en/even
  t/beethoven-forever
@@ -2691,7 +2412,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Concert | Beethoven meets Chostakovich @ Place des Arts
 DTSTART;TZID=America/Montreal:20270610T110000
 DTEND;TZID=America/Montreal:20270610T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d825b7e9f8f6314a0032@mtl-events
 DESCRIPTION:Place des Arts\n$32\nhttps://www.placedesarts.com/en/event/bee
  thoven-meets-shostakovich
@@ -2703,7 +2424,7 @@ SUMMARY:Gold Medal Winner Queen Elisabeth Competition First Prize @ Place
  des Arts
 DTSTART;TZID=America/Montreal:20270610T193000
 DTEND;TZID=America/Montreal:20270610T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5c937c7b2a3be61ee381@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/gold-medal-winner-queen-elisabeth-competition-first-prize
@@ -2715,7 +2436,7 @@ BEGIN:VEVENT
 SUMMARY:La Belle Hélène @ Place des Arts
 DTSTART;TZID=America/Montreal:20270610T193000
 DTEND;TZID=America/Montreal:20270610T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:46b8a979783cf5cf5d74@mtl-events
 DESCRIPTION:Place des Arts\n$50–195\nhttps://www.placedesarts.com/en/eve
  nt/la-belle-helene
@@ -2726,7 +2447,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Concert | Solo Cello @ Place des Arts
 DTSTART;TZID=America/Montreal:20270611T110000
 DTEND;TZID=America/Montreal:20270611T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e875b70780b0cbd27efd@mtl-events
 DESCRIPTION:Place des Arts\n$32\nhttps://www.placedesarts.com/en/event/sol
  o-cello
@@ -2738,7 +2459,7 @@ SUMMARY:We Love You\, Oliver! A Memorial Tribute to Oliver Jones @ Place d
  es Arts
 DTSTART;TZID=America/Montreal:20270611T193000
 DTEND;TZID=America/Montreal:20270611T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:219d8fde256067eb184d@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/memorial-tribute-oliver-jones
@@ -2749,7 +2470,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée Tzigane: Virtuosi on Fire! @ Place des Arts
 DTSTART;TZID=America/Montreal:20270612T193000
 DTEND;TZID=America/Montreal:20270612T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2d9957d1db69d64fac5c@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/soiree-tzigane-fiddles-on-fire
@@ -2760,7 +2481,7 @@ BEGIN:VEVENT
 SUMMARY:La Belle Hélène @ Place des Arts
 DTSTART;TZID=America/Montreal:20270612T193000
 DTEND;TZID=America/Montreal:20270612T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:e8cb29a26c17d8792c71@mtl-events
 DESCRIPTION:Place des Arts\n$50–195\nhttps://www.placedesarts.com/en/eve
  nt/la-belle-helene
@@ -2771,7 +2492,7 @@ BEGIN:VEVENT
 SUMMARY:Beethoven and The Immortal Beloved @ Place des Arts
 DTSTART;TZID=America/Montreal:20270615T193000
 DTEND;TZID=America/Montreal:20270615T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2ef31ca782d6bf3545e7@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/beethoven-the-immortal-beloved
@@ -2782,7 +2503,7 @@ BEGIN:VEVENT
 SUMMARY:Dream Requiem @ Place des Arts
 DTSTART;TZID=America/Montreal:20270615T193000
 DTEND;TZID=America/Montreal:20270615T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:96d9fc280f3ff734c47f@mtl-events
 DESCRIPTION:Place des Arts\nhttps://www.placedesarts.com/en/event/dream-re
  quiem
@@ -2793,7 +2514,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Concert | In Love with Bach @ Place des Arts
 DTSTART;TZID=America/Montreal:20270617T110000
 DTEND;TZID=America/Montreal:20270617T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:163b658bd02ed93262f5@mtl-events
 DESCRIPTION:Place des Arts\n$32\nhttps://www.placedesarts.com/en/event/in-
  love-with-bach
@@ -2804,7 +2525,7 @@ BEGIN:VEVENT
 SUMMARY:The Rite of Spring @ Place des Arts
 DTSTART;TZID=America/Montreal:20270617T193000
 DTEND;TZID=America/Montreal:20270617T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:298c8c7fddfd84db2755@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/rite-of-spring-fmcm
@@ -2815,7 +2536,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Concert | Song of Thanksgiving @ Place des Arts
 DTSTART;TZID=America/Montreal:20270618T110000
 DTEND;TZID=America/Montreal:20270618T140000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:fafbe1007a4635986f12@mtl-events
 DESCRIPTION:Place des Arts\n$32\nhttps://www.placedesarts.com/en/event/son
  g-of-thanksgiving
@@ -2826,7 +2547,7 @@ BEGIN:VEVENT
 SUMMARY:A Night at Copacabana @ Place des Arts
 DTSTART;TZID=America/Montreal:20270618T193000
 DTEND;TZID=America/Montreal:20270618T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:4bcbea00afe15a8af305@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/night-at-copacabana
@@ -2837,7 +2558,7 @@ BEGIN:VEVENT
 SUMMARY:In Praise of Clara! @ Place des Arts
 DTSTART;TZID=America/Montreal:20270619T193000
 DTEND;TZID=America/Montreal:20270619T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:304ac6afd7d2a894e5f6@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/in-praise-of-clara
@@ -2848,7 +2569,7 @@ BEGIN:VEVENT
 SUMMARY:Romantic Delights: Dvořák meets Tchaikovsky @ Place des Arts
 DTSTART;TZID=America/Montreal:20270620T150000
 DTEND;TZID=America/Montreal:20270620T180000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:11f2ccbcb23b52ef59d1@mtl-events
 DESCRIPTION:Place des Arts\n$62–79\nhttps://www.placedesarts.com/en/even
  t/romantic-delights-dvorak-meets-tchaikovsky
@@ -2860,7 +2581,7 @@ BEGIN:VEVENT
 SUMMARY:Jean-Michel Blais | mirador @ Place des Arts
 DTSTART;TZID=America/Montreal:20270627T193000
 DTEND;TZID=America/Montreal:20270627T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9d41e7516b4999cff890@mtl-events
 DESCRIPTION:Place des Arts\n$47–81\nhttps://www.placedesarts.com/en/even
  t/jean-michel-blais
@@ -2871,7 +2592,7 @@ BEGIN:VEVENT
 SUMMARY:Wicked: Part One – In Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270717T140000
 DTEND;TZID=America/Montreal:20270717T170000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f972dc0e45f05e1522cb@mtl-events
 DESCRIPTION:Place des Arts\n$58–184\nhttps://www.placedesarts.com/en/eve
  nt/wicked-part-one-in-concert
@@ -2882,7 +2603,7 @@ BEGIN:VEVENT
 SUMMARY:Wicked: Part One – In Concert @ Place des Arts
 DTSTART;TZID=America/Montreal:20270717T193000
 DTEND;TZID=America/Montreal:20270717T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ecb7ca800c4988079ea0@mtl-events
 DESCRIPTION:Place des Arts\n$58–184\nhttps://www.placedesarts.com/en/eve
  nt/wicked-part-one-in-concert
@@ -2893,7 +2614,7 @@ BEGIN:VEVENT
 SUMMARY:Bach’s St Matthew Passion @ Place des Arts
 DTSTART;TZID=America/Montreal:20271119T193000
 DTEND;TZID=America/Montreal:20271119T223000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:c4aa4e3b298546c905fe@mtl-events
 DESCRIPTION:Place des Arts\n$55–128\nhttps://www.placedesarts.com/en/eve
  nt/bachs-st-matthew-passion-leonardo-garcia-alarcon

@@ -5,33 +5,10 @@ X-WR-CALNAME:Montreal Oyster Deals
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:$1 oysters @ Bar Dominion
-DTSTART;TZID=America/Montreal:20261207T160000
-DTEND;TZID=America/Montreal:20261207T190000
-DTSTAMP:20261207T232211Z
-UID:a49c6857f6123e2bc0d2@mtl-events
-DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
- e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
-LOCATION:Bar Dominion\, 1243 rue Metcalfe
-URL:https://www.restomontreal.ca/article/bar-dominion-makes-sundays-and-mo
- ndays-delicious/2496/en/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:$2.50 oysters @ Le Majestique
-DTSTART;TZID=America/Montreal:20261207T170000
-DTEND;TZID=America/Montreal:20261207T190000
-DTSTAMP:20261207T232211Z
-UID:cd762b563afba311eba7@mtl-events
-DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
- e-to-eat-great-oysters-in-montreal/
-LOCATION:Le Majestique\, 4105 boul. Saint-Laurent
-URL:https://tastet.ca/en/lists/where-to-eat-great-oysters-in-montreal/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261208T170000
 DTEND;TZID=America/Montreal:20261208T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:664af8c7a7ab0a556833@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -42,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261208T170000
 DTEND;TZID=America/Montreal:20261208T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:0ed65618089baba6bf3f@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -53,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:fbc44e5c20a490cf8e84@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -64,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:$1.25 oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1c2b94bba90cda9f341a@mtl-events
 DESCRIPTION:Joséphine\n$1.25 / oyster\nhttps://www.restomontreal.ca/resto
  /josephine-montreal/12440/en/promos/
@@ -75,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Chez Victoire
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9ce58c4af6565ca8aab0@mtl-events
 DESCRIPTION:Chez Victoire\n$1 / oyster\nhttps://tastet.ca/en/lists/where-t
  o-eat-great-oysters-in-montreal/
@@ -86,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261209T170000
 DTEND;TZID=America/Montreal:20261209T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:0c3f4ea6dbcd85aa6dc0@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -97,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:555e1cbb361baf031228@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -108,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b624884167d81e0741ed@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -119,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8f0365594491877b2a92@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -130,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:61ebc3ac1860c698f10b@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -141,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d3e55d2f2cbef4b42412@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -152,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:8263f0b3fda2363e81d9@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -163,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261212T170000
 DTEND;TZID=America/Montreal:20261212T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:33947af574e7f34db1fe@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -174,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261212T170000
 DTEND;TZID=America/Montreal:20261212T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:1f38edc01c229390a6e5@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -185,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261212T170000
 DTEND;TZID=America/Montreal:20261212T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:fda822da922dff1f2fd2@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -196,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bar Dominion
 DTSTART;TZID=America/Montreal:20261213T160000
 DTEND;TZID=America/Montreal:20261213T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9b44d11531ffc0285c70@mtl-events
 DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
  e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
@@ -208,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:bfd82d1190be8790d866@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -219,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bootlegger
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6b4f94b6b19ffa3dc418@mtl-events
 DESCRIPTION:Bootlegger\n$1 / oyster\nhttps://barbootlegger.com/one-dollar-
  oysters-montreal/
@@ -230,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:57181e3b8195b9ca874b@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -241,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bar Dominion
 DTSTART;TZID=America/Montreal:20261214T160000
 DTEND;TZID=America/Montreal:20261214T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5f2717df2f9e90d04f50@mtl-events
 DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
  e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
@@ -253,7 +230,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261214T170000
 DTEND;TZID=America/Montreal:20261214T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:d2ae3e3e74c2b18d9d0a@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -264,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261215T170000
 DTEND;TZID=America/Montreal:20261215T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ee407baf0175e7f72dfa@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -275,7 +252,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261215T170000
 DTEND;TZID=America/Montreal:20261215T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:690e43daccff5ec62100@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -286,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261216T170000
 DTEND;TZID=America/Montreal:20261216T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:acc2c6f67c34ab100847@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -297,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:$1.25 oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261216T170000
 DTEND;TZID=America/Montreal:20261216T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ecbeb2ee909ece9f32d8@mtl-events
 DESCRIPTION:Joséphine\n$1.25 / oyster\nhttps://www.restomontreal.ca/resto
  /josephine-montreal/12440/en/promos/
@@ -308,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Chez Victoire
 DTSTART;TZID=America/Montreal:20261216T170000
 DTEND;TZID=America/Montreal:20261216T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:475b07259de8a6d6da5b@mtl-events
 DESCRIPTION:Chez Victoire\n$1 / oyster\nhttps://tastet.ca/en/lists/where-t
  o-eat-great-oysters-in-montreal/
@@ -319,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261216T170000
 DTEND;TZID=America/Montreal:20261216T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:43047021f2409e9817cd@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -330,7 +307,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261217T170000
 DTEND;TZID=America/Montreal:20261217T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:83fb5aa7d3c0c2dd543d@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -341,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261217T170000
 DTEND;TZID=America/Montreal:20261217T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:2d59a3374907309976ed@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -352,7 +329,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261217T170000
 DTEND;TZID=America/Montreal:20261217T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:acdd8c16980778b9aefe@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -363,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261218T170000
 DTEND;TZID=America/Montreal:20261218T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:6c12ada49892c4573dd7@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -374,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261218T170000
 DTEND;TZID=America/Montreal:20261218T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:24f0fcfa95ea5bb8cb6b@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -385,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261218T170000
 DTEND;TZID=America/Montreal:20261218T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5892bf55885c344e999f@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -396,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261219T170000
 DTEND;TZID=America/Montreal:20261219T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:550fdcaed68dbc0800e2@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -407,7 +384,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261219T170000
 DTEND;TZID=America/Montreal:20261219T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9867b2bc5c55d2326edf@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -418,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261219T170000
 DTEND;TZID=America/Montreal:20261219T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:90dc45acd5fd27a9490f@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -429,7 +406,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bar Dominion
 DTSTART;TZID=America/Montreal:20261220T160000
 DTEND;TZID=America/Montreal:20261220T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f860c7be837ee71d0191@mtl-events
 DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
  e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
@@ -441,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261220T170000
 DTEND;TZID=America/Montreal:20261220T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:9071e75f125cb19494fc@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -452,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bootlegger
 DTSTART;TZID=America/Montreal:20261220T170000
 DTEND;TZID=America/Montreal:20261220T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:ece2e4007e149e88067a@mtl-events
 DESCRIPTION:Bootlegger\n$1 / oyster\nhttps://barbootlegger.com/one-dollar-
  oysters-montreal/
@@ -463,7 +440,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261220T170000
 DTEND;TZID=America/Montreal:20261220T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:f213139a700c846aa792@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -474,7 +451,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bar Dominion
 DTSTART;TZID=America/Montreal:20261221T160000
 DTEND;TZID=America/Montreal:20261221T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:5f55624b3ea0d08fa690@mtl-events
 DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
  e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
@@ -486,7 +463,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261221T170000
 DTEND;TZID=America/Montreal:20261221T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:c5e318d817e99fb9dbf5@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -497,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261222T170000
 DTEND;TZID=America/Montreal:20261222T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:a9f13052950d3f87acd7@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -508,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261222T170000
 DTEND;TZID=America/Montreal:20261222T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:65023e0c8435a48e08f3@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -519,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261223T170000
 DTEND;TZID=America/Montreal:20261223T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:de6f1872b17c06b82f55@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -530,7 +507,7 @@ BEGIN:VEVENT
 SUMMARY:$1.25 oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261223T170000
 DTEND;TZID=America/Montreal:20261223T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b7e540cf536b0794c192@mtl-events
 DESCRIPTION:Joséphine\n$1.25 / oyster\nhttps://www.restomontreal.ca/resto
  /josephine-montreal/12440/en/promos/
@@ -541,7 +518,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Chez Victoire
 DTSTART;TZID=America/Montreal:20261223T170000
 DTEND;TZID=America/Montreal:20261223T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:3b4271d7ec047d761098@mtl-events
 DESCRIPTION:Chez Victoire\n$1 / oyster\nhttps://tastet.ca/en/lists/where-t
  o-eat-great-oysters-in-montreal/
@@ -552,7 +529,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261223T170000
 DTEND;TZID=America/Montreal:20261223T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:b80056615ff18a9ce640@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -563,7 +540,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261224T170000
 DTEND;TZID=America/Montreal:20261224T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:113690081ae9580401b0@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -574,7 +551,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261224T170000
 DTEND;TZID=America/Montreal:20261224T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:97a4cf67875836e65bf2@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -585,7 +562,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261224T170000
 DTEND;TZID=America/Montreal:20261224T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:df85ed0b5ebaf3b86808@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -596,7 +573,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261225T170000
 DTEND;TZID=America/Montreal:20261225T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:23d3e520c447e63d17ca@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -607,7 +584,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261225T170000
 DTEND;TZID=America/Montreal:20261225T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:659b9ed2695f4c1111b3@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -618,7 +595,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261225T170000
 DTEND;TZID=America/Montreal:20261225T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:dc46c7fd6a4ffb4045b6@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -629,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261226T170000
 DTEND;TZID=America/Montreal:20261226T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:656440fd0ee5c7becb9f@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -640,7 +617,7 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261226T170000
 DTEND;TZID=America/Montreal:20261226T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:271de96ae48ee4b4b707@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
@@ -651,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:Half-price oysters @ Joséphine
 DTSTART;TZID=America/Montreal:20261226T170000
 DTEND;TZID=America/Montreal:20261226T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:913c1904cc8154a87f42@mtl-events
 DESCRIPTION:Joséphine\nhalf price\nhttps://www.restomontreal.ca/resto/jos
  ephine-montreal/12440/en/promos/
@@ -662,7 +639,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bar Dominion
 DTSTART;TZID=America/Montreal:20261227T160000
 DTEND;TZID=America/Montreal:20261227T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:736bff891838ddd655e3@mtl-events
 DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
  e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
@@ -674,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ La Part des Anges
 DTSTART;TZID=America/Montreal:20261227T170000
 DTEND;TZID=America/Montreal:20261227T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:359b9afecbe4acebc7dd@mtl-events
 DESCRIPTION:La Part des Anges\n$1 / oyster\nhttps://www.lapartdesanges.ca/
  huitres-1-montreal-rosemont
@@ -685,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:$1 oysters @ Bootlegger
 DTSTART;TZID=America/Montreal:20261227T170000
 DTEND;TZID=America/Montreal:20261227T200000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:89e5b46fdc9705c49f31@mtl-events
 DESCRIPTION:Bootlegger\n$1 / oyster\nhttps://barbootlegger.com/one-dollar-
  oysters-montreal/
@@ -696,8 +673,31 @@ BEGIN:VEVENT
 SUMMARY:$2.50 oysters @ Le Majestique
 DTSTART;TZID=America/Montreal:20261227T170000
 DTEND;TZID=America/Montreal:20261227T190000
-DTSTAMP:20261207T232211Z
+DTSTAMP:20261208T213923Z
 UID:40010e520203f7493be1@mtl-events
+DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
+ e-to-eat-great-oysters-in-montreal/
+LOCATION:Le Majestique\, 4105 boul. Saint-Laurent
+URL:https://tastet.ca/en/lists/where-to-eat-great-oysters-in-montreal/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:$1 oysters @ Bar Dominion
+DTSTART;TZID=America/Montreal:20261228T160000
+DTEND;TZID=America/Montreal:20261228T190000
+DTSTAMP:20261208T213923Z
+UID:b03be0f44099a7b83d1b@mtl-events
+DESCRIPTION:Bar Dominion\n$1 / oyster\nhttps://www.restomontreal.ca/articl
+ e/bar-dominion-makes-sundays-and-mondays-delicious/2496/en/
+LOCATION:Bar Dominion\, 1243 rue Metcalfe
+URL:https://www.restomontreal.ca/article/bar-dominion-makes-sundays-and-mo
+ ndays-delicious/2496/en/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:$2.50 oysters @ Le Majestique
+DTSTART;TZID=America/Montreal:20261228T170000
+DTEND;TZID=America/Montreal:20261228T190000
+DTSTAMP:20261208T213923Z
+UID:1007e5731e5910a88470@mtl-events
 DESCRIPTION:Le Majestique\n$2.50 / oyster\nhttps://tastet.ca/en/lists/wher
  e-to-eat-great-oysters-in-montreal/
 LOCATION:Le Majestique\, 4105 boul. Saint-Laurent
