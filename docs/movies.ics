@@ -5,487 +5,10 @@ X-WR-CALNAME:Montreal Film
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T101000
-DTEND;TZID=America/Montreal:20261209T115600
-DTSTAMP:20261210T002651Z
-UID:86786282f196d6a6546c@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
- l-ascension-d-une-legende-2276
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/villeneuve-l-ascension-d-une-legende-
- 2276
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T102000
-DTEND;TZID=America/Montreal:20261209T121000
-DTSTAMP:20261210T002651Z
-UID:23165363e049b345227b@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
- ien-femme-pays-2116
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/pauline-julien-femme-pays-2116
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T103000
-DTEND;TZID=America/Montreal:20261209T135000
-DTSTAMP:20261210T002651Z
-UID:af49360b28bdfc381d98@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
- et-les-ombres-2278
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/les-rayons-et-les-ombres-2278
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T104000
-DTEND;TZID=America/Montreal:20261209T122900
-DTSTAMP:20261210T002651Z
-UID:3bf796e3099ca9826d46@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
- e-2299
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/santa-claude-2299
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MURMURES (SD) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T121500
-DTEND;TZID=America/Montreal:20261209T133500
-DTSTAMP:20261210T002651Z
-UID:5756906690d969bc687a@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
- 77
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/murmures-2277
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T123000
-DTEND;TZID=America/Montreal:20261209T141400
-DTSTAMP:20261210T002651Z
-UID:4416b9ba760347fedc02@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
- eine-2296
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/marie-madeleine-2296
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T124500
-DTEND;TZID=America/Montreal:20261209T144600
-DTSTAMP:20261210T002651Z
-UID:d45184cca0e7d3510360@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
- 33
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/josephine-2333
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T130000
-DTEND;TZID=America/Montreal:20261209T145100
-DTSTAMP:20261210T002651Z
-UID:04dfed748ccb1445d251@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
- -2293
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/autofiction-2293
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nuisance Bear @ Cinémathèque québécoise
-DTSTART;TZID=America/Montreal:20261209T130000
-DTEND;TZID=America/Montreal:20261209T142900
-DTSTAMP:20261210T002651Z
-UID:4086278d6bc882b78344@mtl-events
-DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
- /cinema/nuisance-bear/
-LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
-URL:https://www.cinematheque.qc.ca/en/cinema/nuisance-bear/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T131000
-DTEND;TZID=America/Montreal:20261209T151200
-DTSTAMP:20261210T002651Z
-UID:919f2e946f89e15808f6@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
- ant-de-la-nuit-2287
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/club-kid-enfant-de-la-nuit-2287
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T131500
-DTEND;TZID=America/Montreal:20261209T150500
-DTSTAMP:20261210T002651Z
-UID:d94ab75d72b7b2561f5b@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
- ien-femme-pays-2116
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/pauline-julien-femme-pays-2116
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T133000
-DTEND;TZID=America/Montreal:20261209T152800
-DTSTAMP:20261210T002651Z
-UID:de8c7dea246d5f02e8de@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
- ge-numero-neuf-2275
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/cheval-sauvage-numero-neuf-2275
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MURMURES (SD) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T141500
-DTEND;TZID=America/Montreal:20261209T153500
-DTSTAMP:20261210T002651Z
-UID:f4697113fa5522f169ff@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
- 77
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/murmures-2277
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T144500
-DTEND;TZID=America/Montreal:20261209T162900
-DTSTAMP:20261210T002651Z
-UID:940dd6749326d67e1c25@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
- eine-2296
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/marie-madeleine-2296
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T150000
-DTEND;TZID=America/Montreal:20261209T182000
-DTSTAMP:20261210T002651Z
-UID:e98988fcecf9ff4f9e50@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
- et-les-ombres-2278
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/les-rayons-et-les-ombres-2278
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:In Waves @ Cinémathèque québécoise
-DTSTART;TZID=America/Montreal:20261209T150000
-DTEND;TZID=America/Montreal:20261209T163100
-DTSTAMP:20261210T002651Z
-UID:4bdfdfa573456203190f@mtl-events
-DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
- /cinema/in-waves/
-LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
-URL:https://www.cinematheque.qc.ca/en/cinema/in-waves/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T152000
-DTEND;TZID=America/Montreal:20261209T172100
-DTSTAMP:20261210T002651Z
-UID:3cf2ce30bb50b5b871b4@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
- 33
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/josephine-2333
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T153000
-DTEND;TZID=America/Montreal:20261209T171900
-DTSTAMP:20261210T002651Z
-UID:6777ba6286746ada18f1@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
- e-2299
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/santa-claude-2299
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T154500
-DTEND;TZID=America/Montreal:20261209T174700
-DTSTAMP:20261210T002651Z
-UID:bc4b7ed2f61babb52749@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
- ant-de-la-nuit-2287
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/club-kid-enfant-de-la-nuit-2287
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T154500
-DTEND;TZID=America/Montreal:20261209T173100
-DTSTAMP:20261210T002651Z
-UID:2f8829af2f9f94e395ee@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
- l-ascension-d-une-legende-2276
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/villeneuve-l-ascension-d-une-legende-
- 2276
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T161500
-DTEND;TZID=America/Montreal:20261209T181300
-DTSTAMP:20261210T002651Z
-UID:e0b5e8711e92be9080f9@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
- ge-numero-neuf-2275
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/cheval-sauvage-numero-neuf-2275
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T161500
-DTEND;TZID=America/Montreal:20261209T174900
-DTSTAMP:20261210T002651Z
-UID:60d47e22895e0dfab004@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
- s-bien-2292
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/si-tu-penses-bien-2292
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MURMURES (SD) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T170000
-DTEND;TZID=America/Montreal:20261209T182000
-DTSTAMP:20261210T002651Z
-UID:2ef4fef09a685bac2bba@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
- 77
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/murmures-2277
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ray Gunn @ Cinémathèque québécoise
-DTSTART;TZID=America/Montreal:20261209T170000
-DTEND;TZID=America/Montreal:20261209T185900
-DTSTAMP:20261210T002651Z
-UID:a114eb20b1d5446a2bc1@mtl-events
-DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
- /cinema/ray-gunn/
-LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
-URL:https://www.cinematheque.qc.ca/en/cinema/ray-gunn/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T180000
-DTEND;TZID=America/Montreal:20261209T200100
-DTSTAMP:20261210T002651Z
-UID:749fe3d24cb0eaf26504@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
- 33
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/josephine-2333
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T180000
-DTEND;TZID=America/Montreal:20261209T193400
-DTSTAMP:20261210T002651Z
-UID:96cece18edbe05eaf130@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
- s-bien-2292
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/si-tu-penses-bien-2292
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Alice @ Cinémathèque québécoise
-DTSTART;TZID=America/Montreal:20261209T180000
-DTEND;TZID=America/Montreal:20261209T192600
-DTSTAMP:20261210T002651Z
-UID:ea26e324b6def6edeccf@mtl-events
-DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
- /cinema/alice/
-LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
-URL:https://www.cinematheque.qc.ca/en/cinema/alice/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T181000
-DTEND;TZID=America/Montreal:20261209T195600
-DTSTAMP:20261210T002651Z
-UID:c892981d5a37b9430d0d@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
- l-ascension-d-une-legende-2276
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/villeneuve-l-ascension-d-une-legende-
- 2276
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T182500
-DTEND;TZID=America/Montreal:20261209T202700
-DTSTAMP:20261210T002651Z
-UID:e8002a470a029778193f@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
- ant-de-la-nuit-2287
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/club-kid-enfant-de-la-nuit-2287
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T183000
-DTEND;TZID=America/Montreal:20261209T202000
-DTSTAMP:20261210T002651Z
-UID:9999f0a4a5af9add84d3@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
- ien-femme-pays-2116
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/pauline-julien-femme-pays-2116
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T185000
-DTEND;TZID=America/Montreal:20261209T203900
-DTSTAMP:20261210T002651Z
-UID:7a949a94d2a02cbc076c@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
- e-2299
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/santa-claude-2299
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FBRÉSILIEN: (UN)CONTROL (VOSTA) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T190000
-DTEND;TZID=America/Montreal:20261209T203600
-DTSTAMP:20261210T002651Z
-UID:0a7cca22b465a2299157@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/un-control-2
- 352
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/un-control-2352
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AV: DANEMARK ET LES ÎLES FÉROÉ (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T190000
-DTEND;TZID=America/Montreal:20261209T203000
-DTSTAMP:20261210T002651Z
-UID:272329385c9b3839327e@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/danemark-et
- -les-iles-feroe-le-royaume-du-bonheur-2079
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/danemark-et-les-iles-feroe-le-royaume
- -du-bonheur-2079
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marie Madeleine @ Cinémathèque québécoise
-DTSTART;TZID=America/Montreal:20261209T193000
-DTEND;TZID=America/Montreal:20261209T211400
-DTSTAMP:20261210T002651Z
-UID:27e13bc484b3ba509026@mtl-events
-DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
- /cinema/marie-madeleine/
-LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
-URL:https://www.cinematheque.qc.ca/en/cinema/marie-madeleine/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Prison Without Bars @ Cinémathèque québécoise
-DTSTART;TZID=America/Montreal:20261209T200000
-DTEND;TZID=America/Montreal:20261209T213500
-DTSTAMP:20261210T002651Z
-UID:b59e4cb9f0f29289213c@mtl-events
-DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
- /cinema/prison-without-bars/
-LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
-URL:https://www.cinematheque.qc.ca/en/cinema/prison-without-bars/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T200500
-DTEND;TZID=America/Montreal:20261209T232500
-DTSTAMP:20261210T002651Z
-UID:414d102cba389933c311@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
- et-les-ombres-2278
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/les-rayons-et-les-ombres-2278
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T203500
-DTEND;TZID=America/Montreal:20261209T233000
-DTSTAMP:20261210T002651Z
-UID:8f16b7cd8ef34610be1b@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
- tout-voir-2284
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/vous-pouvez-tout-voir-2284
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T204500
-DTEND;TZID=America/Montreal:20261209T222900
-DTSTAMP:20261210T002651Z
-UID:9b207bfe0d274f41dd6e@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
- eine-2296
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/marie-madeleine-2296
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T210000
-DTEND;TZID=America/Montreal:20261209T230200
-DTSTAMP:20261210T002651Z
-UID:7c590fba5a73b29d9833@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
- ant-de-la-nuit-2287
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/club-kid-enfant-de-la-nuit-2287
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T210000
-DTEND;TZID=America/Montreal:20261209T225100
-DTSTAMP:20261210T002651Z
-UID:76b5e952c59803b701b4@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
- -2293
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/autofiction-2293
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T211000
-DTEND;TZID=America/Montreal:20261209T224400
-DTSTAMP:20261210T002651Z
-UID:cbdb47fb4dcaee4f3d88@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
- s-bien-2292
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/si-tu-penses-bien-2292
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FBRÉSILIEN: MANAS (VOSTF) @ Cinéma du Parc
-DTSTART;TZID=America/Montreal:20261209T211500
-DTEND;TZID=America/Montreal:20261209T230200
-DTSTAMP:20261210T002651Z
-UID:c4293635bf363746597e@mtl-events
-DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/manas-2353
-LOCATION:Cinéma du Parc
-URL:https://cinemacinema.ca/fr/films/manas-2353
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
-DTSTART;TZID=America/Montreal:20261209T213000
-DTEND;TZID=America/Montreal:20261209T231600
-DTSTAMP:20261210T002651Z
-UID:6561e853c5e5e3a5824e@mtl-events
-DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
- l-ascension-d-une-legende-2276
-LOCATION:Cinéma Beaubien
-URL:https://cinemacinema.ca/fr/films/villeneuve-l-ascension-d-une-legende-
- 2276
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T094500
 DTEND;TZID=America/Montreal:20261210T110500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:659351d051d5d250e24c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -496,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T100000
 DTEND;TZID=America/Montreal:20261210T113400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:81dae4198eaaabef1f2b@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -507,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T101000
 DTEND;TZID=America/Montreal:20261210T115900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0ef952064def648f2b0c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -518,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T115000
 DTEND;TZID=America/Montreal:20261210T131000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f91b23e9d30c7839f090@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -529,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T120500
 DTEND;TZID=America/Montreal:20261210T135500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:04f2e3db78dbed84f1b9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -540,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T123000
 DTEND;TZID=America/Montreal:20261210T141400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b204263b4924dcfeb2a7@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -551,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T123000
 DTEND;TZID=America/Montreal:20261210T143100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:071874d9248ab611ca76@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -562,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:MINOTAURE (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261210T124500
 DTEND;TZID=America/Montreal:20261210T150700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:19f43b41de1525f00a62@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/minotaure-
  2290
@@ -573,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T124500
 DTEND;TZID=America/Montreal:20261210T143100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5e0fffa87d3948795d7f@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -585,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T130000
 DTEND;TZID=America/Montreal:20261210T145800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:431de0eb68723f01e0c7@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -596,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Christmas @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T130000
 DTEND;TZID=America/Montreal:20261210T145100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a359b4b1c5c3ca970db2@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/bitter-christmas/
@@ -607,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T133000
 DTEND;TZID=America/Montreal:20261210T153200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ed81e50a2ad4e5f57a3f@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -618,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T140000
 DTEND;TZID=America/Montreal:20261210T172000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1bd85147ebbfa6595ce3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -629,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T143000
 DTEND;TZID=America/Montreal:20261210T162900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d407533d9f8fc53218c9@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/ray-gunn/
@@ -640,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T143500
 DTEND;TZID=America/Montreal:20261210T160900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ca92c8295da6d6e253bf@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -651,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T144500
 DTEND;TZID=America/Montreal:20261210T162900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a9c9d70efc11061a8cc5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -662,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Minotaur @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T150000
 DTEND;TZID=America/Montreal:20261210T172100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bce284e0dd9e6f224bdf@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/minotaur/
@@ -673,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T151500
 DTEND;TZID=America/Montreal:20261210T171600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0d90fd67de003342b8c3@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -684,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T151500
 DTEND;TZID=America/Montreal:20261210T170500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1e60f8d6ebfcd8f55472@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -695,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T151500
 DTEND;TZID=America/Montreal:20261210T174200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:984b2f4c9d9aa5e30358@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -705,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T153500
 DTEND;TZID=America/Montreal:20261210T173300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8659556bf0da518a5f7e@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -716,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:LA BOLA NEGRA (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261210T155000
 DTEND;TZID=America/Montreal:20261210T183000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:cf8b1d1bba3c9988b9e7@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/la-bola-ne
  gra-2280
@@ -727,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T161500
 DTEND;TZID=America/Montreal:20261210T181700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6d28691fb24c51fe04fe@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -738,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T164000
 DTEND;TZID=America/Montreal:20261210T182900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:82f0226e725cd24975f5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -749,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T182000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:486909cb9948bb1956e8@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -760,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:In Waves @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T170000
 DTEND;TZID=America/Montreal:20261210T183100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e53193d6dd66a042998e@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/in-waves/
@@ -770,8 +293,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Rules of the Game @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T173000
-DTEND;TZID=America/Montreal:20261210T203000
-DTSTAMP:20261210T002651Z
+DTEND;TZID=America/Montreal:20261210T201600
+DTSTAMP:20261211T030002Z
 UID:e2845715d85cb935f84b@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/the-rules-of-the-game/
@@ -782,7 +305,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T180000
 DTEND;TZID=America/Montreal:20261210T200100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:514ea5b1ce989c4590fd@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -793,7 +316,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T180000
 DTEND;TZID=America/Montreal:20261210T193400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d03771c0e1341e6c4f95@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -804,7 +327,7 @@ BEGIN:VEVENT
 SUMMARY:25e: LES ROSE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T181000
 DTEND;TZID=America/Montreal:20261210T201700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c2ca3308003be1d6a126@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rose-21
  87
@@ -815,7 +338,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T181500
 DTEND;TZID=America/Montreal:20261210T201700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e46f0cefd8d9b7ab1eef@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -826,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T182500
 DTEND;TZID=America/Montreal:20261210T201100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3b2743dc3f71a8e39471@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -838,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T185000
 DTEND;TZID=America/Montreal:20261210T203900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fb909b160ee714235ee1@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -849,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T190000
 DTEND;TZID=America/Montreal:20261210T205000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8d08a2a5d92586c51352@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -860,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:QCC #32: L'INCONNU DU LAC (VOFSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T190000
 DTEND;TZID=America/Montreal:20261210T203700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f567febf259ab4124fc3@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/qcc-32-l-inc
  onnu-du-lac-2191
@@ -870,8 +393,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maintenance Artist @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T190000
-DTEND;TZID=America/Montreal:20261210T220000
-DTSTAMP:20261210T002651Z
+DTEND;TZID=America/Montreal:20261210T203500
+DTSTAMP:20261211T030002Z
 UID:9408e1ffa8e38e9194fa@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/maintenance-artist/
@@ -882,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:THE BEST WAY IS BY ACCIDENT (VOFSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261210T193000
 DTEND;TZID=America/Montreal:20261210T213100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f7af8474eb0d28b844fa@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/the-best-w
  ay-is-by-accident-2214
@@ -893,7 +416,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T200500
 DTEND;TZID=America/Montreal:20261210T232500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3ed7f8a6bdc5859d25f0@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -904,7 +427,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T203500
 DTEND;TZID=America/Montreal:20261210T233000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:41f772ef34b3a4d1bdab@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -915,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Ménage @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261210T204500
 DTEND;TZID=America/Montreal:20261210T234500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2215d69f8f16d8c0ffbd@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/menage/
@@ -926,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:FBRÉSILIEN: ANTARCTICA (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T210000
 DTEND;TZID=America/Montreal:20261210T223900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5000cfc6c4910bfe3708@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/antarctica-2
  350
@@ -937,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T210000
 DTEND;TZID=America/Montreal:20261210T225100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:36f742b35ab6fa40e1a1@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -948,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T211000
 DTEND;TZID=America/Montreal:20261210T225400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2a9a025ad88919d6bba1@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -959,7 +482,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261210T211500
 DTEND;TZID=America/Montreal:20261210T231700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:9171c073198e1fab063a@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -970,7 +493,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261210T212000
 DTEND;TZID=America/Montreal:20261210T230600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1b5c76647f635cd8280d@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -982,7 +505,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T094500
 DTEND;TZID=America/Montreal:20261211T130100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d5278f18fa96be8c8cf9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -993,7 +516,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T100000
 DTEND;TZID=America/Montreal:20261211T112000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:be0498ba9592ba1abcdf@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -1004,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T101000
 DTEND;TZID=America/Montreal:20261211T120000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:477e7bb3784a164b2c9c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -1015,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T102000
 DTEND;TZID=America/Montreal:20261211T120400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bc30bbdc1192722744df@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -1026,7 +549,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T103000
 DTEND;TZID=America/Montreal:20261211T121900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f073c99a7210c6c0cc68@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -1037,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T120000
 DTEND;TZID=America/Montreal:20261211T134600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1052c218dcf8a4dabe22@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -1049,7 +572,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T123000
 DTEND;TZID=America/Montreal:20261211T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0d3bd4a7e89b08d1fcf7@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -1060,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T124500
 DTEND;TZID=America/Montreal:20261211T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d9e47505dc818cb4fc8e@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -1071,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T130000
 DTEND;TZID=America/Montreal:20261211T143400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7219fbe8eb091c1e4e84@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -1083,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T130000
 DTEND;TZID=America/Montreal:20261211T150200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3695529c8fb4efe2e4e2@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -1094,7 +617,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T133000
 DTEND;TZID=America/Montreal:20261211T152800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c299980c9f52ad9f8945@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -1105,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T134500
 DTEND;TZID=America/Montreal:20261211T153100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:cb07a91fb5b22da38d55@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -1117,7 +640,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T140000
 DTEND;TZID=America/Montreal:20261211T154800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e95c62ba2d938aed1e63@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -1129,7 +652,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T143000
 DTEND;TZID=America/Montreal:20261211T162000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:383c77a3cdf37f4c1a9a@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -1140,7 +663,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Christmas @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261211T143000
 DTEND;TZID=America/Montreal:20261211T162100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:41e79ab008eb1b34e13a@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/bitter-christmas/
@@ -1151,7 +674,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T145000
 DTEND;TZID=America/Montreal:20261211T161000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1f99036eef1f6ac6e945@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -1162,7 +685,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T150000
 DTEND;TZID=America/Montreal:20261211T181600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f86124d77fd5102943b9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -1173,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:Minotaur @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261211T150000
 DTEND;TZID=America/Montreal:20261211T172100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c851706006579a1098c1@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/minotaur/
@@ -1184,7 +707,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261211T151500
 DTEND;TZID=America/Montreal:20261211T181000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f4696f7e5ad88925b62e@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/vous-pouve
  z-tout-voir-2284
@@ -1195,7 +718,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T153000
 DTEND;TZID=America/Montreal:20261211T171900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f5994e1f5037042f5aca@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -1206,7 +729,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T154500
 DTEND;TZID=America/Montreal:20261211T174700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e850ab328b1a38fef35a@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -1217,7 +740,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T160000
 DTEND;TZID=America/Montreal:20261211T175800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:87adaf0481036bae9e6c@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -1228,7 +751,7 @@ BEGIN:VEVENT
 SUMMARY:Violence du corps de l’autre (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261211T160000
 DTEND;TZID="UTC-05:00":20261211T175800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4fcfea96f7e6205951b8@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/v
  iolence-du-corps-de-lautre/
@@ -1240,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T161000
 DTEND;TZID=America/Montreal:20261211T183700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:234e6cd1b2c0c1dd3725@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -1250,7 +773,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T162500
 DTEND;TZID=America/Montreal:20261211T182600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:26afb20f101442ad26bf@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -1261,7 +784,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T164000
 DTEND;TZID=America/Montreal:20261211T181400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fe2644636c87358a136f@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -1273,7 +796,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T183400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f4926540824be05624e5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -1284,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261211T170000
 DTEND;TZID=America/Montreal:20261211T182900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7f235a5f204b95348ebd@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/nuisance-bear/
@@ -1295,7 +818,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T180000
 DTEND;TZID=America/Montreal:20261211T195000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:64b729a55d9e7b6b4c27@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -1306,7 +829,7 @@ BEGIN:VEVENT
 SUMMARY:A Town Called Panic @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261211T180000
 DTEND;TZID=America/Montreal:20261211T210000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:54c2355a8ade5a5724b9@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/a-town-called-panic/
@@ -1317,7 +840,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T183000
 DTEND;TZID=America/Montreal:20261211T201800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:59cb4b3d6d1c1b061ec7@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -1329,7 +852,7 @@ BEGIN:VEVENT
 SUMMARY:Québec: Courts métrages dans la course (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261211T183000
 DTEND;TZID="UTC-05:00":20261211T195300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d2d59ccaf8c0ddd818fe@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/q
  uebec-courts-metrages-dans-la-course/
@@ -1341,7 +864,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T184500
 DTEND;TZID=America/Montreal:20261211T202900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ec2dd44e208d5b00ff4c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -1352,7 +875,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T184500
 DTEND;TZID=America/Montreal:20261211T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f6dd78dc1143f88f3e9b@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -1363,7 +886,7 @@ BEGIN:VEVENT
 SUMMARY:Dune: Part 2 @ Montreal Art Center
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T214000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:92b2b26261070b4b50d3@mtl-events
 DESCRIPTION:Montreal Art Center\nhttps://www.montrealartcenter.com/our-eve
  nts
@@ -1374,7 +897,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T204600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ffba27f31c4c3e900426@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -1386,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T205800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1f7edd19c892b49c2f06@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -1397,7 +920,7 @@ BEGIN:VEVENT
 SUMMARY:MESDAMES ET MESSIEURS\, BRIA... (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T203900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:68ccbd3eb18f2cad8b21@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/mesdames-e
  t-messieurs-brian-mulroney-2359
@@ -1409,7 +932,7 @@ BEGIN:VEVENT
 SUMMARY:Escondites (Cachettes) @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261211T190000
 DTEND;TZID=America/Montreal:20261211T220000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1bbb9119358f8f95d3ea@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/escondites-cachettes/
@@ -1420,7 +943,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T191500
 DTEND;TZID=America/Montreal:20261211T204900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f9fbc427bcd76897e572@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -1432,7 +955,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T193000
 DTEND;TZID=America/Montreal:20261211T224600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c12e5704f4c36019ebe3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -1443,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:Teorema @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261211T200000
 DTEND;TZID=America/Montreal:20261211T230000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f6eea82b63d8242ec51b@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/teorema/
@@ -1454,7 +977,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T202000
 DTEND;TZID=America/Montreal:20261211T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d785e5a4420e8b36d9a3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -1465,7 +988,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything (VOSTF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261211T203000
 DTEND;TZID="UTC-05:00":20261211T232500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:71d034b60b58e5550f08@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/y
  ou-can-see-everything/
@@ -1476,7 +999,7 @@ BEGIN:VEVENT
 SUMMARY:REX: A DINOSAUR'S STORY (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T210000
 DTEND;TZID=America/Montreal:20261211T224600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:cd1a6c6893f4d61dae52@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/rex-a-dinosa
  ur-s-story-2356
@@ -1487,7 +1010,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T210000
 DTEND;TZID=America/Montreal:20261211T225100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:28461564ac4801b90dca@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -1498,7 +1021,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T212000
 DTEND;TZID=America/Montreal:20261211T230400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:75b3b42dd45f79458783@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -1509,7 +1032,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T212000
 DTEND;TZID=America/Montreal:20261211T232100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:39095c178d930641a995@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -1520,7 +1043,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261211T213000
 DTEND;TZID=America/Montreal:20261211T233200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1d9753ab319544883506@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -1531,7 +1054,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261211T213000
 DTEND;TZID=America/Montreal:20261211T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bd324119c5be8cdd2f24@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -1543,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:Le petit prince – Petits Modernes (VF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261212T093000
 DTEND;TZID="UTC-05:00":20261212T111600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f195bb1ec1799fa3fd0b@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/l
  e-petit-prince-petits-modernes/
@@ -1555,7 +1078,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T094500
 DTEND;TZID=America/Montreal:20261212T130100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dd69add4e5a48e15e840@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -1566,7 +1089,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T095000
 DTEND;TZID=America/Montreal:20261212T113400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5959e58621a21ce41c48@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -1577,7 +1100,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T100000
 DTEND;TZID=America/Montreal:20261212T115000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f0c7cc191ecddf328b7f@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -1588,7 +1111,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T101000
 DTEND;TZID=America/Montreal:20261212T115900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0bebdcd94918cd445e63@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -1599,7 +1122,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T102000
 DTEND;TZID=America/Montreal:20261212T120600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:39aa467aee5cc3ba9996@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -1611,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:LA BOLA NEGRA (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261212T110000
 DTEND;TZID=America/Montreal:20261212T134000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d0fb155c92a91e81ba37@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/la-bola-ne
  gra-2280
@@ -1622,7 +1145,7 @@ BEGIN:VEVENT
 SUMMARY:Fatherland (VOSTF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261212T114500
 DTEND;TZID="UTC-05:00":20261212T130700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f0343a61418d932ffa9e@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/f
  atherland/
@@ -1633,7 +1156,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T122000
 DTEND;TZID=America/Montreal:20261212T135400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:becd5afd515e26af4e68@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -1644,7 +1167,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T123000
 DTEND;TZID=America/Montreal:20261212T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6e0d17abb8e13e9f2f9c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -1655,7 +1178,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T124000
 DTEND;TZID=America/Montreal:20261212T143000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c7e7c2f76df32d9b0a16@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -1666,7 +1189,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T124500
 DTEND;TZID=America/Montreal:20261212T143300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d5d8f0a8bde38cc59069@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -1678,7 +1201,7 @@ BEGIN:VEVENT
 SUMMARY:EMMÈNE-MOI (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T141800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a02ba59962de82cfece9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/emmene-moi-
  2355
@@ -1689,7 +1212,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T145800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ed46e820cb7e8cd08c6b@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -1700,7 +1223,7 @@ BEGIN:VEVENT
 SUMMARY:Minotaur @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T130000
 DTEND;TZID=America/Montreal:20261212T152100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1e060cc7c8dabd467cff@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/minotaur/
@@ -1711,7 +1234,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T131500
 DTEND;TZID=America/Montreal:20261212T151700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bc48f83d0bd12d48b392@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -1722,7 +1245,7 @@ BEGIN:VEVENT
 SUMMARY:Notting Hill – Ciné-tricot (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261212T133000
 DTEND;TZID="UTC-05:00":20261212T153400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dcfe1acb2e0212d53633@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/n
  otting-hill-cine-tricot/
@@ -1733,7 +1256,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T134500
 DTEND;TZID=America/Montreal:20261212T153100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1ed81ad6fd524a875179@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -1745,7 +1268,7 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T134500
 DTEND;TZID=America/Montreal:20261212T151400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:22a5214c71d892e60bec@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/nuisance-bear/
@@ -1756,7 +1279,7 @@ BEGIN:VEVENT
 SUMMARY:FATHERLAND (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261212T142000
 DTEND;TZID=America/Montreal:20261212T154200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0c14186ca05b75a61741@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/fatherland
  -2273
@@ -1767,7 +1290,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T144000
 DTEND;TZID=America/Montreal:20261212T175600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ed49037e9928ec55d329@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -1778,7 +1301,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T145000
 DTEND;TZID=America/Montreal:20261212T162400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7755b13acc1861188120@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -1790,7 +1313,7 @@ BEGIN:VEVENT
 SUMMARY:The Truman Show (1998) @ Montreal Art Center
 DTSTART;TZID=America/Montreal:20261212T150000
 DTEND;TZID=America/Montreal:20261212T164000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b1e6eeccae148446dd84@mtl-events
 DESCRIPTION:Montreal Art Center\nhttps://www.montrealartcenter.com/our-eve
  nts
@@ -1801,7 +1324,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T150500
 DTEND;TZID=America/Montreal:20261212T180000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4b4f5b1d92e0b8c32158@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -1812,7 +1335,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T151000
 DTEND;TZID=America/Montreal:20261212T164400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4fa1c93c242c446af502@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -1823,7 +1346,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T153000
 DTEND;TZID=America/Montreal:20261212T165000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ca1556851a1aea690045@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -1834,7 +1357,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T153000
 DTEND;TZID=America/Montreal:20261212T173100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b166f4939eb56ec7a047@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -1845,7 +1368,7 @@ BEGIN:VEVENT
 SUMMARY:Azur & Asmar: The Princes' Quest @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T154500
 DTEND;TZID=America/Montreal:20261212T184500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b9afcdb4813db31a5496@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/azur-et-asmar-the-princes-quest/
@@ -1857,7 +1380,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T160000
 DTEND;TZID=America/Montreal:20261212T180200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e6d290f1a59b7c0e8730@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -1868,7 +1391,7 @@ BEGIN:VEVENT
 SUMMARY:Once Upon a Time in Harlem (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261212T160000
 DTEND;TZID="UTC-05:00":20261212T174000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:119a34c1eb0ea678788a@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/o
  nce-upon-a-time-in-harlem/
@@ -1880,7 +1403,7 @@ BEGIN:VEVENT
 SUMMARY:Prelude and Fugues - The wood thrush @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T160000
 DTEND;TZID=America/Montreal:20261212T190000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d943a3b70969a9e43f5a@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/prelude-and-fugues-the-wood-thrush/
@@ -1892,7 +1415,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T161000
 DTEND;TZID=America/Montreal:20261212T183700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0834e44b7c6e34c4ca13@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -1902,7 +1425,7 @@ BEGIN:VEVENT
 SUMMARY:KEN RUSSELL’S THE DEVILS (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261212T162500
 DTEND;TZID=America/Montreal:20261212T181900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:afbbc600832fbb3e96f9@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/ken-russel
  l-s-the-devils-2253
@@ -1913,7 +1436,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T165500
 DTEND;TZID=America/Montreal:20261212T182900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:480f905bf869e0ed9020@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -1925,7 +1448,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T173000
 DTEND;TZID=America/Montreal:20261212T192000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e7b371a7ae6a763494e4@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -1936,7 +1459,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T174500
 DTEND;TZID=America/Montreal:20261212T193400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:97e9ca3aaee926df3921@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -1947,7 +1470,7 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T174500
 DTEND;TZID=America/Montreal:20261212T194400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d87e1cca5dbbda9c1674@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/ray-gunn/
@@ -1958,7 +1481,7 @@ BEGIN:VEVENT
 SUMMARY:Black Christmas (1974) @ Montreal Art Center
 DTSTART;TZID=America/Montreal:20261212T180000
 DTEND;TZID=America/Montreal:20261212T194000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e7fb664108bdf2a1f605@mtl-events
 DESCRIPTION:Montreal Art Center\nhttps://www.montrealartcenter.com/our-eve
  nts
@@ -1969,7 +1492,7 @@ BEGIN:VEVENT
 SUMMARY:I Knew Her Well @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T180000
 DTEND;TZID=America/Montreal:20261212T210000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fb13da26f77e72426531@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/i-knew-her-well/
@@ -1980,7 +1503,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T181000
 DTEND;TZID=America/Montreal:20261212T200800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:779e61a1721c1167dfff@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -1991,7 +1514,7 @@ BEGIN:VEVENT
 SUMMARY:Raise the Red Lantern: 35e anniversaire (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261212T181500
 DTEND;TZID="UTC-05:00":20261212T202000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:214a842040583cd43ad2@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/r
  aise-the-red-lantern-35e-anniversaire/
@@ -2003,7 +1526,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T183000
 DTEND;TZID=America/Montreal:20261212T201800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f5f3179621b5f6e3cf28@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -2015,7 +1538,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T184500
 DTEND;TZID=America/Montreal:20261212T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1ffac4170dd780ea17dc@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2026,7 +1549,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T184500
 DTEND;TZID=America/Montreal:20261212T203100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7f801bcfdbb055a86a49@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2038,7 +1561,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T190000
 DTEND;TZID=America/Montreal:20261212T203400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:276351f9a77102e543e3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -2050,7 +1573,7 @@ BEGIN:VEVENT
 SUMMARY:LADIES AND GENTLEMEN\, BRIAN... (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261212T190000
 DTEND;TZID=America/Montreal:20261212T203900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e3db6c57fb4bdcff8739@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/ladies-and
  -gentlemen-brian-mulroney-2358
@@ -2062,7 +1585,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T191000
 DTEND;TZID=America/Montreal:20261212T205400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3db66ddf302ebfc53b79@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -2073,7 +1596,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T200000
 DTEND;TZID=America/Montreal:20261212T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:53f994640f5edf7352e7@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -2084,7 +1607,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T201000
 DTEND;TZID=America/Montreal:20261212T233000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:468f6a7e6755a879b588@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -2095,7 +1618,7 @@ BEGIN:VEVENT
 SUMMARY:Marie Madeleine @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T201500
 DTEND;TZID=America/Montreal:20261212T215900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a31ff7513c8b9d6d2731@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/marie-madeleine/
@@ -2106,7 +1629,7 @@ BEGIN:VEVENT
 SUMMARY:Monsieur Hire @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261212T203000
 DTEND;TZID=America/Montreal:20261212T233000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b6cad2f44313405078db@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/monsieur-hire/
@@ -2117,7 +1640,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T204500
 DTEND;TZID=America/Montreal:20261212T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:cea25be51ccc96b13f63@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -2128,7 +1651,7 @@ BEGIN:VEVENT
 SUMMARY:Minotaure (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261212T205000
 DTEND;TZID="UTC-05:00":20261212T231100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:013bb518edece6cbeb4f@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/m
  inotaure/
@@ -2139,7 +1662,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T210000
 DTEND;TZID=America/Montreal:20261212T230100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ff672a2e44b0bd30f2f0@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -2150,7 +1673,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T211000
 DTEND;TZID=America/Montreal:20261212T230100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:89edb10550c2b3e20478@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -2161,7 +1684,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T211500
 DTEND;TZID=America/Montreal:20261212T230100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:da60544816f31f7d8858@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2173,7 +1696,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261212T212500
 DTEND;TZID=America/Montreal:20261212T230900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1c524464a947704f23d2@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -2184,7 +1707,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261212T213000
 DTEND;TZID=America/Montreal:20261212T233200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0f35d080922872fb6e0c@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2195,7 +1718,7 @@ BEGIN:VEVENT
 SUMMARY:La guerre des tuques – PETITS MODERNES (VOF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261213T093000
 DTEND;TZID="UTC-05:00":20261213T123000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:33aa6fa5494994711f04@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/l
  a-guerre-des-tuques-2/
@@ -2206,7 +1729,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T094500
 DTEND;TZID=America/Montreal:20261213T130100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d677cff9c3370d3ebd18@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -2217,7 +1740,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T101000
 DTEND;TZID=America/Montreal:20261213T115600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:9cf779e669badb206859@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2229,7 +1752,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T101500
 DTEND;TZID=America/Montreal:20261213T120400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:56f4dbf7c1ac3b5047d9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -2240,7 +1763,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T103000
 DTEND;TZID=America/Montreal:20261213T121400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:164c7d2ca531b19c8c73@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -2251,7 +1774,7 @@ BEGIN:VEVENT
 SUMMARY:Raise the Red Lantern: 35e anniversaire (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261213T113000
 DTEND;TZID="UTC-05:00":20261213T133500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:faf9e220a3e921edca1c@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/r
  aise-the-red-lantern-35e-anniversaire/
@@ -2263,7 +1786,7 @@ BEGIN:VEVENT
 SUMMARY:CINÉ-LECTURE:WUTHERING HEIGHTS (VOA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261213T120000
 DTEND;TZID=America/Montreal:20261213T140800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:79d5c469b466099212ff@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/wuthering-
  heights-2334
@@ -2274,7 +1797,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T120000
 DTEND;TZID=America/Montreal:20261213T134800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:370611e294b64598a125@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -2286,7 +1809,7 @@ BEGIN:VEVENT
 SUMMARY:DIMANCHES ATC: THE BEST WAY (VOFSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T122000
 DTEND;TZID=America/Montreal:20261213T142100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a12f01ac8e9b7742250e@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/the-best-way
  -is-by-accident-2418
@@ -2297,7 +1820,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T123000
 DTEND;TZID=America/Montreal:20261213T135000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:26c7eeaa4b0b91c661e7@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -2308,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T123000
 DTEND;TZID=America/Montreal:20261213T143200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:479297b38e16f997ff5f@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2319,7 +1842,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T124500
 DTEND;TZID=America/Montreal:20261213T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:46d18e0d7dd875dd2a1d@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -2330,7 +1853,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T130000
 DTEND;TZID=America/Montreal:20261213T144900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:da6aa137464054377cb8@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -2341,7 +1864,7 @@ BEGIN:VEVENT
 SUMMARY:Escondites (Cachettes) @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261213T130000
 DTEND;TZID=America/Montreal:20261213T160000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:78fe0ab70a685763b9b8@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/escondites-cachettes/
@@ -2352,7 +1875,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T134500
 DTEND;TZID=America/Montreal:20261213T153500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:9ef7e450f1e9a636439f@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -2363,7 +1886,7 @@ BEGIN:VEVENT
 SUMMARY:Québec: Courts métrages dans la course (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261213T140000
 DTEND;TZID="UTC-05:00":20261213T152300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6b9ebe7742a8f94a750b@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/q
  uebec-courts-metrages-dans-la-course/
@@ -2375,7 +1898,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T142000
 DTEND;TZID=America/Montreal:20261213T160600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3860dcc00dfcba5e88cc@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2387,7 +1910,7 @@ BEGIN:VEVENT
 SUMMARY:VIEILLE CORNEILLE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T143000
 DTEND;TZID=America/Montreal:20261213T152100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:aebc12a310c958c575c3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/vieille-cor
  neille-2153
@@ -2398,7 +1921,7 @@ BEGIN:VEVENT
 SUMMARY:REX: A DINOSAUR'S STORY (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T143000
 DTEND;TZID=America/Montreal:20261213T161600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fbc07544e3b75a4087b7@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/rex-a-dinosa
  ur-s-story-2356
@@ -2409,7 +1932,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T150000
 DTEND;TZID=America/Montreal:20261213T181600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b601bce6e831a7a26098@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -2420,7 +1943,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T150000
 DTEND;TZID=America/Montreal:20261213T170100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dd32365570bc43539eb3@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -2431,7 +1954,7 @@ BEGIN:VEVENT
 SUMMARY:The Adventures of Pinocchio @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261213T150000
 DTEND;TZID=America/Montreal:20261213T180000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:193a7b7e430009e77078@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/the-adventures-of-pinocchio/
@@ -2442,7 +1965,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T151500
 DTEND;TZID=America/Montreal:20261213T171700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e08a487f9a76d8fc94de@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2453,7 +1976,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261213T152000
 DTEND;TZID=America/Montreal:20261213T170400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:086e4266a296fb511ff5@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/marie-made
  leine-2297
@@ -2464,7 +1987,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T153000
 DTEND;TZID=America/Montreal:20261213T171900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:29b55de0fb424fa37998@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -2475,7 +1998,7 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261213T153000
 DTEND;TZID=America/Montreal:20261213T172900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f09fc1a67a45a291f34e@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/ray-gunn/
@@ -2486,7 +2009,7 @@ BEGIN:VEVENT
 SUMMARY:Queen at Sea (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261213T160000
 DTEND;TZID="UTC-05:00":20261213T180100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f36aca094aab9959ffd6@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/q
  ueen-at-sea/
@@ -2497,7 +2020,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T161000
 DTEND;TZID=America/Montreal:20261213T183700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8ffaa13376dca3611594@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -2507,7 +2030,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T164000
 DTEND;TZID=America/Montreal:20261213T181400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a4820903b84797b52a16@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -2519,7 +2042,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T183400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:65326dfcd6aeabb66d0c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -2530,7 +2053,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T170000
 DTEND;TZID=America/Montreal:20261213T195500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:81c3a1b312260fda87a2@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -2541,7 +2064,7 @@ BEGIN:VEVENT
 SUMMARY:Conflict @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261213T173000
 DTEND;TZID=America/Montreal:20261213T203000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7666c1f8d2900f340dfa@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/conflict/
@@ -2552,7 +2075,7 @@ BEGIN:VEVENT
 SUMMARY:ROCKY (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261213T174500
 DTEND;TZID=America/Montreal:20261213T194400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7d2194f2fab2a207c72b@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/rocky-2373
 LOCATION:Cinéma du Musée
@@ -2562,7 +2085,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T174500
 DTEND;TZID=America/Montreal:20261213T194300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:74c1439cbcbf6c4781fd@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -2573,7 +2096,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T180000
 DTEND;TZID=America/Montreal:20261213T200200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2cf90d02d8715f048505@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2584,7 +2107,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T180000
 DTEND;TZID=America/Montreal:20261213T195000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c5e4841fe6d114def272@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -2595,7 +2118,7 @@ BEGIN:VEVENT
 SUMMARY:Marie Madeleine @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261213T180000
 DTEND;TZID=America/Montreal:20261213T194400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:774ca72ec76206f609b6@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/marie-madeleine/
@@ -2606,7 +2129,7 @@ BEGIN:VEVENT
 SUMMARY:Nausicaä of the Valley of the Wind (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261213T183000
 DTEND;TZID="UTC-05:00":20261213T202700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:109550567c830ac82832@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/n
  ausicaa-of-the-valley-of-the-wind/
@@ -2618,7 +2141,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T184500
 DTEND;TZID=America/Montreal:20261213T202900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:addf2760478b2884b4d5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -2629,7 +2152,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T190000
 DTEND;TZID=America/Montreal:20261213T204600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:31952b1f07f5ef8c0dcb@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2641,7 +2164,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T191500
 DTEND;TZID=America/Montreal:20261213T204900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b7c9319352e2245234f7@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -2653,7 +2176,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T193000
 DTEND;TZID=America/Montreal:20261213T224600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d7d826efe9456bc566b5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -2664,7 +2187,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T201500
 DTEND;TZID=America/Montreal:20261213T221600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:89cf404977c34cf4ddd3@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -2675,7 +2198,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T202000
 DTEND;TZID=America/Montreal:20261213T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b17cc8783813cf07ff88@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -2686,7 +2209,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261213T202500
 DTEND;TZID=America/Montreal:20261213T232000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2b3fe2eb2979780c6387@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/vous-pouve
  z-tout-voir-2284
@@ -2697,7 +2220,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T203000
 DTEND;TZID=America/Montreal:20261213T222800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3e86873e78c3756dfb59@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -2708,7 +2231,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261213T204500
 DTEND;TZID=America/Montreal:20261213T224700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:71c24d03a2a464a1bf96@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2719,7 +2242,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T210000
 DTEND;TZID=America/Montreal:20261213T225100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a01f6b838b76bdb60423@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -2730,7 +2253,7 @@ BEGIN:VEVENT
 SUMMARY:Chronovisor (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261213T210000
 DTEND;TZID="UTC-05:00":20261213T224000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:327ac1c6ed82a359f9ed@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/c
  hronovisor/
@@ -2741,7 +2264,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T212000
 DTEND;TZID=America/Montreal:20261213T230600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:394fabf933ddd0d862ef@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2753,7 +2276,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261213T213000
 DTEND;TZID=America/Montreal:20261213T231400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4cca0fa688ff89fbe909@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -2764,7 +2287,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T121000
 DTEND;TZID=America/Montreal:20261214T135400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:86f77f2338cedd047137@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -2775,7 +2298,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T123000
 DTEND;TZID=America/Montreal:20261214T135000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4fd07b4e01335eaddb16@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -2786,7 +2309,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T124500
 DTEND;TZID=America/Montreal:20261214T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ebe31bd374a51d4c8fe4@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -2797,7 +2320,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T124500
 DTEND;TZID=America/Montreal:20261214T144300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:80c838ab2a94447699c6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -2808,7 +2331,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T130000
 DTEND;TZID=America/Montreal:20261214T150200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:750849daf9027d1779b9@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2819,7 +2342,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T131500
 DTEND;TZID=America/Montreal:20261214T161000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0131930678bb77a9a800@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -2830,7 +2353,7 @@ BEGIN:VEVENT
 SUMMARY:LA BOLA NEGRA (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261214T134000
 DTEND;TZID=America/Montreal:20261214T162000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:9d4765d908b317b5fb04@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/la-bola-ne
  gra-2280
@@ -2841,7 +2364,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T142500
 DTEND;TZID=America/Montreal:20261214T161400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0eecbc4357158896fa6b@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -2852,7 +2375,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T143000
 DTEND;TZID=America/Montreal:20261214T161600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b43ab46779dbc80b09bc@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -2864,7 +2387,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Christmas @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261214T143000
 DTEND;TZID=America/Montreal:20261214T162100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bca973e657cc4d47ae89@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/bitter-christmas/
@@ -2875,7 +2398,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T150000
 DTEND;TZID=America/Montreal:20261214T181600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6a77434c138161dd5f9c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -2886,7 +2409,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T153000
 DTEND;TZID=America/Montreal:20261214T171900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ab906a110c1df980fb77@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -2897,7 +2420,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T153000
 DTEND;TZID=America/Montreal:20261214T173100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:54b86fa3f8548eef056b@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -2908,7 +2431,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T154000
 DTEND;TZID=America/Montreal:20261214T180700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dcd76d0cf9a7b23c0209@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -2918,7 +2441,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T154500
 DTEND;TZID=America/Montreal:20261214T174700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7ee5602e3c78c8146dd2@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -2929,7 +2452,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T164000
 DTEND;TZID=America/Montreal:20261214T182800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:90beb4314eeea2b9d1be@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -2941,7 +2464,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T164500
 DTEND;TZID=America/Montreal:20261214T181900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:53c61f9f75c2139d653c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -2953,7 +2476,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261214T170000
 DTEND;TZID=America/Montreal:20261214T184400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:629b8523a77dd41278a4@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/marie-made
  leine-2297
@@ -2964,7 +2487,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T170000
 DTEND;TZID=America/Montreal:20261214T185000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b673d3dd23e63d4f2308@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -2975,7 +2498,7 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261214T170000
 DTEND;TZID=America/Montreal:20261214T182900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:80445cc3cc4d789e69bd@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/nuisance-bear/
@@ -2983,10 +2506,21 @@ LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
 URL:https://www.cinematheque.qc.ca/en/cinema/nuisance-bear/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bach and Broccoli @ Cinémathèque québécoise
+DTSTART;TZID=America/Montreal:20261214T180000
+DTEND;TZID=America/Montreal:20261214T210000
+DTSTAMP:20261211T030002Z
+UID:5a5412fc877e773d1f58@mtl-events
+DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
+ /cinema/bach-and-broccoli/
+LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
+URL:https://www.cinematheque.qc.ca/en/cinema/bach-and-broccoli/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T181000
 DTEND;TZID=America/Montreal:20261214T200800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c9d2528f5250b2a23577@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -2997,7 +2531,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T181500
 DTEND;TZID=America/Montreal:20261214T194900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2e2016ca19f353ec13d9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -3009,7 +2543,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T183000
 DTEND;TZID=America/Montreal:20261214T203200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6eb616a92ef2de3d8da7@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3020,7 +2554,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T184000
 DTEND;TZID=America/Montreal:20261214T202600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e6b7da380e606e084688@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3032,7 +2566,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T185000
 DTEND;TZID=America/Montreal:20261214T203400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f9a3a14ef1bc9be64cae@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -3043,7 +2577,7 @@ BEGIN:VEVENT
 SUMMARY:FATHERLAND (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261214T192500
 DTEND;TZID=America/Montreal:20261214T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:99b5add075a64b63da76@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/fatherland
  -2273
@@ -3054,7 +2588,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T193000
 DTEND;TZID=America/Montreal:20261214T224600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:19eaab86a4eeb48bceaa@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -3065,7 +2599,7 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261214T193000
 DTEND;TZID="UTC-05:00":20261214T205900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:74adef3757e7b711724f@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/n
  uisance-bear/
@@ -3076,7 +2610,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T202000
 DTEND;TZID=America/Montreal:20261214T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:51409685ae823908cc8d@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -3084,10 +2618,21 @@ LOCATION:Cinéma Beaubien
 URL:https://cinemacinema.ca/fr/films/les-rayons-et-les-ombres-2278
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Three Hours (The Deserter) @ Cinémathèque québécoise
+DTSTART;TZID=America/Montreal:20261214T203000
+DTEND;TZID=America/Montreal:20261214T233000
+DTSTAMP:20261211T030002Z
+UID:4d721459e9d6ffab3e5a@mtl-events
+DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
+ /cinema/three-hours-the-deserter/
+LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
+URL:https://www.cinematheque.qc.ca/en/cinema/three-hours-the-deserter/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T204500
 DTEND;TZID=America/Montreal:20261214T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0eb2e2813258caf0fdb5@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -3098,7 +2643,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T210000
 DTEND;TZID=America/Montreal:20261214T223400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e477200e8c62b07ec6ec@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -3109,7 +2654,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T211000
 DTEND;TZID=America/Montreal:20261214T230100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:30795699accd829ce457@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -3120,7 +2665,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T211500
 DTEND;TZID=America/Montreal:20261214T231700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bf581c78ea3a15156c60@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3131,7 +2676,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261214T213000
 DTEND;TZID=America/Montreal:20261214T233100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:281702d1af67cc675b05@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -3142,7 +2687,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261214T213000
 DTEND;TZID=America/Montreal:20261214T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:74e27daa0b86da31596d@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3154,7 +2699,7 @@ BEGIN:VEVENT
 SUMMARY:KEN RUSSELL’S THE DEVILS (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261214T213000
 DTEND;TZID=America/Montreal:20261214T232400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b3de0910e3195a5776da@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/ken-russel
  l-s-the-devils-2253
@@ -3165,7 +2710,7 @@ BEGIN:VEVENT
 SUMMARY:The History of Concrete (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261214T213000
 DTEND;TZID="UTC-05:00":20261214T231200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e2f8fe8a586cd9216679@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/t
  he-history-of-concrete/
@@ -3176,7 +2721,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T094500
 DTEND;TZID=America/Montreal:20261215T113400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5d186e616418e7c719e6@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -3187,7 +2732,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T100000
 DTEND;TZID=America/Montreal:20261215T114400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:01a74d1b447ab83d070c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -3198,7 +2743,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T101000
 DTEND;TZID=America/Montreal:20261215T132600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:51311e6b66968955ae71@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -3209,7 +2754,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T113000
 DTEND;TZID=America/Montreal:20261215T125000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2c006949cf3c8e20d0c3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -3220,7 +2765,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261215T121000
 DTEND;TZID=America/Montreal:20261215T135400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2d69ffd8978c679d2a08@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/marie-made
  leine-2297
@@ -3231,7 +2776,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T121000
 DTEND;TZID=America/Montreal:20261215T134400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d0b0de65d6b91e31d796@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -3242,7 +2787,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T123000
 DTEND;TZID=America/Montreal:20261215T141600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4e7ac8de9f885c05106e@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3254,7 +2799,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T124500
 DTEND;TZID=America/Montreal:20261215T143300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7e25585ecea8a8a35503@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -3266,7 +2811,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T130000
 DTEND;TZID=America/Montreal:20261215T144900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:de3894cc7bcc094aaba5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -3277,7 +2822,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T130000
 DTEND;TZID=America/Montreal:20261215T145800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:aa6edaa2b6abe50638a6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -3288,7 +2833,7 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261215T130000
 DTEND;TZID=America/Montreal:20261215T145900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4079053a96d5ec846617@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/ray-gunn/
@@ -3299,7 +2844,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T131500
 DTEND;TZID=America/Montreal:20261215T151700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e1a76079674720be0146@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3310,7 +2855,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T140000
 DTEND;TZID=America/Montreal:20261215T162700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:febbf5f4d6dc764c8264@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -3320,7 +2865,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T141500
 DTEND;TZID=America/Montreal:20261215T154900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0a378a67554dd01b4ec9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -3332,7 +2877,7 @@ BEGIN:VEVENT
 SUMMARY:MINOTAURE (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261215T143500
 DTEND;TZID=America/Montreal:20261215T165700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2ab22a9545936651f514@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/minotaure-
  2290
@@ -3343,7 +2888,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T150000
 DTEND;TZID=America/Montreal:20261215T181600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7c4b950be4171c171c15@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -3354,7 +2899,7 @@ BEGIN:VEVENT
 SUMMARY:Minotaur @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261215T150000
 DTEND;TZID=America/Montreal:20261215T172100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:743a66a92810dafcbc72@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/minotaur/
@@ -3365,7 +2910,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T150500
 DTEND;TZID=America/Montreal:20261215T180000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ae66fe226e86e6b9c059@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -3376,7 +2921,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T153000
 DTEND;TZID=America/Montreal:20261215T171600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:64ff9d1a100c5bac0b07@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3388,7 +2933,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T153000
 DTEND;TZID=America/Montreal:20261215T173100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:efc1d278d765cf0e50f1@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -3399,7 +2944,7 @@ BEGIN:VEVENT
 SUMMARY:Marie Madeleine @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261215T153000
 DTEND;TZID=America/Montreal:20261215T171400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:074abef06cda959e0e45@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/marie-madeleine/
@@ -3410,7 +2955,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T160000
 DTEND;TZID=America/Montreal:20261215T180200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:90c5e89a103a506aa6ac@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3421,7 +2966,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T162000
 DTEND;TZID=America/Montreal:20261215T180900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ce1c7149d5cf39b5f4af@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -3432,7 +2977,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T164500
 DTEND;TZID=America/Montreal:20261215T183500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c3fde4e53002dde0bdf8@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -3443,7 +2988,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T170000
 DTEND;TZID=America/Montreal:20261215T183400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:42c148d0a82da63fc816@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -3454,7 +2999,7 @@ BEGIN:VEVENT
 SUMMARY:LA BOLA NEGRA (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261215T174000
 DTEND;TZID=America/Montreal:20261215T202000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c585b1c0e10b60a1bb53@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/la-bola-ne
  gra-2281
@@ -3465,7 +3010,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T180000
 DTEND;TZID=America/Montreal:20261215T194400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1345ac23cb485c3dbbd5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -3476,7 +3021,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (VOSTF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T203900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fbc3d49a5edd81350373@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/l
  a-bola-negra/
@@ -3487,7 +3032,7 @@ BEGIN:VEVENT
 SUMMARY:Prelude and Fugues - The wood thrush @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261215T180000
 DTEND;TZID=America/Montreal:20261215T210000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:67f279a2cbb0f88227f2@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/prelude-and-fugues-the-wood-thrush/
@@ -3496,10 +3041,21 @@ URL:https://www.cinematheque.qc.ca/en/cinema/prelude-and-fugues-the-wood-t
  hrush/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:What Marielle Knows @ Cinémathèque québécoise
+DTSTART;TZID=America/Montreal:20261215T180000
+DTEND;TZID=America/Montreal:20261215T210000
+DTSTAMP:20261211T030002Z
+UID:b7648f30ad1288704bc6@mtl-events
+DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
+ /cinema/what-marielle-knows/
+LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
+URL:https://www.cinematheque.qc.ca/en/cinema/what-marielle-knows/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T181000
 DTEND;TZID=America/Montreal:20261215T200800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3186b60d52ddefea6f76@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -3510,7 +3066,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T183000
 DTEND;TZID=America/Montreal:20261215T201800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:9c3819402bd65915a1e1@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -3522,7 +3078,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T184000
 DTEND;TZID=America/Montreal:20261215T203000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:60aa862120a6ba0dc6cf@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -3533,7 +3089,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T184500
 DTEND;TZID=America/Montreal:20261215T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:06ab4405689e06bdbb5d@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3544,7 +3100,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T190000
 DTEND;TZID=America/Montreal:20261215T204600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:40905762a41e3cfcc8bb@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3556,7 +3112,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T191500
 DTEND;TZID=America/Montreal:20261215T204900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dc4d312738c60899766e@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -3568,7 +3124,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T193000
 DTEND;TZID=America/Montreal:20261215T224600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ebb257f6b611a19723b5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -3579,7 +3135,7 @@ BEGIN:VEVENT
 SUMMARY:Escondites (Cachettes) @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261215T194500
 DTEND;TZID=America/Montreal:20261215T224500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7d6389e822b13141a751@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/escondites-cachettes/
@@ -3587,10 +3143,21 @@ LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
 URL:https://www.cinematheque.qc.ca/en/cinema/escondites-cachettes/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Welcome to Marwen @ Cinémathèque québécoise
+DTSTART;TZID=America/Montreal:20261215T200000
+DTEND;TZID=America/Montreal:20261215T230000
+DTSTAMP:20261211T030002Z
+UID:47c43a96270fa716ba41@mtl-events
+DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
+ /cinema/welcome-to-marwen/
+LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
+URL:https://www.cinematheque.qc.ca/en/cinema/welcome-to-marwen/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T201500
 DTEND;TZID=America/Montreal:20261215T233500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2271725724948b4b37de@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -3601,7 +3168,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T204500
 DTEND;TZID=America/Montreal:20261215T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fd042be920a6fc427c89@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -3612,7 +3179,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T210000
 DTEND;TZID=America/Montreal:20261215T230100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6fd0dc12b1805c8d4fc6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -3623,7 +3190,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T210000
 DTEND;TZID=America/Montreal:20261215T225100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:27257fec3eac9210b758@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -3634,7 +3201,7 @@ BEGIN:VEVENT
 SUMMARY:DIGGER (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261215T210000
 DTEND;TZID=America/Montreal:20261215T230800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:85f5e8f834d60200a487@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/digger-209
  9
@@ -3645,7 +3212,7 @@ BEGIN:VEVENT
 SUMMARY:Once Upon a Time in Harlem (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261215T211500
 DTEND;TZID="UTC-05:00":20261215T225500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0bf131bd914b88acc8a6@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/o
  nce-upon-a-time-in-harlem/
@@ -3657,7 +3224,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T212000
 DTEND;TZID=America/Montreal:20261215T230400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c813d8bdbd9a17083419@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -3668,7 +3235,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261215T213000
 DTEND;TZID=America/Montreal:20261215T233200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c7d6905a05d8fa90b0d6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3679,7 +3246,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261215T213000
 DTEND;TZID=America/Montreal:20261215T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:15f5a3f55fa4194570bc@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3691,7 +3258,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T094500
 DTEND;TZID=America/Montreal:20261216T130100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:93dc293b39612f2c28cb@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -3702,7 +3269,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T101000
 DTEND;TZID=America/Montreal:20261216T120000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:619996d434920edcd8a3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -3713,7 +3280,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T101500
 DTEND;TZID=America/Montreal:20261216T114900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3ab72509224d3301e6b9@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -3724,7 +3291,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T103000
 DTEND;TZID=America/Montreal:20261216T121400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a292ee82d9985f1513e6@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -3735,7 +3302,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T121500
 DTEND;TZID=America/Montreal:20261216T140100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6d4705255218518736b3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3747,7 +3314,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T123000
 DTEND;TZID=America/Montreal:20261216T135000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:de99c616881fd9d148aa@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -3758,7 +3325,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T123000
 DTEND;TZID=America/Montreal:20261216T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:05b64502fc95943706cd@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -3769,7 +3336,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261216T123500
 DTEND;TZID=America/Montreal:20261216T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:aa073c10bf9e01ee6407@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/marie-made
  leine-2297
@@ -3780,7 +3347,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T124500
 DTEND;TZID=America/Montreal:20261216T154000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:503a636bc4f47b59188e@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -3791,7 +3358,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T130000
 DTEND;TZID=America/Montreal:20261216T143400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1c757159b3338032fe7a@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -3803,7 +3370,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T130000
 DTEND;TZID=America/Montreal:20261216T145800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:50acb05da3e1f1c2dc9a@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -3814,7 +3381,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T131500
 DTEND;TZID=America/Montreal:20261216T151700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:28f7ef8e5213c93101f6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3825,7 +3392,7 @@ BEGIN:VEVENT
 SUMMARY:Marie Madeleine @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261216T133000
 DTEND;TZID=America/Montreal:20261216T151400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8b781bb9e7bb12de16f5@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/marie-madeleine/
@@ -3836,7 +3403,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T134500
 DTEND;TZID=America/Montreal:20261216T153100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2f10605888f40fe4aba0@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -3848,7 +3415,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T143000
 DTEND;TZID=America/Montreal:20261216T174600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4d809231b13eafb4681c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -3859,7 +3426,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T145000
 DTEND;TZID=America/Montreal:20261216T161000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fdcbb76f77302fb182db@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -3870,7 +3437,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T150000
 DTEND;TZID=America/Montreal:20261216T165000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:24c6a6f5b5a87503149c@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -3881,7 +3448,7 @@ BEGIN:VEVENT
 SUMMARY:ROCKY (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261216T150000
 DTEND;TZID=America/Montreal:20261216T165900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1f0c8c0bd5e238c2269c@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/rocky-2373
 LOCATION:Cinéma du Musée
@@ -3891,7 +3458,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T153000
 DTEND;TZID=America/Montreal:20261216T171900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:aafe0e908730d164202a@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -3902,7 +3469,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T153000
 DTEND;TZID=America/Montreal:20261216T173100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:cf2c5c1b4a21b85ba4a6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -3913,7 +3480,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Christmas @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261216T153000
 DTEND;TZID=America/Montreal:20261216T172100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:371ae33c758cc4e63c27@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/bitter-christmas/
@@ -3924,7 +3491,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T160000
 DTEND;TZID=America/Montreal:20261216T180200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0cce5ce854a2b4636d78@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -3935,7 +3502,7 @@ BEGIN:VEVENT
 SUMMARY:Minotaur @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261216T160000
 DTEND;TZID=America/Montreal:20261216T182100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7e0cf8cdc3ffebe85d3d@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/minotaur/
@@ -3946,7 +3513,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T160500
 DTEND;TZID=America/Montreal:20261216T183200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:59ca290ef15cb17ce5b1@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -3956,7 +3523,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T161000
 DTEND;TZID=America/Montreal:20261216T175800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:faa7287dc03d91134906@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -3968,7 +3535,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T164000
 DTEND;TZID=America/Montreal:20261216T181400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b76f07015e73a62dae56@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -3980,7 +3547,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T173000
 DTEND;TZID=America/Montreal:20261216T190400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b6ac4ce98d9e05117aca@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -3988,10 +3555,21 @@ LOCATION:Cinéma Beaubien
 URL:https://cinemacinema.ca/fr/films/si-tu-penses-bien-2292
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Emperor's Nightingale @ Cinémathèque québécoise
+DTSTART;TZID=America/Montreal:20261216T180000
+DTEND;TZID=America/Montreal:20261216T210000
+DTSTAMP:20261211T030002Z
+UID:9b72bbe1e817875a35c6@mtl-events
+DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
+ /cinema/the-emperors-nightingale/
+LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
+URL:https://www.cinematheque.qc.ca/en/cinema/the-emperors-nightingale/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T181000
 DTEND;TZID=America/Montreal:20261216T201100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0d8a263f9d71a0fa13e6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -4002,7 +3580,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T181500
 DTEND;TZID=America/Montreal:20261216T194900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:869c2898ab5d967abc0b@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -4014,7 +3592,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T183000
 DTEND;TZID=America/Montreal:20261216T202800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:51c0d6acc09b9a3fe938@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -4025,7 +3603,7 @@ BEGIN:VEVENT
 SUMMARY:25e: MONSIEUR LAZHAR (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T183000
 DTEND;TZID=America/Montreal:20261216T200400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d846b5db109b0403f820@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/monsieur-la
  zhar-2188
@@ -4036,7 +3614,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T184500
 DTEND;TZID=America/Montreal:20261216T202900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dacf4a417e3176ca9b46@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -4047,7 +3625,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T184500
 DTEND;TZID=America/Montreal:20261216T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7d1d7c8d4abb67985761@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -4058,7 +3636,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T190500
 DTEND;TZID=America/Montreal:20261216T205100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5737a5952d51c8f56eb8@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -4070,7 +3648,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T200000
 DTEND;TZID=America/Montreal:20261216T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:eca9d0969508650fc8e5@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -4078,10 +3656,21 @@ LOCATION:Cinéma Beaubien
 URL:https://cinemacinema.ca/fr/films/soudain-2300
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Girl from Parma @ Cinémathèque québécoise
+DTSTART;TZID=America/Montreal:20261216T200000
+DTEND;TZID=America/Montreal:20261216T230000
+DTSTAMP:20261211T030002Z
+UID:708886256a514674801b@mtl-events
+DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
+ /cinema/the-girl-from-parma/
+LOCATION:Cinémathèque québécoise\, 335 boul. de Maisonneuve Est
+URL:https://www.cinematheque.qc.ca/en/cinema/the-girl-from-parma/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T202000
 DTEND;TZID=America/Montreal:20261216T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b683a9202c4e56cdeae2@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -4092,7 +3681,7 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261216T203000
 DTEND;TZID=America/Montreal:20261216T222900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b8d343d464271f46cba3@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/ray-gunn/
@@ -4103,7 +3692,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T204500
 DTEND;TZID=America/Montreal:20261216T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:29a14fb91563b01b9131@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/vous-pouvez-
  tout-voir-2284
@@ -4114,7 +3703,7 @@ BEGIN:VEVENT
 SUMMARY:N4D: DON'T OPEN TILL CHRISTMAS (VOA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T210000
 DTEND;TZID=America/Montreal:20261216T222700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5adaf150013f3d8846bf@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/don-t-open-t
  ill-christmas-2289
@@ -4125,7 +3714,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T210000
 DTEND;TZID=America/Montreal:20261216T225100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:06c6167a8ec0e9d08940@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -4136,7 +3725,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T212500
 DTEND;TZID=America/Montreal:20261216T230900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d26b670cb260b8074662@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -4147,7 +3736,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261216T213000
 DTEND;TZID=America/Montreal:20261216T233200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:5ba1764a6a83b1459dbb@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -4158,7 +3747,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261216T213000
 DTEND;TZID=America/Montreal:20261216T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e2e435637904d84f4b5d@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -4170,7 +3759,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T094500
 DTEND;TZID=America/Montreal:20261217T130100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:3236a6c0b55dd75b3b4a@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -4181,7 +3770,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T101000
 DTEND;TZID=America/Montreal:20261217T120000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:06b655dbe4f2f6307afd@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -4192,7 +3781,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T101500
 DTEND;TZID=America/Montreal:20261217T120100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0e063f36e87c29303899@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -4204,7 +3793,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T103000
 DTEND;TZID=America/Montreal:20261217T121900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:4dc6f2f73b93e4725542@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -4215,7 +3804,7 @@ BEGIN:VEVENT
 SUMMARY:CANNES LIONS 2026 (VOSTA) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T121500
 DTEND;TZID=America/Montreal:20261217T140300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7a3a014075464f8e582d@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cannes-lions
  -2026-international-festival-of-creativity-2383
@@ -4227,7 +3816,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T122000
 DTEND;TZID=America/Montreal:20261217T140400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1ce85c64bebdd7deb36e@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -4238,7 +3827,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T123000
 DTEND;TZID=America/Montreal:20261217T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1a9f3e3667a502fde6f4@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -4249,7 +3838,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T124500
 DTEND;TZID=America/Montreal:20261217T141900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:7ee32c09a29daa146556@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -4260,7 +3849,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T130000
 DTEND;TZID=America/Montreal:20261217T143400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:77180af7e482d9d2b357@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -4272,7 +3861,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T130000
 DTEND;TZID=America/Montreal:20261217T145800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d25b6a9bb8cd4f8c7ecb@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -4283,7 +3872,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T131500
 DTEND;TZID=America/Montreal:20261217T151700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:386dce18b76cc8ea1f98@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -4294,7 +3883,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T134500
 DTEND;TZID=America/Montreal:20261217T153100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2f979943a0bfaaa0f2a7@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -4306,7 +3895,7 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear @ Cinémathèque québécoise
 DTSTART;TZID=America/Montreal:20261217T143000
 DTEND;TZID=America/Montreal:20261217T155900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d3ca3d53b2233232d74f@mtl-events
 DESCRIPTION:Cinémathèque québécoise\nhttps://www.cinematheque.qc.ca/en
  /cinema/nuisance-bear/
@@ -4317,7 +3906,7 @@ BEGIN:VEVENT
 SUMMARY:DUNE : TROISIÈME PARTIE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T144500
 DTEND;TZID=America/Montreal:20261217T171500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ef3850a85e2796a48d58@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/dune-troisie
  me-partie-2100
@@ -4328,7 +3917,7 @@ BEGIN:VEVENT
 SUMMARY:MURMURES (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T145000
 DTEND;TZID=America/Montreal:20261217T161000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c634910393ec30b971fe@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/murmures-22
  77
@@ -4339,7 +3928,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T150000
 DTEND;TZID=America/Montreal:20261217T181600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:36180a5a0efaf31c7f3b@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -4350,7 +3939,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T150000
 DTEND;TZID=America/Montreal:20261217T165000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8e642b547a7f46e61fc4@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -4361,7 +3950,7 @@ BEGIN:VEVENT
 SUMMARY:SANTA CLAUDE (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T153000
 DTEND;TZID=America/Montreal:20261217T171900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c42de5833d6ec01fd574@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/santa-claud
  e-2299
@@ -4372,7 +3961,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T153000
 DTEND;TZID=America/Montreal:20261217T173100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8bd1c2ed01b5f324e70c@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -4383,7 +3972,7 @@ BEGIN:VEVENT
 SUMMARY:LA PATRIE (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261217T155000
 DTEND;TZID=America/Montreal:20261217T171200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0535f78bcce06adc3ad9@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/la-patrie-
  2274
@@ -4394,7 +3983,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T160000
 DTEND;TZID=America/Montreal:20261217T180200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e56e80c8ee12f11cbe79@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -4405,7 +3994,7 @@ BEGIN:VEVENT
 SUMMARY:FJORD (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T161500
 DTEND;TZID=America/Montreal:20261217T184200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b3cd329a91089ff45202@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fjord-2231
 LOCATION:Cinéma Beaubien
@@ -4415,7 +4004,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T164000
 DTEND;TZID=America/Montreal:20261217T181400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:6aabf0836690e8d636cc@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -4427,7 +4016,7 @@ BEGIN:VEVENT
 SUMMARY:SI TU PENSES BIEN (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T173000
 DTEND;TZID=America/Montreal:20261217T190400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1afd17a5824b7f632904@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/si-tu-pense
  s-bien-2292
@@ -4438,7 +4027,7 @@ BEGIN:VEVENT
 SUMMARY:Marie Madeleine (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261217T174500
 DTEND;TZID="UTC-05:00":20261217T191100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:358e1a6f9fd89e64c9e0@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/c
  inema-montreal-marie-madeleine/
@@ -4450,7 +4039,7 @@ BEGIN:VEVENT
 SUMMARY:Film Club Night: 23 Décembre @ Montreal Art Center
 DTSTART;TZID=America/Montreal:20261217T180000
 DTEND;TZID=America/Montreal:20261217T220000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:0c3b0f77440ff38e3c5e@mtl-events
 DESCRIPTION:Montreal Art Center\nhttps://www.montrealartcenter.com/our-eve
  nts
@@ -4461,7 +4050,7 @@ BEGIN:VEVENT
 SUMMARY:DUNE : TROISIÈME PARTIE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T180000
 DTEND;TZID=America/Montreal:20261217T203000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:86da819174ba6f580c93@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/dune-troisie
  me-partie-2100
@@ -4472,7 +4061,7 @@ BEGIN:VEVENT
 SUMMARY:PAULINE JULIEN : FEMME PAYS (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T180000
 DTEND;TZID=America/Montreal:20261217T195000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bcd71bb0c46f260fbcd2@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/pauline-jul
  ien-femme-pays-2116
@@ -4483,7 +4072,7 @@ BEGIN:VEVENT
 SUMMARY:VOUS POUVEZ TOUT VOIR (VOASTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261217T180000
 DTEND;TZID=America/Montreal:20261217T205500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:34c15614ba4d75665b4c@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/vous-pouve
  z-tout-voir-2284
@@ -4494,7 +4083,7 @@ BEGIN:VEVENT
 SUMMARY:CHEVAL SAUVAGE NUMÉRO NEUF (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T181000
 DTEND;TZID=America/Montreal:20261217T200800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:2e4add3ccdd4eb89e5ea@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/cheval-sauva
  ge-numero-neuf-2275
@@ -4505,7 +4094,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T184500
 DTEND;TZID=America/Montreal:20261217T202900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:72ba7219428b20fcb978@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -4516,7 +4105,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T184500
 DTEND;TZID=America/Montreal:20261217T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f8ac87bf4300b9e20ee9@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -4527,7 +4116,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T190000
 DTEND;TZID=America/Montreal:20261217T204600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:79a3a66ec6db10325bf3@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -4539,7 +4128,7 @@ BEGIN:VEVENT
 SUMMARY:LE JOURNAL D'UNE FEMME DE... (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T191500
 DTEND;TZID=America/Montreal:20261217T204900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:59a3e72ff4be171b3b5a@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/le-journal-
  d-une-femme-de-chambre-2387
@@ -4551,7 +4140,7 @@ BEGIN:VEVENT
 SUMMARY:SOUDAIN (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8d7a6d512ae2d35c2700@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/soudain-230
  0
@@ -4562,7 +4151,7 @@ BEGIN:VEVENT
 SUMMARY:LES RAYONS ET LES OMBRES (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T202000
 DTEND;TZID=America/Montreal:20261217T234000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:48fead8d24bb5c0b0430@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/les-rayons-
  et-les-ombres-2278
@@ -4573,7 +4162,7 @@ BEGIN:VEVENT
 SUMMARY:JOSEPHINE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T204500
 DTEND;TZID=America/Montreal:20261217T224600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:150f10f00c651246c3e0@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/josephine-23
  33
@@ -4584,7 +4173,7 @@ BEGIN:VEVENT
 SUMMARY:AUTOFICTION (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T210000
 DTEND;TZID=America/Montreal:20261217T225100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bbd9a8962e4bd903d5d8@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/autofiction
  -2293
@@ -4595,7 +4184,7 @@ BEGIN:VEVENT
 SUMMARY:DUNE : TROISIÈME PARTIE (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T211500
 DTEND;TZID=America/Montreal:20261217T234500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:61d8a4b14911c9ce8bf3@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/dune-troisie
  me-partie-2100
@@ -4606,7 +4195,7 @@ BEGIN:VEVENT
 SUMMARY:MARIE MADELEINE (VOSTF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T212000
 DTEND;TZID=America/Montreal:20261217T230400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:b999124a5223a202d592@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/marie-madel
  eine-2296
@@ -4617,7 +4206,7 @@ BEGIN:VEVENT
 SUMMARY:CLUB KID: ENFANT DE LA NUIT (VOASTF) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261217T213000
 DTEND;TZID=America/Montreal:20261217T233200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c308d42f9172b3b6f7e6@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/club-kid-enf
  ant-de-la-nuit-2287
@@ -4628,7 +4217,7 @@ BEGIN:VEVENT
 SUMMARY:VILLENEUVE: L'ASCENSION... (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261217T213000
 DTEND;TZID=America/Montreal:20261217T231600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a3f39002fb4b45ada7a4@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/villeneuve-
  l-ascension-d-une-legende-2276
@@ -4640,7 +4229,7 @@ BEGIN:VEVENT
 SUMMARY:YOUR MOTHER YOUR MOTHER... (VOA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261217T213500
 DTEND;TZID=America/Montreal:20261217T232700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:79b5673a0658d3857838@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/your-mothe
  r-your-mother-your-mother-2381
@@ -4649,10 +4238,21 @@ URL:https://cinemacinema.ca/fr/films/your-mother-your-mother-your-mother-2
  381
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LE CORSET (VOF) @ Cinéma du Musée
+DTSTART;TZID=America/Montreal:20261218T154500
+DTEND;TZID=America/Montreal:20261218T171600
+DTSTAMP:20261211T030002Z
+UID:073ccf9f4d9aaa842ef4@mtl-events
+DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/le-corset-
+ 2357
+LOCATION:Cinéma du Musée
+URL:https://cinemacinema.ca/fr/films/le-corset-2357
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LA GRADIVA (VOFSTA) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261218T180000
 DTEND;TZID=America/Montreal:20261218T202500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:fa67d4652108581f9501@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/la-gradiva
  -2395
@@ -4663,7 +4263,7 @@ BEGIN:VEVENT
 SUMMARY:HUNDREDS OF BEAVERS (SD) @ Cinéma du Parc
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261218T224800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:68d0aeeb073d0517b7a4@mtl-events
 DESCRIPTION:Cinéma du Parc\nhttps://cinemacinema.ca/fr/films/hundreds-of-
  beavers-641
@@ -4674,7 +4274,7 @@ BEGIN:VEVENT
 SUMMARY:PAPAYA (SD) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261219T100000
 DTEND;TZID=America/Montreal:20261219T111500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d2dca6fe4227e555bd8b@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/papaya-2374
 LOCATION:Cinéma Beaubien
@@ -4684,7 +4284,7 @@ BEGIN:VEVENT
 SUMMARY:DUNE: PREMIÈRE PARTIE (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261219T110000
 DTEND;TZID=America/Montreal:20261219T134800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:001749bf23e6205760e4@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/dune-premi
  ere-partie-470
@@ -4695,7 +4295,7 @@ BEGIN:VEVENT
 SUMMARY:Inside Gaza (VOSTF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261219T113000
 DTEND;TZID="UTC-05:00":20261219T124200
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d034aaacd9d996aab298@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/i
  nside-gaza-cine-rencontre/
@@ -4707,7 +4307,7 @@ BEGIN:VEVENT
 SUMMARY:FIL ET FILM: LE CORSET (VOF) @ Cinéma Beaubien
 DTSTART;TZID=America/Montreal:20261219T130000
 DTEND;TZID=America/Montreal:20261219T143100
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:880c2224e4a127bc24ed@mtl-events
 DESCRIPTION:Cinéma Beaubien\nhttps://cinemacinema.ca/fr/films/fil-et-film
  -le-corset-2396
@@ -4718,7 +4318,7 @@ BEGIN:VEVENT
 SUMMARY:The Shop Around the Corner (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261219T133000
 DTEND;TZID="UTC-05:00":20261219T150900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:658a0098fd149c7a9e64@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/t
  he-shop-around-the-corner-2/
@@ -4730,7 +4330,7 @@ BEGIN:VEVENT
 SUMMARY:DUNE : DEUXIÈME PARTIE (VOSTF) @ Cinéma du Musée
 DTSTART;TZID=America/Montreal:20261219T143000
 DTEND;TZID=America/Montreal:20261219T171600
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:dbcd1c0b7fece73fc137@mtl-events
 DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/dune-deuxi
  eme-partie-462
@@ -4741,7 +4341,7 @@ BEGIN:VEVENT
 SUMMARY:Harry Potter and the Sorcerer's Stone @ Montreal Art Center
 DTSTART;TZID=America/Montreal:20261219T150000
 DTEND;TZID=America/Montreal:20261219T173000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:ef501bb114c04fb46430@mtl-events
 DESCRIPTION:Montreal Art Center\nhttps://www.montrealartcenter.com/our-eve
  nts
@@ -4752,7 +4352,7 @@ BEGIN:VEVENT
 SUMMARY:Pauline Julien: Femme pays (VOF + Q&A) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261219T154500
 DTEND;TZID="UTC-05:00":20261219T173500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:981d82795723bebb12ca@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/p
  auline-julien-femme-pays/
@@ -4763,7 +4363,7 @@ BEGIN:VEVENT
 SUMMARY:Eyes Wide Shut @ Montreal Art Center
 DTSTART;TZID=America/Montreal:20261219T180000
 DTEND;TZID=America/Montreal:20261219T204000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c0b8ab6b14b8881dc400@mtl-events
 DESCRIPTION:Montreal Art Center\nhttps://www.montrealartcenter.com/our-eve
  nts
@@ -4774,7 +4374,7 @@ BEGIN:VEVENT
 SUMMARY:Raise the Red Lantern: 35e anniversaire (VOSTA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261219T184500
 DTEND;TZID="UTC-05:00":20261219T205000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:f88ce05f56b3c5b0e19a@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/r
  aise-the-red-lantern-35e-anniversaire/
@@ -4786,7 +4386,7 @@ BEGIN:VEVENT
 SUMMARY:Le corset (VOF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261220T121500
 DTEND;TZID="UTC-05:00":20261220T134500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a64da729b4a001cec2c0@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/l
  e-corset/
@@ -4797,7 +4397,7 @@ BEGIN:VEVENT
 SUMMARY:The Store (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261220T170000
 DTEND;TZID="UTC-05:00":20261220T185800
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:bf26b0987c056f5217cc@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/t
  he-store/
@@ -4808,7 +4408,7 @@ BEGIN:VEVENT
 SUMMARY:Blast of Silence (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261220T193000
 DTEND;TZID="UTC-05:00":20261220T204700
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:d5cb88aa27db26ff55ab@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/b
  last-of-silence/
@@ -4819,7 +4419,7 @@ BEGIN:VEVENT
 SUMMARY:Ken Russell’s The Devils (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261220T213000
 DTEND;TZID="UTC-05:00":20261220T232400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:8c1be946a058afa421dd@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/k
  en-russells-the-devils/
@@ -4830,7 +4430,7 @@ BEGIN:VEVENT
 SUMMARY:Prière pour une mitaine perdue (VOSTA + Q&A) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T191900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:1b0680645265e3c7f6fc@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/p
  riere-pour-une-mitaine-perdue/
@@ -4842,7 +4442,7 @@ BEGIN:VEVENT
 SUMMARY:Ken Russell’s The Devils (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261222T213000
 DTEND;TZID="UTC-05:00":20261222T232400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:581da7b0f007c8f34bc5@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/k
  en-russells-the-devils/
@@ -4850,10 +4450,21 @@ LOCATION:Cinéma Moderne
 URL:https://www.cinemamoderne.com/films/details/ken-russells-the-devils/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:THE MUPPET CHRISTMAS CAROL (VOA) @ Cinéma du Musée
+DTSTART;TZID=America/Montreal:20261223T160000
+DTEND;TZID=America/Montreal:20261223T172500
+DTSTAMP:20261211T030002Z
+UID:930197d96c7e3ab32a07@mtl-events
+DESCRIPTION:Cinéma du Musée\nhttps://cinemacinema.ca/fr/films/the-muppet
+ -christmas-carol-2417
+LOCATION:Cinéma du Musée
+URL:https://cinemacinema.ca/fr/films/the-muppet-christmas-carol-2417
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Shop Around the Corner (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261223T183000
 DTEND;TZID="UTC-05:00":20261223T200900
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:c4a70218e4eda118023b@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/t
  he-shop-around-the-corner-2/
@@ -4865,7 +4476,7 @@ BEGIN:VEVENT
 SUMMARY:Little Women (VOSTF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261223T204500
 DTEND;TZID="UTC-05:00":20261223T230000
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:610bf4750eeaf4e04028@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/l
  ittle-women/
@@ -4876,7 +4487,7 @@ BEGIN:VEVENT
 SUMMARY:Little Women (VOSTF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261226T133000
 DTEND;TZID="UTC-05:00":20261226T154500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:53f6f101412b06dcf896@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/l
  ittle-women/
@@ -4887,7 +4498,7 @@ BEGIN:VEVENT
 SUMMARY:The Store (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261226T161500
 DTEND;TZID="UTC-05:00":20261226T181300
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:e9d443ee58f1d7b37717@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/t
  he-store/
@@ -4898,7 +4509,7 @@ BEGIN:VEVENT
 SUMMARY:Ken Russell’s The Devils (VOA) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261227T160000
 DTEND;TZID="UTC-05:00":20261227T175400
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:a4388a9036305cb6304a@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/k
  en-russells-the-devils/
@@ -4909,7 +4520,7 @@ BEGIN:VEVENT
 SUMMARY:Pauline Julien: Femme pays (VOF) @ Cinéma Moderne
 DTSTART;TZID="UTC-05:00":20261228T134500
 DTEND;TZID="UTC-05:00":20261228T153500
-DTSTAMP:20261210T002651Z
+DTSTAMP:20261211T030002Z
 UID:06f4db779b92a9fa2153@mtl-events
 DESCRIPTION:Cinéma Moderne\nhttps://www.cinemamoderne.com/films/details/p
  auline-julien-femme-pays/
