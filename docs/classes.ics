@@ -5,140 +5,11 @@ X-WR-CALNAME:Montreal Classes
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:Bakery workshop – Mastering the art of bread-making: kneading\, 
- shaping and fermentation @ Les Affûtés
-DTSTART;TZID="UTC-05:00":20261212T090000
-DTEND;TZID="UTC-05:00":20261212T110000
-DTSTAMP:20261213T013912Z
-UID:b80d92f26a4043946ade@mtl-events
-DESCRIPTION:Les Affûtés\n$209 + tax\nhttps://www.les-affutes.ca/en/works
- hops/cooking/bakery-training-mastering-bread-making-kneading-shaping-ferme
- ntation/
-LOCATION:Les Affûtés Village\, 1385 rue Ontario E
-URL:https://www.les-affutes.ca/en/workshops/cooking/bakery-training-master
- ing-bread-making-kneading-shaping-fermentation/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Ateliers de cartes de Noël à l'aquarelle @ Other city ve
- nues
-DTSTART;TZID=America/Montreal:20261212T100000
-DTEND;TZID=America/Montreal:20261212T133000
-DTSTAMP:20261213T013912Z
-UID:326eaa2dc5879244d4c4@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/atelie
- rs-de-cartes-de-noel-laquarelle-116913
-LOCATION:Maison Robert-Bélanger
-URL:https://montreal.ca/evenements/ateliers-de-cartes-de-noel-laquarelle-1
- 16913
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Make a wooden Christmas tree @ Les Affûtés
-DTSTART;TZID="UTC-05:00":20261212T100000
-DTEND;TZID="UTC-05:00":20261212T130000
-DTSTAMP:20261213T013912Z
-UID:3977f44dafb5612b1b29@mtl-events
-DESCRIPTION:Les Affûtés\n$139 + tax\nhttps://www.les-affutes.ca/en/works
- hops/seasonal-christmas/make-wooden-christmas-tree/
-LOCATION:Les Affûtés Village\, 1385 rue Ontario E
-URL:https://www.les-affutes.ca/en/workshops/seasonal-christmas/make-wooden
- -christmas-tree/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carving level I – Sculpting your spoon @ Les Affûtés
-DTSTART;TZID="UTC-05:00":20261212T100000
-DTEND;TZID="UTC-05:00":20261212T133000
-DTSTAMP:20261213T013912Z
-UID:47bbe7031d87160107be@mtl-events
-DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
- ops/crafts/carving-level-i-sculpting-spoon/
-LOCATION:Les Affûtés Village\, 1385 rue Ontario E
-URL:https://www.les-affutes.ca/en/workshops/crafts/carving-level-i-sculpti
- ng-spoon/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pâtisserie – Mastering the art of macaroons – Ganache\, macar
- onage\, baking @ Les Affûtés
-DTSTART;TZID="UTC-05:00":20261212T100000
-DTEND;TZID="UTC-05:00":20261212T133000
-DTSTAMP:20261213T013912Z
-UID:1ab0e117a533491ff14e@mtl-events
-DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
- hops/cooking/pastry-making-macarons/
-LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
-URL:https://www.les-affutes.ca/en/workshops/cooking/pastry-making-macarons
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Carnet 04 : Atelier de gravure avec Lucie Palombi @ Maison
- s de la culture
-DTSTART;TZID=America/Montreal:20261212T130000
-DTEND;TZID=America/Montreal:20261212T143000
-DTSTAMP:20261213T013912Z
-UID:a3dd85433d9c4f391528@mtl-events
-DESCRIPTION:Maisons de la culture\nFree\nhttps://montreal.ca/evenements/ca
- rnet-04-atelier-de-gravure-avec-lucie-palombi-120408
-LOCATION:Maison de la culture Marie-Uguay
-URL:https://montreal.ca/evenements/carnet-04-atelier-de-gravure-avec-lucie
- -palombi-120408
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Entre trames : visite guidée et atelier créatif @ Other 
- city venues
-DTSTART;TZID=America/Montreal:20261212T140000
-DTEND;TZID=America/Montreal:20261212T153000
-DTSTAMP:20261213T013912Z
-UID:b72f33a4259cbfcdbe43@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/entre-
- trames-visite-guidee-et-atelier-creatif-122796
-LOCATION:Centre culturel et communautaire Henri-Lemieux
-URL:https://montreal.ca/evenements/entre-trames-visite-guidee-et-atelier-c
- reatif-122796
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Atelier d’écriture en anglais pour les jeunes @ Bibliot
- hèques de Montréal
-DTSTART;TZID=America/Montreal:20261212T150000
-DTEND;TZID=America/Montreal:20261212T160000
-DTSTAMP:20261213T013912Z
-UID:6034ea704d6eb6f7bfa4@mtl-events
-DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
- nts/atelier-decriture-en-anglais-pour-les-jeunes-118439
-LOCATION:Bibliothèque Benny
-URL:https://montreal.ca/evenements/atelier-decriture-en-anglais-pour-les-j
- eunes-118439
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Learn beading techniques on a loom @ Les Affûtés
-DTSTART;TZID="UTC-05:00":20261212T180000
-DTEND;TZID="UTC-05:00":20261212T210000
-DTSTAMP:20261213T013912Z
-UID:aa6064a238e4d3d4ba03@mtl-events
-DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
- ops/crafts/learn-beading-techniques-loom/
-LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
-URL:https://www.les-affutes.ca/en/workshops/crafts/learn-beading-technique
- s-loom/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Introduction to gold leaf gilding – Make a frame or Christmas or
- naments @ Les Affûtés
-DTSTART;TZID="UTC-05:00":20261212T180000
-DTEND;TZID="UTC-05:00":20261212T213000
-DTSTAMP:20261213T013912Z
-UID:cd577674ab06720575e0@mtl-events
-DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
- ops/decorative-art/introduction-to-gold-leaf-gilding-create-a-gold-leaf-pi
- cture-frame/
-LOCATION:Les Affûtés Mile-Ex\, 6540 rue Waverly
-URL:https://www.les-affutes.ca/en/workshops/decorative-art/introduction-to
- -gold-leaf-gilding-create-a-gold-leaf-picture-frame/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Festive Bakery Training – Discover the Art of Flavored Breads @ 
  Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T090000
 DTEND;TZID="UTC-05:00":20261213T110000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2d80c54dfc30aef081a8@mtl-events
 DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/festive-bakery-flavored-breads-2/
@@ -150,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:La Pâtisserie: Biscuit roulé chocolat @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261213T093000
 DTEND;TZID="UTC-05:00":20261213T123000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:d6d2fcd41260de7cc973@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/15940/apprendre-a-faire-vos-buchettes-de-noel/63045
@@ -162,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Wood training – Making your own adirondack chair @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T100000
 DTEND;TZID="UTC-05:00":20261213T120000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a920f8eaf7167ed7f30f@mtl-events
 DESCRIPTION:Les Affûtés\n$239 + tax\nhttps://www.les-affutes.ca/en/works
  hops/woodworking/wood-training-making-adirondack-chair/
@@ -174,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:Labo-fûté – Woodturning lathe – Free project @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T100000
 DTEND;TZID="UTC-05:00":20261213T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:06ac39e83f0a9a1ed5cc@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/labs/labo-fute-woodturning-lathe-free-project/
@@ -188,7 +59,7 @@ SUMMARY:Les Fameux Tapas Chics: Carpaccio de saumon fumé minute\, aigrele
  veurs
 DTSTART;TZID="UTC-05:00":20261213T113000
 DTEND;TZID="UTC-05:00":20261213T143000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:51632bd2a3772559c1c6@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21608/un-verre-de-vin-ou-de-bulles-offert/63251
@@ -200,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:Welding – Making your own metal shelf @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T130000
 DTEND;TZID="UTC-05:00":20261213T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:3677af53d2e3e4030ba1@mtl-events
 DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
  hops/welding/welding-making-metal-shelf/
@@ -213,7 +84,7 @@ SUMMARY:Cuisine Du Monde: Pouding Chômeur au sirop d’érable\, sorbet\,
   fruits rouges @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261213T140000
 DTEND;TZID="UTC-05:00":20261213T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a162c65aea9ee9247d09@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21599/tapas-chics-du-quebec/63047
@@ -225,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Making a Japanese apron @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T140000
 DTEND;TZID="UTC-05:00":20261213T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:280be1f200fba0fc893f@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/sewing/making-japanese-apron/
@@ -237,7 +108,7 @@ SUMMARY:Mastering lacto-fermentation – How to make your own ketchup\, ki
  mchi and fermented carrots? @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T140000
 DTEND;TZID="UTC-05:00":20261213T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:16b3eae69271560298df@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/introduction-lacto-fermentation-making-own-ketchup-kimchi-ferm
@@ -251,7 +122,7 @@ SUMMARY:Learn how to illustrate characters and portraits using watercolors
   and a pencil @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T140000
 DTEND;TZID="UTC-05:00":20261213T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:09ddf18bcd89cdc3ffa4@mtl-events
 DESCRIPTION:Les Affûtés\n$98 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/illustrate-characters-portraits-watercolors/
@@ -264,7 +135,7 @@ SUMMARY:Cuisine Du Monde: Crema Catalana\, zestes de citron\, cannelle\, c
  aramélisée au sucre roux @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261213T153000
 DTEND;TZID="UTC-05:00":20261213T183000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:cb09f7d757477a39711b@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/13913/escapade-en-espagne-une-incontournable-cuisine-remplie-de
@@ -278,7 +149,7 @@ SUMMARY:Create Your Own Holiday Yule Log – Rolled Sponge Cake\, Praline
  Crunch & Ganache @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T180000
 DTEND;TZID="UTC-05:00":20261213T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c92b580a38b35e7f494a@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/making-own-yule-logs-ganache-glaze-decoration/
@@ -291,7 +162,7 @@ SUMMARY:Have fun with glass mosaic tiles by creating a luminous decoration
   @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261213T180000
 DTEND;TZID="UTC-05:00":20261213T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:d8f25a584c1639a931e1@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/glass-mosaic-luminous-decoration/
@@ -303,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Labo-Fûtés – Sewing – Free project @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T100000
 DTEND;TZID="UTC-05:00":20261214T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7c67b7e9f8692d11d565@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/labs/labo-futes-sewing-free-project/
@@ -315,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:Making a textured silver ring @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T133000
 DTEND;TZID="UTC-05:00":20261214T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:79753759250da7b67ae4@mtl-events
 DESCRIPTION:Les Affûtés\n$149 + tax\nhttps://www.les-affutes.ca/en/works
  hops/crafts/initiation-a-la-joaillerie-make-a-customizable-textured-ring-i
@@ -329,7 +200,7 @@ SUMMARY:Introduction to woodworking machines – Cutting with a bench saw
  @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T140000
 DTEND;TZID="UTC-05:00":20261214T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8703dc6cf816344415ec@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/woodworking/course-sawbench-router-training/
@@ -341,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to pattern reading @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T140000
 DTEND;TZID="UTC-05:00":20261214T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:abaa23262c8d20e5ee66@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/needle-fabric/introduction-to-pattern-making-reading-and-adapting-a-se
@@ -355,7 +226,7 @@ SUMMARY:Mastering concrete – Everything you need to know about its prepa
  ration\, uses\, and pouring @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T140000
 DTEND;TZID="UTC-05:00":20261214T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8fd1dd3a61044adc067e@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/mastering-concrete/
@@ -367,7 +238,7 @@ SUMMARY:Le Menu Gourmand: Choux de Bruxelles au bacon fumé et fromage ble
  u @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:bbb98468d6ce162a2a2a@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19734/recevoir-comme-un-chef-a-la-maison/63786
@@ -380,7 +251,7 @@ SUMMARY:L’Authenticité Du Fait Maison: Sauce mayonnaise épicée @ Atel
  iers & Saveurs
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:cc1c4fab65b6eae443d9@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/18419/cours-de-sushis-un-verre-de-vin-blanc-ou-de-sake-offert/6
@@ -393,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:How to repair dry walls like a professional @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c698676c01c3fe7d9f3f@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/repair-dry-walls-like-professional/
@@ -405,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own sled @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T220000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:02441ea98500c3302f99@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/seasonal-winter/carpentry-gliding-make-your-sled/
@@ -418,7 +289,7 @@ SUMMARY:Introduction to horticulture – maintaining and repotting plants
  @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f5db511eec6f606ff9c9@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/introduction-horticulture-maintaining-houseplants/
@@ -431,7 +302,7 @@ SUMMARY:Making fresh pasta: tagliatelle\, gnocchi\, ravioli @ Les Affûté
  s
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:828c4ddd497d5ee1d138@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/cooking-making-fresh-pasta-tagliatelle-gnocchi-ravioli/
@@ -443,7 +314,7 @@ BEGIN:VEVENT
 SUMMARY:Making your own solid wood reading cabinet @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T220000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2c10e37407041dc7ed01@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/circular/making-solid-wood-reading-cabinet/
@@ -456,7 +327,7 @@ SUMMARY:Abstract painting – transforming chaos into a colorful work of a
  rt @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c8f7321fe4eb9a4e829e@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/abstract-painting-transforming-chaos-into-a-colorful-work-
@@ -470,7 +341,7 @@ SUMMARY:FREE · Ateliers d’écriture autobiographique : Mémoire sensori
  elle @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261215T110000
 DTEND;TZID=America/Montreal:20261215T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:fe4e6bb2ce220517af12@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/ateliers-decriture-autobiographique-memoire-sensorielle-116672
@@ -483,7 +354,7 @@ SUMMARY:Pâtisserie – Mastering the art of macaroons – Ganache\, macar
  onage\, baking @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T130000
 DTEND;TZID="UTC-05:00":20261215T163000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:01184bf185c6418ab8d3@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/pastry-making-macarons/
@@ -495,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:Create your entryway shelf in solid wood @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T140000
 DTEND;TZID="UTC-05:00":20261215T173000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:10be497ee85a5341d03c@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/create-entryway-shelf-solid-wood/
@@ -508,7 +379,7 @@ SUMMARY:Creative pyrography – Make your own Christmas decorations @ Les
  Affûtés
 DTSTART;TZID="UTC-05:00":20261215T140000
 DTEND;TZID="UTC-05:00":20261215T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:59c97a69869297e7b002@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/creative-pyrography-make-your-own-christmas-decorations/
@@ -520,7 +391,7 @@ BEGIN:VEVENT
 SUMMARY:Tendance Cocktails: Hugo Spritz @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:10032f68e1fb5f89181a@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$62\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/18815/special-cocktails-classiques-bulles/63868
@@ -533,7 +404,7 @@ SUMMARY:Introduction to woodworking machines – Cutting\, drilling and sa
  nding @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c00f27324fec79bea9bc@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/woodworking/wood-introduction-1-learning-woodworking-machines-cut-dril
@@ -546,7 +417,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own natural and personalized perfume @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:869e35f93f644f0b2be9@mtl-events
 DESCRIPTION:Les Affûtés\n$129 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cosmetic/make-own-natural-personalized-perfume/
@@ -559,7 +430,7 @@ SUMMARY:Making homemade charcuterie: filet mignon\, terrine and sausage @
  Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:e6a997b26f5408ddabd3@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-saus
@@ -572,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Linocut – create your own gift wrap @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:babc534a0bdc59e6cae0@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/linocut-create-your-own-gift-wrap/
@@ -585,7 +456,7 @@ SUMMARY:Portuguese cooking techniques: Pork and clams alentejana\, feijoad
  a and pasteis de nata @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2eca8ea5d036c5d4e092@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/portuguese-cooking-techniques-pork-clams-alentejana-feijoada-
@@ -599,7 +470,7 @@ SUMMARY:Create your own balms and oils to treat little aches and pains @ L
  es Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:9d5f23119746f049baf0@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cosmetic/balms-oils-herbalism/
@@ -611,7 +482,7 @@ SUMMARY:Create your colorful and personalized earrings using polymer clay
  @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f884e3b64650804571f4@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/decorative-art/create-your-colorful-and-personalized-earrings-using-po
@@ -624,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:Sewing your own tote bag @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7983fac54c93675578f7@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/sewing/sewing-your-own-tote-bag/
@@ -637,7 +508,7 @@ SUMMARY:Screen printing from A to Z – Become self-sufficient and print y
  our ideas @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T100000
 DTEND;TZID="UTC-05:00":20261216T133000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:862f831c0f52762fb061@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/screen-printing-a-z/
@@ -650,7 +521,7 @@ SUMMARY:Exploring watercolor painting to immortalize travel memories @ Les
   Affûtés
 DTSTART;TZID="UTC-05:00":20261216T100000
 DTEND;TZID="UTC-05:00":20261216T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7f5b4c12ccd319748ca0@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/watercolor-painting-travel-memories/
@@ -663,7 +534,7 @@ SUMMARY:FREE · Atelier d'écriture (adultes) @ Bibliothèques de Montréa
  l
 DTSTART;TZID=America/Montreal:20261216T130000
 DTEND;TZID=America/Montreal:20261216T150000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:904ce1e34519e866f44d@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-adultes-117500
@@ -674,7 +545,7 @@ BEGIN:VEVENT
 SUMMARY:Make a cutting board @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T130000
 DTEND;TZID="UTC-05:00":20261216T160000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ed30ec3e8522822780dd@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-a-cutting-board/
@@ -686,7 +557,7 @@ SUMMARY:Introduction to sushi: Making maki\, nigiri and california rolls @
   Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T140000
 DTEND;TZID="UTC-05:00":20261216T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:5576311fdfe8eeb6f3bc@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/cooking-make-sushi-like-a-chef/
@@ -698,7 +569,7 @@ BEGIN:VEVENT
 SUMMARY:Crafting a brunch for a festive morning @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T140000
 DTEND;TZID="UTC-05:00":20261216T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6e919bae0767c9238044@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/brunch/
@@ -709,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to making your own soap @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c265ab258949d2169a7c@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-your-own-soap/
@@ -720,7 +591,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own solid wood frames @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:aff020dddd766d84027b@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-your-own-solid-wood-frames/
@@ -733,7 +604,7 @@ SUMMARY:Introduction to epoxy resin – make 3 trinket dishes @ Les Affût
  és
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:38dcc53794d4b75346c7@mtl-events
 DESCRIPTION:Les Affûtés\n$95 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/introduction-epoxy-resin-make-trinket-dishes/
@@ -745,7 +616,7 @@ BEGIN:VEVENT
 SUMMARY:The fundamentals of electrode welding @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:34aaddce24c4660d8e76@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/welding/the-fundamentals-of-electrode-welding/
@@ -758,7 +629,7 @@ SUMMARY:Indian cooking technique\, thali: Naan bread\, roasting and cold e
  mulsion @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:30900c81d75ac3b36a9d@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/cooking-indian-cooking-technique-thali-naan-bread-roasting-co
@@ -771,7 +642,7 @@ BEGIN:VEVENT
 SUMMARY:Making your own body creams and lotions @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a3e256c075f11d61bfbf@mtl-events
 DESCRIPTION:Les Affûtés\n$85 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cosmetic/body-cream-lotion/
@@ -782,7 +653,7 @@ BEGIN:VEVENT
 SUMMARY:Building a miniature house: a Christmas special @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f04c3369a3b2446afbeb@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/building-a-miniature-house/
@@ -794,7 +665,7 @@ BEGIN:VEVENT
 SUMMARY:Soiree Salsa - Cours & Social @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261216T183000
 DTEND;TZID=America/Montreal:20261216T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f42692cd58fcf954d2b9@mtl-events
 DESCRIPTION:Petite Révolution\n$10\nhttps://www.eventbrite.ca/e/soiree-sa
  lsa-cours-social-tickets-1310356314009
@@ -806,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:Tiling like a pro @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T100000
 DTEND;TZID="UTC-05:00":20261217T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:89fbadd6bd1d3377c185@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/renovation/tiling-like-a-pros/
@@ -817,7 +688,7 @@ BEGIN:VEVENT
 SUMMARY:Plumbing training – Combo levels 1 and 2 @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T100000
 DTEND;TZID="UTC-05:00":20261217T120000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:0e2d97ae0410cf796019@mtl-events
 DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
  hops/renovation/plumbing-training-combo-level-1-and-2/
@@ -829,7 +700,7 @@ BEGIN:VEVENT
 SUMMARY:Discover knife sharpening @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T133000
 DTEND;TZID="UTC-05:00":20261217T163000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:5a5495502a797dfa8832@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/discover-knife-sharpening/
@@ -842,7 +713,7 @@ SUMMARY:Labo-fûté: Learn how to restore wooden furniture – Free projec
  t @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T133000
 DTEND;TZID="UTC-05:00":20261217T163000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:1768c30c76416ee33588@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/labs/labo-fute-learn-how-to-restore-wooden-furniture/
@@ -855,7 +726,7 @@ SUMMARY:Introduction to knitting (without forgetting stitches) @ Les Affû
  tés
 DTSTART;TZID="UTC-05:00":20261217T140000
 DTEND;TZID="UTC-05:00":20261217T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:3086a6daa8c31df6e20f@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/introduction-to-knitting/
@@ -868,7 +739,7 @@ SUMMARY:Get started in furniture making and build your own wooden bench @
  Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T170000
 DTEND;TZID="UTC-05:00":20261217T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4c3f55176551c6b0c397@mtl-events
 DESCRIPTION:Les Affûtés\n$129 + tax\nhttps://www.les-affutes.ca/en/works
  hops/woodworking/wooden-bench/
@@ -880,7 +751,7 @@ SUMMARY:Les Soirées Cocktail & Tapas !: Dolci del Chianti : Gâteau à l'
  orange\, amandes\, yogourt et huile d'olive @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:44d0249c5086a493dbf3@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$120\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/23025/cours-de-cocktail-et-tapas/63184
@@ -892,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:Make a leather belt @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:70b23e04023aac8b4745@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/crafts/making-a-leather-belt/
@@ -904,7 +775,7 @@ SUMMARY:Electricity – Level I – Discover the basics without burning do
  wn your house @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a3fe105f15afa5ad67a8@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/electricity-level-1-discover-basics/
@@ -916,7 +787,7 @@ BEGIN:VEVENT
 SUMMARY:Create your own brass earrings or pendant @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f92ef51db1fafe01d763@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/crafts/make-brass-earrings-pendant/
@@ -928,7 +799,7 @@ BEGIN:VEVENT
 SUMMARY:Creating a terrarium of cacti and succulents @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:760ef7756c1cbc3fb042@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/horticulture/creating-a-terrarium-of-cacti-and-succulents/
@@ -940,7 +811,7 @@ BEGIN:VEVENT
 SUMMARY:Understanding how to alter a garment @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a897553afe06cf0b1b3d@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/repair/understanding-alter-garment/
@@ -953,7 +824,7 @@ SUMMARY:An introduction to the world of tattooing and hands-on practice on
   synthetic skin @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2e84425b5e43a950d946@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/tattooing-synthetic-skin/
@@ -965,7 +836,7 @@ BEGIN:VEVENT
 SUMMARY:Cheese making: feta\, ricotta\, and cheese curds @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4c76bc6d30eaeb52ee63@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/cheese-making-feta-ricotta-and-cheese-curds/
@@ -978,7 +849,7 @@ SUMMARY:Master recipes for sweet and savoury scones – Make your own mapl
  e butter @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T090000
 DTEND;TZID="UTC-05:00":20261218T120000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:103be7f94b7e5108ca8a@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/master-recipes-sweet-savoury-scones-make-maple-butter/
@@ -990,7 +861,7 @@ BEGIN:VEVENT
 SUMMARY:Choose and install your floor covering @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T100000
 DTEND;TZID="UTC-05:00":20261218T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4b2c14256d40b589dfe1@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/choose-install-floor-covering/
@@ -1003,7 +874,7 @@ SUMMARY:Learn how to illustrate characters and portraits using watercolors
   and a pencil @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T100000
 DTEND;TZID="UTC-05:00":20261218T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:58ef7f4be908ae367d8c@mtl-events
 DESCRIPTION:Les Affûtés\n$98 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/illustrate-characters-portraits-watercolors/
@@ -1016,7 +887,7 @@ SUMMARY:Midi Chic Express: Salade de roquette\, vinaigrette Italienne @ At
  eliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261218T120000
 DTEND;TZID="UTC-05:00":20261218T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c8377099c0d6ba73bd7d@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$42\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/13743/30-min-de-cours-de-cuisine-30-min-de-degustation-1h-de-pla
@@ -1030,7 +901,7 @@ SUMMARY:Midi Chic Express: Batata no alho (Pomme de terre à l'ail) @ Atel
  iers & Saveurs
 DTSTART;TZID="UTC-05:00":20261218T120000
 DTEND;TZID="UTC-05:00":20261218T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:092ae728068f9acb7066@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$45\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/2554/30-min-de-cours-de-cuisine-30-min-de-degustation-1h-de-plai
@@ -1044,7 +915,7 @@ SUMMARY:FREE · Atelier d'écriture optimiste @ Bibliothèques de Montréa
  l
 DTSTART;TZID=America/Montreal:20261218T133000
 DTEND;TZID=America/Montreal:20261218T150000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8dce30fd133b64b78602@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/atelier-decriture-optimiste-114049
@@ -1055,7 +926,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to mosaic – Create a flower pot @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T140000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:e3c801b5316b7253a661@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/introduction-to-mosaic-create-flower-pot/
@@ -1067,7 +938,7 @@ BEGIN:VEVENT
 SUMMARY:Carving level I – Sculpting your butter knife @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T140000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:47cd62dea55bfd66d79f@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/carving-level-i-sculpting-butter-knife/
@@ -1079,7 +950,7 @@ BEGIN:VEVENT
 SUMMARY:Learn to identify and choose the right fabrics @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T140000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:dfed96676acb8f93b3a1@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/sewing/learn-identify-choose-right-fabrics/
@@ -1092,7 +963,7 @@ SUMMARY:Learn to weld with an electrode: Making a decorative steel star @
  Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T140000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:1deebee32f5266cb7646@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/welding/learn-weld-electrode-making-decorative-steel-star/
@@ -1106,7 +977,7 @@ SUMMARY:L'Apéro Festif !: Crevettes d'Argentine grillées au piment d'Esp
  veurs
 DTSTART;TZID="UTC-05:00":20261218T150000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:af44655db9213002866f@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$85\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/19475/un-vendredi-apero-tres-festif-commencez-votre-week-end-de-
@@ -1122,7 +993,7 @@ SUMMARY:Produit D'Exception À L'Honneur !: Brioche fondante à la vanille
  teliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:492c22eb6549d9257376@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$165\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20929/le-foie-gras-cuisinez-ce-merveilleux-produit-dans-un-deli
@@ -1138,7 +1009,7 @@ SUMMARY:Les Soirées Cocktail & Tapas !: Pétoncles de baie marinés à la
  crumble @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:d4997317dc2ae46be98c@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$120\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/22778/cours-de-cocktail-et-tapas/63778
@@ -1151,7 +1022,7 @@ SUMMARY:Les Cocktails Classiques Historiques !: French 75 @ Ateliers & Sav
  eurs
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4df69b748dec902f9e7f@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$70\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20629/les-cocktails-classiques-3-cocktails-historiques/63140
@@ -1163,7 +1034,7 @@ BEGIN:VEVENT
 SUMMARY:Tendance Cocktails: Salsa Baby ! @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:0687fbaaa9096b063ce7@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$62\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/13328/mexico-margaritas-avec-tequila/63861
@@ -1175,7 +1046,7 @@ BEGIN:VEVENT
 SUMMARY:Make a wooden Christmas tree @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:361f0f42d8153dccb912@mtl-events
 DESCRIPTION:Les Affûtés\n$139 + tax\nhttps://www.les-affutes.ca/en/works
  hops/seasonal-christmas/make-wooden-christmas-tree/
@@ -1187,7 +1058,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to mosaic – making a trivet @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:93fb470701a59a77b241@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/introduction-to-mosaic-making-trivet/
@@ -1200,7 +1071,7 @@ SUMMARY:How to properly insulate your home (without breaking the bank) @ L
  es Affûtés
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:9f84359e0022dbc92e2f@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/how-to-properly-insulate-home/
@@ -1213,7 +1084,7 @@ SUMMARY:Asian cooking techniques: making dumplings and gyozas @ Les Affût
  és
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:5adfa0a9d3dabe5c5097@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/cooking-making-dumplings-gyozas/
@@ -1226,7 +1097,7 @@ SUMMARY:Understanding how to use and maintain a sewing machine @ Les Affû
  tés
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:b399f1352085cb9dec4c@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/repair/understanding-how-use-maintain-sewing-machine/
@@ -1239,7 +1110,7 @@ SUMMARY:Thai cooking technique: pad thaï with shrimp\, satay skewer and p
  apaya salad @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:9d6ebd3ebdd038495880@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/thai-cooking-technique-pad-thai-shrimp-satay-skewe-papaya-sal
@@ -1252,7 +1123,7 @@ BEGIN:VEVENT
 SUMMARY:Learn beading techniques on a loom @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:e3d3c0d61a3d9c708ca3@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/learn-beading-techniques-loom/
@@ -1264,7 +1135,7 @@ BEGIN:VEVENT
 SUMMARY:Make a skateboard @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T090000
 DTEND;TZID="UTC-05:00":20261219T123000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c2db013fe3593d959984@mtl-events
 DESCRIPTION:Les Affûtés\n$159 + tax\nhttps://www.les-affutes.ca/en/works
  hops/circular/build-a-skateboard/
@@ -1276,7 +1147,7 @@ SUMMARY:Cooking braised meats – Tourtières and meat pies @ Les Affûté
  s
 DTSTART;TZID="UTC-05:00":20261219T090000
 DTEND;TZID="UTC-05:00":20261219T123000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a54f56f0836aa102b0ee@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/comfort-food-making-meat-pie-tourtiere/
@@ -1288,7 +1159,7 @@ BEGIN:VEVENT
 SUMMARY:Making a floor lamp with wooden shade @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T090000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:609ed89d9bcc466b14e8@mtl-events
 DESCRIPTION:Les Affûtés\n$129 + tax\nhttps://www.les-affutes.ca/en/works
  hops/woodworking/making-floor-lamp-wooden-shade/
@@ -1300,7 +1171,7 @@ BEGIN:VEVENT
 SUMMARY:Shaping a small box on a wood lathe @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T090000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:44d9a8b88f65ae6bb8c1@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/wood-lathe/shaping-a-small-box-on-a-wood-lathe/
@@ -1312,7 +1183,7 @@ BEGIN:VEVENT
 SUMMARY:La Pâtisserie: Biscuit roulé chocolat @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T093000
 DTEND;TZID="UTC-05:00":20261219T123000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:412bdd13d090838091e5@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/15940/apprendre-a-faire-vos-buchettes-de-noel/62926
@@ -1325,7 +1196,7 @@ SUMMARY:Making your own chocolate bars – tempering\, molding\, and decor
  ating techniques @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T093000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:b72a0ae23d359aab0313@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/chocolate-bars/
@@ -1337,7 +1208,7 @@ SUMMARY:Le Bon Brunch: Smoothie aux bananes et sirop d'érable @ Ateliers
  & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T100000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c79b3f03ffdcaed25a68@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/23536/brunch-festif-du-temps-des-fetes-atelier-de-mimosa-a-larr
@@ -1351,7 +1222,7 @@ SUMMARY:Introduction to embroidery – Learn visible mending @ Les Affût
  és
 DTSTART;TZID="UTC-05:00":20261219T100000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4fa07ee45496e15d0ce7@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/broderie/introduction-embroidery-learn-visible-mending/
@@ -1363,7 +1234,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to enamel – making coasters @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T100000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:04cd341e80f87b4bc68a@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/introduction-enamel-making-coasters/
@@ -1375,7 +1246,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to upholstery – making a pouf @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T100000
 DTEND;TZID="UTC-05:00":20261219T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6099103979c6af099c06@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/crafts/initiation-au-rembourage-fabriquer-un-pouf/
@@ -1388,7 +1259,7 @@ SUMMARY:Les Cocktails Classiques Historiques !: Gin Fizz Classique @ Ateli
  ers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T120000
 DTEND;TZID="UTC-05:00":20261219T140000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:cc4db818b8d5fbbddb6b@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$70\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/23247/les-cocktails-classiques-3-cocktails-historiques/63086
@@ -1401,7 +1272,7 @@ SUMMARY:FREE · ImprovContact : Atelier d'Improvisation Collective Musical
  e Mensuel : Venez jouer! (Sans public - Gratuit) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261219T133000
 DTEND;TZID=America/Montreal:20261219T163000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:03027503743179157559@mtl-events
 DESCRIPTION:Casa del Popolo\nFree\nhttps://casadelpopolo.com/en/events/202
  6-12-19-improvcontact-atelier-d-improvisation-collective-musicale-mensuel-
@@ -1415,7 +1286,7 @@ SUMMARY:Les Fameux Tapas Chics: Velouté de poireau et pomme de terre\, cr
  ème sûre\, ciboulette\, croûtons au curcuma @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T140000
 DTEND;TZID="UTC-05:00":20261219T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8c590755bdc2cf0564f7@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20906/1-verre-de-vin-ou-de-bulle-offert/63052
@@ -1428,7 +1299,7 @@ SUMMARY:Les Fameux Tapas Chics: Poulet mariné au miso et sirop d’érabl
  e\, légumes croquants\, sésame grillé @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T140000
 DTEND;TZID="UTC-05:00":20261219T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c216ada007e0e12d68e4@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/22119/un-verre-de-bulles-a-votre-arrivee/63253
@@ -1440,7 +1311,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own sweatshirt @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T140000
 DTEND;TZID="UTC-05:00":20261219T173000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:9983d223d428fe636e33@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/needle-fabric/create-your-sweatshirt/
@@ -1452,7 +1323,7 @@ BEGIN:VEVENT
 SUMMARY:Sew a lined and quilted all-purpose case @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261219T140000
 DTEND;TZID="UTC-05:00":20261219T180000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7c31051eb29623af5b37@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/sewing-lined-quilted-case/
@@ -1465,7 +1336,7 @@ SUMMARY:Explore Jean-Talon market and cook up holiday flavours @ Les Affû
  tés
 DTSTART;TZID="UTC-05:00":20261219T140000
 DTEND;TZID="UTC-05:00":20261219T160000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7901b6ef45df7f8b74e0@mtl-events
 DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/market-escape-meet-producers-cook-local-ingredients/
@@ -1477,7 +1348,7 @@ BEGIN:VEVENT
 SUMMARY:Samedi Daiquiri !!: Saveurs des iles... @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T153000
 DTEND;TZID="UTC-05:00":20261219T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:fad0fdc913a493b419c3@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$55\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/20693/le-samedi-cest-cocktail-party-au-rhum/63108
@@ -1490,7 +1361,7 @@ SUMMARY:Les Cocktails Classiques Historiques !: Gin Fizz Classique @ Ateli
  ers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T180000
 DTEND;TZID="UTC-05:00":20261219T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:95a2b678533c73ead586@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$70\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/23247/les-cocktails-classiques-3-cocktails-historiques/63090
@@ -1504,7 +1375,7 @@ SUMMARY:Menu Chic Et Accord Mets/Vins: Poire pochée à la badiane\, cœur
  nde caram @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T180000
 DTEND;TZID="UTC-05:00":20261219T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:42c15c57c66d6600fc63@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$140\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19190/savourez-un-menu-en-3-services-chacun-accompagne-dun-vin-
@@ -1519,7 +1390,7 @@ SUMMARY:Le Menu Gourmand: Tartare de saumon\, mayonnaise yuzu\, masago\, c
  iboulette et concombre @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T180000
 DTEND;TZID="UTC-05:00":20261219T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:1e0b7204f156c9227cc9@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$130\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/12685/recevoir-comme-un-chef-a-la-maison/63832
@@ -1531,7 +1402,7 @@ BEGIN:VEVENT
 SUMMARY:100% Terroir: Gin Fizz de Lévis @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261219T180000
 DTEND;TZID="UTC-05:00":20261219T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ff7cf0ad0e5d25de9958@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/21178/100-terroir-avec-la-distillerie-des-appalaches/63111
@@ -1544,7 +1415,7 @@ SUMMARY:Pastry workshop – Mastering the art of viennoiserie: Croissant\,
   chocolatine and raisin bread @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T090000
 DTEND;TZID="UTC-05:00":20261220T110000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7b7888a4e00e45732b7a@mtl-events
 DESCRIPTION:Les Affûtés\n$199 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/formation-patisserie-mastering-viennoiserie-croissant-chocola
@@ -1557,7 +1428,7 @@ BEGIN:VEVENT
 SUMMARY:La Pâtisserie: Crème pâtissière @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261220T093000
 DTEND;TZID="UTC-05:00":20261220T123000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:5f7140635e6b08ee987d@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$105\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/16582/tous-les-secrets-de-la-pate-a-choux-formule-pour-emporter
@@ -1571,7 +1442,7 @@ SUMMARY:Le Bon Brunch: Smoothie aux bananes et sirop d'érable @ Ateliers
  & Saveurs
 DTSTART;TZID="UTC-05:00":20261220T100000
 DTEND;TZID="UTC-05:00":20261220T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ac8fa1bedd957f8703ec@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/22256/brunch-du-temps-des-fetes-ateliers-de-mimosa-a-votre-arri
@@ -1584,7 +1455,7 @@ BEGIN:VEVENT
 SUMMARY:Make a cutting board @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T100000
 DTEND;TZID="UTC-05:00":20261220T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:037b93de6019df35a71a@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-a-cutting-board/
@@ -1595,7 +1466,7 @@ BEGIN:VEVENT
 SUMMARY:Making a multifunctional step stool @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T100000
 DTEND;TZID="UTC-05:00":20261220T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c7068a8d6ce25206367d@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/fabriquer-un-marche-pied/
@@ -1607,7 +1478,7 @@ BEGIN:VEVENT
 SUMMARY:Vegetable dyes – creating your own color chart @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T100000
 DTEND;TZID="UTC-05:00":20261220T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6c75117caddeeac681df@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/vegetable-dyes-creating-your-own-color-chart/
@@ -1620,7 +1491,7 @@ SUMMARY:Discover Jesmonite by creating useful and decorative objects @ Les
   Affûtés
 DTSTART;TZID="UTC-05:00":20261220T100000
 DTEND;TZID="UTC-05:00":20261220T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:e26262e0336871798f38@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/jesmonite-useful-decorative-objects/
@@ -1633,7 +1504,7 @@ SUMMARY:Les Fameux Tapas Chics: Brownies moelleux au chocolat noir\, crèm
  e montée légère au chocolat @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261220T113000
 DTEND;TZID="UTC-05:00":20261220T143000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f6ef7774a7be04466fcd@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19808/1-verre-de-bulles-a-votre-arrivee/63255
@@ -1647,7 +1518,7 @@ SUMMARY:Les Fameux Tapas Chics: Sucette de surlonge de bœuf marinée au p
  s
 DTSTART;TZID="UTC-05:00":20261220T140000
 DTEND;TZID="UTC-05:00":20261220T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:dfc72a889135616bcea2@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/11056/1-verre-de-vin-ou-de-bulles-inclus/63056
@@ -1659,7 +1530,7 @@ BEGIN:VEVENT
 SUMMARY:Make a wood balance bike for your child @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T140000
 DTEND;TZID="UTC-05:00":20261220T180000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:e2100c10042dc81a3eae@mtl-events
 DESCRIPTION:Les Affûtés\n$149 + tax\nhttps://www.les-affutes.ca/en/works
  hops/bicycle/make-child-balance-bike-wood/
@@ -1671,7 +1542,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own solid wood bath board @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T140000
 DTEND;TZID="UTC-05:00":20261220T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:330ac2ea1998d14d67b5@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-your-own-solid-wood-bath-board/
@@ -1683,7 +1554,7 @@ BEGIN:VEVENT
 SUMMARY:Labo-Fûtés – Sewing – Free project @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T140000
 DTEND;TZID="UTC-05:00":20261220T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:db752a0db6abd62b6bd6@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/labs/labo-futes-sewing-free-project/
@@ -1695,7 +1566,7 @@ BEGIN:VEVENT
 SUMMARY:Carving level I – Sculpting your spoon @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T140000
 DTEND;TZID="UTC-05:00":20261220T173000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:680f7046d90036e63ae7@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/carving-level-i-sculpting-spoon/
@@ -1707,7 +1578,7 @@ BEGIN:VEVENT
 SUMMARY:Making an adjustable sterling silver ring @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T140000
 DTEND;TZID="UTC-05:00":20261220T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c860dfa88467c800dcb8@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/crafts/introduction-jewelry-making-adjustable-sterling-silver-ring/
@@ -1720,7 +1591,7 @@ SUMMARY:Introduction to Interior Design: Trends\, Styles and Atmospheres @
   Les Affûtés
 DTSTART;TZID="UTC-05:00":20261220T141500
 DTEND;TZID="UTC-05:00":20261220T171500
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ab12ff117580ef366aed@mtl-events
 DESCRIPTION:Les Affûtés\n$79 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/introduction-to-interior-design-trends-styles-and-ambiences
@@ -1734,7 +1605,7 @@ SUMMARY:Le Menu Gourmand: Tartelette soufflé au chocolat\, glace à la pi
  stache @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261220T153000
 DTEND;TZID="UTC-05:00":20261220T183000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6a4f277a010325b3549f@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19171/recevoir-comme-un-chef-a-la-maison/63256
@@ -1746,7 +1617,7 @@ BEGIN:VEVENT
 SUMMARY:Soiree Bachata @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261220T170000
 DTEND;TZID=America/Montreal:20261220T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ecfd3dcbac85ba20f8db@mtl-events
 DESCRIPTION:Petite Révolution\n$13\nhttps://www.eventbrite.ca/e/soiree-ba
  chata-tickets-1981361133487
@@ -1758,7 +1629,7 @@ SUMMARY:Le Menu Gourmand: Cuisse de lapin à la moutarde\, purée de pomme
  s de terre mousseline\, haricots verts en persillade @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261220T180000
 DTEND;TZID="UTC-05:00":20261220T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2ec4e1eed4b9f806cd27@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$120\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/22345/recevoir-comme-un-chef-a-la-maison-avec-un-menu-terroir-e
@@ -1773,7 +1644,7 @@ SUMMARY:Collection Découverte: INITIATION À LA DÉGUSTATION : Comment se
   de la @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261220T180000
 DTEND;TZID="UTC-05:00":20261220T203000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:24c8502aaf253df2de53@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$80\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/6077/initiation-a-la-degustation-comment-servir-le-vin-comment-l
@@ -1788,7 +1659,7 @@ SUMMARY:Making fresh pasta: tagliatelle\, gnocchi\, ravioli @ Les Affûté
  s
 DTSTART;TZID="UTC-05:00":20261220T180000
 DTEND;TZID="UTC-05:00":20261220T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:e4401ccd199382a653ba@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/cooking-making-fresh-pasta-tagliatelle-gnocchi-ravioli/
@@ -1801,7 +1672,7 @@ SUMMARY:Introduction to fishmongery – Cooking fish from head to tail @ L
  es Affûtés
 DTSTART;TZID="UTC-05:00":20261220T180000
 DTEND;TZID="UTC-05:00":20261220T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:bcb685009302b52df0b6@mtl-events
 DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/introduction-fishmongery-cooking-fish-head-tail/
@@ -1814,7 +1685,7 @@ SUMMARY:Master recipes for sweet and savoury scones – Make your own mapl
  e butter @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T093000
 DTEND;TZID="UTC-05:00":20261221T123000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2f5a613b50a28ead16c1@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/master-recipes-sweet-savoury-scones-make-maple-butter/
@@ -1826,7 +1697,7 @@ BEGIN:VEVENT
 SUMMARY:Anchor anything to a wall @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T100000
 DTEND;TZID="UTC-05:00":20261221T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ffd2410287e94db7c975@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/anchor-anything-in-a-wall/
@@ -1838,7 +1709,7 @@ BEGIN:VEVENT
 SUMMARY:Repairing small electrical appliances – Level 1 @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T100000
 DTEND;TZID="UTC-05:00":20261221T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:06982da14bc283047d29@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/repair-small-appliances-level-1/
@@ -1851,7 +1722,7 @@ SUMMARY:Parents + Enfants: Gâteau au yogourt\, coulis de fruits rouges\,
  chantilly à la vanille @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261221T110000
 DTEND;TZID="UTC-05:00":20261221T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ad6647c076f99314fe3a@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$80\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/10874/cuisine-en-famille/63854
@@ -1863,7 +1734,7 @@ BEGIN:VEVENT
 SUMMARY:Welding – Making your own metal shelf @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T130000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:248307ade6c2f0b2c468@mtl-events
 DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
  hops/welding/welding-making-metal-shelf/
@@ -1876,7 +1747,7 @@ SUMMARY:Les Fameux Tapas Chics: Financier au miel\, framboises\, crème ci
  tronnée @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261221T140000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:0af85207ca39787462e6@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/18448/1-verre-de-vin-ou-de-bulles-offert/63188
@@ -1888,7 +1759,7 @@ BEGIN:VEVENT
 SUMMARY:Make a cutting board @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T140000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a9cdc0982fb6fd7ceed0@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-a-cutting-board/
@@ -1899,7 +1770,7 @@ BEGIN:VEVENT
 SUMMARY:Learn how to repair your clothes @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T140000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:113a7e8267f3aa1edb97@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/learn-how-to-repair-your-clothes/
@@ -1912,7 +1783,7 @@ SUMMARY:Mastering lacto-fermentation – How to make your own ketchup\, ki
  mchi and fermented carrots? @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T140000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:cb9502403890e2d0c3c9@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/introduction-lacto-fermentation-making-own-ketchup-kimchi-ferm
@@ -1926,7 +1797,7 @@ SUMMARY:Learn about cyanotype\, the ancestor of photography @ Les Affûté
  s
 DTSTART;TZID="UTC-05:00":20261221T140000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:135406f866a75e0000a1@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/graphic-art/learn-about-cyanotype-the-ancestor-of-photography/
@@ -1939,7 +1810,7 @@ SUMMARY:Introduction to embroidery – Learn visible mending @ Les Affût
  és
 DTSTART;TZID="UTC-05:00":20261221T143000
 DTEND;TZID="UTC-05:00":20261221T173000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:1f6e52a5e1bdcb6c161c@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/broderie/introduction-embroidery-learn-visible-mending/
@@ -1952,7 +1823,7 @@ SUMMARY:L’Authenticité Du Fait Maison: Miche de Pain Blanc @ Ateliers &
   Saveurs
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:f51bf480fae170ce2d19@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/14197/apprendre-a-faire-son-pain-a-la-maison-un-verre-de-vin-of
@@ -1966,7 +1837,7 @@ SUMMARY:Cours De Cuisine 101: Salade de fraises émincées marinade de sir
  op baumé\, crème anglaise à la cardamome @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2f50b7491bd755881d94@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/5989/les-sauces-un-verre-de-bulles-ou-de-vin-offert-a-votre-arr
@@ -1980,7 +1851,7 @@ SUMMARY:Cuisine Du Monde: Crémeux de chocolat noir au lait de coco et pat
  ate douce\, riz soufflé @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:5a9dbd0679a412b29e53@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/18886/les-pates-fraiches-asiatiques-un-cocktail-aux-saveurs-asi
@@ -1994,7 +1865,7 @@ SUMMARY:Les Cocktails Classiques Historiques !: Cosmopolitan Classique @ A
  teliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T200000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4288d5695512d346b148@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$68\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/21692/les-cocktails-classiques-3-cocktails-historiques/63270
@@ -2007,7 +1878,7 @@ SUMMARY:Collection Découverte: Initiation aux accords vins et fromages !
  @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:34d5bce497306cf926d8@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20056/initiation-aux-accords-vins-et-fromages/63201
@@ -2019,7 +1890,7 @@ BEGIN:VEVENT
 SUMMARY:Make a small wooden wall cabinet @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:000723768cd7ce417b56@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/woodworking/wooden-wall-cabinet/
@@ -2032,7 +1903,7 @@ SUMMARY:Making your own pizza: Kneading\, baking\, proofing\, sauce @ Les
  Affûtés
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:147a163617d4d5d24105@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/cooking-homemade-pizza-making-dough-and-tomato-sauce/
@@ -2045,7 +1916,7 @@ SUMMARY:Propagating\, training\, and understanding the art of bonsai @ Les
   Affûtés
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:970d3fe4c8bc2a3a2fd0@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/horticulture/propagating-training-and-understanding-the-art-of-bonsai
@@ -2059,7 +1930,7 @@ SUMMARY:Introduction to gold leaf gilding – Make a frame or Christmas or
  naments @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6836dea50dbc53179fe8@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/decorative-art/introduction-to-gold-leaf-gilding-create-a-gold-leaf-pi
@@ -2072,7 +1943,7 @@ BEGIN:VEVENT
 SUMMARY:How to repair dry walls like a professional @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T100000
 DTEND;TZID="UTC-05:00":20261222T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ad5a0f18242c927b8bab@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/repair-dry-walls-like-professional/
@@ -2085,7 +1956,7 @@ SUMMARY:Parents + Enfants: Toast roulé jambon fromage\, sauce tomate à l
  ’estragon @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T110000
 DTEND;TZID="UTC-05:00":20261222T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:71fdda3f24a02db092d9@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$85\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/10871/cuisine-en-famille/63862
@@ -2098,7 +1969,7 @@ SUMMARY:Chef\, Tu M'Inspires: Pouding chômeur aux pommes\, canneberges et
   sirop d'érable @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T110000
 DTEND;TZID="UTC-05:00":20261222T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:a328846d01ca76933621@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$80\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/22291/un-midi-parfait-60-min-de-cours-de-cuisine-60-min-de-degus
@@ -2112,7 +1983,7 @@ SUMMARY:Bagel making – Mastering a Montreal classic and cream cheese @ L
  es Affûtés
 DTSTART;TZID="UTC-05:00":20261222T133000
 DTEND;TZID="UTC-05:00":20261222T163000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c490e01de03d70e882a2@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/bagel-making-cream-cheese/
@@ -2125,7 +1996,7 @@ SUMMARY:Les Fameux Tapas Chics: Financier caramélisé et moelleux\, miel
  et amande\, fromage bleu @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T140000
 DTEND;TZID="UTC-05:00":20261222T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:93150fa02675b74fdb2e@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/11093/1-verre-de-vin-ou-de-bulles-offert/63190
@@ -2138,7 +2009,7 @@ SUMMARY:L’Authenticité Du Fait Maison: Concassé de tomates\, boulettes
   de veau au mascarpone et basilic frais @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T140000
 DTEND;TZID="UTC-05:00":20261222T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2c4e539758503750a26d@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/19710/mamma-mia-les-pates-fraiches-du-week-end-1-verre-de-vin-i
@@ -2151,7 +2022,7 @@ BEGIN:VEVENT
 SUMMARY:Learn how to restore wooden furniture @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T140000
 DTEND;TZID="UTC-05:00":20261222T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:4d4a15c132a3be69a25f@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/restore-wooden-furniture-finishing-products/
@@ -2164,7 +2035,7 @@ SUMMARY:Mastering concrete – Everything you need to know about its prepa
  ration\, uses\, and pouring @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T140000
 DTEND;TZID="UTC-05:00":20261222T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7dcfa45844f11f2e5f69@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/mastering-concrete/
@@ -2176,7 +2047,7 @@ SUMMARY:Cours De Cuisine 101: Pommes de terre grelots rôties à la Grecqu
  e et au citron @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:9ad34690dfc26a4c299c@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$115\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/8385/viandes-et-accompagnements/63009
@@ -2189,7 +2060,7 @@ SUMMARY:Le Menu Gourmand: Crème Diplomate\, biscuits doigts de dame\, fru
  its rouges\, coulis de fraise @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ecbe91d2752a2a7b48e8@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$120\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/18944/recevoir-comme-un-chef-a-la-maison-un-verre-de-bulles-off
@@ -2203,7 +2074,7 @@ SUMMARY:Menu Chic Et Accord Mets/Vins: Baba au Calvados arrangé\, crème
  fouettée mascarpone vanille\, pommes caramélisées @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:0451235483cd3a5c4f9b@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$150\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/20602/debutez-avec-un-atelier-de-cocktail-et-savourez-ensuite-u
@@ -2219,7 +2090,7 @@ BEGIN:VEVENT
 SUMMARY:Make a cutting board @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:947f6da9767d9ab3bd93@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-a-cutting-board/
@@ -2230,7 +2101,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own gifts in wood @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:944e65d0c659e48beb19@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-gifts-in-wood/
@@ -2242,7 +2113,7 @@ SUMMARY:Making breads of the world – Panettone\, kouglof\, brioche and o
  range marmalade @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8716c0cb0f789c0f780e@mtl-events
 DESCRIPTION:Les Affûtés\n$119 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/making-panettone-kouglof-orange-marmalade/
@@ -2255,7 +2126,7 @@ SUMMARY:Create Your Own Holiday Yule Log – Rolled Sponge Cake\, Praline
  Crunch & Ganache @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T213000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:031cdd0c3d3a201b44a8@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/making-own-yule-logs-ganache-glaze-decoration/
@@ -2267,7 +2138,7 @@ BEGIN:VEVENT
 SUMMARY:Learn beading techniques on a loom @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:7e8db61b0fe0e1233a41@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/learn-beading-techniques-loom/
@@ -2279,7 +2150,7 @@ BEGIN:VEVENT
 SUMMARY:Discover welding by making a steel candlestick @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:c1ab37aaa74bb1affc6c@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/welding/discover-welding-candlestick/
@@ -2291,7 +2162,7 @@ BEGIN:VEVENT
 SUMMARY:Sew your own balaclava @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:dbed54adb1b263982a24@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/seasonal-winter/sew-balaclava/
@@ -2302,7 +2173,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to making your own soap @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T100000
 DTEND;TZID="UTC-05:00":20261223T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:32bbd798ef10449ef02b@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-your-own-soap/
@@ -2314,7 +2185,7 @@ SUMMARY:Understanding how to use and maintain a sewing machine @ Les Affû
  tés
 DTSTART;TZID="UTC-05:00":20261223T100000
 DTEND;TZID="UTC-05:00":20261223T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:ee67afccf2b3fe58e136@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/repair/understanding-how-use-maintain-sewing-machine/
@@ -2328,7 +2199,7 @@ SUMMARY:Chef\, Tu M'Inspires: Verrine de chocolat tout en textures\, crém
  \, plaque @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T110000
 DTEND;TZID="UTC-05:00":20261223T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:0327c33acbf0a619293b@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$85\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/16067/un-midi-parfait-60-min-de-cours-de-cuisine-60-min-de-degus
@@ -2342,7 +2213,7 @@ SUMMARY:Chef\, Tu M'Inspires: Gâteau Reine-Élisabeth\, sauce caramel coc
  o et noix de Grenoble @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T110000
 DTEND;TZID="UTC-05:00":20261223T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6251e5d48b60373c2aa0@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$85\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/21081/un-diner-parfait-decline-en-deux-services-pour-deux-heures
@@ -2356,7 +2227,7 @@ SUMMARY:Pâtisserie – Mastering the art of macaroons – Ganache\, macar
  onage\, baking @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T163000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:1d607866918e441292eb@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/pastry-making-macarons/
@@ -2368,7 +2239,7 @@ BEGIN:VEVENT
 SUMMARY:Carving decorative plant propagators in solid wood @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T160000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:0fa13b527deeca01a25d@mtl-events
 DESCRIPTION:Les Affûtés\n$89 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/learn-to-carve-decorative-wooden-plant-propagators/
@@ -2380,7 +2251,7 @@ BEGIN:VEVENT
 SUMMARY:Making a textured silver ring @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T133000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:62023962b51037583c95@mtl-events
 DESCRIPTION:Les Affûtés\n$149 + tax\nhttps://www.les-affutes.ca/en/works
  hops/crafts/initiation-a-la-joaillerie-make-a-customizable-textured-ring-i
@@ -2394,7 +2265,7 @@ SUMMARY:Les Fameux Tapas Chics: Halloumi grillé\, sauce vierge de tomates
   cerises à l'olive noire\, crème de poivron rouge @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T140000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:91cb75ba826a052e63b1@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21527/un-verre-de-vin-ou-de-bulles-offert/63192
@@ -2407,7 +2278,7 @@ SUMMARY:Cuisine Du Monde: Pouding Chômeur au sirop d’érable\, sorbet\,
   fruits rouges @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T140000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:90f80e937b8c2b989741@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/21599/tapas-chics-du-quebec/63262
@@ -2420,7 +2291,7 @@ SUMMARY:Discover herbalism by making your own medicinal plant extracts @ L
  es Affûtés
 DTSTART;TZID="UTC-05:00":20261223T140000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8cbe5ea351895896ddf5@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cosmetic/discover-herbalism-making-medicinal-plant-extracts/
@@ -2432,7 +2303,7 @@ BEGIN:VEVENT
 SUMMARY:Make a personalized T-shirt @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T173000
 DTEND;TZID="UTC-05:00":20261223T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:2be45b12768cda44e359@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/sewing/make-personalized-t-shirt/
@@ -2445,7 +2316,7 @@ SUMMARY:Menu Chic Et Accord Mets/Vins: Moelleux au chocolat noir\, cœur d
  e chocolat blanc\, crème anglaise à la vanille @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:fcd9ae1d78cbd0d996b3@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$140\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/12271/savourez-un-menu-en-3-services-chacun-accompagne-dun-vin-
@@ -2461,7 +2332,7 @@ SUMMARY:Collection Découverte: Champagne et bulles à travers le monde !
   vins mo @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:8bb1df6acd58e34e1a3b@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$110\nhttps://www.ateliersetsaveurs.com/co
  urs/detail/16077/champagne-et-bulles-a-travers-le-monde-champagne-prosecco
@@ -2475,7 +2346,7 @@ BEGIN:VEVENT
 SUMMARY:Build your own urban backpack @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T220000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:38ec20c0d3a031fb4be0@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/needle-fabric/build-your-urban-backpack/
@@ -2487,7 +2358,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own sled @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T220000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:d3738a3491fdff1fcf2c@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/seasonal-winter/carpentry-gliding-make-your-sled/
@@ -2499,7 +2370,7 @@ BEGIN:VEVENT
 SUMMARY:Make your own solid wood frames @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:44a2ce7f9f74d3191d5b@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/circular/make-your-own-solid-wood-frames/
@@ -2511,7 +2382,7 @@ BEGIN:VEVENT
 SUMMARY:Create a solid perfume to suit you @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6c302e8bab71fba1ec6c@mtl-events
 DESCRIPTION:Les Affûtés\n$95 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cosmetic/create-solid-perfume/
@@ -2523,7 +2394,7 @@ SUMMARY:Korean Cooking – Mastering the Classics: Bibimbap\, Hotteok and
  Pajeon @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T210000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:6cd929373142093045b1@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/cooking/korean-cooking/
@@ -2535,7 +2406,7 @@ SUMMARY:Collection Découverte: Découvrez les accords vins & chocolats !
  @ Ateliers & Saveurs
 DTSTART;TZID="UTC-05:00":20261223T181500
 DTEND;TZID="UTC-05:00":20261223T211500
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:771ff8243adaa79c4d4a@mtl-events
 DESCRIPTION:Ateliers & Saveurs\n$90\nhttps://www.ateliersetsaveurs.com/cou
  rs/detail/22361/decouvrez-les-accords-vins-chocolats/63147
@@ -2547,7 +2418,7 @@ BEGIN:VEVENT
 SUMMARY:Building a gypsum wall @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261224T100000
 DTEND;TZID="UTC-05:00":20261224T130000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:bf82b0f4b9a492ca11dc@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/renovation/building-a-gypsum-wall/
@@ -2559,7 +2430,7 @@ BEGIN:VEVENT
 SUMMARY:Tiling like a pro @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261224T140000
 DTEND;TZID="UTC-05:00":20261224T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:640760d2e0c2a73d0e59@mtl-events
 DESCRIPTION:Les Affûtés\n$109 + tax\nhttps://www.les-affutes.ca/en/works
  hops/renovation/tiling-like-a-pros/
@@ -2571,7 +2442,7 @@ SUMMARY:Introduction to horticulture – maintaining and repotting plants
  @ Les Affûtés
 DTSTART;TZID="UTC-05:00":20261224T140000
 DTEND;TZID="UTC-05:00":20261224T170000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:35bac94ed3e594a9e54d@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/crafts/introduction-horticulture-maintaining-houseplants/
@@ -2584,7 +2455,7 @@ SUMMARY:Cooking braised meats – Tourtières and meat pies @ Les Affûté
  s
 DTSTART;TZID="UTC-05:00":20261224T143000
 DTEND;TZID="UTC-05:00":20261224T180000
-DTSTAMP:20261213T013912Z
+DTSTAMP:20261214T012358Z
 UID:5d1648f69f73a89a1b98@mtl-events
 DESCRIPTION:Les Affûtés\n$99 + tax\nhttps://www.les-affutes.ca/en/worksh
  ops/cooking/comfort-food-making-meat-pie-tourtiere/
