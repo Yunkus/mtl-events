@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-15T02:08-05:00",
+ "generated": "2026-12-15T23:35-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 466
+   "count": 477
   },
   "other": {
    "title": "Montreal Socials",
    "feed": "other.ics",
-   "count": 23
+   "count": 22
   },
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 523
+   "count": 524
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -24,17 +24,17 @@
   "museums": {
    "title": "Montreal Exhibitions",
    "feed": "museums.ics",
-   "count": 63
+   "count": 64
   },
   "jazz": {
    "title": "Montreal Jazz",
    "feed": "jazz.ics",
-   "count": 113
+   "count": 118
   },
   "classical": {
    "title": "Montreal Classical",
    "feed": "classical.ics",
-   "count": 200
+   "count": 201
   },
   "city": {
    "title": "Montreal City",
@@ -49,15 +49,15 @@
   "movies": {
    "title": "Montreal Film",
    "feed": "movies.ics",
-   "count": 456
+   "count": 460
   }
  },
  "sources": {
   "SAT": {
    "ok": true,
-   "count": 20,
+   "count": 21,
    "tab": "music",
-   "last_count": 20,
+   "last_count": 21,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -66,14 +66,14 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 12,
+   "zero_streak": 13,
    "zero_alerted": true
   },
   "Casa del Popolo": {
    "ok": true,
-   "count": 103,
+   "count": 108,
    "tab": "music",
-   "last_count": 103,
+   "last_count": 108,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -111,9 +111,9 @@
   },
   "Dièse Onze": {
    "ok": true,
-   "count": 18,
+   "count": 23,
    "tab": "jazz",
-   "last_count": 18,
+   "last_count": 23,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 28,
+   "zero_streak": 29,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 2,
+   "zero_streak": 3,
    "zero_alerted": false
   },
   "Stereo": {
@@ -199,25 +199,25 @@
   },
   "Salon Daomé": {
    "ok": true,
-   "count": 7,
+   "count": 8,
    "tab": "music",
-   "last_count": 7,
+   "last_count": 8,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Turbo Haüs": {
    "ok": true,
-   "count": 40,
+   "count": 41,
    "tab": "music",
-   "last_count": 40,
+   "last_count": 41,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Le Belmont": {
    "ok": true,
-   "count": 6,
+   "count": 8,
    "tab": "music",
-   "last_count": 6,
+   "last_count": 8,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 2,
+   "zero_streak": 3,
    "zero_alerted": false
   },
   "Soft Studio Days": {
@@ -239,9 +239,9 @@
   },
   "Laugh It Off": {
    "ok": true,
-   "count": 22,
+   "count": 23,
    "tab": "bars",
-   "last_count": 22,
+   "last_count": 23,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -258,22 +258,22 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 98,
+   "zero_streak": 99,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
    "ok": true,
-   "count": 26,
+   "count": 27,
    "tab": "music",
-   "last_count": 26,
+   "last_count": 27,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Théâtre Fairmount": {
    "ok": true,
-   "count": 28,
+   "count": 29,
    "tab": "music",
-   "last_count": 28,
+   "last_count": 29,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 51,
+   "zero_streak": 52,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 11,
+   "zero_streak": 12,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,7 +314,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 5,
+   "zero_streak": 6,
    "zero_alerted": false
   },
   "Blue Room": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 88,
+   "zero_streak": 89,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -338,7 +338,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 14,
+   "zero_streak": 15,
    "zero_alerted": true
   },
   "McCord After Hours": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 83,
+   "zero_streak": 84,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -367,25 +367,25 @@
   },
   "Ateliers & Saveurs": {
    "ok": true,
-   "count": 74,
+   "count": 72,
    "tab": "classes",
-   "last_count": 74,
+   "last_count": 72,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Les Affûtés": {
    "ok": true,
-   "count": 118,
+   "count": 120,
    "tab": "classes",
-   "last_count": 118,
+   "last_count": 120,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Petite Révolution": {
    "ok": true,
-   "count": 11,
+   "count": 10,
    "tab": "other",
-   "last_count": 11,
+   "last_count": 10,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -418,14 +418,14 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 98,
+   "zero_streak": 99,
    "zero_alerted": true
   },
   "Rave.ca": {
    "ok": true,
-   "count": 240,
+   "count": 241,
    "tab": "music",
-   "last_count": 240,
+   "last_count": 241,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 25,
+   "zero_streak": 26,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 34,
+   "zero_streak": 35,
    "zero_alerted": true
   },
   "La Récré": {
@@ -450,7 +450,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Union Française": {
@@ -458,7 +458,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 28,
+   "zero_streak": 29,
    "zero_alerted": true
   },
   "Trivia Nights": {
@@ -527,9 +527,9 @@
   },
   "Musées Montréal": {
    "ok": true,
-   "count": 51,
+   "count": 52,
    "tab": "museums",
-   "last_count": 51,
+   "last_count": 52,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 88,
+   "zero_streak": 89,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -599,9 +599,9 @@
   },
   "McGill Schulich": {
    "ok": true,
-   "count": 77,
+   "count": 78,
    "tab": "classical",
-   "last_count": 77,
+   "last_count": 78,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -615,19 +615,19 @@
   },
   "Cinéma Cinéma": {
    "ok": true,
-   "count": 403,
+   "count": 407,
    "tab": "movies",
-   "last_count": 403,
+   "last_count": 407,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Cinéma Moderne": {
    "ok": false,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://cinemamoderne.com/horaire/",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://cinemamoderne.com/horaire/2027/01",
    "tab": "movies",
    "kept": 19,
    "last_count": 36,
-   "fail_streak": 7
+   "fail_streak": 8
   },
   "Cinémathèque québécoise": {
    "ok": true,
@@ -705,7 +705,7 @@
   },
   {
    "source": "Théâtre Jean-Duceppe",
-   "title": "[Sold out] Janette @ 19h30",
+   "title": "Janette @ 19h30",
    "start": "2026-12-15T19:30:00-05:00",
    "url": "https://www.rave.ca/en/event/57922/",
    "end": null,
@@ -844,7 +844,7 @@
   },
   {
    "source": "Théâtre Jean-Duceppe",
-   "title": "[Sold out] Janette @ 19h30",
+   "title": "Janette @ 19h30",
    "start": "2026-12-16T19:30:00-05:00",
    "url": "https://www.rave.ca/en/event/57924/",
    "end": null,
@@ -1270,50 +1270,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Christmas Smackdown",
-   "start": "2026-12-17T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-18-christmas-smackdown",
-   "end": null,
-   "location": "La Sotterenea",
-   "kind": "",
-   "free": false,
-   "price": "$13",
-   "price_lo": 13.0,
-   "genres": [
-    "Holiday Season"
-   ],
-   "image": "img/44663a5c1f9ddaca.webp",
-   "lat": 45.52177,
-   "lng": -73.59049,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "5714b6c8fad2c34d7f79",
-   "added": "2026-11-30"
-  },
-  {
-   "source": "Casa del Popolo",
-   "title": "Hayley Bleho + Paradise Sprites + A Few Lights Away",
-   "start": "2026-12-17T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2026-12-18-x-hayley-bleho-steora-formally-paradise-sprites",
-   "end": null,
-   "location": "P'tit Ours",
-   "kind": "",
-   "free": false,
-   "price": "$6",
-   "price_lo": 6.44,
-   "genres": [],
-   "image": "img/7f26124d8de55a2f.webp",
-   "lat": 45.52264,
-   "lng": -73.6027,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "c02d7b071757167e28d9",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Ramures (et Lézart) : Lancement de Single",
    "start": "2026-12-17T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2026-12-18-ramures-et-lezart-lancement-de-single",
@@ -1353,6 +1309,50 @@
    "tab": "music",
    "id": "1a1a924c4e4659ac73e3",
    "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Hayley Bleho + Paradise Sprites + A Few Lights Away",
+   "start": "2026-12-17T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-18-x-hayley-bleho-steora-formally-paradise-sprites",
+   "end": null,
+   "location": "P'tit Ours",
+   "kind": "",
+   "free": false,
+   "price": "$6",
+   "price_lo": 6.44,
+   "genres": [],
+   "image": "img/7f26124d8de55a2f.webp",
+   "lat": 45.52264,
+   "lng": -73.6027,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "c02d7b071757167e28d9",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Christmas Smackdown",
+   "start": "2026-12-17T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2026-12-18-christmas-smackdown",
+   "end": null,
+   "location": "La Sotterenea",
+   "kind": "",
+   "free": false,
+   "price": "$13",
+   "price_lo": 13.0,
+   "genres": [
+    "Holiday Season"
+   ],
+   "image": "img/44663a5c1f9ddaca.webp",
+   "lat": 45.52177,
+   "lng": -73.59049,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "5714b6c8fad2c34d7f79",
+   "added": "2026-11-30"
   },
   {
    "source": "Vino Disco",
@@ -2787,6 +2787,30 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Le Belmont",
+   "title": "PERREO PAL PUEBLO",
+   "start": "2026-12-19T22:00:00-05:00",
+   "url": "https://www.lebelmont.ca/evenements",
+   "end": "2026-12-20T03:00:00-05:00",
+   "location": "Le Belmont",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Pop & Throwback",
+    "Dance"
+   ],
+   "image": "",
+   "lat": 45.52013,
+   "lng": -73.58602,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "music",
+   "id": "88bce382edbc0a0e2ebd",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Blue Room",
    "title": "Basement Station & Room Service",
    "start": "2026-12-19T22:00:00-05:00",
@@ -2996,7 +3020,7 @@
   },
   {
    "source": "Bar Datcha",
-   "title": "Datcha NONSTOP Piano Bisengo: San Farafina & Pierre Kwenders, Dez",
+   "title": "Datcha NONSTOP Jelly: San Farafina, BADJUDA, MLLE CEE, Dez",
    "start": "2026-12-19T23:00:00-05:00",
    "url": "https://ra.co/events/2591884",
    "end": "2026-12-20T06:00:00-05:00",
@@ -3006,9 +3030,12 @@
    "price": "$10–15",
    "price_lo": 10.0,
    "genres": [
-    "Classical & Choral"
+    "House",
+    "Bass & DnB",
+    "Afro & Latin",
+    "Electronic"
    ],
-   "image": "img/8bac70c7d00e75f4.webp",
+   "image": "img/0ba721836be65223.webp",
    "lat": 45.52188,
    "lng": -73.59365,
    "hood": "Mile End",
@@ -4694,79 +4721,6 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Rave.ca",
-   "title": "Le Petit Prince D’Antoine De Saint-Exupéry @ 15h",
-   "start": "2026-12-28",
-   "url": "https://www.rave.ca/en/event/57982/",
-   "end": null,
-   "location": "",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "96341febd2dab04f433f",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Salle Wilfrid-Pelletier",
-   "title": "The Nutcracker @ 14h",
-   "start": "2026-12-28",
-   "url": "https://www.rave.ca/en/event/57980/",
-   "end": null,
-   "location": "Salle Wilfrid-Pelletier",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50829,
-   "lng": -73.56636,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "2df699124b7e2302286a",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Théâtre Jean-Duceppe",
-   "title": "Nicolas Noël | Entre Deux Mondes @ 15h",
-   "start": "2026-12-28",
-   "url": "https://www.rave.ca/en/event/57981/",
-   "end": null,
-   "location": "Théâtre Jean-Duceppe",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music",
-    "Holiday Season"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "8935cb2575f2f132e771",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
    "source": "Ludger-Duvernay Theatre",
    "title": "Le Petit Prince D’Antoine De Saint-Exupéry @ 11h",
    "start": "2026-12-28T11:00:00-05:00",
@@ -4789,6 +4743,82 @@
    "tab": "music",
    "id": "f292834adab2697f0025",
    "about": "Faithful to Antoine de Saint-Exupéry’s masterpiece, Le Petit Prince (The Little Prince) comes to life in a poetic and visually striking staging that blends theatre, visual arts and augmented magic.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Salle Wilfrid-Pelletier",
+   "title": "The Nutcracker @ 14h",
+   "start": "2026-12-28T14:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57980/",
+   "end": null,
+   "location": "Salle Wilfrid-Pelletier, 175, rue Sainte-Catherine Ouest",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50829,
+   "lng": -73.56636,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "3569a5453347bfc22206",
+   "about": "Choreographed by Fernand Nault to Pyotr Tchaikovsky’s sumptuous score and inspired by E. T. A. Hoffmann’s tale, The Nutcracker has, over the decades, grown from a ballet into an enduring family holiday tradition. Its staging exudes timeless poetry and a warmth we are always delighted to rediscover, year after year.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Rave.ca",
+   "title": "Le Petit Prince D’Antoine De Saint-Exupéry @ 15h",
+   "start": "2026-12-28T15:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57982/",
+   "end": null,
+   "location": "Ludger-Duvernay Theatre, 1182 Saint-Laurent Boulevard",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50912,
+   "lng": -73.56253,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "483c87620fb6844df7d3",
+   "about": "Faithful to Antoine de Saint-Exupéry’s masterpiece, Le Petit Prince (The Little Prince) comes to life in a poetic and visually striking staging that blends theatre, visual arts and augmented magic.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Théâtre Jean-Duceppe",
+   "title": "Nicolas Noël | Entre Deux Mondes @ 15h",
+   "start": "2026-12-28T15:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57981/",
+   "end": null,
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music",
+    "Holiday Season"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "1adea784213cc837463f",
+   "about": "Father Nicolas Noël invites you to experience a brand-new festive musical show alongside his loyal elves, Pamalin and Trémaline!\n\nBut the young elf, freshly graduated from Elf School, returns with a bold and surprising idea: to modernize Christmas! And she’s not doing things halfway:\n\nGoodbye reindeer and traditional gift delivery… hello delivery drones!",
    "added": "2026-12-15"
   },
   {
@@ -4815,63 +4845,12 @@
    "added": "2026-12-15"
   },
   {
-   "source": "Club Soda",
-   "title": "Tribute To Les Colocs | 18, (Entrée Garantie: Un Billet Payant) @ 20h",
-   "start": "2026-12-29",
-   "url": "https://www.rave.ca/en/event/57989/",
-   "end": null,
-   "location": "Club Soda",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Pop & Throwback"
-   ],
-   "image": "",
-   "lat": 45.50979,
-   "lng": -73.56333,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "809d223da5a1e7383024",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "L'Olympia",
-   "title": "Noël Des Autres @ 18h",
-   "start": "2026-12-29",
-   "url": "https://www.rave.ca/en/event/57986/",
-   "end": null,
-   "location": "L'Olympia",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music",
-    "Holiday Season"
-   ],
-   "image": "",
-   "lat": 45.51694,
-   "lng": -73.5569,
-   "hood": "Village",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "0d9bbd5d01d7a873b1d2",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
    "source": "Salle Wilfrid-Pelletier",
    "title": "The Nutcracker @ 14h",
-   "start": "2026-12-29",
+   "start": "2026-12-29T14:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57984/",
    "end": null,
-   "location": "Salle Wilfrid-Pelletier",
+   "location": "Salle Wilfrid-Pelletier, 175, rue Sainte-Catherine Ouest",
    "kind": "",
    "free": null,
    "price": "",
@@ -4884,19 +4863,42 @@
    "lng": -73.56636,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "6be320732b9dc84f6fb1",
-   "about": "concerts",
+   "id": "428b24c794038464f0b8",
+   "about": "Choreographed by Fernand Nault to Pyotr Tchaikovsky’s sumptuous score and inspired by E. T. A. Hoffmann’s tale, The Nutcracker has, over the decades, grown from a ballet into an enduring family holiday tradition. Its staging exudes timeless poetry and a warmth we are always delighted to rediscover, year after year.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "L'Olympia",
+   "title": "Noël Des Autres @ 18h",
+   "start": "2026-12-29T18:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57986/",
+   "end": null,
+   "location": "L'Olympia, 1004 St-Catherine Est T:",
+   "kind": "",
+   "free": false,
+   "price": "$42",
+   "price_lo": 41.5,
+   "genres": [
+    "Live Music",
+    "Holiday Season"
+   ],
+   "image": "",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "ab33242973f6c73c58e6",
+   "about": "Anas Hassouna & Oussama Fares\n\nspectacle: 18:00 | portes: 17:00\n\nÀ PARTIR DE : 41.50$CA\n\nolympiamontreal.com\n\nticketmaster.ca",
    "added": "2026-12-15"
   },
   {
    "source": "Théâtre Maisonneuve",
    "title": "HEREDIS, Un Spectacle Assassin's Creed @ 19h30",
-   "start": "2026-12-29",
+   "start": "2026-12-29T19:30:00-05:00",
    "url": "https://www.rave.ca/en/event/57987/",
    "end": null,
-   "location": "Théâtre Maisonneuve",
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
    "kind": "",
    "free": null,
    "price": "",
@@ -4909,10 +4911,35 @@
    "lng": -73.56584,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "a6f5ecca422fc6596a2c",
-   "about": "concerts",
+   "id": "e287164fcc59cc2ff6a2",
+   "about": "The 7 Fingers bring the iconic world of Assassin’s Creed to life. On stage, 17 performers deliver breathtaking acrobatics, parkour, choreographed combat, and extraordinary physical feats against a backdrop of spectacular environments.\n\nFor eight years, Naël has refused to believe that his father is gone forever. But when a mysterious letter resurfaces, hope is rekindled.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Club Soda",
+   "title": "Tribute To Les Colocs | 18, (Entrée Garantie: Un Billet Payant) @ 20h",
+   "start": "2026-12-29T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57989/",
+   "end": null,
+   "location": "Club Soda, 1225 Boulevard Saint-Laurent",
+   "kind": "",
+   "free": false,
+   "price": "$16–20",
+   "price_lo": 16.5,
+   "genres": [
+    "Pop & Throwback"
+   ],
+   "image": "",
+   "lat": 45.50979,
+   "lng": -73.56333,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "aca997be2de0f967bd76",
+   "about": "Opening act : P'tit Gros Bison\n\n-----\n\nTribute Club tickets are free up to the day of the show. Tickets may be purchased from 16,50$ to 20,07$ by phone, online via our website, or at our box office (our business hours here). Customers who have purchased a ticket are guaranteed admission to the show regardless of whether the concert is sold out.",
    "added": "2026-12-15"
   },
   {
@@ -4963,62 +4990,12 @@
    "added": "2026-11-26"
   },
   {
-   "source": "Club Soda",
-   "title": "La Veillée De L'avant-Veille @ 20h",
-   "start": "2026-12-30",
-   "url": "https://www.rave.ca/en/event/57994/",
-   "end": null,
-   "location": "Club Soda",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Experimental"
-   ],
-   "image": "",
-   "lat": 45.50979,
-   "lng": -73.56333,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "087c8553797ca011144b",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "MTELUS",
-   "title": "Mononc' Serge & Anonymus Et Groovy Aardvark @ 20h",
-   "start": "2026-12-30",
-   "url": "https://www.rave.ca/en/event/57995/",
-   "end": null,
-   "location": "MTELUS",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.51061,
-   "lng": -73.5634,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "d2cffb2aaebd6cd150c8",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
    "source": "Salle Wilfrid-Pelletier",
    "title": "The Nutcracker @ 14h",
-   "start": "2026-12-30",
+   "start": "2026-12-30T14:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57990/",
    "end": null,
-   "location": "Salle Wilfrid-Pelletier",
+   "location": "Salle Wilfrid-Pelletier, 175, rue Sainte-Catherine Ouest",
    "kind": "",
    "free": null,
    "price": "",
@@ -5031,35 +5008,10 @@
    "lng": -73.56636,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "6f734d90e1a0ba909964",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Théâtre Maisonneuve",
-   "title": "HEREDIS, Un Spectacle Assassin's Creed @ 19h30",
-   "start": "2026-12-30",
-   "url": "https://www.rave.ca/en/event/57992/",
-   "end": null,
-   "location": "Théâtre Maisonneuve",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "332459472687319b36e8",
-   "about": "concerts",
+   "id": "9af4db748a44effe6740",
+   "about": "Choreographed by Fernand Nault to Pyotr Tchaikovsky’s sumptuous score and inspired by E. T. A. Hoffmann’s tale, The Nutcracker has, over the decades, grown from a ballet into an enduring family holiday tradition. Its staging exudes timeless poetry and a warmth we are always delighted to rediscover, year after year.",
    "added": "2026-12-15"
   },
   {
@@ -5087,6 +5039,56 @@
    "added": ""
   },
   {
+   "source": "Théâtre Maisonneuve",
+   "title": "HEREDIS, Un Spectacle Assassin's Creed @ 19h30",
+   "start": "2026-12-30T19:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/57992/",
+   "end": null,
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "e897448e37be3ff4ff21",
+   "about": "The 7 Fingers bring the iconic world of Assassin’s Creed to life. On stage, 17 performers deliver breathtaking acrobatics, parkour, choreographed combat, and extraordinary physical feats against a backdrop of spectacular environments.\n\nFor eight years, Naël has refused to believe that his father is gone forever. But when a mysterious letter resurfaces, hope is rekindled.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "MTELUS",
+   "title": "Mononc' Serge & Anonymus Et Groovy Aardvark @ 20h",
+   "start": "2026-12-30T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57995/",
+   "end": null,
+   "location": "MTELUS, 59, rue Sainte-Catherine Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.51061,
+   "lng": -73.5634,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "cbee904602ce969cfbab",
+   "about": "Mononc' Serge & Anonymus et Groovy Aardvark\n\nWith: Rouge Pompier\n\nDoors: 2026-12-30 18:30:00\n\nevenko.ca\n\nticketmaster.ca",
+   "added": "2026-12-15"
+  },
+  {
    "source": "New City Gas",
    "title": "MADDIX",
    "start": "2026-12-30T21:00:00-05:00",
@@ -5107,58 +5109,6 @@
    "all_day": false,
    "tab": "music",
    "id": "5e14f082e609a2883a2b",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Club Soda",
-   "title": "Party Du Temps Des Fêtes Du 2pierrots 2026 @ 20h30",
-   "start": "2026-12-31",
-   "url": "https://www.rave.ca/en/event/57999/",
-   "end": null,
-   "location": "Club Soda",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music",
-    "Holiday Season",
-    "Markets & Fairs"
-   ],
-   "image": "",
-   "lat": 45.50979,
-   "lng": -73.56333,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "5d20d1d6aa8fc427ed59",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Théâtre Maisonneuve",
-   "title": "HEREDIS, Un Spectacle Assassin's Creed @ 14h",
-   "start": "2026-12-31",
-   "url": "https://www.rave.ca/en/event/57997/",
-   "end": null,
-   "location": "Théâtre Maisonneuve",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "79019b0b9f7c8f7f9863",
-   "about": "concerts",
    "added": "2026-12-15"
   },
   {
@@ -5188,6 +5138,31 @@
    "added": "2026-12-11"
   },
   {
+   "source": "Théâtre Maisonneuve",
+   "title": "HEREDIS, Un Spectacle Assassin's Creed @ 14h",
+   "start": "2026-12-31T14:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57997/",
+   "end": null,
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "d3311350422e4a683ff0",
+   "about": "The 7 Fingers bring the iconic world of Assassin’s Creed to life. On stage, 17 performers deliver breathtaking acrobatics, parkour, choreographed combat, and extraordinary physical feats against a backdrop of spectacular environments.\n\nFor eight years, Naël has refused to believe that his father is gone forever. But when a mysterious letter resurfaces, hope is rekindled.",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Vino Disco",
    "title": "Y2K'27 -> NYE LIKE IT'S 1999",
    "start": "2026-12-31T20:00:00-05:00",
@@ -5209,7 +5184,7 @@
    "all_day": false,
    "tab": "music",
    "id": "8d0c54e4d32dc73e1312",
-   "about": "THIS IS NOT A DRILL.\n\nVino Disco & Peer Pressure invite you to system crash into the New Year.\n\nMillennial club sounds by\n\nA-ROCK\n\nSHAYDAKISS\n\nHATCHMATIK\n\nKYLE KALMA\n\nANTI ANTI\n\n+ special guest LUNICE.\n\nHosted by DL JONES.\n\nExtended alcohol permit for extra firewall protection.\n\n8 PM to 6 AM.\n\nTickets 25$ with Day of door price at 30$ and 40$ after 3am\n\nTable reservations available.",
+   "about": "THIS IS NOT A DRILL.\n\nVino Disco & Peer Pressure invite you to system crash into the New Year.\n\nMillennial club sounds by\n\nA-ROCK\n\nSHAYDAKISS\n\nHATCHMATIK\n\nKYLE KALMA\n\nANTI ANTI\n\n+ special guest LUNICE.\n\nHosted by DL JONES.\n\nExtended alcohol permit for extra firewall protection.\n\n8 PM to 6 AM.\n\nTickets 25$ with Day of door price at 30$ and 40$ after 3am…",
    "added": "2026-12-10"
   },
   {
@@ -5236,6 +5211,58 @@
    "tab": "music",
    "id": "81aa87a72801bdeabc8d",
    "added": "2026-11-28"
+  },
+  {
+   "source": "Savoir Faire",
+   "title": "DSIGN TV New Year's Eve 2026-27 @ 20h",
+   "start": "2026-12-31T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/58800/",
+   "end": "2027-01-01T03:00:00-05:00",
+   "location": "Savoir Faire",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Holiday Season"
+   ],
+   "image": "",
+   "lat": 45.53427,
+   "lng": -73.6205,
+   "hood": "Villeray",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "2049b27b8d680b08e5b1",
+   "about": "DSIGN TV & Savoir Faire invite you to ring in 2027 with an eclectic celebration full of global sounds, old favourites and irresistible rhythms.\n\nStart the new year with a lively musical selection, pristine sound and a dance floor that won’t quit until the early hours.\n\nMusic by DSIGN, Roozy & Nino…",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Club Soda",
+   "title": "Party Du Temps Des Fêtes Du 2pierrots 2026 @ 20h30",
+   "start": "2026-12-31T20:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/57999/",
+   "end": null,
+   "location": "Club Soda, 1225 Boulevard Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music",
+    "Holiday Season",
+    "Markets & Fairs"
+   ],
+   "image": "",
+   "lat": 45.50979,
+   "lng": -73.56333,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "3c164ef0587488a7526f",
+   "about": "bio's only available in french.\n\nUn spectacle festif, rassembleur et débordant d'énergie pour célébrer le temps des fêtes et la nouvelle année!\n\n4 heures à chanter, danser et faire le party dans l'ambiance légendaire du 2 Pierrots.\n\nParce qu'ici, on n'assiste pas à la tradition : on en fait partie!\n\n-----…",
+   "added": "2026-12-15"
   },
   {
    "source": "Club Balattou",
@@ -5424,6 +5451,30 @@
    "tab": "music",
    "id": "a698113a6b213b5c229e",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Le Belmont",
+   "title": "NYE 27 NOCHE DE CASINO",
+   "start": "2026-12-31T22:00:00-05:00",
+   "url": "https://www.lebelmont.ca/evenements",
+   "end": "2027-01-01T06:00:00-05:00",
+   "location": "Le Belmont",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Pop & Throwback",
+    "Dance"
+   ],
+   "image": "",
+   "lat": 45.52013,
+   "lng": -73.58602,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "music",
+   "id": "17958c69ed37ad819f72",
+   "added": "2026-12-15"
   },
   {
    "source": "Newspeak",
@@ -5853,10 +5904,10 @@
   {
    "source": "Salle Wilfrid-Pelletier",
    "title": "Robert En CharleboisScope 2 @ 20h",
-   "start": "2027-01-02",
+   "start": "2027-01-02T20:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58002/",
    "end": null,
-   "location": "Salle Wilfrid-Pelletier",
+   "location": "Salle Wilfrid-Pelletier, 175, rue Sainte-Catherine Ouest",
    "kind": "",
    "free": null,
    "price": "",
@@ -5869,10 +5920,10 @@
    "lng": -73.56636,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "36e4a654d8796475ed37",
-   "about": "concerts",
+   "id": "7a9bb9545b729b605373",
+   "about": "A brand-new show, twelve musicians on stage, a completely original visual design projected on a giant screen, and a new selection of his greatest hits.\n\nCAD 80.50–209.85\n\nplacedesarts.com\n\nam.ticketmaster.com",
    "added": "2026-12-15"
   },
   {
@@ -5925,10 +5976,10 @@
   {
    "source": "Salle Wilfrid-Pelletier",
    "title": "Robert En CharleboisScope 2 @ 20h",
-   "start": "2027-01-03",
+   "start": "2027-01-03T20:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58003/",
    "end": null,
-   "location": "Salle Wilfrid-Pelletier",
+   "location": "Salle Wilfrid-Pelletier, 175, rue Sainte-Catherine Ouest",
    "kind": "",
    "free": null,
    "price": "",
@@ -5941,10 +5992,10 @@
    "lng": -73.56636,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "ce5cc41b4994d163f034",
-   "about": "concerts",
+   "id": "091d71e5d17d7b6a9142",
+   "about": "A brand-new show, twelve musicians on stage, a completely original visual design projected on a giant screen, and a new selection of his greatest hits.\n\nCAD 80.50–209.85\n\nplacedesarts.com\n\nam.ticketmaster.com",
    "added": "2026-12-15"
   },
   {
@@ -6040,31 +6091,6 @@
    "added": ""
   },
   {
-   "source": "Théâtre Maisonneuve",
-   "title": "[Sold out] Louis-José Houde | Et Jusqu’à La Fin La Beauté. @ 20h",
-   "start": "2027-01-06",
-   "url": "https://www.rave.ca/en/event/58005/",
-   "end": null,
-   "location": "Théâtre Maisonneuve",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "0b63f162562f4bef9889",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
    "source": "Turbo Haüs",
    "title": "Soirée \"Open Jam avec Growve\"",
    "start": "2027-01-06T20:00:00-05:00",
@@ -6089,6 +6115,31 @@
    "added": "2026-11-28"
   },
   {
+   "source": "Théâtre Maisonneuve",
+   "title": "[Sold out] Louis-José Houde | Et Jusqu’à La Fin La Beauté. @ 20h",
+   "start": "2027-01-06T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/58005/",
+   "end": null,
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "fb43515ff973d1c4f3f7",
+   "about": "CAD 59.45\n\nplacedesarts.com\n\nam.ticketmaster.com",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Dumb Chamber + Languid Splendour + Event Cloak + Widdershins",
    "start": "2027-01-06T20:30:00-05:00",
@@ -6108,31 +6159,6 @@
    "tab": "music",
    "id": "ffe4e22d2041d102ffd1",
    "added": "2026-12-10"
-  },
-  {
-   "source": "Théâtre Maisonneuve",
-   "title": "[Sold out] Louis-José Houde | Et Jusqu’à La Fin La Beauté. @ 20h",
-   "start": "2027-01-07",
-   "url": "https://www.rave.ca/en/event/58008/",
-   "end": null,
-   "location": "Théâtre Maisonneuve",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "65a87f479d0aeeaa57bf",
-   "about": "concerts",
-   "added": "2026-12-15"
   },
   {
    "source": "Café La Ligne Verte",
@@ -6158,6 +6184,31 @@
    "id": "de6616b69a9355161bed",
    "about": "infos & poster tba!!",
    "added": "2026-12-08"
+  },
+  {
+   "source": "Théâtre Maisonneuve",
+   "title": "[Sold out] Louis-José Houde | Et Jusqu’à La Fin La Beauté. @ 20h",
+   "start": "2027-01-07T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/58008/",
+   "end": null,
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "9a63996d9dfc8465a186",
+   "about": "CAD 59.45\n\nplacedesarts.com\n\nam.ticketmaster.com",
+   "added": "2026-12-15"
   },
   {
    "source": "Casa del Popolo",
@@ -6227,56 +6278,6 @@
    "added": "2026-12-02"
   },
   {
-   "source": "Petit Campus",
-   "title": "Vengeful, Obsolete Mankind, Zero State @ 21h",
-   "start": "2027-01-08",
-   "url": "https://www.rave.ca/en/event/58011/",
-   "end": null,
-   "location": "Petit Campus",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.51455,
-   "lng": -73.57219,
-   "hood": "Plateau",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "074245d93ded8abd91f2",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Théâtre Maisonneuve",
-   "title": "Mehdi Bousaidan | Le Garçon Et La Fenêtre @ 20h",
-   "start": "2027-01-08",
-   "url": "https://www.rave.ca/en/event/58010/",
-   "end": null,
-   "location": "Théâtre Maisonneuve",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "4e0adb198f2719749718",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
    "source": "Café La Ligne Verte",
    "title": "Dulf Benefit: Power Drop, D.T., Back To Die, Migracion Animal @ 19h",
    "start": "2027-01-08T19:00:00-05:00",
@@ -6302,31 +6303,6 @@
    "added": "2026-12-09"
   },
   {
-   "source": "Turbo Haüs",
-   "title": "Martlet Jovian Storms De Mal En Pire @ Turbo Haüs @ 19h30",
-   "start": "2027-01-08T19:30:00-05:00",
-   "url": "https://www.rave.ca/en/event/57665/",
-   "end": null,
-   "location": "Turbo Haüs, 2040 Saint Denis St",
-   "kind": "",
-   "free": false,
-   "price": "$20",
-   "price_lo": 20.0,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.51605,
-   "lng": -73.56592,
-   "hood": "Quartier Latin",
-   "via": "Rave.ca",
-   "all_day": false,
-   "tab": "music",
-   "id": "2f7ffd03ad445a58e157",
-   "about": "Martlet (Post-Metal, Montréal)\n\nmartlet.bandcamp.com\n\nJovian Storms (Post-Metal, Montréal)\n\njovianstorms.bandcamp.com\n\njovianstorms.bandcamp.com\n\nDe Mal En Pire (Post-Metal, Sherbrooke)\n\ndemalenpire.bandcamp.com\n\ndemalenpire.bandcamp.com\n\nPortes : 19h30\n\nShow : 20h\n\n20$",
-   "added": "2026-12-09"
-  },
-  {
    "source": "Casa del Popolo",
    "title": "Bones In The Sand, CHÜZO, Violence City",
    "start": "2027-01-08T20:00:00-05:00",
@@ -6346,6 +6322,55 @@
    "tab": "music",
    "id": "e18e79898afb832a051d",
    "added": "2026-12-01"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "MARTLET + JOVIAN STORMS + DE MAL EN PIRE",
+   "start": "2027-01-08T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/8/martlet--jovian-storms--de-mal-en-pire",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/694fc1dec1b17366.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "d35ed8ffe81d4d64e293",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Théâtre Maisonneuve",
+   "title": "Mehdi Bousaidan | Le Garçon Et La Fenêtre @ 20h",
+   "start": "2027-01-08T20:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/58010/",
+   "end": null,
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "33c8ea9b904e4250bcb6",
+   "about": "A window onto the intimate. In his brand-new show, Mehdi Bousaidan reveals himself like never before.",
+   "added": "2026-12-15"
   },
   {
    "source": "Le Belmont",
@@ -6370,6 +6395,31 @@
    "tab": "music",
    "id": "0558e78232e5f00e1732",
    "added": ""
+  },
+  {
+   "source": "Petit Campus",
+   "title": "Vengeful, Obsolete Mankind, Zero State @ 21h",
+   "start": "2027-01-08T21:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/58011/",
+   "end": null,
+   "location": "Petit Campus",
+   "kind": "",
+   "free": false,
+   "price": "$20–25",
+   "price_lo": 20.0,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.51455,
+   "lng": -73.57219,
+   "hood": "Plateau",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "df62180470a0ccbf1502",
+   "about": "Doors: 2027-01-08 20:00:00\n\nBillets: 20$ * · À la porte: 25$ *\n\nspectacles.cafecampus.com\n\nlepointdevente.com\n\nMusic:\n\nRoom 1:\n\nVengeful",
+   "added": "2026-12-15"
   },
   {
    "source": "Entrepôts Dominion",
@@ -6397,10 +6447,10 @@
   {
    "source": "Cinquième Salle",
    "title": "Architectures De La Joie @ 19h",
-   "start": "2027-01-09",
+   "start": "2027-01-09T19:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58012/",
    "end": null,
-   "location": "Cinquième Salle",
+   "location": "Cinquième Salle, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -6413,95 +6463,19 @@
    "lng": -73.56608,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "4ad73e3bdf6c461edb1c",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "L'Olympia",
-   "title": "Joe Kenga * Report Du 6 Sept. 2026 @ 19h30",
-   "start": "2027-01-09",
-   "url": "https://www.rave.ca/en/event/58014/",
-   "end": null,
-   "location": "L'Olympia",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.51694,
-   "lng": -73.5569,
-   "hood": "Village",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "ffffa12018e5b5a90a47",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Le Red Room",
-   "title": "Unison Vol.4 @ 22h",
-   "start": "2027-01-09",
-   "url": "https://www.rave.ca/en/event/58260/",
-   "end": null,
-   "location": "Le Red Room",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Techno",
-    "Electronic"
-   ],
-   "image": "",
-   "lat": 45.51632,
-   "lng": -73.56588,
-   "hood": "Quartier Latin",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "deb2bee3347f3c0aaf55",
-   "about": "clubs",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Maison Symphonique de Montréal",
-   "title": "Urbania : Aux Rythmes De Montréal @ 19h30",
-   "start": "2027-01-09",
-   "url": "https://www.rave.ca/en/event/58015/",
-   "end": null,
-   "location": "Maison Symphonique de Montréal",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50843,
-   "lng": -73.56732,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "25189ac0799fa630dd71",
-   "about": "concerts",
+   "id": "9e923a981996c078a238",
+   "about": "In a world where it is becoming increasingly difficult to allow ourselves to be filled with wonder, this correspondence between Anaïs Barbeau-Lavalette and Steve Gagnon delves into a quest for joy.\n\nCAD 50.01\n\nplacedesarts.com\n\nam.ticketmaster.com",
    "added": "2026-12-15"
   },
   {
    "source": "Théâtre Maisonneuve",
    "title": "Spring Festival Gala @ 19h",
-   "start": "2027-01-09",
+   "start": "2027-01-09T19:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58013/",
    "end": null,
-   "location": "Théâtre Maisonneuve",
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
    "kind": "",
    "free": null,
    "price": "",
@@ -6514,10 +6488,10 @@
    "lng": -73.56584,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "e6ea113076d6447ea080",
-   "about": "concerts",
+   "id": "e9f6d286ed78daab19de",
+   "about": "Presented by the Alliance of Chinese Associations of Quebec, the 2027 Spring Festival Gala invites the public to celebrate Chinese New Year through a vibrant and colourful performance showcasing the richness and beauty of Chinese cultural heritage.",
    "added": "2026-12-15"
   },
   {
@@ -6540,6 +6514,53 @@
    "tab": "music",
    "id": "b4f20a6185543fee2486",
    "added": "2026-12-10"
+  },
+  {
+   "source": "L'Olympia",
+   "title": "Joe Kenga * Report Du 6 Sept. 2026 @ 19h30",
+   "start": "2027-01-09T19:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/58014/",
+   "end": null,
+   "location": "L'Olympia, 1004 St-Catherine Est T:",
+   "kind": "",
+   "free": false,
+   "price": "$67",
+   "price_lo": 66.99,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "72f97b3356a74038bf52",
+   "about": "Renaissance II\n\nspectacle: 19:30 | portes: 18:30\n\nÀ PARTIR DE : 66.99$CA\n\nolympiamontreal.com\n\nticketmaster.ca",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Maison Symphonique de Montréal",
+   "title": "Urbania : Aux Rythmes De Montréal @ 19h30",
+   "start": "2027-01-09T19:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/58015/",
+   "end": null,
+   "location": "Maison Symphonique de Montréal",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50843,
+   "lng": -73.56732,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "074fa346a256cfe39d3c",
+   "about": "One city. A thousand influences. A unique concert featuring a surprise guest!\n\nMontreal vibrates, inspires, and unites… URBANIA invites you to experience all this energy where music becomes a reflection of the metropolis's soul.",
+   "added": "2026-12-15"
   },
   {
    "source": "Petit Ours",
@@ -6683,12 +6704,38 @@
    "added": ""
   },
   {
+   "source": "Le Red Room",
+   "title": "Unison Vol.4 @ 22h",
+   "start": "2027-01-09T22:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/58260/",
+   "end": "2027-01-10T03:00:00-05:00",
+   "location": "Le Red Room, 2037 Saint Denis St",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Techno",
+    "Electronic"
+   ],
+   "image": "",
+   "lat": 45.51632,
+   "lng": -73.56588,
+   "hood": "Quartier Latin",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "0aee98efb7fb267f99ba",
+   "about": "Starting the year in UNISON.\n\nFor its first gathering of 2027, Eklek Sound returns to REDROOM with the fourth edition of UNISON — a series bringing different musical identities together through a shared passion for electronic music and vinyl culture.\n\nThree emerging artists, three record collections, one dancefloor. An all-vinyl journey from house to techno.\n\nLINE-UP — VINYL ONLY\n\n22:00 – 00:00 | Paula…",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Cinquième Salle",
    "title": "Architectures De La Joie @ 15h",
-   "start": "2027-01-10",
+   "start": "2027-01-10T15:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58018/",
    "end": null,
-   "location": "Cinquième Salle",
+   "location": "Cinquième Salle, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -6701,10 +6748,10 @@
    "lng": -73.56608,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "ab9980e4d014cd02aac9",
-   "about": "concerts",
+   "id": "500aa6772baca473e938",
+   "about": "In a world where it is becoming increasingly difficult to allow ourselves to be filled with wonder, this correspondence between Anaïs Barbeau-Lavalette and Steve Gagnon delves into a quest for joy.\n\nCAD 50.01\n\nplacedesarts.com\n\nam.ticketmaster.com",
    "added": "2026-12-15"
   },
   {
@@ -6798,31 +6845,6 @@
    "added": "2026-11-28"
   },
   {
-   "source": "Théâtre Jean-Duceppe",
-   "title": "Un Tramway Nommé Désir @ 19h30",
-   "start": "2027-01-13",
-   "url": "https://www.rave.ca/en/event/58021/",
-   "end": null,
-   "location": "Théâtre Jean-Duceppe",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Live Music"
-   ],
-   "image": "",
-   "lat": 45.50832,
-   "lng": -73.56584,
-   "hood": "Quartier des spectacles",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "music",
-   "id": "cf01717ff64cc65118e0",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
    "source": "Casa del Popolo",
    "title": "Les soirées SONOTUBE (1 de 3)",
    "start": "2027-01-13T19:30:00-05:00",
@@ -6842,6 +6864,31 @@
    "tab": "music",
    "id": "db7fe4548dabbf686fcb",
    "added": "2026-12-01"
+  },
+  {
+   "source": "Théâtre Jean-Duceppe",
+   "title": "Un Tramway Nommé Désir @ 19h30",
+   "start": "2027-01-13T19:30:00-05:00",
+   "url": "https://www.rave.ca/en/event/58021/",
+   "end": null,
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "eeffe2a6ce932c84d403",
+   "about": "Blanche arrives at the apartment of her younger sister Stella like a shipwreck survivor clinging to a lifeboat: with what remains of her will and at risk of capsizing everything. Stella lives with Stanley in a 300-square-foot apartment; their love is all-consuming, volatile, toxic.",
+   "added": "2026-12-15"
   },
   {
    "source": "Casa del Popolo",
@@ -6891,46 +6938,46 @@
   {
    "source": "Breakglass Studio",
    "title": "BREAKGLASS 20: Opening Cocktail & Chill Room V2 By Ziryab @ 19h",
-   "start": "2027-01-14",
+   "start": "2027-01-14T19:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58249/",
-   "end": null,
-   "location": "Breakglass Studio",
+   "end": "2027-01-15T00:00:00-05:00",
+   "location": "Breakglass Studio, 7250 Rue Clark",
    "kind": "",
    "free": null,
    "price": "",
    "price_lo": null,
    "genres": [],
    "image": "",
+   "lat": 45.53444,
+   "lng": -73.62024,
+   "hood": "Villeray",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "9ed5218025b623c04934",
-   "about": "other",
+   "id": "444fa99769ee8538b7a4",
+   "about": "BREAKGLASS 20\n\nDERNIÈRE SAISON / FINAL SEASON\n\nPour marquer l’ouverture officielle de BREAKGLASS 20, nous vous invitons à un cocktail et au lancement de Chill Room V2, une installation immersive sonore et lumineuse de Ziryab, présentée dans l’espace Take A Break tout au long du festival.\n\nUne soirée pour célébrer vingt ans de création, retrouver notre communauté et inaugurer notre dernière saison sur la rue Clark.",
    "added": "2026-12-15"
   },
   {
    "source": "L'Olympia",
    "title": "Atsuko Okatsuka @ 19h",
-   "start": "2027-01-14",
+   "start": "2027-01-14T19:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58022/",
    "end": null,
-   "location": "L'Olympia",
+   "location": "L'Olympia, 1004 St-Catherine Est T:",
    "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
+   "free": false,
+   "price": "$51",
+   "price_lo": 51.0,
    "genres": [
     "Live Music"
    ],
    "image": "",
-   "lat": 45.51694,
-   "lng": -73.5569,
-   "hood": "Village",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "music",
-   "id": "0572891df51090e44703",
-   "about": "concerts",
+   "id": "3e00769e74def4d50049",
+   "about": "The Big Bowl Tour\n\nspectacle: 19:00 | portes: 18:00\n\nÀ PARTIR DE : 51.00$CA\n\nolympiamontreal.com\n\nticketmaster.ca",
    "added": "2026-12-15"
   },
   {
@@ -7255,6 +7302,27 @@
    "added": "2026-11-28"
   },
   {
+   "source": "Casa del Popolo",
+   "title": "Pilot’s Sudden Death + Devon Gillingham",
+   "start": "2027-01-20T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-01-21-pilot-s-sudden-death-devon-gillingham",
+   "end": null,
+   "location": "P'tit Ours",
+   "kind": "",
+   "free": false,
+   "price": "$11",
+   "price_lo": 10.66,
+   "genres": [],
+   "image": "img/4f846153b150056e.webp",
+   "lat": 45.52264,
+   "lng": -73.6027,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "eeeba732a8338e8d3fb1",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Turbo Haüs",
    "title": "Soirée \"Open Jam avec Growve\"",
    "start": "2027-01-20T20:00:00-05:00",
@@ -7306,7 +7374,7 @@
    "source": "Turbo Haüs",
    "title": "Cigarette After School + D.R.A.G.U.E + The Escape + Mim Al",
    "start": "2027-01-21T20:00:00-05:00",
-   "url": "https://turbohaus.ca/calendrier/2027/1/21/-drague--cigarette-after-school--taylor-mccluskey--the-escape",
+   "url": "https://turbohaus.ca/calendrier/2027/1/21/cigarette-after-school--drague--the-escape--mim-al",
    "end": null,
    "location": "Turbo Haüs",
    "kind": "",
@@ -7317,14 +7385,14 @@
     "Punk & Hardcore",
     "Rock & Indie"
    ],
-   "image": "img/99bb39bf0cf4fd6c.webp",
+   "image": "img/a1cacd540a76a0fe.webp",
    "lat": 45.51605,
    "lng": -73.56592,
    "hood": "Quartier Latin",
    "all_day": false,
    "tab": "music",
-   "id": "77b2abfa5778c9aca2f9",
-   "added": "2026-12-11"
+   "id": "407ed299e456d84fce0d",
+   "added": "2026-12-15"
   },
   {
    "source": "Igloofest",
@@ -7394,6 +7462,30 @@
    "tab": "music",
    "id": "8c85558f3b02fb04981b",
    "added": ""
+  },
+  {
+   "source": "SAT",
+   "title": "Club SAT x Bijou — Moopie • Lis Dalton b2b Sako",
+   "start": "2027-01-22T22:00:00-05:00",
+   "url": "https://sat.qc.ca/en/events/club-sat-x-bijou-moopie-2027",
+   "end": null,
+   "location": "SAT",
+   "kind": "",
+   "free": false,
+   "price": "$16–29",
+   "price_lo": 15.99,
+   "genres": [
+    "Electronic",
+    "Art & Workshops"
+   ],
+   "image": "",
+   "lat": 45.50966,
+   "lng": -73.56258,
+   "hood": "Quartier des spectacles",
+   "all_day": false,
+   "tab": "music",
+   "id": "766c4484751d95da6568",
+   "added": "2026-12-15"
   },
   {
    "source": "New City Gas",
@@ -7744,27 +7836,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Hayden + Invité(e)s",
-   "start": "2027-01-28T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2027-01-29-hayden-invite-e-s",
-   "end": null,
-   "location": "La Sala Rossa",
-   "kind": "",
-   "free": false,
-   "price": "$35",
-   "price_lo": 34.79,
-   "genres": [],
-   "image": "img/a59e12cc756fcce8.webp",
-   "lat": 45.52177,
-   "lng": -73.59049,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "1ba5c52e3d1b269a8d99",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Woody à la Casa Del Popolo",
    "start": "2027-01-28T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2027-01-29-woody-a-la-casa-del-popolo",
@@ -7782,6 +7853,27 @@
    "all_day": false,
    "tab": "music",
    "id": "f5e827d5e9d0660905c4",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Hayden + Invité(e)s",
+   "start": "2027-01-28T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-01-29-hayden-invite-e-s",
+   "end": null,
+   "location": "La Sala Rossa",
+   "kind": "",
+   "free": false,
+   "price": "$35",
+   "price_lo": 34.79,
+   "genres": [],
+   "image": "img/a59e12cc756fcce8.webp",
+   "lat": 45.52177,
+   "lng": -73.59049,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "1ba5c52e3d1b269a8d99",
    "added": ""
   },
   {
@@ -7833,27 +7925,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Proleter w/ Special Guests",
-   "start": "2027-01-29T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2027-01-30-proleter-w-special-guests",
-   "end": null,
-   "location": "La Sala Rossa",
-   "kind": "",
-   "free": false,
-   "price": "$22",
-   "price_lo": 21.74,
-   "genres": [],
-   "image": "img/da9125984b02d1b8.webp",
-   "lat": 45.52177,
-   "lng": -73.59049,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "4ea5949212ffc3a1bf17",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Bog Wench + Kingdom of Birds + The Shoppe",
    "start": "2027-01-29T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2027-01-30-bog-wench-kingdom-of-birds-the-shoppe",
@@ -7872,6 +7943,27 @@
    "tab": "music",
    "id": "bdd3e7b5c0eb8152d159",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Proleter w/ Special Guests",
+   "start": "2027-01-29T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-01-30-proleter-w-special-guests",
+   "end": null,
+   "location": "La Sala Rossa",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 21.74,
+   "genres": [],
+   "image": "img/da9125984b02d1b8.webp",
+   "lat": 45.52177,
+   "lng": -73.59049,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "4ea5949212ffc3a1bf17",
+   "added": ""
   },
   {
    "source": "Newspeak",
@@ -8237,6 +8329,28 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Bar Le Ritz PDB",
+   "title": "LATE NIGHT THOUGHTS",
+   "start": "2027-02-04T20:00:00.179000-05:00",
+   "url": "https://www.barleritzpdb.com/vnements/late-night-thoughts-bar-le-ritz-pdb/20270204-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-zshek-ybc5-g4yd7",
+   "end": "2027-02-04T23:00:00.179000-05:00",
+   "location": "Bar Le Ritz PDB, 179 Rue Jean-Talon O",
+   "kind": "",
+   "free": false,
+   "price": "$32–37",
+   "price_lo": 31.84,
+   "genres": [],
+   "image": "img/687963c505f8fd5e.webp",
+   "lat": 45.53273,
+   "lng": -73.62036,
+   "hood": "Villeray",
+   "all_day": false,
+   "tab": "music",
+   "id": "d5b67f389c7778064d74",
+   "about": "Days Like These Tour Présenté par Greenland et evenko Portes: 7PM | Spectacle: 8PM | 18+",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Le Verre Bouteille",
    "title": "Marianne Beaulieu présente \"Are We There Yet ?\"",
    "start": "2027-02-04T21:00:00-05:00",
@@ -8555,6 +8669,27 @@
    "tab": "music",
    "id": "dabf13266b1c2777c9f6",
    "added": "2026-11-30"
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Satya - A Note To Myself",
+   "start": "2027-02-09T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-02-10-satya-a-note-to-myself",
+   "end": null,
+   "location": "Casa del Popolo",
+   "kind": "",
+   "free": false,
+   "price": "$11",
+   "price_lo": 10.66,
+   "genres": [],
+   "image": "img/b7873dd8dae052cf.webp",
+   "lat": 45.5218,
+   "lng": -73.59043,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "5f5539aaae2189347933",
+   "added": "2026-12-15"
   },
   {
    "source": "Casa del Popolo",
@@ -9356,6 +9491,27 @@
   },
   {
    "source": "Casa del Popolo",
+   "title": "mokina (+ friends) Jardim Celeste Album Launch",
+   "start": "2027-02-25T20:00:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-02-26-mokina-friends-jardim-celeste-album-launch",
+   "end": null,
+   "location": "P'tit Ours",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 22.0,
+   "genres": [],
+   "image": "img/d03b8e9852429665.webp",
+   "lat": 45.52264,
+   "lng": -73.6027,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "59565ba94bd39db53a6a",
+   "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
    "title": "Mile End Tantshoyz + Glenti: A Yiddish and Greek Dance Party",
    "start": "2027-02-25T20:00:00-05:00",
    "url": "https://casadelpopolo.com/en/events/2027-02-26-mile-end-tantshoyz-glenti-a-yiddish-and-greek-dance-party",
@@ -9377,27 +9533,6 @@
    "all_day": false,
    "tab": "music",
    "id": "55590aacf3911c3c883b",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
-   "title": "mokina (+ friends) Jardim Celeste Album Launch",
-   "start": "2027-02-25T20:00:00-05:00",
-   "url": "https://casadelpopolo.com/en/events/2027-02-26-mokina-friends-jardim-celeste-album-launch",
-   "end": null,
-   "location": "P'tit Ours",
-   "kind": "",
-   "free": false,
-   "price": "$22",
-   "price_lo": 22.0,
-   "genres": [],
-   "image": "img/d03b8e9852429665.webp",
-   "lat": 45.52264,
-   "lng": -73.6027,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "59565ba94bd39db53a6a",
    "added": ""
   },
   {
@@ -9484,7 +9619,7 @@
    "genres": [
     "Electronic"
    ],
-   "image": "img/3312d2f5977fa07c.webp",
+   "image": "img/689503899cdd5a7a.webp",
    "lat": 45.49513,
    "lng": -73.55752,
    "hood": "Griffintown",
@@ -9892,6 +10027,27 @@
    "added": ""
   },
   {
+   "source": "Casa del Popolo",
+   "title": "Les soirées SONOTUBE (3 de 3)",
+   "start": "2027-03-10T19:30:00-05:00",
+   "url": "https://casadelpopolo.com/en/events/2027-03-11-les-soirees-sonotube-3-de-3",
+   "end": null,
+   "location": "P'tit Ours",
+   "kind": "",
+   "free": false,
+   "price": "$15",
+   "price_lo": 15.0,
+   "genres": [],
+   "image": "img/e54b3073907584c8.webp",
+   "lat": 45.52264,
+   "lng": -73.6027,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "339b16d4386e2696d36b",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Bar Le Ritz PDB",
    "title": "WAY DYNAMIC",
    "start": "2027-03-10T20:00:00.179000-05:00",
@@ -9912,7 +10068,7 @@
    "all_day": false,
    "tab": "music",
    "id": "d5bf6fee597390db8ee6",
-   "about": "Présenté par Blue Skies Turn Black Avec: Invité(e)s Portes: 7PM | Spectacle: 8PM |18+",
+   "about": "Présenté par Blue Skies Turn Black Avec: STAR MOLES Portes: 7PM | Spectacle: 8PM |18+",
    "added": ""
   },
   {
@@ -10183,27 +10339,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1",
-   "start": "2027-03-17T20:00:00-04:00",
-   "url": "https://casadelpopolo.com/en/events/2027-03-18-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1",
-   "end": null,
-   "location": "Casa del Popolo",
-   "kind": "",
-   "free": false,
-   "price": "$22",
-   "price_lo": 21.74,
-   "genres": [],
-   "image": "img/cc9273c860d12327.webp",
-   "lat": 45.5218,
-   "lng": -73.59043,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "2bcc04f093f4b8219100",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Jon & Roy w/ Special Guests",
    "start": "2027-03-17T20:00:00-04:00",
    "url": "https://casadelpopolo.com/en/events/2027-03-18-jon-roy-w-special-guests",
@@ -10222,6 +10357,27 @@
    "tab": "music",
    "id": "9aa939946f150e088872",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1",
+   "start": "2027-03-17T20:00:00-04:00",
+   "url": "https://casadelpopolo.com/en/events/2027-03-18-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1",
+   "end": null,
+   "location": "Casa del Popolo",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 21.74,
+   "genres": [],
+   "image": "img/cc9273c860d12327.webp",
+   "lat": 45.5218,
+   "lng": -73.59043,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "2bcc04f093f4b8219100",
+   "added": ""
   },
   {
    "source": "Le Verre Bouteille",
@@ -10268,27 +10424,6 @@
   },
   {
    "source": "Casa del Popolo",
-   "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #2",
-   "start": "2027-03-18T20:00:00-04:00",
-   "url": "https://casadelpopolo.com/en/events/2027-03-19-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-2",
-   "end": null,
-   "location": "Casa del Popolo",
-   "kind": "",
-   "free": false,
-   "price": "$22",
-   "price_lo": 21.74,
-   "genres": [],
-   "image": "img/5f152187d895812e.webp",
-   "lat": 45.5218,
-   "lng": -73.59043,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "d83970cec32c37f1f476",
-   "added": ""
-  },
-  {
-   "source": "Casa del Popolo",
    "title": "Seán Dagher",
    "start": "2027-03-18T20:00:00-04:00",
    "url": "https://casadelpopolo.com/en/events/2027-03-19-sean-dagher",
@@ -10307,6 +10442,27 @@
    "tab": "music",
    "id": "0a4d03b3541cad46a38d",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #2",
+   "start": "2027-03-18T20:00:00-04:00",
+   "url": "https://casadelpopolo.com/en/events/2027-03-19-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-2",
+   "end": null,
+   "location": "Casa del Popolo",
+   "kind": "",
+   "free": false,
+   "price": "$22",
+   "price_lo": 21.74,
+   "genres": [],
+   "image": "img/5f152187d895812e.webp",
+   "lat": 45.5218,
+   "lng": -73.59043,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "d83970cec32c37f1f476",
+   "added": ""
   },
   {
    "source": "Le Verre Bouteille",
@@ -10375,6 +10531,27 @@
    "id": "654782acbc42a0844534",
    "about": "Présenté par Blue Skies Turn Black Avec: TANNER YORK Portes: 7PM | Spectacle: 8PM | Tous âges",
    "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Gene Loves Jezebel with Special Guests",
+   "start": "2027-03-19T20:00:00-04:00",
+   "url": "https://casadelpopolo.com/en/events/2027-03-20-gene-loves-jezebel-with-special-guests",
+   "end": null,
+   "location": "La Sala Rossa",
+   "kind": "",
+   "free": false,
+   "price": "$28",
+   "price_lo": 27.55,
+   "genres": [],
+   "image": "img/2fc92d8fe07a0c1f.webp",
+   "lat": 45.52177,
+   "lng": -73.59049,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "ee5ab5298c1ad0dbf26f",
+   "added": "2026-12-15"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -10553,6 +10730,27 @@
    "tab": "music",
    "id": "ab8e33e8bc38964006bb",
    "added": ""
+  },
+  {
+   "source": "Casa del Popolo",
+   "title": "Skeete + Invité(e)s",
+   "start": "2027-03-24T20:00:00-04:00",
+   "url": "https://casadelpopolo.com/en/events/2027-03-25-skeete-invite-e-s",
+   "end": null,
+   "location": "La Sala Rossa",
+   "kind": "",
+   "free": false,
+   "price": "$26",
+   "price_lo": 26.09,
+   "genres": [],
+   "image": "img/ca5c571ceac20568.webp",
+   "lat": 45.52177,
+   "lng": -73.59049,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "79d8ff2cb41f11dd2ee2",
+   "added": "2026-12-15"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -10752,6 +10950,28 @@
    "tab": "music",
    "id": "bfade2ac26fb056eee26",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Théâtre Fairmount",
+   "title": "PETE & BAS",
+   "start": "2027-04-02T20:00:00.628000-04:00",
+   "url": "https://www.theatrefairmount.com/vnements/pete-bas-theatre-fairmount/20270402-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-83x22-54lx2-8r9s3-sg247-m38eb-l33a9-bsf96",
+   "end": "2027-04-02T23:00:00.628000-04:00",
+   "location": "Théâtre Fairmount, 5240 Av. du Parc",
+   "kind": "",
+   "free": false,
+   "price": "$48–53",
+   "price_lo": 47.63,
+   "genres": [],
+   "image": "img/e12b86c418362bec.webp",
+   "lat": 45.52048,
+   "lng": -73.59851,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "music",
+   "id": "bc01154ca0624947e0d9",
+   "about": "Présenté par OFF2 Live, A-Minor Presents et DFRNT Nights Avec: MAK 10 Portes: 6:30PM | Spectacle: 8PM | Tous âges",
+   "added": "2026-12-15"
   },
   {
    "source": "Casa del Popolo",
@@ -10990,7 +11210,7 @@
    "price": "$26",
    "price_lo": 26.09,
    "genres": [],
-   "image": "img/f2e7fb78da144a2c.webp",
+   "image": "img/28cd2593ed0a3b11.webp",
    "lat": 45.52177,
    "lng": -73.59049,
    "hood": "Mile End",
@@ -11515,48 +11735,29 @@
    "added": ""
   },
   {
-   "source": "Petite Révolution",
-   "title": "Queer DnD for Beginner",
-   "start": "2026-12-15T19:00:00-05:00",
-   "url": "https://www.eventbrite.ca/e/queer-dnd-for-beginner-tickets-2006341108264",
-   "end": "2026-12-15T19:00:00-05:00",
-   "location": "3817 R. Saint-Denis",
+   "source": "Salon Daomé",
+   "title": "Mathew Jonson (Live) + Vincent Lemieux",
+   "start": "2028-01-02T22:30:00-05:00",
+   "url": "https://ra.co/events/2610187",
+   "end": "2028-01-03T03:00:00-05:00",
+   "location": "Salon Daomé",
    "kind": "",
-   "free": false,
-   "price": "$12",
-   "price_lo": 12.23,
-   "genres": [],
-   "image": "img/46ce2b34bb11076a.webp",
-   "lat": 45.51955,
-   "lng": -73.57286,
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "House",
+    "Electronic"
+   ],
+   "image": "img/1576661383d7033f.webp",
+   "lat": 45.52007,
+   "lng": -73.58583,
    "hood": "Plateau",
    "all_day": false,
-   "tab": "other",
-   "id": "21a9afd5bd890589d0b5",
-   "about": "Venez vous faire des amis de la communaute queer et jouer a DnD!",
-   "added": "2026-12-09"
-  },
-  {
-   "source": "Petite Révolution",
-   "title": "Queer Board Game Night - Soirée Jeux de Société Queer",
-   "start": "2026-12-15T19:00:00-05:00",
-   "url": "https://www.eventbrite.ca/e/queer-board-game-night-soiree-jeux-de-societe-queer-tickets-2006343354984",
-   "end": "2026-12-15T19:00:00-05:00",
-   "location": "3817 R. Saint-Denis",
-   "kind": "",
-   "free": false,
-   "price": "$7",
-   "price_lo": 6.88,
-   "genres": [],
-   "image": "img/59af34b5952fccf8.webp",
-   "lat": 45.51955,
-   "lng": -73.57286,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "other",
-   "id": "59621ab43ffe79a8d5db",
-   "about": "Venez vous faire des amis queer ! Come make Queer friends!",
-   "added": "2026-12-09"
+   "tab": "music",
+   "id": "469d9fc89d7755f0d908",
+   "about": "MATHEW JONSON (LIVE)\n\nVINCENT LEMIEUX\n\nThe first Saturday of 2027 belongs to the machines.\n\nMathew Jonson made \"Marionette\" and \"Decompression\", two records that still stop a room cold. On January 2 he brings his live set to Salon Daomé. Drum machines, synths, real hands. What you hear that night happens once.",
+   "added": "2026-12-15"
   },
   {
    "source": "5 à Set",
@@ -11697,6 +11898,30 @@
   },
   {
    "source": "Petite Révolution",
+   "title": "Samedi Dansante - Saturday Dance Night!",
+   "start": "2026-12-19T19:00:00-05:00",
+   "url": "https://www.eventbrite.ca/e/samedi-dansante-saturday-dance-night-tickets-2006876779471",
+   "end": "2026-12-19T19:00:00-05:00",
+   "location": "3817 R. Saint-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$12",
+   "price_lo": 12.23,
+   "genres": [
+    "Dance"
+   ],
+   "image": "img/146489d848a6cefb.webp",
+   "lat": 45.51955,
+   "lng": -73.57286,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "other",
+   "id": "df720bd190856d783901",
+   "about": "Venez vous faire des amis et danser ce samedi soir! - Come out make a friend and Dance this Saturday Night!",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Petite Révolution",
    "title": "Conversation en Espagnol",
    "start": "2026-12-20T10:00:00-05:00",
    "url": "https://www.eventbrite.ca/e/conversation-en-espagnol-tickets-1978332196856",
@@ -11830,10 +12055,10 @@
   {
    "source": "Théâtre Jean-Duceppe",
    "title": "O Christmas Tea: A British Comedy @ 15h",
-   "start": "2026-12-29",
+   "start": "2026-12-29T15:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57985/",
    "end": null,
-   "location": "Théâtre Jean-Duceppe",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -11847,19 +12072,19 @@
    "lng": -73.56584,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "other",
-   "id": "29f96faf684fd6ed8a0a",
-   "about": "concerts",
+   "id": "ce3586e7038e5700edcc",
+   "about": "Fans of Monty Python, Mr. Bean, and Dr. Seuss… Grab your teacups!\n\nCombining British propriety with an unabashed love for the unexpected, London’s 3-time Impresario Award-winning duo James & Jamesy steep an outrageously funny and brilliantly inventive show reminiscent of classic British pantos.",
    "added": "2026-12-15"
   },
   {
    "source": "Rave.ca",
    "title": "O Christmas Tea: A British Comedy @ 19h30",
-   "start": "2026-12-29",
+   "start": "2026-12-29T19:30:00-05:00",
    "url": "https://www.rave.ca/en/event/57988/",
    "end": null,
-   "location": "",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -11869,20 +12094,23 @@
     "Holiday Season"
    ],
    "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "other",
-   "id": "3f33f2483118d1e7acd8",
-   "about": "concerts",
+   "id": "a6c25c72b365f7e38534",
+   "about": "Fans of Monty Python, Mr. Bean, and Dr. Seuss… Grab your teacups!\n\nCombining British propriety with an unabashed love for the unexpected, London’s 3-time Impresario Award-winning duo James & Jamesy steep an outrageously funny and brilliantly inventive show reminiscent of classic British pantos.",
    "added": "2026-12-15"
   },
   {
    "source": "Théâtre Jean-Duceppe",
    "title": "O Christmas Tea: A British Comedy @ 15h",
-   "start": "2026-12-30",
+   "start": "2026-12-30T15:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57991/",
    "end": null,
-   "location": "Théâtre Jean-Duceppe",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -11896,42 +12124,19 @@
    "lng": -73.56584,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "other",
-   "id": "b177842d7c7d32c0f0bf",
-   "about": "concerts",
+   "id": "292f87275e77f912bb35",
+   "about": "Fans of Monty Python, Mr. Bean, and Dr. Seuss… Grab your teacups!\n\nCombining British propriety with an unabashed love for the unexpected, London’s 3-time Impresario Award-winning duo James & Jamesy steep an outrageously funny and brilliantly inventive show reminiscent of classic British pantos.",
    "added": "2026-12-15"
   },
   {
    "source": "Rave.ca",
    "title": "O Christmas Tea: A British Comedy @ 19h30",
-   "start": "2026-12-30",
+   "start": "2026-12-30T19:30:00-05:00",
    "url": "https://www.rave.ca/en/event/57993/",
    "end": null,
-   "location": "",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Comedy",
-    "Holiday Season"
-   ],
-   "image": "",
-   "via": "Rave.ca",
-   "all_day": true,
-   "tab": "other",
-   "id": "517534f3e981b78daf84",
-   "about": "concerts",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Théâtre Jean-Duceppe",
-   "title": "O Christmas Tea: A British Comedy @ 11h",
-   "start": "2026-12-31",
-   "url": "https://www.rave.ca/en/event/57996/",
-   "end": null,
-   "location": "Théâtre Jean-Duceppe",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -11945,10 +12150,36 @@
    "lng": -73.56584,
    "hood": "Quartier des spectacles",
    "via": "Rave.ca",
-   "all_day": true,
+   "all_day": false,
    "tab": "other",
-   "id": "d9ca86b6c40ca87f4101",
-   "about": "concerts",
+   "id": "bb4695bc7b8e77c01d60",
+   "about": "Fans of Monty Python, Mr. Bean, and Dr. Seuss… Grab your teacups!\n\nCombining British propriety with an unabashed love for the unexpected, London’s 3-time Impresario Award-winning duo James & Jamesy steep an outrageously funny and brilliantly inventive show reminiscent of classic British pantos.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Théâtre Jean-Duceppe",
+   "title": "O Christmas Tea: A British Comedy @ 11h",
+   "start": "2026-12-31T11:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/57996/",
+   "end": null,
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Comedy",
+    "Holiday Season"
+   ],
+   "image": "",
+   "lat": 45.50832,
+   "lng": -73.56584,
+   "hood": "Quartier des spectacles",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "other",
+   "id": "85a1f6afa870c8de144c",
+   "about": "Fans of Monty Python, Mr. Bean, and Dr. Seuss… Grab your teacups!\n\nCombining British propriety with an unabashed love for the unexpected, London’s 3-time Impresario Award-winning duo James & Jamesy steep an outrageously funny and brilliantly inventive show reminiscent of classic British pantos.",
    "added": "2026-12-15"
   },
   {
@@ -12281,7 +12512,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/90b62d8efe4b11a1.webp",
+   "image": "img/970de4172d02b051.webp",
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
@@ -12754,7 +12985,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/29fdf85871ceec5b.webp",
+   "image": "img/6c7b1e8695700407.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -15442,7 +15673,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/837bbea37c8633c7.webp",
+   "image": "img/80c49867c64c2918.webp",
    "lat": 45.53427,
    "lng": -73.6205,
    "hood": "Villeray",
@@ -15940,7 +16171,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/ca53140060bd1360.webp",
+   "image": "img/a60254a7b617ae40.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -18026,7 +18257,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/c25c1ccff65ddd5e.webp",
+   "image": "img/822e9e60e5a520f2.webp",
    "lat": 45.4685,
    "lng": -73.617,
    "hood": "NDG",
@@ -21481,7 +21712,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/68d8d06e78eb76f7.webp",
+   "image": "img/30103cbb48915a15.webp",
    "lat": 45.48171,
    "lng": -73.57013,
    "hood": "Pointe-Saint-Charles",
@@ -21930,7 +22161,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/ca53140060bd1360.webp",
+   "image": "img/a60254a7b617ae40.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -24064,7 +24295,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/af188c593bcea2a1.webp",
+   "image": "img/3cbf47d12f03107e.webp",
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
@@ -24112,7 +24343,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/ca53140060bd1360.webp",
+   "image": "img/a60254a7b617ae40.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -24136,7 +24367,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/6cac0ab71aeb994e.webp",
+   "image": "img/27b5c79024c93722.webp",
    "lat": 45.52042,
    "lng": -73.59722,
    "hood": "Mile End",
@@ -24146,6 +24377,31 @@
    "id": "b49c97cff166a49fe75d",
    "about": "A Sunday night spotlight on professional standup comedians at Kawalees, an Arabic cultural cabaret on Avenue du Parc in Mile End.",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Laugh It Off",
+   "title": "LUNDI Humour standup pro, 18 janvier | Le Canal, spectacle d’humour à Montréal",
+   "start": "2027-01-18T20:00:00-05:00",
+   "url": "https://www.eventbrite.ca/e/lundi-humour-standup-pro-18-janvier-le-canal-spectacle-dhumour-a-montreal-tickets-2006856744546",
+   "end": "2027-01-18T21:30:00-05:00",
+   "location": "Memento! - Brasserie Artisanale",
+   "kind": "",
+   "free": false,
+   "price": "$14–20",
+   "price_lo": 13.77,
+   "genres": [
+    "Comedy"
+   ],
+   "image": "img/91207ca1a99a15db.webp",
+   "lat": 45.48171,
+   "lng": -73.57013,
+   "hood": "Pointe-Saint-Charles",
+   "group": "Comedy",
+   "all_day": false,
+   "tab": "bars",
+   "id": "abf7e3dc0b183d0430fc",
+   "about": "Une soirée d’humour standup au Memento, sur le canal de Lachine : bière brassée sur place, vue sur l’eau et des humoristes de Montréal.",
+   "added": "2026-12-15"
   },
   {
    "source": "Laugh It Off",
@@ -24161,7 +24417,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/90b62d8efe4b11a1.webp",
+   "image": "img/970de4172d02b051.webp",
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
@@ -24185,7 +24441,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/ca53140060bd1360.webp",
+   "image": "img/a60254a7b617ae40.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -24209,7 +24465,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/c25c1ccff65ddd5e.webp",
+   "image": "img/822e9e60e5a520f2.webp",
    "lat": 45.4685,
    "lng": -73.617,
    "hood": "NDG",
@@ -24234,7 +24490,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/af188c593bcea2a1.webp",
+   "image": "img/3cbf47d12f03107e.webp",
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
@@ -24258,7 +24514,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/ca53140060bd1360.webp",
+   "image": "img/a60254a7b617ae40.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -24282,7 +24538,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/233f903e89495a4e.webp",
+   "image": "img/18e7f35f3af344a9.webp",
    "lat": 45.48171,
    "lng": -73.57013,
    "hood": "Pointe-Saint-Charles",
@@ -24307,7 +24563,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/90b62d8efe4b11a1.webp",
+   "image": "img/970de4172d02b051.webp",
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
@@ -24331,7 +24587,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/a23fe584b29cbca1.webp",
+   "image": "img/007992da3877b00c.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -24356,7 +24612,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/af188c593bcea2a1.webp",
+   "image": "img/3cbf47d12f03107e.webp",
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
@@ -24380,7 +24636,7 @@
    "genres": [
     "Comedy"
    ],
-   "image": "img/ca53140060bd1360.webp",
+   "image": "img/a60254a7b617ae40.webp",
    "lat": 45.48691,
    "lng": -73.56703,
    "hood": "Griffintown",
@@ -26669,24 +26925,6 @@
   },
   {
    "source": "DARE-DARE",
-   "title": "Marcela Szwarc — Le troc comme forme d’art",
-   "start": "2026-12-07",
-   "url": "https://www.dare-dare.org/fr/evenements/marcela_szwarc",
-   "end": "2027-03-31",
-   "location": "DARE-DARE",
-   "kind": "exhibition",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "",
-   "all_day": true,
-   "tab": "museums",
-   "id": "51f08c471c7cd4c39175",
-   "added": "2026-12-01"
-  },
-  {
-   "source": "DARE-DARE",
    "title": "ALYCIA DUFOUR — Les Estropiades",
    "start": "2026-12-11",
    "url": "https://www.dare-dare.org/fr/evenements/alycia_dufour",
@@ -26958,6 +27196,28 @@
    "added": ""
   },
   {
+   "source": "Musées Montréal",
+   "title": "Clusters",
+   "start": "2027-01-04",
+   "url": "https://museesmontreal.org/en/exhibitions-and-events/exhibitions/clusters-2",
+   "end": "2027-03-21",
+   "location": "Cinémathèque québécoise",
+   "kind": "exhibition",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/35d3cfd4d15437a2.webp",
+   "lat": 45.5149,
+   "lng": -73.5624,
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "museums",
+   "id": "919fa525ac6098768744",
+   "about": "Since 2020, Léa Valérie Létourneau and André Turpin have been developing a photographic practice with cinematic overtones, working in medium-format digital photography. Their approach seeks to preserve places imbued with memory, portraying a world suspended in time and threatened with disappearance.",
+   "added": "2026-12-15"
+  },
+  {
    "source": "FOIL",
    "title": "exhibition / asémique géométrique by oski woyo",
    "start": "2027-01-06",
@@ -27020,6 +27280,24 @@
    "tab": "museums",
    "id": "6b8924a9d310639f9e7a",
    "added": "2026-12-06"
+  },
+  {
+   "source": "DARE-DARE",
+   "title": "Marcela Szwarc — Le troc comme forme d’art",
+   "start": "2027-01-16",
+   "url": "https://www.dare-dare.org/fr/evenements/marcela_szwarc",
+   "end": "2027-02-27",
+   "location": "DARE-DARE",
+   "kind": "exhibition",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "all_day": true,
+   "tab": "museums",
+   "id": "61bc6796aea064ce73d1",
+   "added": "2026-12-15"
   },
   {
    "source": "Occurrence",
@@ -28254,6 +28532,30 @@
    "added": "2026-12-13"
   },
   {
+   "source": "Dièse Onze",
+   "title": "Coral Egan Trio",
+   "start": "2027-01-03T19:00:00-05:00",
+   "url": "http://www.dieseonze.com/calendrier.php?l=fr#2027-01-03",
+   "end": null,
+   "location": "Dièse Onze, 4115-A rue St-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$14",
+   "price_lo": 14.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.52072,
+   "lng": -73.58195,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "210a6a6f768a0d064d42",
+   "about": "Coral Egan - voix\n\nDan Thouin - piano\n\nGuy Boivert - contrebasse\n\nSpectacles à 19h et 21h",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "La Messe à Jojo",
    "start": "2027-01-03T22:30:00-05:00",
@@ -28369,6 +28671,30 @@
    "tab": "jazz",
    "id": "67b9fcaba651c62b9e09",
    "about": "Diavi is an experienced trumpetist, composer, arranger and band leader coming from Cuba who has the intention of bringing his Afro-Cuban Contemporary Jazz to Montreal’s scene, having a warm mix...",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Dièse Onze",
+   "title": "Coral Egan Trio",
+   "start": "2027-01-10T19:00:00-05:00",
+   "url": "http://www.dieseonze.com/calendrier.php?l=fr#2027-01-10",
+   "end": null,
+   "location": "Dièse Onze, 4115-A rue St-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$14",
+   "price_lo": 14.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.52072,
+   "lng": -73.58195,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "cb18e8c8c8b3cdcc7a63",
+   "about": "Coral Egan - voix\n\nDan Thouin - piano\n\nGuy Boivert - contrebasse\n\nSpectacles à 19h et 21h",
    "added": "2026-12-15"
   },
   {
@@ -28515,6 +28841,30 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Dièse Onze",
+   "title": "Coral Egan Trio",
+   "start": "2027-01-17T19:00:00-05:00",
+   "url": "http://www.dieseonze.com/calendrier.php?l=fr#2027-01-17",
+   "end": null,
+   "location": "Dièse Onze, 4115-A rue St-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$14",
+   "price_lo": 14.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.52072,
+   "lng": -73.58195,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "d29d88d1fd4a42f22831",
+   "about": "Coral Egan - voix\n\nDan Thouin - piano\n\nGuy Boivert - contrebasse\n\nSpectacles à 19h et 21h",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Upstairs Jazz",
    "title": "The Jazz Mofos",
    "start": "2027-01-17T19:00:00-05:00",
@@ -28654,6 +29004,30 @@
    "tab": "jazz",
    "id": "43272458b0f8615f809a",
    "about": "Award-winning British jazz vocalist Emma Smith is established as one of the most compelling voices on the international stage. A regular at iconic venues including Ronnie Scott’s, Birdland, Blue Note...",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Dièse Onze",
+   "title": "Coral Egan Trio",
+   "start": "2027-01-24T19:00:00-05:00",
+   "url": "http://www.dieseonze.com/calendrier.php?l=fr#2027-01-24",
+   "end": null,
+   "location": "Dièse Onze, 4115-A rue St-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$14",
+   "price_lo": 14.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.52072,
+   "lng": -73.58195,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "d745c08d11e03c7ef335",
+   "about": "Coral Egan - voix\n\nDan Thouin - piano\n\nGuy Boivert - contrebasse\n\nSpectacles à 19h et 21h",
    "added": "2026-12-15"
   },
   {
@@ -28819,6 +29193,30 @@
    "tab": "jazz",
    "id": "bb717e15efe74a65d450",
    "about": "Tangent comes from the Latin tangere which means “to touch”. Figuratively the term “go off on a tangent” implies a sudden change of course, which is often the truest spirit...",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Dièse Onze",
+   "title": "Coral Egan Trio",
+   "start": "2027-01-31T19:00:00-05:00",
+   "url": "http://www.dieseonze.com/calendrier.php?l=fr#2027-01-31",
+   "end": null,
+   "location": "Dièse Onze, 4115-A rue St-Denis",
+   "kind": "",
+   "free": false,
+   "price": "$14",
+   "price_lo": 14.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.52072,
+   "lng": -73.58195,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "ccf825127d5832b2d51a",
+   "about": "Coral Egan - voix\n\nDan Thouin - piano\n\nGuy Boivert - contrebasse\n\nSpectacles à 19h et 21h",
    "added": "2026-12-15"
   },
   {
@@ -30020,6 +30418,29 @@
    "added": "2026-11-26"
   },
   {
+   "source": "McGill Schulich",
+   "title": "Bachelor's Recital: Bryony Quan, violin",
+   "start": "2026-12-19T17:00:00-05:00",
+   "url": "https://www.mcgill.ca/music/channels/event/bachelors-recital-bryony-quan-violin-376042",
+   "end": "2026-12-19T18:30:00-05:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "52bbc7af839af2574878",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Place des Arts",
    "title": "Holiday Melodies",
    "start": "2026-12-19T19:30:00-05:00",
@@ -31181,29 +31602,6 @@
   },
   {
    "source": "McGill Schulich",
-   "title": "Cappella Antica | Autour de Charpentier",
-   "start": "2027-02-08T19:30:00-05:00",
-   "url": "https://www.mcgill.ca/music/channels/event/cappella-antica-autour-de-charpentier-374083",
-   "end": "2027-02-08T21:00:00-05:00",
-   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Early Music"
-   ],
-   "image": "",
-   "lat": 45.50527,
-   "lng": -73.57471,
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "classical",
-   "id": "de9fc18d1993d972c2bc",
-   "added": "2026-11-26"
-  },
-  {
-   "source": "McGill Schulich",
    "title": "Schulich@COC",
    "start": "2027-02-09T12:00:00-05:00",
    "url": "https://www.mcgill.ca/music/channels/event/schulichcoc-374084",
@@ -31481,6 +31879,29 @@
    "id": "3fcf8cee86d1d796af90",
    "about": "Concert presented at Salle Wilfrid-Pelletier in February 2027. Reserve your tickets on the Place des Arts official website!",
    "added": "2026-11-26"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Cappella Antica | Autour de Charpentier",
+   "start": "2027-02-15T19:30:00-05:00",
+   "url": "https://www.mcgill.ca/music/channels/event/cappella-antica-autour-de-charpentier-374083",
+   "end": "2027-02-15T21:00:00-05:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Early Music"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "38a6ed842ffaafcbb328",
+   "added": "2026-12-15"
   },
   {
    "source": "McGill Schulich",
@@ -34796,28 +35217,6 @@
   },
   {
    "source": "Maisons de la culture",
-   "title": "Mouvements Nomades - Trüko",
-   "start": "2026-12-15T19:30:00-05:00",
-   "url": "https://montreal.ca/evenements/mouvements-nomades-truko-117899",
-   "end": "2026-12-15T20:50:00-05:00",
-   "location": "Maison de la culture Janine-Sutto",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [],
-   "image": "img/f5f948b28ef4d78d.webp",
-   "lat": 45.53291,
-   "lng": -73.55158,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "city",
-   "id": "b03c88ecd821292b3291",
-   "about": "Mouvements Nomades s’inspire des chemins qui se croisent, des pas qui s’égarent et de ceux qui se retrouvent.",
-   "added": "2026-12-01"
-  },
-  {
-   "source": "Maisons de la culture",
    "title": "Noël chez Rainbow",
    "start": "2026-12-15T19:30:00-05:00",
    "url": "https://montreal.ca/evenements/noel-chez-rainbow-118887",
@@ -34841,6 +35240,28 @@
    "tab": "city",
    "id": "e382deba0a51867db47d",
    "about": "Noël chez Rainbow rassemble des numéros variés passant de la musique traditionnelle québécoise aux succès éprouvés de la période disco, tout en gardant une place de choix pour la musique pop et ses plus grands succès!",
+   "added": "2026-12-01"
+  },
+  {
+   "source": "Maisons de la culture",
+   "title": "Mouvements Nomades - Trüko (complet / sold out)",
+   "start": "2026-12-15T19:30:00-05:00",
+   "url": "https://montreal.ca/evenements/mouvements-nomades-truko-117899",
+   "end": "2026-12-15T20:50:00-05:00",
+   "location": "Maison de la culture Janine-Sutto",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/f5f948b28ef4d78d.webp",
+   "lat": 45.53291,
+   "lng": -73.55158,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "city",
+   "id": "b03c88ecd821292b3291",
+   "about": "Mouvements Nomades s’inspire des chemins qui se croisent, des pas qui s’égarent et de ceux qui se retrouvent.",
    "added": "2026-12-01"
   },
   {
@@ -35934,147 +36355,6 @@
   },
   {
    "source": "Les Affûtés",
-   "title": "Pâtisserie – Mastering the art of macaroons – Ganache, macaronage, baking",
-   "start": "2026-12-15T13:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/pastry-making-macarons/",
-   "end": "2026-12-15T16:30:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/04586f11c3d5b41c.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "01184bf185c6418ab8d3",
-   "about": "Cooking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Introduction to woodworking machines – Cutting, drilling and sanding",
-   "start": "2026-12-15T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/woodworking/wood-introduction-1-learning-woodworking-machines-cut-drill-sand/",
-   "end": "2026-12-15T21:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$89 + tax",
-   "price_lo": 89.0,
-   "genres": [],
-   "image": "img/df3dc5fe5a86c67f.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "c00f27324fec79bea9bc",
-   "about": "Woodworking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Make your own natural and personalized perfume",
-   "start": "2026-12-15T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cosmetic/make-own-natural-personalized-perfume/",
-   "end": "2026-12-15T21:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$129 + tax",
-   "price_lo": 129.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/3fe1f091e27e11cb.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "869e35f93f644f0b2be9",
-   "about": "Cosmetic Crafts",
-   "added": "2026-12-11"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Making homemade charcuterie: filet mignon, terrine and sausage",
-   "start": "2026-12-15T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-sausage/",
-   "end": "2026-12-15T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/1623dc16def6a6c9.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "e6a997b26f5408ddabd3",
-   "about": "Cooking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Linocut – create your own gift wrap",
-   "start": "2026-12-15T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/circular/linocut-create-your-own-gift-wrap/",
-   "end": "2026-12-15T21:30:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [
-    "Holiday Season",
-    "Art & Workshops"
-   ],
-   "image": "img/0b042782eb9988a9.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "babc534a0bdc59e6cae0",
-   "about": "Circular Economy Crafts Decorative art Seasonal - Christmas",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Screen printing from A to Z – Become self-sufficient and print your ideas",
-   "start": "2026-12-16T10:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/graphic-art/screen-printing-a-z/",
-   "end": "2026-12-16T13:30:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/af999b55f0d4316f.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "862f831c0f52762fb061",
-   "about": "Graphic Art",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
    "title": "Exploring watercolor painting to immortalize travel memories",
    "start": "2026-12-16T10:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/graphic-art/watercolor-painting-travel-memories/",
@@ -36141,55 +36421,6 @@
    "id": "ed30ec3e8522822780dd",
    "about": "Circular Economy Woodworking",
    "added": "2026-12-11"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Introduction to sushi: Making maki, nigiri and california rolls",
-   "start": "2026-12-16T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-make-sushi-like-a-chef/",
-   "end": "2026-12-16T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/a646a60c0b5d006d.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "5576311fdfe8eeb6f3bc",
-   "about": "Cooking",
-   "added": "2026-12-07"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Crafting a brunch for a festive morning",
-   "start": "2026-12-16T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/brunch/",
-   "end": "2026-12-16T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/b84330c5288a57a5.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "6e919bae0767c9238044",
-   "about": "Cooking",
-   "added": "2026-12-02"
   },
   {
    "source": "Les Affûtés",
@@ -36306,28 +36537,6 @@
    "tab": "classes",
    "id": "30900c81d75ac3b36a9d",
    "about": "Cooking",
-   "added": "2026-12-02"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Making your own body creams and lotions",
-   "start": "2026-12-16T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cosmetic/body-cream-lotion/",
-   "end": "2026-12-16T21:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$85 + tax",
-   "price_lo": 85.0,
-   "genres": [],
-   "image": "img/b4c8e8f77e69924d.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "a3e256c075f11d61bfbf",
-   "about": "Cosmetic",
    "added": "2026-12-02"
   },
   {
@@ -36596,6 +36805,30 @@
   },
   {
    "source": "Les Affûtés",
+   "title": "Wood lathe – making decorative Christmas trees",
+   "start": "2026-12-17T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/wood-lathe-making-decorative-christmas-trees/",
+   "end": "2026-12-17T21:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [
+    "Holiday Season"
+   ],
+   "image": "img/0190c9b6f6f02373.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "df29a8c0cab24dc77b35",
+   "about": "Circular Economy Seasonal - Christmas Wood lathe",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
    "title": "Create your own brass earrings or pendant",
    "start": "2026-12-17T18:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/crafts/make-brass-earrings-pendant/",
@@ -36799,31 +37032,6 @@
    "all_day": false,
    "tab": "classes",
    "id": "c8377099c0d6ba73bd7d",
-   "about": "Régalez-vous avec notre cours de cuisine midi chic express le 18 décembre 12:00 à 13:00.",
-   "added": "2026-12-04"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Midi Chic Express: Batata no alho (Pomme de terre à l'ail)",
-   "start": "2026-12-18T12:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/2554/30-min-de-cours-de-cuisine-30-min-de-degustation-1h-de-plaisir/63789",
-   "end": "2026-12-18T13:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$45",
-   "price_lo": 45.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/5d64cbfa36f5021c.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "092ae728068f9acb7066",
    "about": "Régalez-vous avec notre cours de cuisine midi chic express le 18 décembre 12:00 à 13:00.",
    "added": "2026-12-04"
   },
@@ -38320,28 +38528,6 @@
   },
   {
    "source": "Les Affûtés",
-   "title": "Make a cutting board",
-   "start": "2026-12-21T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/circular/make-a-cutting-board/",
-   "end": "2026-12-21T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/a589ac0a31a31ba9.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "a9cdc0982fb6fd7ceed0",
-   "about": "Circular Economy Woodworking",
-   "added": "2026-12-07"
-  },
-  {
-   "source": "Les Affûtés",
    "title": "Mastering lacto-fermentation – How to make your own ketchup, kimchi and fermented carrots?",
    "start": "2026-12-21T14:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/cooking/introduction-lacto-fermentation-making-own-ketchup-kimchi-fermented-carrots/",
@@ -38470,8 +38656,8 @@
    "location": "Ateliers & Saveurs Time Out Market",
    "kind": "Cocktail class",
    "free": false,
-   "price": "$68",
-   "price_lo": 68.0,
+   "price": "$70",
+   "price_lo": 70.0,
    "genres": [
     "Classical & Choral"
    ],
@@ -38509,28 +38695,6 @@
    "id": "34d5bce497306cf926d8",
    "about": "Régalez-vous avec notre dégustation de vin collection découverte le 21 décembre 18:00 à 21:00.",
    "added": "2026-12-07"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Tiling like a pro",
-   "start": "2026-12-21T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/renovation/tiling-like-a-pros/",
-   "end": "2026-12-21T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [],
-   "image": "img/f670369b61d3fbca.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "57cbf002bf594634fb26",
-   "about": "Renovation",
-   "added": "2026-12-15"
   },
   {
    "source": "Les Affûtés",
@@ -38599,6 +38763,32 @@
    "id": "970d3fe4c8bc2a3a2fd0",
    "about": "Horticulture",
    "added": "2026-12-07"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Discover Eastern European classics – Pierogis, sauerkraut, and homemade crème fraîche",
+   "start": "2026-12-21T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/discover-eastern-european-classics-pierogis-sauerkraut-and-homemade-creme-fraiche/",
+   "end": "2026-12-21T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Food & Drink"
+   ],
+   "image": "img/5015eae91c02285f.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "059a6fb98df4807be8c3",
+   "about": "Cooking",
+   "added": "2026-12-15"
   },
   {
    "source": "Les Affûtés",
@@ -38889,28 +39079,6 @@
    "id": "e4d8b9401f9bc7af0f97",
    "about": "Régalez-vous avec notre cours de cocktail tendance cocktails le 22 décembre 18:00 à 20:00.",
    "added": "2026-12-15"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Make a cutting board",
-   "start": "2026-12-22T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/circular/make-a-cutting-board/",
-   "end": "2026-12-22T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/a589ac0a31a31ba9.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "947f6da9767d9ab3bd93",
-   "about": "Circular Economy Woodworking",
-   "added": "2026-12-09"
   },
   {
    "source": "Les Affûtés",
@@ -39480,6 +39648,30 @@
   },
   {
    "source": "Les Affûtés",
+   "title": "Making your own pizza: Kneading, baking, proofing, sauce",
+   "start": "2026-12-24T10:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-homemade-pizza-making-dough-and-tomato-sauce/",
+   "end": "2026-12-24T13:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/1f4b332bb35b16af.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "fd3ccc723db1cae361c5",
+   "about": "Cooking",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
    "title": "Building a gypsum wall",
    "start": "2026-12-24T10:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/renovation/building-a-gypsum-wall/",
@@ -39743,27 +39935,26 @@
   },
   {
    "source": "Les Affûtés",
-   "title": "Making an adjustable sterling silver ring",
+   "title": "Making fresh pasta: tagliatelle, gnocchi, ravioli",
    "start": "2026-12-26T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/crafts/introduction-jewelry-making-adjustable-sterling-silver-ring/",
-   "end": "2026-12-26T17:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-fresh-pasta-tagliatelle-gnocchi-ravioli/",
+   "end": "2026-12-26T17:30:00-05:00",
    "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
    "kind": "",
    "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
    "genres": [
-    "Metal",
-    "Art & Workshops"
+    "Food & Drink"
    ],
-   "image": "img/265888e7c058d30f.webp",
+   "image": "img/187ea9bdc63717c9.webp",
    "lat": 45.52907,
    "lng": -73.6119,
    "hood": "Little Italy",
    "all_day": false,
    "tab": "classes",
-   "id": "c7b747b5e227c3a3a1ea",
-   "about": "Crafts Jewelry Metal",
+   "id": "d0d2080675da87a18511",
+   "about": "Cooking",
    "added": "2026-12-15"
   },
   {
@@ -39814,31 +40005,6 @@
    "tab": "classes",
    "id": "d40ecb40132a67b51634",
    "about": "Régalez-vous avec notre cours de cocktail tendance cocktails le 26 décembre 18:00 à 20:00.",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Produit D'Exception À L'Honneur !: Île flottante géante à l'érable et truffe noire, noisettes caramélisées",
-   "start": "2026-12-26T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/20897/la-truffe-cuisinez-ce-fabuleux-champignon-dans-un-delicieux-menu/62960",
-   "end": "2026-12-26T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$140",
-   "price_lo": 140.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/88906c9b3dcd38ce.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "31ab17730746d808cce2",
-   "about": "Régalez-vous avec notre cours de cuisine produit d'exception à l'honneur ! le 26 décembre 18:00 à 21:00.",
    "added": "2026-12-15"
   },
   {
@@ -40128,27 +40294,27 @@
   },
   {
    "source": "Ateliers & Saveurs",
-   "title": "Le Menu Gourmand: Biscotti amandes, pistache et chocolat blanc, crème au Limoncello",
+   "title": "Les Soirées Vins & Tapas !: Foie gras poêlé, crostini de pain au raisin, compotée d'oignons au Calvados, pomme verte",
    "start": "2026-12-27T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/23669/recevoir-comme-un-chef-a-la-maison/63856",
-   "end": "2026-12-27T21:00:00-05:00",
+   "url": "https://www.ateliersetsaveurs.com/cours/detail/22439/superbe-soiree-ateliers-de-tapas-et-degustation-de-vins/63914",
+   "end": "2026-12-27T21:30:00-05:00",
    "location": "Ateliers & Saveurs Vieux-Montréal",
    "kind": "Cooking class",
    "free": false,
-   "price": "$115",
-   "price_lo": 115.0,
+   "price": "$120",
+   "price_lo": 120.0,
    "genres": [
     "Art & Workshops",
     "Food & Drink"
    ],
-   "image": "img/1edcb3676b9e8688.webp",
+   "image": "img/d6dc9d5ee45cd1fd.webp",
    "lat": 45.50335,
    "lng": -73.55653,
    "hood": "Old Montreal",
    "all_day": false,
    "tab": "classes",
-   "id": "9b87ca84168529c51df3",
-   "about": "Régalez-vous avec notre cours de cuisine le menu gourmand le 27 décembre 18:00 à 21:00.",
+   "id": "3f34242363a128e41e72",
+   "about": "Régalez-vous avec notre cours de cuisine les soirées vins & tapas ! le 27 décembre 18:00 à 21:30.",
    "added": "2026-12-15"
   },
   {
@@ -40174,6 +40340,30 @@
    "tab": "classes",
    "id": "31f43c35ebc9041179d0",
    "about": "Régalez-vous avec notre dégustation de vin collection découverte le 27 décembre 18:00 à 21:00.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Making your own pizza: Kneading, baking, proofing, sauce",
+   "start": "2026-12-27T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-homemade-pizza-making-dough-and-tomato-sauce/",
+   "end": "2026-12-27T21:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/1f4b332bb35b16af.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "8e0f9794fa783a63adf0",
+   "about": "Cooking",
    "added": "2026-12-15"
   },
   {
@@ -40459,6 +40649,55 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Les Affûtés",
+   "title": "Making homemade charcuterie: filet mignon, terrine and sausage",
+   "start": "2026-12-29T09:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-sausage/",
+   "end": "2026-12-29T12:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/1623dc16def6a6c9.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "7a2d76b54cc7a315269c",
+   "about": "Cooking",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Lost wax jewelry training – Shape your own custom ring in cast silver",
+   "start": "2026-12-29T10:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/lost-wax-jewelry-training-shape-custom-ring-cast-silver/",
+   "end": "2026-12-29T12:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$199 + tax",
+   "price_lo": 199.0,
+   "genres": [
+    "Metal",
+    "Art & Workshops"
+   ],
+   "image": "img/2733a60d2a1d4195.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "b03adcfc78516805057f",
+   "about": "Crafts Jewelry Metal",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Ateliers & Saveurs",
    "title": "Parents + Enfants: Clafoutis aux pommes, sirop d'érable et amandes, crème glacée à la vanille",
    "start": "2026-12-29T10:30:00-05:00",
@@ -40609,6 +40848,103 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Les Affûtés",
+   "title": "Anchor anything to a wall",
+   "start": "2026-12-29T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/anchor-anything-in-a-wall/",
+   "end": "2026-12-29T17:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/2be30151f696f522.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "6ba2e3ad104edf7f0df1",
+   "about": "Renovation",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Create your entryway shelf in solid wood",
+   "start": "2026-12-29T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/create-entryway-shelf-solid-wood/",
+   "end": "2026-12-29T17:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/f97a8428a8579ab0.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "0acac4db0b221f8f4b7e",
+   "about": "Circular Economy Woodworking",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Discover welding by making a steel candlestick",
+   "start": "2026-12-29T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/welding/discover-welding-candlestick/",
+   "end": "2026-12-29T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Disco",
+    "Metal",
+    "Electronic"
+   ],
+   "image": "img/aafb5de163bdaedb.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "85079a945fd5baac22f0",
+   "about": "Metal",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Discover the mysteries of film photography",
+   "start": "2026-12-29T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/graphic-art/decouvre-les-mysteres-de-la-photo-argentique/",
+   "end": "2026-12-29T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$79 + tax",
+   "price_lo": 79.0,
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Film",
+    "Art & Workshops"
+   ],
+   "image": "img/15c1bbbcf34bb9ad.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "8cf98ebab95095663367",
+   "about": "Graphic Art",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Ateliers & Saveurs",
    "title": "Produit D'Exception À L'Honneur !: Île flottante géante à l'érable et truffe noire, noisettes caramélisées",
    "start": "2026-12-29T18:00:00-05:00",
@@ -40655,6 +40991,101 @@
    "all_day": false,
    "tab": "classes",
    "id": "bc18e6b0a336696b0375",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Sew a lined and quilted all-purpose case",
+   "start": "2026-12-29T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/sewing-lined-quilted-case/",
+   "end": "2026-12-29T22:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/2e13818b2bad231a.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "766122f73b48e0079bfa",
+   "about": "Circular Economy Needle & Fabric Sewing",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Patisserie – Perfectly prepare classic pastries (chocolate mousse, madeleine, financier)",
+   "start": "2026-12-29T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/making-chocolate-mousse-madeleine-financier-2/",
+   "end": "2026-12-29T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/ff6d26e73404828e.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "60548ed192f019d61c86",
+   "about": "Cooking",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Making an adjustable sterling silver ring",
+   "start": "2026-12-29T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/introduction-jewelry-making-adjustable-sterling-silver-ring/",
+   "end": "2026-12-29T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Metal",
+    "Art & Workshops"
+   ],
+   "image": "img/265888e7c058d30f.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "99cdfaa3ff893987a131",
+   "about": "Crafts Jewelry Metal",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Creative pyrography – Making your own wooden coasters",
+   "start": "2026-12-29T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/creative-pyrography-making-your-own-wooden-coasters/",
+   "end": "2026-12-29T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/f98ddd29f19435c5.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "e292ad3d3050d654ad0a",
+   "about": "Crafts Decorative art Woodworking",
    "added": "2026-12-15"
   },
   {
@@ -41300,7 +41731,7 @@
    "title": "What Marielle Knows",
    "start": "2026-12-15T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/what-marielle-knows/",
-   "end": "2026-12-15T19:26:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -41314,7 +41745,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "b7648f30ad1288704bc6",
-   "about": "Julia and Tobias seem to be the perfect couple. But behind the façade and designer kitchen, trouble is brewing. The fragile balance between the two is shattered when their daughter Marielle suddenly develops telepathic abilities, granting her the power to see and hear everything her parents do – day and night.",
    "added": "2026-12-10"
   },
   {
@@ -41498,7 +41928,7 @@
    "title": "Welcome to Marwen",
    "start": "2026-12-15T20:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/welcome-to-marwen/",
-   "end": "2026-12-15T21:56:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -41512,7 +41942,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "47c43a96270fa716ba41",
-   "about": "A man suffering from post-traumatic stress disorder following an assault creates an imaginary village, Marwen, populated by dolls whose adventures serve as a shield to help him cope with his memories. The arrival of a new neighbor forces him to bridge the gap between his fantasies and the real world, setting him on a path toward healing.",
    "added": "2026-12-10"
   },
   {
@@ -42312,7 +42741,7 @@
    "title": "The Emperor's Nightingale",
    "start": "2026-12-16T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-emperors-nightingale/",
-   "end": "2026-12-16T19:21:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -42326,7 +42755,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "9b72bbe1e817875a35c6",
-   "about": "A young boy falls asleep and dreams that his toys come to life... Thus begins the story of an emperor who befriends a nightingale, only to abandon it for a bird made of precious stones. An adaptation of a Hans Christian Andersen fairy tale directed by one of the pioneers of Czech animation and the grand master of puppetry, Jiří Trnka.",
    "added": "2026-12-10"
   },
   {
@@ -42466,7 +42894,7 @@
    "title": "Baggage",
    "start": "2026-12-16T19:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/baggage/",
-   "end": "2026-12-16T19:52:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -42532,7 +42960,7 @@
    "title": "The Girl from Parma",
    "start": "2026-12-16T20:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-girl-from-parma/",
-   "end": "2026-12-16T21:51:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -42546,7 +42974,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "708886256a514674801b",
-   "about": "Dora, a young orphan, was raised by her uncle, who is a priest. After having an affair with a young seminarian, she runs away to avoid a scandal. In search of emotional stability, she falls in love with Nino, who, unfortunately, is a petty crook.",
    "added": "2026-12-10"
   },
   {
@@ -44225,7 +44652,7 @@
    "title": "Barbie",
    "start": "2026-12-18T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/barbie/",
-   "end": "2026-12-18T19:54:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -44239,7 +44666,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "bdb2f74780c456b27675",
-   "about": "In the idyllic world of Barbieland, Barbie lives a perfect life until one day she is overcome by dark thoughts. With the help of her sidekick Ken, who is madly in love with her, she must venture into the real world in hopes of setting things right.",
    "added": "2026-12-15"
   },
   {
@@ -44401,7 +44827,7 @@
    "title": "Ghosts of Rome",
    "start": "2026-12-18T20:15:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/ghosts-of-rome/",
-   "end": "2026-12-18T22:00:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -44415,7 +44841,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "31f4290b62e9c9f6390f",
-   "about": "The ancestors of the Roviano family haunt the palace of Prince Annibale di Roviano, their descendant, who tolerates their presence. The relative harmony that has endured will be threatened by a crooked real estate agent willing to do anything to acquire the house and tear it down.",
    "added": "2026-12-15"
   },
   {
@@ -45323,7 +45748,7 @@
    "title": "Blizzard",
    "start": "2026-12-19T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/blizzard/",
-   "end": "2026-12-19T19:28:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -45337,7 +45762,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "71361e31e3d816a5ec48",
-   "about": "On Christmas Eve, in a crowded shopping mall, Normand, Armand, and Gérard commit a robbery. But things go wrong. The police apprehend Normand, while his brother Gérard flees with the money, unaware that he is being followed.",
    "added": "2026-12-15"
   },
   {
@@ -50313,6 +50737,50 @@
    "added": "2026-12-11"
   },
   {
+   "source": "Cinéma du Musée",
+   "title": "MESDAMES ET MESSIEURS, BRIA... (VOSTF)",
+   "start": "2026-12-25T16:30:00-05:00",
+   "url": "https://cinemacinema.ca/fr/films/mesdames-et-messieurs-brian-mulroney-2359",
+   "end": "2026-12-25T18:09:00-05:00",
+   "location": "Cinéma du Musée",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/2fe14d5fd4173bb3.webp",
+   "lat": 45.49869,
+   "lng": -73.58002,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "movies",
+   "id": "d41bc789aab4ce85b687",
+   "about": "En exclusivité au Cinéma du Musée pour ses deux premières semaines à l'affiche.Il était une fois un p’tit gars de Baie-Comeau, flamboyant et modeste, dont le parcours raconte une histoire improbable — le rêve d’un Canada progressiste-conservateur. Un être au charme incomparable, parfaitement bilingue, qui, au lendemain du référendum de 1980, promet l’impossible : réconcilier le pays en scellant à jamais son unité.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Cinéma du Musée",
+   "title": "LADIES AND GENTLEMEN, BRIAN... (VOSTA)",
+   "start": "2026-12-25T19:00:00-05:00",
+   "url": "https://cinemacinema.ca/fr/films/ladies-and-gentlemen-brian-mulroney-2358",
+   "end": "2026-12-25T20:39:00-05:00",
+   "location": "Cinéma du Musée",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/dba6cb7833e09b42.webp",
+   "lat": 45.49869,
+   "lng": -73.58002,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "movies",
+   "id": "cda63786438fe5534fff",
+   "about": "En exclusivité au Cinéma du Musée pour ses deux premières semaines à l'affiche.Il était une fois un p’tit gars de Baie-Comeau, flamboyant et modeste, dont le parcours raconte une histoire improbable — le rêve d’un Canada progressiste-conservateur. Un être au charme incomparable, parfaitement bilingue, qui, au lendemain du référendum de 1980, promet l’impossible : réconcilier le pays en scellant à jamais son unité.",
+   "added": "2026-12-15"
+  },
+  {
    "source": "Cinéma Moderne",
    "title": "Little Women (VOSTF)",
    "start": "2026-12-26T13:30:00-05:00",
@@ -50355,6 +50823,50 @@
    "id": "e9d443ee58f1d7b37717",
    "about": "The Store s’intéresse au grand magasin Neiman Marcus et au siège social du groupe à Dallas durant sa période la plus achalandée de l'année de Thanksgiving à Noël.",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Cinéma du Musée",
+   "title": "MESDAMES ET MESSIEURS, BRIA... (VOSTF)",
+   "start": "2026-12-26T19:00:00-05:00",
+   "url": "https://cinemacinema.ca/fr/films/mesdames-et-messieurs-brian-mulroney-2359",
+   "end": "2026-12-26T20:39:00-05:00",
+   "location": "Cinéma du Musée",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/2fe14d5fd4173bb3.webp",
+   "lat": 45.49869,
+   "lng": -73.58002,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "movies",
+   "id": "60fc5e63c47743466d47",
+   "about": "En exclusivité au Cinéma du Musée pour ses deux premières semaines à l'affiche.Il était une fois un p’tit gars de Baie-Comeau, flamboyant et modeste, dont le parcours raconte une histoire improbable — le rêve d’un Canada progressiste-conservateur. Un être au charme incomparable, parfaitement bilingue, qui, au lendemain du référendum de 1980, promet l’impossible : réconcilier le pays en scellant à jamais son unité.",
+   "added": "2026-12-15"
+  },
+  {
+   "source": "Cinéma du Musée",
+   "title": "LADIES AND GENTLEMEN, BRIAN... (VOSTA)",
+   "start": "2026-12-26T21:30:00-05:00",
+   "url": "https://cinemacinema.ca/fr/films/ladies-and-gentlemen-brian-mulroney-2358",
+   "end": "2026-12-26T23:09:00-05:00",
+   "location": "Cinéma du Musée",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/dba6cb7833e09b42.webp",
+   "lat": 45.49869,
+   "lng": -73.58002,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "movies",
+   "id": "f80efe654e3c5b8eb75f",
+   "about": "En exclusivité au Cinéma du Musée pour ses deux premières semaines à l'affiche.Il était une fois un p’tit gars de Baie-Comeau, flamboyant et modeste, dont le parcours raconte une histoire improbable — le rêve d’un Canada progressiste-conservateur. Un être au charme incomparable, parfaitement bilingue, qui, au lendemain du référendum de 1980, promet l’impossible : réconcilier le pays en scellant à jamais son unité.",
+   "added": "2026-12-15"
   },
   {
    "source": "Cinéma Moderne",
