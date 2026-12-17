@@ -5,163 +5,10 @@ X-WR-CALNAME:Montreal Music
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:Down2Techno`: The Last Drop Takeover @ Le Red Room
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261217T014007Z
-UID:cb8a3578f5cd51367ccd@mtl-events
-DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/ds6261216001?l
- ang=fr
-LOCATION:Le Red Room
-URL:https://lepointdevente.com/billets/ds6261216001?lang=fr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Janette @ 19h30 @ Théâtre Jean-Duceppe
-DTSTART;TZID=America/Montreal:20261216T193000
-DTEND;TZID=America/Montreal:20261216T223000
-DTSTAMP:20261217T014007Z
-UID:c578414db1ec6f33d2fc@mtl-events
-DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57924/
-LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
-URL:https://www.rave.ca/en/event/57924/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 19h30 @ Théâtre Maison
- neuve
-DTSTART;TZID=America/Montreal:20261216T193000
-DTEND;TZID=America/Montreal:20261216T223000
-DTSTAMP:20261217T014007Z
-UID:03950945010966b17f96@mtl-events
-DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57923/
-LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
-URL:https://www.rave.ca/en/event/57923/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PHLIP - Première mondiale @ Casa del Popolo
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:438f67f0203ba60f0bc1@mtl-events
-DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2026
- -11-14-bravo-music
-LOCATION:P'tit Ours
-URL:https://casadelpopolo.com/en/events/2026-11-14-bravo-music
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blue Skies Turn Black présente: JORDAN HART + EMILY SCHULTZ @ Cas
- a del Popolo
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:a9dbfffabcc4b4aaf019@mtl-events
-DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2026
- -12-17-blue-skies-turn-black-presente-jordan-hart
-LOCATION:Casa del Popolo
-URL:https://casadelpopolo.com/en/events/2026-12-17-blue-skies-turn-black-p
- resente-jordan-hart
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sympa César + Myriam Arseneau + Sébastien Côté @ Le Verre Bout
- eille
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:5c219132b804408755c2@mtl-events
-DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
- =494
-LOCATION:Le Verre Bouteille\, 2112 av. du Mont-Royal E
-URL:https://verrebouteille.com/showInfo.php?id=494
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:6f57b427c4b4e94d0f37@mtl-events
-DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2026/12/16/soire-
- open-jam-avec-growve
-LOCATION:Turbo Haüs
-URL:https://turbohaus.ca/calendrier/2026/12/16/soire-open-jam-avec-growve
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lynnic & ItsArius @ Newspeak
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T233000
-DTSTAMP:20261217T014007Z
-UID:4fd404663038c74ed13b@mtl-events
-DESCRIPTION:Newspeak\n$42–47\nhttps://www.universe.com/events/itsarius-l
- ynnic-tickets-V825HJ
-LOCATION:Newspeak
-URL:https://www.universe.com/events/itsarius-lynnic-tickets-V825HJ
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Sold out] Adib Alkhalidey | Comme Les Mongols À Baghdad @ 20h @ 
- Cinquième Salle
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:af9b98fcad8049e90ee0@mtl-events
-DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/57926/
-LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
-URL:https://www.rave.ca/en/event/57926/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Queen By Candlelight @ 20h @ L'Olympia
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:66392853b028d89a031b@mtl-events
-DESCRIPTION:L'Olympia\n$38\nhttps://www.rave.ca/en/event/57914/
-LOCATION:L'Olympia\, 1004 St-Catherine Est T:
-URL:https://www.rave.ca/en/event/57914/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marie Chouinard | Henri Michaux : Mouvements\, Selected Solos And 
- Duets @ 20h @ Ludger-Duvernay Theatre
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:3ce39f93725de9931142@mtl-events
-DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57925/
-LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
-URL:https://www.rave.ca/en/event/57925/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:An Evening With Lord Huron @ 20h @ MTELUS
-DTSTART;TZID=America/Montreal:20261216T200000
-DTEND;TZID=America/Montreal:20261216T230000
-DTSTAMP:20261217T014007Z
-UID:e85b10ca2e84fbe0f02d@mtl-events
-DESCRIPTION:MTELUS\nhttps://www.rave.ca/en/event/57913/
-LOCATION:MTELUS\, 59\, rue Sainte-Catherine Est
-URL:https://www.rave.ca/en/event/57913/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BIGDAWGFEST @ Casa del Popolo
-DTSTART;TZID=America/Montreal:20261216T203000
-DTEND;TZID=America/Montreal:20261216T233000
-DTSTAMP:20261217T014007Z
-UID:a79d29d41361e3602cb9@mtl-events
-DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2026
- -12-17-bigdawgfest
-LOCATION:La Sotterenea
-URL:https://casadelpopolo.com/en/events/2026-12-17-bigdawgfest
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Free Reggae Dub Ambient\, Monthly Event @ 22h @ Blue Room
-DTSTART;TZID=America/Montreal:20261216T220000
-DTEND;TZID=America/Montreal:20261217T030000
-DTSTAMP:20261217T014007Z
-UID:c860568716b63b061c07@mtl-events
-DESCRIPTION:Blue Room\nFree\nhttps://www.rave.ca/en/event/57693/
-LOCATION:Blue Room\, Bar Champs\, 3956 Boul. Saint-Laurent
-URL:https://www.rave.ca/en/event/57693/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:V I IV le vent II @ Le Red Room
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8e961be18c2c6a2a4b63@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lineup-event.com/fr/event/v-i-iv-le-vent-
  ii
@@ -172,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:Cabaret syndical des Wobs du communautaire de Mtl @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20261217T190000
 DTEND;TZID=America/Montreal:20261217T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b11f6a378b424ac6af0d@mtl-events
 DESCRIPTION:Turbo Haüs\n$16–20\nhttps://turbohaus.ca/calendrier/2026/12
  /17/cabaret-syndical-des-wobs-du-communautaire-de-mtl
@@ -184,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:Charles Brunet @ 19h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261217T190000
 DTEND;TZID=America/Montreal:20261217T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:06c29edc8d2e55f58c13@mtl-events
 DESCRIPTION:L'Olympia\n$50\nhttps://www.rave.ca/en/event/57915/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -194,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 19h30 @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261217T193000
 DTEND;TZID=America/Montreal:20261217T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:77a33518027fd5c4e57c@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57928/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -205,30 +52,29 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 19h30 @ Théâtre Maison
  neuve
 DTSTART;TZID=America/Montreal:20261217T193000
 DTEND;TZID=America/Montreal:20261217T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8ce98889cbf85d8f4e54@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57929/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
 URL:https://www.rave.ca/en/event/57929/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ramures (et Lézart) : Lancement de Single @ Casa del Popolo
+SUMMARY:Christmas Smackdown @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
-UID:3c3e88b432b3fc0e3801@mtl-events
-DESCRIPTION:Casa del Popolo\n$12\nhttps://casadelpopolo.com/en/events/2026
- -12-18-ramures-et-lezart-lancement-de-single
-LOCATION:La Sala Rossa
-URL:https://casadelpopolo.com/en/events/2026-12-18-ramures-et-lezart-lance
- ment-de-single
+DTSTAMP:20261217T160746Z
+UID:5714b6c8fad2c34d7f79@mtl-events
+DESCRIPTION:Casa del Popolo\n$13\nhttps://casadelpopolo.com/en/events/2026
+ -12-18-christmas-smackdown
+LOCATION:La Sotterenea
+URL:https://casadelpopolo.com/en/events/2026-12-18-christmas-smackdown
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hayley Bleho + Paradise Sprites + A Few Lights Away @ Casa del Pop
  olo
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c02d7b071757167e28d9@mtl-events
 DESCRIPTION:Casa del Popolo\n$6\nhttps://casadelpopolo.com/en/events/2026-
  12-18-x-hayley-bleho-steora-formally-paradise-sprites
@@ -237,21 +83,10 @@ URL:https://casadelpopolo.com/en/events/2026-12-18-x-hayley-bleho-steora-f
  ormally-paradise-sprites
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Christmas Smackdown @ Casa del Popolo
-DTSTART;TZID=America/Montreal:20261217T200000
-DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
-UID:5714b6c8fad2c34d7f79@mtl-events
-DESCRIPTION:Casa del Popolo\n$13\nhttps://casadelpopolo.com/en/events/2026
- -12-18-christmas-smackdown
-LOCATION:La Sotterenea
-URL:https://casadelpopolo.com/en/events/2026-12-18-christmas-smackdown
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Joel Betts with Lauryn Macfarlane @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1a1a924c4e4659ac73e3@mtl-events
 DESCRIPTION:Casa del Popolo\n$13\nhttps://casadelpopolo.com/en/events/2026
  -12-18-joel-betts-live
@@ -259,10 +94,22 @@ LOCATION:Casa del Popolo
 URL:https://casadelpopolo.com/en/events/2026-12-18-joel-betts-live
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ramures (et Lézart) : Lancement de Single @ Casa del Popolo
+DTSTART;TZID=America/Montreal:20261217T200000
+DTEND;TZID=America/Montreal:20261217T230000
+DTSTAMP:20261217T160746Z
+UID:3c3e88b432b3fc0e3801@mtl-events
+DESCRIPTION:Casa del Popolo\n$12\nhttps://casadelpopolo.com/en/events/2026
+ -12-18-ramures-et-lezart-lancement-de-single
+LOCATION:La Sala Rossa
+URL:https://casadelpopolo.com/en/events/2026-12-18-ramures-et-lezart-lance
+ ment-de-single
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DUROCHER DJ (ALL NIGHT) @ Vino Disco
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261218T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f1b20bba42349a1730cc@mtl-events
 DESCRIPTION:Vino Disco\nhttps://ra.co/events/2594392
 LOCATION:Vino Disco
@@ -272,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:Crudo X New Blood @ Barbossa
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261218T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:842d12085fe63c2047d4@mtl-events
 DESCRIPTION:Barbossa\n$7\nhttps://ra.co/events/2608020
 LOCATION:Barbossa
@@ -282,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Le Sapin A Des Boules @ 20h @ Club Soda
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:31b20141d86d5db36fa0@mtl-events
 DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/57917/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -293,7 +140,7 @@ SUMMARY:Marie Chouinard | Henri Michaux : Mouvements\, Selected Solos And
  Duets @ 20h @ Ludger-Duvernay Theatre
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:48053cceab59ec323ea2@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57931/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -303,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Zach Scott\, T.H.A. Lord\, Abach @ 20h @ Petit Campus
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bf72c76502fdccdbdf29@mtl-events
 DESCRIPTION:Petit Campus\n$20–25\nhttps://www.rave.ca/en/event/57916/
 LOCATION:Petit Campus
@@ -313,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:[Sold out] Janette @ 20h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261217T200000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dbd773ec26b3be88ff23@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57932/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -323,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:Tonton Idriss Wassolo Acoustic @ Club Balattou
 DTSTART;TZID=America/Montreal:20261217T210000
 DTEND;TZID=America/Montreal:20261217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:39e61e64ff871cfc52e7@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -335,7 +182,7 @@ SUMMARY:Nox Cattus: Katamira (Katamina b2b Max Mira)\, Buymeflovvers\, Pul
  sum @ Bar Datcha
 DTSTART;TZID=America/Montreal:20261217T220000
 DTEND;TZID=America/Montreal:20261218T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:19e92f80ffbde5526efb@mtl-events
 DESCRIPTION:Bar Datcha\n$10\nhttps://ra.co/events/2595124
 LOCATION:Bar Datcha
@@ -345,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:Hashman Deejay + Aram @ Système
 DTSTART;TZID=America/Montreal:20261217T220000
 DTEND;TZID=America/Montreal:20261218T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1f84e2949472a1ccc9d2@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593287
 LOCATION:Système
@@ -355,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:Tangerine @ 22h @ Esc
 DTSTART;TZID=America/Montreal:20261217T220000
 DTEND;TZID=America/Montreal:20261218T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:db974042d936a9a799f4@mtl-events
 DESCRIPTION:Esc\n$10\nhttps://www.rave.ca/en/event/58263/
 LOCATION:Esc\, 2023 St Laurent
@@ -365,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:INEDIT BY UNDERPULSE @ Salon Daomé
 DTSTART;TZID=America/Montreal:20261217T223000
 DTEND;TZID=America/Montreal:20261218T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:01bbb7c2a6c3451190ae@mtl-events
 DESCRIPTION:Salon Daomé\n$13\nhttps://ra.co/events/2595078
 LOCATION:Salon Daomé
@@ -375,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:Road to Northern Invasion 2027 – Mtl @ Le Red Room
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f5d0f5d5ea32b69f4951@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/rtni27-mtl
 LOCATION:Le Red Room
@@ -385,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:SPURSs @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261218T190000
 DTEND;TZID=America/Montreal:20261218T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8b3f2682076255f5964a@mtl-events
 DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2026-12-1
  9-spurss
@@ -396,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:Good Question: A Christmas Party @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261218T193000
 DTEND;TZID=America/Montreal:20261218T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:02e46d9ae4909ebff0f9@mtl-events
 DESCRIPTION:Casa del Popolo\n$10\nhttps://casadelpopolo.com/en/events/2026
  -12-19-good-question-a-christmas-party
@@ -408,7 +255,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 19h30 @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261218T193000
 DTEND;TZID=America/Montreal:20261218T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9f4a4974138de4897e8b@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57933/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -419,7 +266,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 19h30 @ Théâtre Maison
  neuve
 DTSTART;TZID=America/Montreal:20261218T193000
 DTEND;TZID=America/Montreal:20261218T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d97c2399fe2de9669206@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57934/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -430,7 +277,7 @@ SUMMARY:Ekho\, Valentino\, Benji\, Zakk\, Colmee (EXTENDED 6AM) @ Vino Dis
  co
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261219T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:22c1257300a2680330c2@mtl-events
 DESCRIPTION:Vino Disco\nhttps://ra.co/events/2594393
 LOCATION:Vino Disco
@@ -440,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:NUROSA + 3% PURE + JANAYE FLOYD @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e3e53e1723ef85bafe08@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2026/12/18/nurosa
  --3-pure--janaye-floyd
@@ -452,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:Yama Laurent | Chrysalide @ 20h @ Cinquième Salle
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6bfa31cc24b9e6cae82b@mtl-events
 DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/57936/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -462,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:Le Sapin A Des Boules @ 20h @ Club Soda
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c1e0aa945c2cb19b0be3@mtl-events
 DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/57918/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -473,7 +320,7 @@ SUMMARY:DULF Fundraiser & Sagittarius Szn Birthday Soirée @ 20h @ Exhibit
   A
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:66944160dcf98c88de4a@mtl-events
 DESCRIPTION:Exhibit A\nhttps://www.rave.ca/en/event/57555/
 LOCATION:Exhibit A\, 4981 Av. Dunn
@@ -484,7 +331,7 @@ SUMMARY:Street Panther\, The Poor\, The Crisis Actors\, Gato Montes @ 20h
  @ L'Hemisphere Gauche
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6c141e783cf996f45710@mtl-events
 DESCRIPTION:L'Hemisphere Gauche\nhttps://www.rave.ca/en/event/57683/
 LOCATION:L'Hemisphere Gauche\, 221 Beaubien Est
@@ -494,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:Charles Brunet @ 20h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9f5aa52951502255d0a5@mtl-events
 DESCRIPTION:L'Olympia\n$50\nhttps://www.rave.ca/en/event/57919/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -505,7 +352,7 @@ SUMMARY:Marie Chouinard | Henri Michaux : Mouvements\, Selected Solos And
  Duets @ 20h @ Ludger-Duvernay Theatre
 DTSTART;TZID=America/Montreal:20261218T200000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a0d6b454d1d92001c02a@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57935/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -515,28 +362,17 @@ BEGIN:VEVENT
 SUMMARY:Evolution of the Groove @ Barbossa
 DTSTART;TZID=America/Montreal:20261218T203000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a42d8292af750c21f619@mtl-events
 DESCRIPTION:Barbossa\nhttps://ra.co/events/2608973
 LOCATION:Barbossa
 URL:https://ra.co/events/2608973
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Punch Club 163 MTL @ Casa del Popolo
-DTSTART;TZID=America/Montreal:20261218T210000
-DTEND;TZID=America/Montreal:20261219T000000
-DTSTAMP:20261217T014007Z
-UID:e2466806d70a4849fa7f@mtl-events
-DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2026-12-1
- 9-punch-club-163-mtl
-LOCATION:La Sala Rossa
-URL:https://casadelpopolo.com/en/events/2026-12-19-punch-club-163-mtl
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Montalbán + Caro. D + Norm Dionne @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261219T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:506b4d73a4e2c1ffb292@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2026
  -12-19-montalban
@@ -544,10 +380,21 @@ LOCATION:Casa del Popolo
 URL:https://casadelpopolo.com/en/events/2026-12-19-montalban
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Punch Club 163 MTL @ Casa del Popolo
+DTSTART;TZID=America/Montreal:20261218T210000
+DTEND;TZID=America/Montreal:20261219T000000
+DTSTAMP:20261217T160746Z
+UID:e2466806d70a4849fa7f@mtl-events
+DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2026-12-1
+ 9-punch-club-163-mtl
+LOCATION:La Sala Rossa
+URL:https://casadelpopolo.com/en/events/2026-12-19-punch-club-163-mtl
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Afirka @ Club Balattou
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261218T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e197f51d6365959bd232@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -558,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:Congrats! You're here @ Système
 DTSTART;TZID=America/Montreal:20261218T210000
 DTEND;TZID=America/Montreal:20261219T040000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:709ca871e57dd1b30bd8@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593290
 LOCATION:Système
@@ -568,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Hear 2 move @ SAT
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7559ff33804de0080312@mtl-events
 DESCRIPTION:SAT\n$36–66\nhttps://sat.qc.ca/en/events/hear-2-move
 LOCATION:SAT
@@ -579,7 +426,7 @@ SUMMARY:Younan Music presents: Saeed Younan\, Adriano Longi\, Fortugno @ B
  lue Room
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:097813c3bfae9f574c10@mtl-events
 DESCRIPTION:Blue Room\n$10–20\nhttps://ra.co/events/2602135
 LOCATION:Blue Room
@@ -589,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:KNTC 5yr: Maxime dB - Dimitry b2b Salvo @ StereoBar
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8a888b7441f22621e23f@mtl-events
 DESCRIPTION:StereoBar\nhttps://ra.co/events/2589218
 LOCATION:StereoBar
@@ -599,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Solstice Noir @ 22h @ Cabaret Berlin
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7d58936aad5f2b0e7c61@mtl-events
 DESCRIPTION:Cabaret Berlin\n$10\nhttps://www.rave.ca/en/event/57469/
 LOCATION:Cabaret Berlin\, 1982 St Catherine St E
@@ -609,7 +456,7 @@ BEGIN:VEVENT
 SUMMARY:Nightmare Before Christmas @ 22h @ Esc
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bb0bd6b0d50a570de9aa@mtl-events
 DESCRIPTION:Esc\nhttps://www.rave.ca/en/event/57660/
 LOCATION:Esc\, 2023 St Laurent
@@ -619,7 +466,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke @ 22h @ MTELUS
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:76f7ecd18075fbddb1e3@mtl-events
 DESCRIPTION:MTELUS\nhttps://www.rave.ca/en/event/57343/
 LOCATION:MTELUS\, 59\, rue Sainte-Catherine Est
@@ -629,7 +476,7 @@ BEGIN:VEVENT
 SUMMARY:Pilgrim_age @ 22h @ Newspeak
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e40f258ee84b89bd12e5@mtl-events
 DESCRIPTION:Newspeak\nhttps://www.rave.ca/en/event/58811/
 LOCATION:Newspeak\, 1403 Rue Sainte-Elisabeth
@@ -639,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:NWHR Invites Asha\, Daura\, Thaïs @ 22h @ NWHR
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T070000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:97514c320014d5e4b805@mtl-events
 DESCRIPTION:NWHR\nhttps://www.rave.ca/en/event/57894/
 LOCATION:NWHR\, 1055 St Laurent Blvd
@@ -649,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:DANSE CONTACT 15e Anniversaire Part02 @ 22h @ Savoir Faire
 DTSTART;TZID=America/Montreal:20261218T220000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ccd781f435afc96feb5f@mtl-events
 DESCRIPTION:Savoir Faire\nhttps://www.rave.ca/en/event/57689/
 LOCATION:Savoir Faire
@@ -659,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:Sammy Dee\, Ohm Hourani @ Salon Daomé
 DTSTART;TZID=America/Montreal:20261218T223000
 DTEND;TZID=America/Montreal:20261219T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2ea38b74f3a8f5386389@mtl-events
 DESCRIPTION:Salon Daomé\n$20\nhttps://ra.co/events/2595081
 LOCATION:Salon Daomé
@@ -670,7 +517,7 @@ SUMMARY:Cheap Thrill: Security Wing\, Claireyy\, Casakobrae\, Svet\, esile
   @ Bar Datcha
 DTSTART;TZID=America/Montreal:20261218T230000
 DTEND;TZID=America/Montreal:20261219T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8f1cf3dd4e2887d73027@mtl-events
 DESCRIPTION:Bar Datcha\n$10–15\nhttps://ra.co/events/2594988
 LOCATION:Bar Datcha
@@ -680,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:Silicon Valley: The Tech Scandal Rave @ 23h @ Bar le Ritz PDB
 DTSTART;TZID=America/Montreal:20261218T230000
 DTEND;TZID=America/Montreal:20261219T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:25a3b3cde9ad69e2465e@mtl-events
 DESCRIPTION:Bar le Ritz PDB\nhttps://www.rave.ca/en/event/58812/
 LOCATION:Bar le Ritz PDB\, 179 Rue Jean-Talon Ouest
@@ -690,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:Hicky & Kalo (All Night Long) @ Stereo
 DTSTART;TZID=America/Montreal:20261218T235900
 DTEND;TZID=America/Montreal:20261219T080000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1faff4d86af60cc35bc8@mtl-events
 DESCRIPTION:Stereo\nhttps://ra.co/events/2589194
 LOCATION:Stereo
@@ -700,7 +547,7 @@ BEGIN:VEVENT
 SUMMARY:Nightmare Before Noël 2026 w/ KRACAA @ Le Red Room
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:284ed1243eb3ae29df22@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/nbn2026-kracaa
  ?lang=fr
@@ -711,7 +558,7 @@ BEGIN:VEVENT
 SUMMARY:CANICULE TROPICALE @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261219T100000
 DTEND;TZID=America/Montreal:20261219T130000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bc8e3d394915cba422c0@mtl-events
 DESCRIPTION:Casa del Popolo\n$13\nhttps://casadelpopolo.com/en/events/2026
  -12-19-canicule-tropicale
@@ -723,7 +570,7 @@ SUMMARY:FREE · Songwriters in the Round: Mark Desmarais + Annie Wilde + S
  teph & Friends + Franck Chevrier @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cb4ea64b45004e1a7442@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2026/12/19/
  songwriters-in-the-round-mark-desmarais--annie-wilde--steph--friends--fran
@@ -736,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:Le Sapin A Des Boules @ 14h @ Club Soda
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b9d7581a29b368e1f0af@mtl-events
 DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/57921/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -746,7 +593,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d75178069f0e96c9fef2@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57937/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -757,7 +604,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 14h @ Théâtre Maisonne
  uve
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2721dc50b4318979dab7@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57938/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -767,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Tadam Et Les Lutins Magnifiques @ 15h @ Cinquième Salle
 DTSTART;TZID=America/Montreal:20261219T150000
 DTEND;TZID=America/Montreal:20261219T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f2d8f89a1cbada05f4be@mtl-events
 DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/57939/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -777,7 +624,7 @@ BEGIN:VEVENT
 SUMMARY:Souper Stompin' Sing Along avec Lake of Stew @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261219T190000
 DTEND;TZID=America/Montreal:20261219T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2f70483eb2dd0a297e8c@mtl-events
 DESCRIPTION:Casa del Popolo\n$23\nhttps://casadelpopolo.com/en/events/2026
  -12-20-souper-stumping-sing-along-avec-lake-of-stew
@@ -789,7 +636,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 19h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261219T193000
 DTEND;TZID=America/Montreal:20261219T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f1d61f22abd105077af9@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57940/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -799,7 +646,7 @@ BEGIN:VEVENT
 SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 19h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261219T193000
 DTEND;TZID=America/Montreal:20261219T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:abc2413596f2544abd9a@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57942/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -809,7 +656,7 @@ BEGIN:VEVENT
 SUMMARY:Christina\, VIBRAN\, ELLES & U\, Kaal (EXTENDED 6AM) @ Vino Disco
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261220T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:90b766ea0048342b843d@mtl-events
 DESCRIPTION:Vino Disco\nhttps://ra.co/events/2594394
 LOCATION:Vino Disco
@@ -819,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Le Anna Bel trio @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261219T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d470fb398d2712a1b418@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =448
@@ -830,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:Le Naughty List IV - Kiki Ball @ 20h @ Ausgang Plaza
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261220T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f553b904b376fe8c58d5@mtl-events
 DESCRIPTION:Ausgang Plaza\n$100–300\nhttps://www.rave.ca/en/event/58813/
 LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
@@ -840,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:Le Sapin A Des Boules @ 20h @ Rave.ca
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261219T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8597e19eaeb9767cfc0e@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57943/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -850,7 +697,7 @@ BEGIN:VEVENT
 SUMMARY:Charles Brunet @ 20h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261219T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3e2edb7ce88a3d8ebe1e@mtl-events
 DESCRIPTION:L'Olympia\n$50\nhttps://www.rave.ca/en/event/57944/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -861,7 +708,7 @@ SUMMARY:Marie Chouinard | Henri Michaux : Mouvements\, Selected Solos And
  Duets @ 20h @ Ludger-Duvernay Theatre
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261219T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e3489592fec4198ee511@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57945/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -871,7 +718,7 @@ BEGIN:VEVENT
 SUMMARY:SEAVER + SHE CAME TO QUIT + MORT D'HOMME @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261219T203000
 DTEND;TZID=America/Montreal:20261219T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4ce5e84e2bc3500a045a@mtl-events
 DESCRIPTION:Casa del Popolo\n$18\nhttps://casadelpopolo.com/en/events/2026
  -12-20-seaver-she-came-to-quit-mort-d-homme
@@ -883,7 +730,7 @@ BEGIN:VEVENT
 SUMMARY:HVNAH + Paprika @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20261219T203000
 DTEND;TZID=America/Montreal:20261219T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fb7a4a60458f322a3d44@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2026/12/19/hvnah-
  -paprika
@@ -894,7 +741,7 @@ BEGIN:VEVENT
 SUMMARY:Quinteto de Montréal @ Club Balattou
 DTSTART;TZID=America/Montreal:20261219T210000
 DTEND;TZID=America/Montreal:20261219T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2ac1b900742c6d7ef652@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -905,7 +752,7 @@ BEGIN:VEVENT
 SUMMARY:DJ PAULY D @ New City Gas
 DTSTART;TZID=America/Montreal:20261219T210000
 DTEND;TZID=America/Montreal:20261220T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ef0cdd89a3e30428f762@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/dj-pauly-d-billy
  -od-216008/
@@ -913,10 +760,21 @@ LOCATION:New City Gas\, 950 rue Ottawa
 URL:https://newcitygas.com/en/event/dj-pauly-d-billy-od-216008/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cappella Presents Vlad\, Mechanic & Chris Jones @ 21h @ Cappella M
+ ontreal
+DTSTART;TZID=America/Montreal:20261219T210000
+DTEND;TZID=America/Montreal:20261220T030000
+DTSTAMP:20261217T160746Z
+UID:d47b91e84a4f89187b68@mtl-events
+DESCRIPTION:Cappella Montreal\nhttps://www.rave.ca/en/event/58903/
+LOCATION:Cappella Montreal\, 3 De la Commune St W Suite A
+URL:https://www.rave.ca/en/event/58903/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:PERREO PAL PUEBLO @ Le Belmont
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:88bce382edbc0a0e2ebd@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -926,7 +784,7 @@ BEGIN:VEVENT
 SUMMARY:Basement Station & Room Service @ Blue Room
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:794d95e75ce22902b5e8@mtl-events
 DESCRIPTION:Blue Room\n$20\nhttps://ra.co/events/2604299
 LOCATION:Blue Room
@@ -936,7 +794,7 @@ BEGIN:VEVENT
 SUMMARY:AGELESS - Benny Revah @ StereoBar
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ce2561f015a63ad7de04@mtl-events
 DESCRIPTION:StereoBar\nhttps://ra.co/events/2589220
 LOCATION:StereoBar
@@ -946,7 +804,7 @@ BEGIN:VEVENT
 SUMMARY:Groovy Castle @ Système
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b2ab1c48e58a39794e3c@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593296
 LOCATION:Système
@@ -956,7 +814,7 @@ BEGIN:VEVENT
 SUMMARY:Nia Sounds @ New City Gas
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dd74fd6f9b30e8353a41@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/nia-sounds-21845
  1/
@@ -967,7 +825,7 @@ BEGIN:VEVENT
 SUMMARY:FERMĒ-Session004 @ 22h @ Rave.ca
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a84b4bd57e1024649372@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/58262/
 LOCATION:Location TBA
@@ -977,7 +835,7 @@ BEGIN:VEVENT
 SUMMARY:Arder Resident Night @ 22h @ NWHR
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T070000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1c88983ddf52dc99b015@mtl-events
 DESCRIPTION:NWHR\nhttps://www.rave.ca/en/event/57893/
 LOCATION:NWHR\, 1055 St Laurent Blvd
@@ -987,7 +845,7 @@ BEGIN:VEVENT
 SUMMARY:SWAG MODE: ON @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20261219T220000
 DTEND;TZID=America/Montreal:20261220T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:62c4f17049630569391c@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$14–19\nhttps://www.barleritzpdb.com/vnemen
  ts/swam-mode-bar-le-ritz-pdb/20261219-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cn
@@ -999,8 +857,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cirque Cosmic\, Badgalquirit\, Donotstealmyname @ Salon Daomé
 DTSTART;TZID=America/Montreal:20261219T223000
-DTEND;TZID=America/Montreal:20261220T050000
-DTSTAMP:20261217T014007Z
+DTEND;TZID=America/Montreal:20261220T030000
+DTSTAMP:20261217T160746Z
 UID:d3a01ba11c45a5f073c0@mtl-events
 DESCRIPTION:Salon Daomé\n$13\nhttps://ra.co/events/2595083
 LOCATION:Salon Daomé
@@ -1010,7 +868,7 @@ BEGIN:VEVENT
 SUMMARY:AFROTONIK DANCE PARTY @ SAT
 DTSTART;TZID=America/Montreal:20261219T230000
 DTEND;TZID=America/Montreal:20261220T020000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:33fadc314247364d1281@mtl-events
 DESCRIPTION:SAT\n$16–40\nhttps://sat.qc.ca/en/events/afrotonik-dance-par
  ty-12-2026
@@ -1022,7 +880,7 @@ SUMMARY:Datcha NONSTOP Jelly: San Farafina\, BADJUDA\, MLLE CEE\, Dez @ Ba
  r Datcha
 DTSTART;TZID=America/Montreal:20261219T230000
 DTEND;TZID=America/Montreal:20261220T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1742d81a774293cb9b0a@mtl-events
 DESCRIPTION:Bar Datcha\n$10–15\nhttps://ra.co/events/2591884
 LOCATION:Bar Datcha
@@ -1032,7 +890,7 @@ BEGIN:VEVENT
 SUMMARY:Afrodite @ Newspeak
 DTSTART;TZID=America/Montreal:20261219T230000
 DTEND;TZID=America/Montreal:20261220T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0d12ebb9a07060c903b1@mtl-events
 DESCRIPTION:Newspeak\n$11–24\nhttps://www.universe.com/events/afrodite-t
  ickets-TDQ0MV
@@ -1040,11 +898,21 @@ LOCATION:Newspeak
 URL:https://www.universe.com/events/afrodite-tickets-TDQ0MV
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bubblin @ 23h @ Rave.ca
+DTSTART;TZID=America/Montreal:20261219T230000
+DTEND;TZID=America/Montreal:20261220T050000
+DTSTAMP:20261217T160746Z
+UID:6a5b9edf9588f4e07579@mtl-events
+DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/58902/
+LOCATION:Location TBA
+URL:https://www.rave.ca/en/event/58902/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:☆ Strawberry & Friends: Happy [Hardcore] Holidays ☆ @ 23h @ Es
  c
 DTSTART;TZID=America/Montreal:20261219T230000
 DTEND;TZID=America/Montreal:20261220T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f6641a346433065ce32a@mtl-events
 DESCRIPTION:Esc\nhttps://www.rave.ca/en/event/57645/
 LOCATION:Esc\, 2023 St Laurent
@@ -1054,7 +922,7 @@ BEGIN:VEVENT
 SUMMARY:Resist: Abel (All Night Long) @ Stereo
 DTSTART;TZID=America/Montreal:20261219T235900
 DTEND;TZID=America/Montreal:20261220T090000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b7fc6ac05a8e16756e22@mtl-events
 DESCRIPTION:Stereo\nhttps://ra.co/events/2589195
 LOCATION:Stereo
@@ -1065,7 +933,7 @@ SUMMARY:FREE · Electro Oasis (Holiday Edition – Free with RSVP) @ Le Re
  d Room
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:49b517a5fdf51afaf440@mtl-events
 DESCRIPTION:Le Red Room\nFree\nhttps://fr.ra.co/events/2608730
 LOCATION:Le Red Room
@@ -1075,7 +943,7 @@ BEGIN:VEVENT
 SUMMARY:Tadam Et Les Lutins Magnifiques @ 11h @ Cinquième Salle
 DTSTART;TZID=America/Montreal:20261220T110000
 DTEND;TZID=America/Montreal:20261220T140000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d65ca173061845dedd30@mtl-events
 DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/57947/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -1085,7 +953,7 @@ BEGIN:VEVENT
 SUMMARY:Le Sapin A Des Boules @ 14h @ Club Soda
 DTSTART;TZID=America/Montreal:20261220T140000
 DTEND;TZID=America/Montreal:20261220T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bd2cbfc68954289dd16b@mtl-events
 DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/57948/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -1095,7 +963,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261220T140000
 DTEND;TZID=America/Montreal:20261220T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e0499258a90404a5fae0@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57949/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1106,7 +974,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 14h @ Théâtre Maisonne
  uve
 DTSTART;TZID=America/Montreal:20261220T140000
 DTEND;TZID=America/Montreal:20261220T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9a4e3cc39358d3deac64@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57950/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -1116,7 +984,7 @@ BEGIN:VEVENT
 SUMMARY:Tadam Et Les Lutins Magnifiques @ 15h @ Rave.ca
 DTSTART;TZID=America/Montreal:20261220T150000
 DTEND;TZID=America/Montreal:20261220T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a81bc98a6208636363fe@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57952/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -1126,7 +994,7 @@ BEGIN:VEVENT
 SUMMARY:Le Son Du Dimanche @ 17h @ Le Rodman
 DTSTART;TZID=America/Montreal:20261220T170000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6b20c00659656f9857cc@mtl-events
 DESCRIPTION:Le Rodman\nhttps://www.rave.ca/en/event/57690/
 LOCATION:Le Rodman\, 5550 Saint Laurent
@@ -1136,7 +1004,7 @@ BEGIN:VEVENT
 SUMMARY:Les Soirées Système @ Système
 DTSTART;TZID=America/Montreal:20261220T180000
 DTEND;TZID=America/Montreal:20261221T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:82893ee920bad4468d5d@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593300
 LOCATION:Système
@@ -1146,7 +1014,7 @@ BEGIN:VEVENT
 SUMMARY:A Very Lensky Christmas @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261220T190000
 DTEND;TZID=America/Montreal:20261220T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c2a4e18a0a4c5d0087b5@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2026
  -12-21-a-very-lensky-christmas
@@ -1157,7 +1025,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Med’s Got Talent @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261220T191500
 DTEND;TZID=America/Montreal:20261220T221500
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fbbe6b90116482ab9ec0@mtl-events
 DESCRIPTION:Casa del Popolo\n$16\nhttps://casadelpopolo.com/en/events/2026
  -12-21-mcgill-med-s-got-talent
@@ -1168,7 +1036,7 @@ BEGIN:VEVENT
 SUMMARY:Clayborne + Jetsam + Power Drop @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20261220T193000
 DTEND;TZID=America/Montreal:20261220T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3b961bd5ade671e4a4c6@mtl-events
 DESCRIPTION:Turbo Haüs\n$15\nhttps://turbohaus.ca/calendrier/2026/12/20/c
  layborne--jetsam--power-drop
@@ -1180,7 +1048,7 @@ BEGIN:VEVENT
 SUMMARY:Night In Key - A Soulful Christmas @ 19h30 @ Ausgang Plaza
 DTSTART;TZID=America/Montreal:20261220T193000
 DTEND;TZID=America/Montreal:20261221T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ae9ff4ecaddd741ef7e7@mtl-events
 DESCRIPTION:Ausgang Plaza\nhttps://www.rave.ca/en/event/58817/
 LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
@@ -1190,7 +1058,7 @@ BEGIN:VEVENT
 SUMMARY:[Cancelled] Christian Mukuna * Postponed @ 19h30 @ L'Olympia
 DTSTART;TZID=America/Montreal:20261220T193000
 DTEND;TZID=America/Montreal:20261220T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:380d423944ec839bd524@mtl-events
 DESCRIPTION:L'Olympia\n$69\nhttps://www.rave.ca/en/event/57953/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1200,7 +1068,7 @@ BEGIN:VEVENT
 SUMMARY:Le Anna Bel trio @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20261220T200000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:661658bf005d94650bd8@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =448
@@ -1211,7 +1079,7 @@ BEGIN:VEVENT
 SUMMARY:Mafuba & Tommy Crane @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261220T203000
 DTEND;TZID=America/Montreal:20261220T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d85f587e564b7c8f7ec9@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2026
  -12-21-mafuba-tommy-crane
@@ -1222,7 +1090,7 @@ BEGIN:VEVENT
 SUMMARY:Jab Djab @ Club Balattou
 DTSTART;TZID=America/Montreal:20261220T210000
 DTEND;TZID=America/Montreal:20261220T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:473c412c2bd2c27c0f9d@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -1233,7 +1101,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:85e645c7ef78ce27117e@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2026/12/21/
  the-backstage
@@ -1244,7 +1112,7 @@ BEGIN:VEVENT
 SUMMARY:The Princess Proms Concert @ 15h45 @ Ludger-Duvernay Theatre
 DTSTART;TZID=America/Montreal:20261221T154500
 DTEND;TZID=America/Montreal:20261221T184500
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:26036e3dce073cd5052a@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57954/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -1254,7 +1122,7 @@ BEGIN:VEVENT
 SUMMARY:SSC & Frames of Sudan: Short Film showcase @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261221T183000
 DTEND;TZID=America/Montreal:20261221T213000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:43d7bc7f8becf91f840f@mtl-events
 DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2026-12-2
  1-ssc-frames-of-sudan-short-film-showcase
@@ -1266,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:JunxRave3 @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:06949aa74add9beb427a@mtl-events
 DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2026-12-2
  2-junxrave3
@@ -1277,7 +1145,7 @@ BEGIN:VEVENT
 SUMMARY:JunxRave3 @ 20h @ Petit Ours
 DTSTART;TZID=America/Montreal:20261221T200000
 DTEND;TZID=America/Montreal:20261221T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:11cfa1a57660c215af7a@mtl-events
 DESCRIPTION:Petit Ours\nhttps://www.rave.ca/en/event/57897/
 LOCATION:Petit Ours\, 5589 Av du Parc
@@ -1287,7 +1155,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · 5:14 Sessions w/ HomeSick (Free) @ Le Red Room
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3dd076d51f8a0b22eea5@mtl-events
 DESCRIPTION:Le Red Room\nFree\nhttps://fr.ra.co/events/2610066
 LOCATION:Le Red Room
@@ -1297,7 +1165,7 @@ BEGIN:VEVENT
 SUMMARY:Dr Sun Yat Sen @ 18h30 @ Ludger-Duvernay Theatre
 DTSTART;TZID=America/Montreal:20261222T183000
 DTEND;TZID=America/Montreal:20261222T213000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:de703810f7b887f48596@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57956/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -1307,7 +1175,7 @@ BEGIN:VEVENT
 SUMMARY:Choir! Choir! Choir! @ 19h @ MTELUS
 DTSTART;TZID=America/Montreal:20261222T190000
 DTEND;TZID=America/Montreal:20261222T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:37b07ef9fbdcf078fbb4@mtl-events
 DESCRIPTION:MTELUS\nhttps://www.rave.ca/en/event/57957/
 LOCATION:MTELUS\, 59\, rue Sainte-Catherine Est
@@ -1317,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Concert Chant Pop @ 19h30 @ Petit Campus
 DTSTART;TZID=America/Montreal:20261222T193000
 DTEND;TZID=America/Montreal:20261222T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7fdb910373bb43c5455d@mtl-events
 DESCRIPTION:Petit Campus\nFree\nhttps://www.rave.ca/en/event/57959/
 LOCATION:Petit Campus
@@ -1327,7 +1195,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 19h30 @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261222T193000
 DTEND;TZID=America/Montreal:20261222T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cb36ddaf4aab5252b311@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57960/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1337,7 +1205,7 @@ BEGIN:VEVENT
 SUMMARY:A CHRISTMAS HONKY TONK DANCE NIGHT @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261222T200000
 DTEND;TZID=America/Montreal:20261222T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:86ad7df67dbed4e810c4@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2026
  -12-23-a-christmas-honky-tonk-dance-night
@@ -1349,7 +1217,7 @@ BEGIN:VEVENT
 SUMMARY:Down2Techno @ Le Red Room
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c7aa8ade0042b2dfbd8c@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/ds6261223001?l
  ang=fr
@@ -1360,7 +1228,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 19h30 @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261223T193000
 DTEND;TZID=America/Montreal:20261223T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:861a657b952c231f956c@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57961/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1371,7 +1239,7 @@ SUMMARY:Norman Nawrockis 12th annual Rad Non-Xmas Music Bash! @ Casa del P
  opolo
 DTSTART;TZID=America/Montreal:20261223T200000
 DTEND;TZID=America/Montreal:20261223T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c8b23ffcdffeb4a48c24@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2026
  -12-24-norman-nawrockis-12th-annual-rad-non-xmas-music-bash
@@ -1384,7 +1252,7 @@ SUMMARY:NOS: Moonrise - Elias Erium B2b Frey\, Rekless Behavior @ 21h @ NW
  HR
 DTSTART;TZID=America/Montreal:20261223T210000
 DTEND;TZID=America/Montreal:20261224T040000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:aeca37f788293e1fc717@mtl-events
 DESCRIPTION:NWHR\nhttps://www.rave.ca/en/event/57648/
 LOCATION:NWHR\, 1055 St Laurent Blvd
@@ -1394,7 +1262,7 @@ BEGIN:VEVENT
 SUMMARY:Seydina Ndiaye @ Club Balattou
 DTSTART;TZID=America/Montreal:20261224T210000
 DTEND;TZID=America/Montreal:20261224T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a32d9949d6fc0b23ca0b@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -1405,7 +1273,7 @@ BEGIN:VEVENT
 SUMMARY:Noël Des Autres @ 18h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261225T180000
 DTEND;TZID=America/Montreal:20261225T210000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e17e27f387d89ad5aa47@mtl-events
 DESCRIPTION:L'Olympia\n$42\nhttps://www.rave.ca/en/event/57962/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1415,7 +1283,7 @@ BEGIN:VEVENT
 SUMMARY:Blaise Labamba @ Club Balattou
 DTSTART;TZID=America/Montreal:20261225T210000
 DTEND;TZID=America/Montreal:20261225T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:039582e2746226474cd6@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -1427,7 +1295,7 @@ SUMMARY:Ugly Sweater Xmas x In Too Deep: Manu - Manuel Falardeau - Latour
  @ StereoBar
 DTSTART;TZID=America/Montreal:20261225T220000
 DTEND;TZID=America/Montreal:20261226T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:15a154e42b1497c0537b@mtl-events
 DESCRIPTION:StereoBar\nhttps://ra.co/events/2589222
 LOCATION:StereoBar
@@ -1437,7 +1305,7 @@ BEGIN:VEVENT
 SUMMARY:PLUR: BassXmas @ Le Red Room
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2d5c6bf1205648bf0bd6@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/0s7261226001
 LOCATION:Le Red Room
@@ -1447,7 +1315,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261226T140000
 DTEND;TZID=America/Montreal:20261226T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4bc7a655db01debdcfee@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57963/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1458,7 +1326,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 14h @ Théâtre Maisonne
  uve
 DTSTART;TZID=America/Montreal:20261226T140000
 DTEND;TZID=America/Montreal:20261226T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b96417f05c73d2048521@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57964/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -1469,7 +1337,7 @@ SUMMARY:Parapapam : Le Spectacle De Noël @ 15h @ Maison Symphonique de Mo
  ntréal
 DTSTART;TZID=America/Montreal:20261226T150000
 DTEND;TZID=America/Montreal:20261226T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a86dd17f79de5a01499f@mtl-events
 DESCRIPTION:Maison Symphonique de Montréal\nhttps://www.rave.ca/en/event/
  57965/
@@ -1481,7 +1349,7 @@ SUMMARY:Gaëlle Bien-Aimé | Les Meetings De Madame Appolon @ 18h30 @ Thé
  âtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261226T183000
 DTEND;TZID=America/Montreal:20261226T213000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:82a1eab8aecfdf57f048@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57966/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -1491,7 +1359,7 @@ BEGIN:VEVENT
 SUMMARY:Rachid Badouri @ 19h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261226T190000
 DTEND;TZID=America/Montreal:20261226T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:31b0feb50c2d4d6acb8a@mtl-events
 DESCRIPTION:L'Olympia\n$52\nhttps://www.rave.ca/en/event/57967/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1501,7 +1369,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 19h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261226T193000
 DTEND;TZID=America/Montreal:20261226T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:097c967b7d60e8e36387@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57968/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1511,7 +1379,7 @@ BEGIN:VEVENT
 SUMMARY:Brmx | Martaba Tour @ 20h @ Cinquième Salle
 DTSTART;TZID=America/Montreal:20261226T200000
 DTEND;TZID=America/Montreal:20261226T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ca5017bdb739f48fc0fe@mtl-events
 DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/57969/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -1521,7 +1389,7 @@ BEGIN:VEVENT
 SUMMARY:Party Du Temps Des Fêtes Du 2pierrots 2026 @ 20h30 @ Club Soda
 DTSTART;TZID=America/Montreal:20261226T203000
 DTEND;TZID=America/Montreal:20261226T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0be30ffa1cafc327d080@mtl-events
 DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/57970/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -1531,7 +1399,7 @@ BEGIN:VEVENT
 SUMMARY:Team Salsa Sextet @ Club Balattou
 DTSTART;TZID=America/Montreal:20261226T210000
 DTEND;TZID=America/Montreal:20261226T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bf93e996d2dc7b1f7cc5@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -1542,7 +1410,7 @@ BEGIN:VEVENT
 SUMMARY:Kon-Fusion Alex Paquette @ 21h @ Quai Des Brumes
 DTSTART;TZID=America/Montreal:20261226T210000
 DTEND;TZID=America/Montreal:20261227T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:451b6557b9a7c3d3e4fb@mtl-events
 DESCRIPTION:Quai Des Brumes\n$5\nhttps://www.rave.ca/en/event/57664/
 LOCATION:Quai Des Brumes\, 4481 St-Denis
@@ -1552,7 +1420,7 @@ BEGIN:VEVENT
 SUMMARY:OSMOSIS VOL.1 @ Blue Room
 DTSTART;TZID=America/Montreal:20261226T220000
 DTEND;TZID=America/Montreal:20261227T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ad998ce52358b0640a78@mtl-events
 DESCRIPTION:Blue Room\n$10–25\nhttps://ra.co/events/2582027
 LOCATION:Blue Room
@@ -1562,7 +1430,7 @@ BEGIN:VEVENT
 SUMMARY:Ostrich (All Night Long) @ StereoBar
 DTSTART;TZID=America/Montreal:20261226T220000
 DTEND;TZID=America/Montreal:20261227T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cf8949839b18bd37cf29@mtl-events
 DESCRIPTION:StereoBar\nhttps://ra.co/events/2589226
 LOCATION:StereoBar
@@ -1572,7 +1440,7 @@ BEGIN:VEVENT
 SUMMARY:Black & White 3 - Persian Christmas Party @ 22h @ Ausgang Plaza
 DTSTART;TZID=America/Montreal:20261226T220000
 DTEND;TZID=America/Montreal:20261227T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fd137df81930a3fec04d@mtl-events
 DESCRIPTION:Ausgang Plaza\nhttps://www.rave.ca/en/event/58818/
 LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
@@ -1582,7 +1450,7 @@ BEGIN:VEVENT
 SUMMARY:NWHR Speakeasy @ 22h @ NWHR
 DTSTART;TZID=America/Montreal:20261226T220000
 DTEND;TZID=America/Montreal:20261227T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0d8bdd908fdf11da8a08@mtl-events
 DESCRIPTION:NWHR\nhttps://www.rave.ca/en/event/57669/
 LOCATION:NWHR\, 1055 St Laurent Blvd
@@ -1592,7 +1460,7 @@ BEGIN:VEVENT
 SUMMARY:Satoshi Tomiie (Extended Set)\, Lara Bee @ Salon Daomé
 DTSTART;TZID=America/Montreal:20261226T223000
 DTEND;TZID=America/Montreal:20261227T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:799af40268b515e7ff18@mtl-events
 DESCRIPTION:Salon Daomé\n$25\nhttps://ra.co/events/2595084
 LOCATION:Salon Daomé
@@ -1602,7 +1470,7 @@ BEGIN:VEVENT
 SUMMARY:Play RnB - Certified Lovers V.I.B.E. @ Le Belmont
 DTSTART;TZID=America/Montreal:20261226T223000
 DTEND;TZID=America/Montreal:20261227T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dd1cfb7279c1099abbb7@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -1613,7 +1481,7 @@ SUMMARY:Datcha Nonstop: Latex Destiny\, Abel\, Terre\, newfriend @ Bar Dat
  cha
 DTSTART;TZID=America/Montreal:20261226T230000
 DTEND;TZID=America/Montreal:20261227T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:45beaa6fde8523b8ffdf@mtl-events
 DESCRIPTION:Bar Datcha\n$10–15\nhttps://ra.co/events/2595125
 LOCATION:Bar Datcha
@@ -1623,7 +1491,7 @@ BEGIN:VEVENT
 SUMMARY:DéCaDANSE @ Système
 DTSTART;TZID=America/Montreal:20261226T230000
 DTEND;TZID=America/Montreal:20261227T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b0a1853d8ca8a66f600e@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593306
 LOCATION:Système
@@ -1633,7 +1501,7 @@ BEGIN:VEVENT
 SUMMARY:Stereo x Analog Volts: Anthea - Oshana - Taimur @ Stereo
 DTSTART;TZID=America/Montreal:20261226T235900
 DTEND;TZID=America/Montreal:20261227T090000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2f987eb80e13459fb185@mtl-events
 DESCRIPTION:Stereo\nhttps://ra.co/events/2589197
 LOCATION:Stereo
@@ -1644,7 +1512,7 @@ SUMMARY:FREE · Electro Oasis (Holiday Edition – Free with RSVP) @ Le Re
  d Room
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:79fd89ce6c94e7e1a90c@mtl-events
 DESCRIPTION:Le Red Room\nFree\nhttps://fr.ra.co/events/2608744
 LOCATION:Le Red Room
@@ -1655,7 +1523,7 @@ SUMMARY:Le Petit Prince D’Antoine De Saint-Exupéry @ 11h @ Ludger-Duver
  nay Theatre
 DTSTART;TZID=America/Montreal:20261227T110000
 DTEND;TZID=America/Montreal:20261227T140000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f60b77e7f1e484419965@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57971/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -1666,7 +1534,7 @@ SUMMARY:Parapapam : Le Spectacle De Noël @ 14h @ Maison Symphonique de Mo
  ntréal
 DTSTART;TZID=America/Montreal:20261227T140000
 DTEND;TZID=America/Montreal:20261227T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f444569af0681ec4ae62@mtl-events
 DESCRIPTION:Maison Symphonique de Montréal\nhttps://www.rave.ca/en/event/
  57972/
@@ -1677,7 +1545,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261227T140000
 DTEND;TZID=America/Montreal:20261227T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:33ad3ece9a3e003b6081@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57973/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1688,7 +1556,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 14h @ Théâtre Maisonne
  uve
 DTSTART;TZID=America/Montreal:20261227T140000
 DTEND;TZID=America/Montreal:20261227T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:75beaae9ed81aa4766c1@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57974/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -1698,7 +1566,7 @@ BEGIN:VEVENT
 SUMMARY:Le Petit Prince D’Antoine De Saint-Exupéry @ 15h @ Rave.ca
 DTSTART;TZID=America/Montreal:20261227T150000
 DTEND;TZID=America/Montreal:20261227T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:132cdb7fae3c5b1efdec@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57976/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -1708,7 +1576,7 @@ BEGIN:VEVENT
 SUMMARY:Nicolas Noël | Entre Deux Mondes @ 15h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261227T150000
 DTEND;TZID=America/Montreal:20261227T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:526e1c730819f8d6ec0c@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57975/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -1719,7 +1587,7 @@ SUMMARY:Dahomey T-Dance - Don Barbarino\, Uzi\, Pattes de Velour @ Salon D
  aomé
 DTSTART;TZID=America/Montreal:20261227T160000
 DTEND;TZID=America/Montreal:20261227T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:def87cc4a504f345edeb@mtl-events
 DESCRIPTION:Salon Daomé\n$10\nhttps://ra.co/events/2595086
 LOCATION:Salon Daomé
@@ -1729,7 +1597,7 @@ BEGIN:VEVENT
 SUMMARY:Les Soirées Système @ Système
 DTSTART;TZID=America/Montreal:20261227T180000
 DTEND;TZID=America/Montreal:20261228T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a7f369746e8f291e4410@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593307
 LOCATION:Système
@@ -1739,7 +1607,7 @@ BEGIN:VEVENT
 SUMMARY:2026 - Le Débrief 18h00 @ 18h @ Ausgang Plaza
 DTSTART;TZID=America/Montreal:20261227T180000
 DTEND;TZID=America/Montreal:20261227T193000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:088ca6b50657cc9b64b4@mtl-events
 DESCRIPTION:Ausgang Plaza\nhttps://www.rave.ca/en/event/58819/
 LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
@@ -1749,7 +1617,7 @@ BEGIN:VEVENT
 SUMMARY:Noël Des Autres @ 18h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261227T180000
 DTEND;TZID=America/Montreal:20261227T210000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ed8362b4866c9d8c3792@mtl-events
 DESCRIPTION:L'Olympia\n$42\nhttps://www.rave.ca/en/event/57977/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1759,7 +1627,7 @@ BEGIN:VEVENT
 SUMMARY:Le Réveillon du P'tit Gros Bison @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261227T200000
 DTEND;TZID=America/Montreal:20261227T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d3a5282495039eb34235@mtl-events
 DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2026
  -12-28-le-reveillon-du-p-tit-gros-bison
@@ -1771,7 +1639,7 @@ BEGIN:VEVENT
 SUMMARY:2026 - Le Débrief 20h30 @ 20h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261227T203000
 DTEND;TZID=America/Montreal:20261228T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f96619e657e8927ff81c@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/58820/
 LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
@@ -1781,7 +1649,7 @@ BEGIN:VEVENT
 SUMMARY:LE Dépanneur Orchestra @ Club Balattou
 DTSTART;TZID=America/Montreal:20261227T210000
 DTEND;TZID=America/Montreal:20261227T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9ba16e67f7c3afcdad4c@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -1792,7 +1660,7 @@ BEGIN:VEVENT
 SUMMARY:Noël Des Autres @ 21h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261227T213000
 DTEND;TZID=America/Montreal:20261228T003000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5e8fd846132f24097344@mtl-events
 DESCRIPTION:Rave.ca\n$42\nhttps://www.rave.ca/en/event/57978/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1802,7 +1670,7 @@ BEGIN:VEVENT
 SUMMARY:REUNION ST-LAURENT @ Salon Daomé
 DTSTART;TZID=America/Montreal:20261227T220000
 DTEND;TZID=America/Montreal:20261228T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7f18d53b1a913ad323df@mtl-events
 DESCRIPTION:Salon Daomé\nhttps://ra.co/events/2595087
 LOCATION:Salon Daomé
@@ -1812,7 +1680,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8e3286ef333138c02e17@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2026/12/28/
  the-backstage
@@ -1824,7 +1692,7 @@ SUMMARY:Le Petit Prince D’Antoine De Saint-Exupéry @ 11h @ Ludger-Duver
  nay Theatre
 DTSTART;TZID=America/Montreal:20261228T110000
 DTEND;TZID=America/Montreal:20261228T140000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f292834adab2697f0025@mtl-events
 DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/57979/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -1834,7 +1702,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261228T140000
 DTEND;TZID=America/Montreal:20261228T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3569a5453347bfc22206@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57980/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1844,7 +1712,7 @@ BEGIN:VEVENT
 SUMMARY:Le Petit Prince D’Antoine De Saint-Exupéry @ 15h @ Rave.ca
 DTSTART;TZID=America/Montreal:20261228T150000
 DTEND;TZID=America/Montreal:20261228T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:483c87620fb6844df7d3@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57982/
 LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
@@ -1854,7 +1722,7 @@ BEGIN:VEVENT
 SUMMARY:Nicolas Noël | Entre Deux Mondes @ 15h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261228T150000
 DTEND;TZID=America/Montreal:20261228T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1adea784213cc837463f@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57981/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -1864,7 +1732,7 @@ BEGIN:VEVENT
 SUMMARY:Noël Des Autres @ 18h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261228T180000
 DTEND;TZID=America/Montreal:20261228T210000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a81486574acb6937cfac@mtl-events
 DESCRIPTION:L'Olympia\n$42\nhttps://www.rave.ca/en/event/57983/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1874,7 +1742,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · 5:14 Sessions w/ K657 (Free) @ Le Red Room
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:76bbd41ffe5caae92740@mtl-events
 DESCRIPTION:Le Red Room\nFree\nhttps://fr.ra.co/events/2610071
 LOCATION:Le Red Room
@@ -1884,7 +1752,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261229T140000
 DTEND;TZID=America/Montreal:20261229T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:428b24c794038464f0b8@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57984/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1894,7 +1762,7 @@ BEGIN:VEVENT
 SUMMARY:Noël Des Autres @ 18h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261229T180000
 DTEND;TZID=America/Montreal:20261229T210000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ab33242973f6c73c58e6@mtl-events
 DESCRIPTION:L'Olympia\n$42\nhttps://www.rave.ca/en/event/57986/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1905,7 +1773,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 19h30 @ Théâtre Maison
  neuve
 DTSTART;TZID=America/Montreal:20261229T193000
 DTEND;TZID=America/Montreal:20261229T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e287164fcc59cc2ff6a2@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57987/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -1916,7 +1784,7 @@ SUMMARY:Tribute To Les Colocs | 18\, (Entrée Garantie: Un Billet Payant)
  @ 20h @ Club Soda
 DTSTART;TZID=America/Montreal:20261229T200000
 DTEND;TZID=America/Montreal:20261229T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:aca997be2de0f967bd76@mtl-events
 DESCRIPTION:Club Soda\n$16–20\nhttps://www.rave.ca/en/event/57989/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -1926,7 +1794,7 @@ BEGIN:VEVENT
 SUMMARY:Josh Baker\, Jay Pryor @ New City Gas
 DTSTART;TZID=America/Montreal:20261229T220000
 DTEND;TZID=America/Montreal:20261230T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dcb37b00f347abef4844@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/josh-baker-jay-p
  ryor-211074/
@@ -1937,7 +1805,7 @@ BEGIN:VEVENT
 SUMMARY:Down2Techno @ Le Red Room
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:820171e189425e54727a@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/ds6261223001?l
  ang=fr
@@ -1948,7 +1816,7 @@ BEGIN:VEVENT
 SUMMARY:The Nutcracker @ 14h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20261230T140000
 DTEND;TZID=America/Montreal:20261230T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9af4db748a44effe6740@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/57990/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -1958,7 +1826,7 @@ BEGIN:VEVENT
 SUMMARY:Noël Des Autres @ 18h @ L'Olympia
 DTSTART;TZID=America/Montreal:20261230T180000
 DTEND;TZID=America/Montreal:20261230T210000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ed3323f18c44f4e810ae@mtl-events
 DESCRIPTION:L'Olympia\n$33\nhttps://www.rave.ca/en/event/58821/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -1969,7 +1837,7 @@ SUMMARY:FREE · These Guys + Black Moon + The Enemy is a Computer @ Turbo
  Haüs
 DTSTART;TZID=America/Montreal:20261230T190000
 DTEND;TZID=America/Montreal:20261230T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8b577cf651403575233c@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2026/12/30/
  these-guys--black-moon--the-enemy-is-a-computer
@@ -1982,7 +1850,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 19h30 @ Théâtre Maison
  neuve
 DTSTART;TZID=America/Montreal:20261230T193000
 DTEND;TZID=America/Montreal:20261230T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e897448e37be3ff4ff21@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57992/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -1992,7 +1860,7 @@ BEGIN:VEVENT
 SUMMARY:Mononc' Serge & Anonymus Et Groovy Aardvark @ 20h @ MTELUS
 DTSTART;TZID=America/Montreal:20261230T200000
 DTEND;TZID=America/Montreal:20261230T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cbee904602ce969cfbab@mtl-events
 DESCRIPTION:MTELUS\nhttps://www.rave.ca/en/event/57995/
 LOCATION:MTELUS\, 59\, rue Sainte-Catherine Est
@@ -2002,7 +1870,7 @@ BEGIN:VEVENT
 SUMMARY:MADDIX @ New City Gas
 DTSTART;TZID=America/Montreal:20261230T210000
 DTEND;TZID=America/Montreal:20261231T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5e14f082e609a2883a2b@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/maddix-216484/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -2012,7 +1880,7 @@ BEGIN:VEVENT
 SUMMARY:NYE: John Digweed - Simply City @ 1h @ Stereo
 DTSTART;TZID=America/Montreal:20261231T010000
 DTEND;TZID=America/Montreal:20270101T090000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7a4207d80e463ae1cd4e@mtl-events
 DESCRIPTION:Stereo\nhttps://www.rave.ca/en/event/57537/
 LOCATION:Stereo\, 858 Sainte-Catherine St E
@@ -2023,7 +1891,7 @@ SUMMARY:HEREDIS\, Un Spectacle Assassin's Creed @ 14h @ Théâtre Maisonne
  uve
 DTSTART;TZID=America/Montreal:20261231T140000
 DTEND;TZID=America/Montreal:20261231T170000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d3311350422e4a683ff0@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/57997/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -2033,7 +1901,7 @@ BEGIN:VEVENT
 SUMMARY:Y2K'27 -> NYE LIKE IT'S 1999 @ Vino Disco
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8d0c54e4d32dc73e1312@mtl-events
 DESCRIPTION:Vino Disco\n$30\nhttps://ra.co/events/2606518
 LOCATION:Vino Disco
@@ -2044,7 +1912,7 @@ SUMMARY:FREE · GROWVE : Édition Nouvel An // NYE Special edition @ Turbo
   Haüs
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:81aa87a72801bdeabc8d@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2026/12/31/
  growve--dition-nouvel-an--nye-special-edition
@@ -2056,7 +1924,7 @@ BEGIN:VEVENT
 SUMMARY:DSIGN TV New Year's Eve 2026-27 @ 20h @ Savoir Faire
 DTSTART;TZID=America/Montreal:20261231T200000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2049b27b8d680b08e5b1@mtl-events
 DESCRIPTION:Savoir Faire\nhttps://www.rave.ca/en/event/58800/
 LOCATION:Savoir Faire
@@ -2066,7 +1934,7 @@ BEGIN:VEVENT
 SUMMARY:Party Du Temps Des Fêtes Du 2pierrots 2026 @ 20h30 @ Club Soda
 DTSTART;TZID=America/Montreal:20261231T203000
 DTEND;TZID=America/Montreal:20261231T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3c164ef0587488a7526f@mtl-events
 DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/57999/
 LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
@@ -2076,7 +1944,7 @@ BEGIN:VEVENT
 SUMMARY:Bal de Réveillon à la Tropicale @ Club Balattou
 DTSTART;TZID=America/Montreal:20261231T210000
 DTEND;TZID=America/Montreal:20261231T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c2ce63758d49dc08aafe@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -2087,7 +1955,7 @@ BEGIN:VEVENT
 SUMMARY:NYE 2027: Bakermat\, Vandelux (DJ set) @ New City Gas
 DTSTART;TZID=America/Montreal:20261231T210000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9093d0621d0f2e51cc47@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/bakermat-vandelu
  x-dj-set-214225/
@@ -2098,7 +1966,7 @@ BEGIN:VEVENT
 SUMMARY:Decades @ 21h @ Cabaret Berlin
 DTSTART;TZID=America/Montreal:20261231T210000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:49ad37ec73f90d4153cb@mtl-events
 DESCRIPTION:Cabaret Berlin\n$2–30\nhttps://www.rave.ca/en/event/57468/
 LOCATION:Cabaret Berlin\, 1982 St Catherine St E
@@ -2109,7 +1977,7 @@ SUMMARY:Spaceloft ★ Nye Dec 31 ★ House Party - 1er Anniversaire @ 21h
  @ LOFT 14
 DTSTART;TZID=America/Montreal:20261231T210000
 DTEND;TZID=America/Montreal:20270101T063000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b1c8059aa10436e961d5@mtl-events
 DESCRIPTION:LOFT 14\nhttps://www.rave.ca/en/event/57655/
 LOCATION:LOFT 14\, 1439 ST-ANDRÉ
@@ -2119,7 +1987,7 @@ BEGIN:VEVENT
 SUMMARY:SAT NYE 2026 (ALL NIGHT) @ SAT
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:db91905f6798fbfadf93@mtl-events
 DESCRIPTION:SAT\n$29–63\nhttps://sat.qc.ca/en/events/sat-nye-2026
 LOCATION:SAT
@@ -2129,7 +1997,7 @@ BEGIN:VEVENT
 SUMMARY:A SayPlus NYE Party @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:14e2f707019141eb2cba@mtl-events
 DESCRIPTION:Casa del Popolo\n$10\nhttps://casadelpopolo.com/en/events/2027
  -01-01-a-sayplus-nye-party
@@ -2141,7 +2009,7 @@ SUMMARY:RESO NONSTOP NYE: Tali Rose\, Duza\, Back5pin\, Colmee b2b DUROCHE
  R @ Bar Datcha
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:821231da9ec005f7dd05@mtl-events
 DESCRIPTION:Bar Datcha\nhttps://ra.co/events/2590274
 LOCATION:Bar Datcha
@@ -2152,7 +2020,7 @@ SUMMARY:Nouvel An - NYE - Magda\, Akufen\, Nathan Burns\, Artphorm b2b Dim
  itry @ Salon Daomé
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a698113a6b213b5c229e@mtl-events
 DESCRIPTION:Salon Daomé\n$40\nhttps://ra.co/events/2595089
 LOCATION:Salon Daomé
@@ -2162,7 +2030,7 @@ BEGIN:VEVENT
 SUMMARY:NYE 27 NOCHE DE CASINO @ Le Belmont
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:17958c69ed37ad819f72@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -2172,7 +2040,7 @@ BEGIN:VEVENT
 SUMMARY:Discorinho Extravaganza (Nouvel An) @ Newspeak
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b5bc74e9dbf201dc8330@mtl-events
 DESCRIPTION:Newspeak\n$25–31\nhttps://www.universe.com/events/discorinho
  -extravaganza-nouvel-an-tickets-WBVQJG
@@ -2184,17 +2052,27 @@ BEGIN:VEVENT
 SUMMARY:New Years Eve Party: Better Off Dancin' @ Blue Room
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:aaa24c93c47ff31d8517@mtl-events
 DESCRIPTION:Blue Room\n$12\nhttps://ra.co/events/2606124
 LOCATION:Blue Room
 URL:https://ra.co/events/2606124
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NYE: Vision x StereoBar - 29H Non Stop @ StereoBar
+DTSTART;TZID=America/Montreal:20261231T220000
+DTEND;TZID=America/Montreal:20270102T030000
+DTSTAMP:20261217T160746Z
+UID:b93677dd845fd5b67805@mtl-events
+DESCRIPTION:StereoBar\nhttps://ra.co/events/2611471
+LOCATION:StereoBar
+URL:https://ra.co/events/2611471
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Ferias New Year @ Système
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T080000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1124e6c6d9c224bb15dc@mtl-events
 DESCRIPTION:Système\nhttps://ra.co/events/2593197
 LOCATION:Système
@@ -2204,7 +2082,7 @@ BEGIN:VEVENT
 SUMMARY:Nye - Homeby6 Rave @ 22h @ Rave.ca
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:204de7539d8b3be150ea@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57674/
 LOCATION:Location TBA
@@ -2214,7 +2092,7 @@ BEGIN:VEVENT
 SUMMARY:Frikiton Nye 2027 @ 22h @ Ausgang Plaza
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2f56fd866bb8445c00e9@mtl-events
 DESCRIPTION:Ausgang Plaza\nhttps://www.rave.ca/en/event/58822/
 LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
@@ -2224,7 +2102,7 @@ BEGIN:VEVENT
 SUMMARY:⧖⧗✧ Nouvel An - BSX - NYE 2027 ✧⧗⧖ @ 22h @ Bâtiment 7
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c0932897a3e476cc4fd2@mtl-events
 DESCRIPTION:Bâtiment 7\n$35–50\nhttps://www.rave.ca/en/event/57675/
 LOCATION:Bâtiment 7\, 1900 Rue le Ber
@@ -2235,7 +2113,7 @@ SUMMARY:HH Presents: NYE 2027 With MUTEK - Marie Davidson\, Rose Kourts\,
  Alan Harman\, Quan\, Naë @ 22h @ Entrepôts Dominion
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:20cf4844eba03ecde21e@mtl-events
 DESCRIPTION:Entrepôts Dominion\nhttps://www.rave.ca/en/event/57567/
 LOCATION:Entrepôts Dominion\, 3970 Rue St-Ambroise
@@ -2245,7 +2123,7 @@ BEGIN:VEVENT
 SUMMARY:Outrage X Overloud: Nye @ 22h @ NWHR
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:999da178bcea64fd51ec@mtl-events
 DESCRIPTION:NWHR\nhttps://www.rave.ca/en/event/57627/
 LOCATION:NWHR\, 1055 St Laurent Blvd
@@ -2255,7 +2133,7 @@ BEGIN:VEVENT
 SUMMARY:VOULEZ-VOUS 2027 @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cb207ebacd826d1e920d@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$26–41\nhttps://www.barleritzpdb.com/vnemen
  ts/voulez-vous2027-bar-le-ritz-pdb/20261231-25bhh-ngtlb-c2xwh-egb2b-hwn-dt
@@ -2268,7 +2146,7 @@ BEGIN:VEVENT
 SUMMARY:HEATED RIVALRY NYE @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20261231T220000
 DTEND;TZID=America/Montreal:20270101T020000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c6d7589d6ffb9ba59456@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$21–48\nhttps://www.theatrefairmount.co
  m/vnements/heated-rivalry-nye-theatre-fairmount/20261231-g3bn5-a4zkr-hwk6t
@@ -2282,7 +2160,7 @@ BEGIN:VEVENT
 SUMMARY:PAUZA\, Paskal Daze\, Mezz | NYE 2027 @ New City Gas
 DTSTART;TZID=America/Montreal:20261231T223000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d03e2961cfe5205639c6@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/pauza-214314/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -2293,7 +2171,7 @@ SUMMARY:Ravolution 27 - 3 Floors\, 3 Rooms 12h Non Stop @ 23h @ Chinese Co
  mmunity & Cultural Centre
 DTSTART;TZID=America/Montreal:20261231T230000
 DTEND;TZID=America/Montreal:20270101T110000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:af9285af58175ce16795@mtl-events
 DESCRIPTION:Chinese Community & Cultural Centre\nhttps://www.rave.ca/en/ev
  ent/57680/
@@ -2304,7 +2182,7 @@ BEGIN:VEVENT
 SUMMARY:Renaissance NYE 2027 With Mira (Berlin) @ 23h @ Fonderie Darling
 DTSTART;TZID=America/Montreal:20261231T230000
 DTEND;TZID=America/Montreal:20270101T110000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:92ebf38a36180d649d78@mtl-events
 DESCRIPTION:Fonderie Darling\nhttps://www.rave.ca/en/event/57523/
 LOCATION:Fonderie Darling\, 745 Rue Ottawa
@@ -2314,17 +2192,27 @@ BEGIN:VEVENT
 SUMMARY:Re:start @ Le Red Room
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:264feb5a078ce7f34e4b@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/mmj270101001
 LOCATION:Le Red Room
 URL:https://lepointdevente.com/billets/mmj270101001
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NYE: Vision X StereoBar - 29H Non Stop @ 22h @ Stereo Bar
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20261217T160746Z
+UID:3dccb92fabd5d6c09312@mtl-events
+DESCRIPTION:Stereo Bar\nhttps://www.rave.ca/en/event/58905/
+LOCATION:Stereo Bar\, 858 Sainte-Catherine Est
+URL:https://www.rave.ca/en/event/58905/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:NYE: John Digweed - Simply City @ Stereo
 DTSTART;TZID=America/Montreal:20270101T010000
 DTEND;TZID=America/Montreal:20270101T090000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:15c75f4f039af3a240e0@mtl-events
 DESCRIPTION:Stereo\nhttps://ra.co/events/2589203
 LOCATION:Stereo
@@ -2334,7 +2222,7 @@ BEGIN:VEVENT
 SUMMARY:Salamate Gnawa @ Club Balattou
 DTSTART;TZID=America/Montreal:20270101T210000
 DTEND;TZID=America/Montreal:20270101T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6035f74b972a1f680c17@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -2345,7 +2233,7 @@ BEGIN:VEVENT
 SUMMARY:NO SUGAR presents: CHAWA @ Bar Datcha
 DTSTART;TZID=America/Montreal:20270101T220000
 DTEND;TZID=America/Montreal:20270102T040000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6674a94527a06f5cdf7e@mtl-events
 DESCRIPTION:Bar Datcha\nhttps://ra.co/events/2603173
 LOCATION:Bar Datcha
@@ -2355,7 +2243,7 @@ BEGIN:VEVENT
 SUMMARY:Day 1: Chus & Ceballos (All Night Long) @ Stereo
 DTSTART;TZID=America/Montreal:20270101T235900
 DTEND;TZID=America/Montreal:20270102T090000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9191dc34a3c783a8fa9a@mtl-events
 DESCRIPTION:Stereo\nhttps://ra.co/events/2589207
 LOCATION:Stereo
@@ -2365,7 +2253,7 @@ BEGIN:VEVENT
 SUMMARY:Psychazm & Whyper @ Le Red Room
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6d7a76ac14fd51beeb62@mtl-events
 DESCRIPTION:Le Red Room\nhttps://lepointdevente.com/billets/asq270102001?l
  ang=fr
@@ -2376,7 +2264,7 @@ BEGIN:VEVENT
 SUMMARY:Robert En CharleboisScope 2 @ 20h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20270102T200000
 DTEND;TZID=America/Montreal:20270102T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7a9bb9545b729b605373@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/58002/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -2386,7 +2274,7 @@ BEGIN:VEVENT
 SUMMARY:EL Ferny de la Salsa @ Club Balattou
 DTSTART;TZID=America/Montreal:20270102T210000
 DTEND;TZID=America/Montreal:20270102T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5f86bb8ebcdba4642e17@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -2397,7 +2285,7 @@ BEGIN:VEVENT
 SUMMARY:GIRLS TRIP: Pretty Privilege and Tom Marsi @ Bar Datcha
 DTSTART;TZID=America/Montreal:20270102T220000
 DTEND;TZID=America/Montreal:20270103T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e77117e02112752d6604@mtl-events
 DESCRIPTION:Bar Datcha\n$10\nhttps://ra.co/events/2604381
 LOCATION:Bar Datcha
@@ -2407,17 +2295,28 @@ BEGIN:VEVENT
 SUMMARY:Mathew Jonson (Live) + Vincent Lemieux @ Salon Daomé
 DTSTART;TZID=America/Montreal:20270102T223000
 DTEND;TZID=America/Montreal:20270103T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9ff378328a1883637834@mtl-events
 DESCRIPTION:Salon Daomé\nhttps://ra.co/events/2610187
 LOCATION:Salon Daomé
 URL:https://ra.co/events/2610187
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Day 2: Stephan Bodzin (Live) - Layla Benitez - Jesse Zotti @ Stere
+ o
+DTSTART;TZID=America/Montreal:20270102T235900
+DTEND;TZID=America/Montreal:20270103T100000
+DTSTAMP:20261217T160746Z
+UID:e3548018e79ee02aa4f8@mtl-events
+DESCRIPTION:Stereo\nhttps://ra.co/events/2611470
+LOCATION:Stereo
+URL:https://ra.co/events/2611470
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Robert En CharleboisScope 2 @ 20h @ Salle Wilfrid-Pelletier
 DTSTART;TZID=America/Montreal:20270103T200000
 DTEND;TZID=America/Montreal:20270103T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:091d71e5d17d7b6a9142@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/58003/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -2427,7 +2326,7 @@ BEGIN:VEVENT
 SUMMARY:Guynard and the New Formule @ Club Balattou
 DTSTART;TZID=America/Montreal:20270103T210000
 DTEND;TZID=America/Montreal:20270103T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7bd578a6c397bbb8a5d0@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -2438,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:Otay:Onii + Hirs + Fed Ash @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270104T200000
 DTEND;TZID=America/Montreal:20270104T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:26f2e2e1103ed92d8de8@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/4/otayonii
  --hirs--fed-ash-
@@ -2449,7 +2348,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270105T190000
 DTEND;TZID=America/Montreal:20270105T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3a4bde69cf2463a640d5@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/5/soire-op
  en-has
@@ -2460,7 +2359,7 @@ BEGIN:VEVENT
 SUMMARY:Ryosuke Kiyasu [performance solo au snare drum] @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270105T200000
 DTEND;TZID=America/Montreal:20270105T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9ab06919cb9c24eaa641@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -01-06-ryosuke-kiyasu-performance-solo-au-snare-drum
@@ -2472,7 +2371,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270106T200000
 DTEND;TZID=America/Montreal:20270106T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1693d5731e8ea8d72f71@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/6/soire-op
  en-jam-avec-growve
@@ -2484,7 +2383,7 @@ SUMMARY:[Sold out] Louis-José Houde | Et Jusqu’à La Fin La Beauté. @
  20h @ Théâtre Maisonneuve
 DTSTART;TZID=America/Montreal:20270106T200000
 DTEND;TZID=America/Montreal:20270106T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fb43515ff973d1c4f3f7@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/58005/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -2495,7 +2394,7 @@ SUMMARY:Dumb Chamber + Languid Splendour + Event Cloak + Widdershins @ Cas
  a del Popolo
 DTSTART;TZID=America/Montreal:20270106T203000
 DTEND;TZID=America/Montreal:20270106T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ffe4e22d2041d102ffd1@mtl-events
 DESCRIPTION:Casa del Popolo\n$10\nhttps://casadelpopolo.com/en/events/2027
  -01-07-dumb-chamber-languid-splendour-event-cloak-widdershins
@@ -2507,7 +2406,7 @@ BEGIN:VEVENT
 SUMMARY:Show Benéfice Punk Pour DULF @ 19h @ Café La Ligne Verte
 DTSTART;TZID=America/Montreal:20270107T190000
 DTEND;TZID=America/Montreal:20270107T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:de6616b69a9355161bed@mtl-events
 DESCRIPTION:Café La Ligne Verte\nhttps://www.rave.ca/en/event/57551/
 LOCATION:Café La Ligne Verte\, 2531 Rue Ontario E
@@ -2517,7 +2416,7 @@ BEGIN:VEVENT
 SUMMARY:Zoë Aqua & her Transylvanian String Band @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270107T200000
 DTEND;TZID=America/Montreal:20270107T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3367b200a6f81876fb95@mtl-events
 DESCRIPTION:Casa del Popolo\n$40\nhttps://casadelpopolo.com/en/events/2027
  -01-08-zoe-aqua-her-transylvanian-string-band
@@ -2530,7 +2429,7 @@ SUMMARY:[Sold out] Louis-José Houde | Et Jusqu’à La Fin La Beauté. @
  20h @ Théâtre Maisonneuve
 DTSTART;TZID=America/Montreal:20270107T200000
 DTEND;TZID=America/Montreal:20270107T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9a63996d9dfc8465a186@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/58008/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -2540,7 +2439,7 @@ BEGIN:VEVENT
 SUMMARY:6OD3M + Joseph Lorange @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270107T210000
 DTEND;TZID=America/Montreal:20270108T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ab8b64f4c300923a1079@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -01-08-6od3m-joseph-lorange
@@ -2551,7 +2450,7 @@ BEGIN:VEVENT
 SUMMARY:Tarikuna @ Club Balattou
 DTSTART;TZID=America/Montreal:20270107T210000
 DTEND;TZID=America/Montreal:20270107T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0b332d35db33172d780a@mtl-events
 DESCRIPTION:Club Balattou\n$15\nhttps://www.balattou.com/concerts-a-l-anne
  e
@@ -2562,7 +2461,7 @@ BEGIN:VEVENT
 SUMMARY:A.C.I.D (Always Craving Intense Drops) @ Le Red Room
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fa1ef565f83eaa3a648a@mtl-events
 DESCRIPTION:Le Red Room\nhttps://www.simpletix.com/e/a-c-i-d-always-cravin
  g-intense-drops-08-01-tickets-304035
@@ -2575,7 +2474,7 @@ SUMMARY:Dulf Benefit: Power Drop\, D.T.\, Back To Die\, Migracion Animal @
   19h @ Café La Ligne Verte
 DTSTART;TZID=America/Montreal:20270108T190000
 DTEND;TZID=America/Montreal:20270108T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9bbc655e2e83ec87435c@mtl-events
 DESCRIPTION:Café La Ligne Verte\n$20\nhttps://www.rave.ca/en/event/57623/
 LOCATION:Café La Ligne Verte\, 2531 Rue Ontario E
@@ -2585,7 +2484,7 @@ BEGIN:VEVENT
 SUMMARY:Bones In The Sand\, CHÜZO\, Violence City @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270108T200000
 DTEND;TZID=America/Montreal:20270108T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e18e79898afb832a051d@mtl-events
 DESCRIPTION:Casa del Popolo\n$10\nhttps://casadelpopolo.com/en/events/2027
  -01-09-bones-in-the-sand-chuzo-violence-city
@@ -2597,7 +2496,7 @@ BEGIN:VEVENT
 SUMMARY:MARTLET + JOVIAN STORMS + DE MAL EN PIRE @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270108T200000
 DTEND;TZID=America/Montreal:20270108T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d35ed8ffe81d4d64e293@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/8/martlet-
  -jovian-storms--de-mal-en-pire
@@ -2610,7 +2509,7 @@ SUMMARY:Mehdi Bousaidan | Le Garçon Et La Fenêtre @ 20h @ Théâtre Mais
  onneuve
 DTSTART;TZID=America/Montreal:20270108T200000
 DTEND;TZID=America/Montreal:20270108T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:33c8ea9b904e4250bcb6@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/58010/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -2620,7 +2519,7 @@ BEGIN:VEVENT
 SUMMARY:Bass Cathedral 2027 @ Le Belmont
 DTSTART;TZID=America/Montreal:20270108T210000
 DTEND;TZID=America/Montreal:20270109T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0558e78232e5f00e1732@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -2630,7 +2529,7 @@ BEGIN:VEVENT
 SUMMARY:Vengeful\, Obsolete Mankind\, Zero State @ 21h @ Petit Campus
 DTSTART;TZID=America/Montreal:20270108T210000
 DTEND;TZID=America/Montreal:20270109T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:df62180470a0ccbf1502@mtl-events
 DESCRIPTION:Petit Campus\n$20–25\nhttps://www.rave.ca/en/event/58011/
 LOCATION:Petit Campus
@@ -2640,7 +2539,7 @@ BEGIN:VEVENT
 SUMMARY:Outrage W\, Kruelty @ 22h @ Entrepôts Dominion
 DTSTART;TZID=America/Montreal:20270108T220000
 DTEND;TZID=America/Montreal:20270109T060000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:993a4c035a0696f692c6@mtl-events
 DESCRIPTION:Entrepôts Dominion\nhttps://www.rave.ca/en/event/57626/
 LOCATION:Entrepôts Dominion\, 3970 Rue St-Ambroise
@@ -2650,7 +2549,7 @@ BEGIN:VEVENT
 SUMMARY:Architectures De La Joie @ 19h @ Cinquième Salle
 DTSTART;TZID=America/Montreal:20270109T190000
 DTEND;TZID=America/Montreal:20270109T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9e923a981996c078a238@mtl-events
 DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/58012/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -2660,7 +2559,7 @@ BEGIN:VEVENT
 SUMMARY:TesseracT @ 19h @ Théâtre Beanfield
 DTSTART;TZID=America/Montreal:20270109T190000
 DTEND;TZID=America/Montreal:20270109T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9102b3cf043c54ed6f78@mtl-events
 DESCRIPTION:Théâtre Beanfield\nhttps://www.rave.ca/en/event/58825/
 LOCATION:Théâtre Beanfield\, 2490 Notre Dame Ouest
@@ -2670,7 +2569,7 @@ BEGIN:VEVENT
 SUMMARY:Spring Festival Gala @ 19h @ Théâtre Maisonneuve
 DTSTART;TZID=America/Montreal:20270109T190000
 DTEND;TZID=America/Montreal:20270109T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e9f6d286ed78daab19de@mtl-events
 DESCRIPTION:Théâtre Maisonneuve\nhttps://www.rave.ca/en/event/58013/
 LOCATION:Théâtre Maisonneuve\, 175 Rue Sainte-Catherine O
@@ -2680,7 +2579,7 @@ BEGIN:VEVENT
 SUMMARY:Out of Love @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b4f20a6185543fee2486@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -01-10-out-of-love
@@ -2691,7 +2590,7 @@ BEGIN:VEVENT
 SUMMARY:Joe Kenga * Report Du 6 Sept. 2026 @ 19h30 @ L'Olympia
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:72f97b3356a74038bf52@mtl-events
 DESCRIPTION:L'Olympia\n$67\nhttps://www.rave.ca/en/event/58014/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -2702,7 +2601,7 @@ SUMMARY:Urbania : Aux Rythmes De Montréal @ 19h30 @ Maison Symphonique de
   Montréal
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:074fa346a256cfe39d3c@mtl-events
 DESCRIPTION:Maison Symphonique de Montréal\nhttps://www.rave.ca/en/event/
  58015/
@@ -2713,7 +2612,7 @@ BEGIN:VEVENT
 SUMMARY:Out Of Love @ 19h30 @ Petit Ours
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:960bccfbcb71831e4eb4@mtl-events
 DESCRIPTION:Petit Ours\n$15\nhttps://www.rave.ca/en/event/57746/
 LOCATION:Petit Ours\, 5589 Av du Parc
@@ -2724,7 +2623,7 @@ SUMMARY:PARTY 80e ANNIVERSAIRE de STEPHEN BARRY With The STEPHEN BARRY BAN
  D and SPECIAL GUESTS @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270109T200000
 DTEND;TZID=America/Montreal:20270109T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8c51ff54d644d4b3f273@mtl-events
 DESCRIPTION:Casa del Popolo\n$28\nhttps://casadelpopolo.com/en/events/2027
  -01-10-party-80e-anniversaire-de-stephen-barry-with-the-stephen-barry-band
@@ -2737,7 +2636,7 @@ BEGIN:VEVENT
 SUMMARY:Bass Cathedral 2027 @ Le Belmont
 DTSTART;TZID=America/Montreal:20270109T210000
 DTEND;TZID=America/Montreal:20270110T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:15d7566aa682a05369d4@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -2747,7 +2646,7 @@ BEGIN:VEVENT
 SUMMARY:Rachel Dara + Loche Nisse Monster + Niivi @ Quai des Brumes
 DTSTART;TZID=America/Montreal:20270109T210000
 DTEND;TZID=America/Montreal:20270110T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b17b13d5123efb216d25@mtl-events
 DESCRIPTION:Quai des Brumes\nhttps://quaidesbrumes.ca/evenements/rachel-da
  ra-loche-nisse-monster-niivi-2/
@@ -2759,7 +2658,7 @@ BEGIN:VEVENT
 SUMMARY:Trance Euphoria - Ori Uplift & Chris Element @ 21h @ Piranha Bar
 DTSTART;TZID=America/Montreal:20270109T210000
 DTEND;TZID=America/Montreal:20270110T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8bc19ca7f085b84fdf9c@mtl-events
 DESCRIPTION:Piranha Bar\n$15–25\nhttps://www.rave.ca/en/event/57662/
 LOCATION:Piranha Bar\, 680 Ste-Catherine Ouest
@@ -2770,7 +2669,7 @@ SUMMARY:Dômesicle x Chez.Kito.Kat Records — Nene H • Safia Nihil •
  Vivian Li (live) @ SAT
 DTSTART;TZID=America/Montreal:20270109T220000
 DTEND;TZID=America/Montreal:20270110T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dabdbe8ec93bb8da4172@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-chez-ki
  to-kat-records-winter-2027
@@ -2782,7 +2681,7 @@ BEGIN:VEVENT
 SUMMARY:Unison Vol.4 @ 22h @ Le Red Room
 DTSTART;TZID=America/Montreal:20270109T220000
 DTEND;TZID=America/Montreal:20270110T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0aee98efb7fb267f99ba@mtl-events
 DESCRIPTION:Le Red Room\nhttps://www.rave.ca/en/event/58260/
 LOCATION:Le Red Room\, 2037 Saint Denis St
@@ -2792,7 +2691,7 @@ BEGIN:VEVENT
 SUMMARY:Architectures De La Joie @ 15h @ Cinquième Salle
 DTSTART;TZID=America/Montreal:20270110T150000
 DTEND;TZID=America/Montreal:20270110T180000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:500aa6772baca473e938@mtl-events
 DESCRIPTION:Cinquième Salle\nhttps://www.rave.ca/en/event/58018/
 LOCATION:Cinquième Salle\, 175 Sainte-Catherine Street West
@@ -2802,7 +2701,7 @@ BEGIN:VEVENT
 SUMMARY:WaveLink @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270110T200000
 DTEND;TZID=America/Montreal:20270110T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7e79449aa3aa641d6bb7@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -01-11-wavelink
@@ -2813,7 +2712,7 @@ BEGIN:VEVENT
 SUMMARY:Keenan Trevon: Flowers After Dark Tour @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270110T200000
 DTEND;TZID=America/Montreal:20270110T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0c9c8c423e318dc4b937@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2026
  -11-06-keenan-trevon-make-it-make-sense-tour
@@ -2825,7 +2724,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d4108f633ef830da969a@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/1/11/t
  he-backstage
@@ -2836,7 +2735,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270112T190000
 DTEND;TZID=America/Montreal:20270112T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c18a0b07284b2a43fbb1@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/12/soire-o
  pen-has
@@ -2847,7 +2746,7 @@ BEGIN:VEVENT
 SUMMARY:Les soirées SONOTUBE (1 de 3) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270113T193000
 DTEND;TZID=America/Montreal:20270113T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:db7fe4548dabbf686fcb@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -01-14-les-soirees-sonotube-1-de-3
@@ -2859,7 +2758,7 @@ BEGIN:VEVENT
 SUMMARY:Un Tramway Nommé Désir @ 19h30 @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20270113T193000
 DTEND;TZID=America/Montreal:20270113T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:eeffe2a6ce932c84d403@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/58021/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -2869,7 +2768,7 @@ BEGIN:VEVENT
 SUMMARY:MILK TIGER\, Sarah Rossy @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270113T200000
 DTEND;TZID=America/Montreal:20270113T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:454a6312f4d864c6ff8f@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -01-14-hirzer-valdepenas-sara-rossy
@@ -2881,7 +2780,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270113T200000
 DTEND;TZID=America/Montreal:20270113T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2185fe0b9dbfb76d195e@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/13/soire-o
  pen-jam-avec-growve
@@ -2893,7 +2792,7 @@ SUMMARY:BREAKGLASS 20: Opening Cocktail & Chill Room V2 By Ziryab @ 19h @
  Breakglass Studio
 DTSTART;TZID=America/Montreal:20270114T190000
 DTEND;TZID=America/Montreal:20270115T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:444fa99769ee8538b7a4@mtl-events
 DESCRIPTION:Breakglass Studio\nhttps://www.rave.ca/en/event/58249/
 LOCATION:Breakglass Studio\, 7250 Rue Clark
@@ -2903,7 +2802,7 @@ BEGIN:VEVENT
 SUMMARY:Atsuko Okatsuka @ 19h @ L'Olympia
 DTSTART;TZID=America/Montreal:20270114T190000
 DTEND;TZID=America/Montreal:20270114T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3e00769e74def4d50049@mtl-events
 DESCRIPTION:L'Olympia\n$51\nhttps://www.rave.ca/en/event/58022/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -2913,7 +2812,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: KAYTRANADA\, Make A Dance @ Igloofest
 DTSTART;TZID=America/Montreal:20270114T193000
 DTEND;TZID=America/Montreal:20270114T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:524db835d91a6d90a196@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-1
@@ -2925,7 +2824,7 @@ SUMMARY:The Hallways\, Similar Senses & Paix de Printemps @ Casa del Popol
  o
 DTSTART;TZID=America/Montreal:20270115T190000
 DTEND;TZID=America/Montreal:20270115T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:887083b3ff5440b6e476@mtl-events
 DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2027-01-1
  6-the-hallways-similar-senses-paix-de-printemps
@@ -2937,7 +2836,7 @@ BEGIN:VEVENT
 SUMMARY:Atsuko Okatsuka @ 19h @ L'Olympia
 DTSTART;TZID=America/Montreal:20270115T190000
 DTEND;TZID=America/Montreal:20270115T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2d33196b6611fd8a9a5e@mtl-events
 DESCRIPTION:L'Olympia\n$51\nhttps://www.rave.ca/en/event/58023/
 LOCATION:L'Olympia\, 1004 St-Catherine Est T:
@@ -2947,7 +2846,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: James Hype\, Prïa b2b Zac Martel b2b NAB @ Igloofest
 DTSTART;TZID=America/Montreal:20270115T193000
 DTEND;TZID=America/Montreal:20270115T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9598e4f6b68842d5af4e@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-1
@@ -2958,7 +2857,7 @@ BEGIN:VEVENT
 SUMMARY:Vino Disco Fridays: House Montreal @ Vino Disco
 DTSTART;TZID=America/Montreal:20270115T200000
 DTEND;TZID=America/Montreal:20270116T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:12240ef1d511365eddfd@mtl-events
 DESCRIPTION:Vino Disco\n$10–20\nhttps://ra.co/events/2578287
 LOCATION:Vino Disco
@@ -2968,7 +2867,7 @@ BEGIN:VEVENT
 SUMMARY:Stella Lefty @ 20h @ MTELUS
 DTSTART;TZID=America/Montreal:20270115T200000
 DTEND;TZID=America/Montreal:20270115T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e9550f5e1baf38a8c16b@mtl-events
 DESCRIPTION:MTELUS\nhttps://www.rave.ca/en/event/58025/
 LOCATION:MTELUS\, 59\, rue Sainte-Catherine Est
@@ -2979,7 +2878,7 @@ SUMMARY:The Musical Box | And Then There Was... Phil @ 20h @ Salle Wilfrid
  -Pelletier
 DTSTART;TZID=America/Montreal:20270115T200000
 DTEND;TZID=America/Montreal:20270115T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:147e54f456612b75bc35@mtl-events
 DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/58026/
 LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
@@ -2989,7 +2888,7 @@ BEGIN:VEVENT
 SUMMARY:Un Tramway Nommé Désir @ 20h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20270115T200000
 DTEND;TZID=America/Montreal:20270115T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a4fb5c088c91d079339f@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/58027/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -2999,7 +2898,7 @@ BEGIN:VEVENT
 SUMMARY:Durs Coeurs\, Young Blades\, TBA @ 21h @ La Sotterenea
 DTSTART;TZID=America/Montreal:20270115T210000
 DTEND;TZID=America/Montreal:20270116T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:93f98ee96dcaa565445a@mtl-events
 DESCRIPTION:La Sotterenea\n$20\nhttps://www.rave.ca/en/event/57681/
 LOCATION:La Sotterenea\, 4848 St Laurent Blvd
@@ -3009,17 +2908,27 @@ BEGIN:VEVENT
 SUMMARY:GorillaT @ 22h @ Le Studio TD
 DTSTART;TZID=America/Montreal:20270115T220000
 DTEND;TZID=America/Montreal:20270116T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f86df2d6383ceb1f4484@mtl-events
 DESCRIPTION:Le Studio TD\nhttps://www.rave.ca/en/event/57344/
 LOCATION:Le Studio TD\, 305 Saint-Catherine St W
 URL:https://www.rave.ca/en/event/57344/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Un Tramway Nommé Désir @ 15h @ Théâtre Jean-Duceppe
+DTSTART;TZID=America/Montreal:20270116T150000
+DTEND;TZID=America/Montreal:20270116T180000
+DTSTAMP:20261217T160746Z
+UID:dca9fce6fb0f175f14bb@mtl-events
+DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/58029/
+LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
+URL:https://www.rave.ca/en/event/58029/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Igloofest: Chris Lorenzo\, SALOME @ Igloofest
 DTSTART;TZID=America/Montreal:20270116T193000
 DTEND;TZID=America/Montreal:20270116T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3593c485272de5387d48@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-1
@@ -3031,7 +2940,7 @@ SUMMARY:Li'l Andy (full band & album launch) with Erika Angell @ Casa del
  Popolo
 DTSTART;TZID=America/Montreal:20270116T200000
 DTEND;TZID=America/Montreal:20270116T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8fb5dfd306b267602735@mtl-events
 DESCRIPTION:Casa del Popolo\n$19\nhttps://casadelpopolo.com/en/events/2027
  -01-17-li-l-andy-full-band-album-launch-with-erika-angell
@@ -3044,7 +2953,7 @@ SUMMARY:Les filles du Roy : Lancement d'album avec invité Volage @ Le Ver
  re Bouteille
 DTSTART;TZID=America/Montreal:20270116T200000
 DTEND;TZID=America/Montreal:20270116T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:73e2aa49fc3add90256e@mtl-events
 DESCRIPTION:Le Verre Bouteille\n$20\nhttps://verrebouteille.com/showInfo.p
  hp?id=491
@@ -3052,11 +2961,52 @@ LOCATION:Le Verre Bouteille\, 2112 av. du Mont-Royal E
 URL:https://verrebouteille.com/showInfo.php?id=491
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Grande Soirée Dansante De Dj Fred Savard @ 20h @ Ausgang Plaza
+DTSTART;TZID=America/Montreal:20270116T200000
+DTEND;TZID=America/Montreal:20270117T020000
+DTSTAMP:20261217T160746Z
+UID:601978da11681e1293cb@mtl-events
+DESCRIPTION:Ausgang Plaza\nhttps://www.rave.ca/en/event/58826/
+LOCATION:Ausgang Plaza\, 6524 Rue St-Hubert
+URL:https://www.rave.ca/en/event/58826/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gary Owen @ 20h @ L'Olympia
+DTSTART;TZID=America/Montreal:20270116T200000
+DTEND;TZID=America/Montreal:20270116T230000
+DTSTAMP:20261217T160746Z
+UID:0c2da2fe8a774f126385@mtl-events
+DESCRIPTION:L'Olympia\n$52\nhttps://www.rave.ca/en/event/58030/
+LOCATION:L'Olympia\, 1004 St-Catherine Est T:
+URL:https://www.rave.ca/en/event/58030/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Broue @ 20h @ Ludger-Duvernay Theatre
+DTSTART;TZID=America/Montreal:20270116T200000
+DTEND;TZID=America/Montreal:20270116T230000
+DTSTAMP:20261217T160746Z
+UID:520d78efade7aaafb885@mtl-events
+DESCRIPTION:Ludger-Duvernay Theatre\nhttps://www.rave.ca/en/event/58031/
+LOCATION:Ludger-Duvernay Theatre\, 1182 Saint-Laurent Boulevard
+URL:https://www.rave.ca/en/event/58031/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Musical Box | And Then There Was... Phil @ 20h @ Salle Wilfrid
+ -Pelletier
+DTSTART;TZID=America/Montreal:20270116T200000
+DTEND;TZID=America/Montreal:20270116T230000
+DTSTAMP:20261217T160746Z
+UID:c37f642aacdf27a959ed@mtl-events
+DESCRIPTION:Salle Wilfrid-Pelletier\nhttps://www.rave.ca/en/event/58032/
+LOCATION:Salle Wilfrid-Pelletier\, 175\, rue Sainte-Catherine Ouest
+URL:https://www.rave.ca/en/event/58032/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:PUGGY BEALES - Snip the Vine EP release show w/ Chloé Jara-Buto\,
   Vitamin Pink @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270116T203000
 DTEND;TZID=America/Montreal:20270116T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:76f15e5cf4dd22dac696@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -01-17-puggy-beales-snip-the-vine-ep-release-show-w-chloe-jara-buto-vitami
@@ -3066,10 +3016,20 @@ URL:https://casadelpopolo.com/en/events/2027-01-17-puggy-beales-snip-the-v
  ine-ep-release-show-w-chloe-jara-buto-vitamin-pink
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Championnat Punch Club - 164e Édition @ 21h @ Club Soda
+DTSTART;TZID=America/Montreal:20270116T210000
+DTEND;TZID=America/Montreal:20270117T000000
+DTSTAMP:20261217T160746Z
+UID:c3099afd315763bde92f@mtl-events
+DESCRIPTION:Club Soda\nhttps://www.rave.ca/en/event/58033/
+LOCATION:Club Soda\, 1225 Boulevard Saint-Laurent
+URL:https://www.rave.ca/en/event/58033/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dômesicle x Homegrown Harvest — Ciel • Lia Plutonic @ SAT
 DTSTART;TZID=America/Montreal:20270116T220000
 DTEND;TZID=America/Montreal:20270117T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:05d8ef57aaf90f9d5fa1@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-homegro
  wn-harvest-winter-2027
@@ -3081,7 +3041,7 @@ SUMMARY:H ii Regions + ⛈🛰⛈ (weather Satellite) + Lily Finnegan ( dr
  ums ) + Sam Shalabi ( guitar ) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270117T200000
 DTEND;TZID=America/Montreal:20270117T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b16a1991216544ea7c52@mtl-events
 DESCRIPTION:Casa del Popolo\n$12\nhttps://casadelpopolo.com/en/events/2027
  -01-18-h-ii-regions-weather-satellite-lily-finnegan-drums-sam-shalabi-guit
@@ -3094,7 +3054,7 @@ BEGIN:VEVENT
 SUMMARY:DJ Cihan Abla – 90’s Pop-Up Night | Montreal @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270117T220000
 DTEND;TZID=America/Montreal:20270118T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8b9233c5ac31e8da4e45@mtl-events
 DESCRIPTION:Casa del Popolo\n$35\nhttps://casadelpopolo.com/en/events/2027
  -01-18-dj-cihan-abla-90-s-pop-up-night-montreal
@@ -3106,7 +3066,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ee69b77c725a89252361@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/1/18/t
  he-backstage
@@ -3117,7 +3077,7 @@ BEGIN:VEVENT
 SUMMARY:good shows presents: @ avec Wendy Eisenberg @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270118T193000
 DTEND;TZID=America/Montreal:20270118T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c60fb7349d5343b55db8@mtl-events
 DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2027
  -01-19-good-shows-presents-avec-invitees-speciaux
@@ -3129,7 +3089,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270119T190000
 DTEND;TZID=America/Montreal:20270119T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fb0f34fe1349c8c18565@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/19/soire-o
  pen-has
@@ -3140,7 +3100,7 @@ BEGIN:VEVENT
 SUMMARY:Pilot’s Sudden Death + Devon Gillingham @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270120T200000
 DTEND;TZID=America/Montreal:20270120T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:eeeba732a8338e8d3fb1@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -01-21-pilot-s-sudden-death-devon-gillingham
@@ -3152,7 +3112,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270120T200000
 DTEND;TZID=America/Montreal:20270120T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7cc68f773419963428a2@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/20/soire-o
  pen-jam-avec-growve
@@ -3163,7 +3123,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Fatboy Slim @ Igloofest
 DTSTART;TZID=America/Montreal:20270121T193000
 DTEND;TZID=America/Montreal:20270121T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:88954b862606aaeb284d@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-2
@@ -3175,7 +3135,7 @@ SUMMARY:Cigarette After School + D.R.A.G.U.E + The Escape + Mim Al @ Turbo
   Haüs
 DTSTART;TZID=America/Montreal:20270121T200000
 DTEND;TZID=America/Montreal:20270121T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:407ed299e456d84fce0d@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/21/cigaret
  te-after-school--drague--the-escape--mim-al
@@ -3188,7 +3148,7 @@ SUMMARY:Igloofest: KETTAMA\, Chippy Nonstop b2b Nino Brown b2b Young Teesh
   (sold out) @ Igloofest
 DTSTART;TZID=America/Montreal:20270122T193000
 DTEND;TZID=America/Montreal:20270122T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:681e07d7fb4d6eb2596f@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-2
@@ -3200,7 +3160,7 @@ SUMMARY:Again but in MTL: Thee Male Nurse / Modevile / Mr. Power / Caro. D
   @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270122T200000
 DTEND;TZID=America/Montreal:20270122T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:27f6b8369df40d16ddd2@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -01-23-again-but-in-mtl-thee-male-nurse-modevile-mr-power-caro-d
@@ -3212,7 +3172,7 @@ BEGIN:VEVENT
 SUMMARY:Ratpiss + Neverless.am + Eden Will Burn + Angel Spit @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270122T200000
 DTEND;TZID=America/Montreal:20270122T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8c85558f3b02fb04981b@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/22/ratpiss
  --neverlessam--eden-will-burn--angel-spit
@@ -3224,7 +3184,7 @@ BEGIN:VEVENT
 SUMMARY:Club SAT x Bijou — Moopie • Lis Dalton b2b Sako @ SAT
 DTSTART;TZID=America/Montreal:20270122T220000
 DTEND;TZID=America/Montreal:20270123T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:766c4484751d95da6568@mtl-events
 DESCRIPTION:SAT\n$16–29\nhttps://sat.qc.ca/en/events/club-sat-x-bijou-mo
  opie-2027
@@ -3235,7 +3195,7 @@ BEGIN:VEVENT
 SUMMARY:[DSTRKT] OMNOM @ New City Gas
 DTSTART;TZID=America/Montreal:20270122T220000
 DTEND;TZID=America/Montreal:20270123T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b6fa1525e69027c21124@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/omnom-216797/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -3245,7 +3205,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Ninajirachi\, Mowie b2b the bald girl @ Igloofest
 DTSTART;TZID=America/Montreal:20270123T193000
 DTEND;TZID=America/Montreal:20270123T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1542f7029e783be482da@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-2
@@ -3257,7 +3217,7 @@ SUMMARY:Dômesicle x Format x OCTOV — Measure Divide • KORVN • Esthe
  r Côté @ SAT
 DTSTART;TZID=America/Montreal:20270123T220000
 DTEND;TZID=America/Montreal:20270124T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1d9835f7d197a9df70b7@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-format-
  x-octov-winter-2027
@@ -3268,7 +3228,7 @@ BEGIN:VEVENT
 SUMMARY:ZORZA's internet niche fame Tour @ Newspeak
 DTSTART;TZID=America/Montreal:20270123T220000
 DTEND;TZID=America/Montreal:20270124T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:349babdedac44681ae37@mtl-events
 DESCRIPTION:Newspeak\n$34–39\nhttps://www.universe.com/events/zorza-tick
  ets-42C0FX
@@ -3279,7 +3239,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0215ab93751c3fbf6d6f@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/1/25/t
  he-backstage
@@ -3290,7 +3250,7 @@ BEGIN:VEVENT
 SUMMARY:KatzPascale @ Newspeak
 DTSTART;TZID=America/Montreal:20270125T190000
 DTEND;TZID=America/Montreal:20270125T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:70374021290b46407efb@mtl-events
 DESCRIPTION:Newspeak\n$34–39\nhttps://www.universe.com/events/katzpascal
  e-tickets-Z5SK29
@@ -3301,7 +3261,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270126T190000
 DTEND;TZID=America/Montreal:20270126T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:49ec0b5d6b6a063ee789@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/26/soire-o
  pen-has
@@ -3312,7 +3272,7 @@ BEGIN:VEVENT
 SUMMARY:Clarion @ Newspeak
 DTSTART;TZID=America/Montreal:20270126T190000
 DTEND;TZID=America/Montreal:20270126T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:893b09dca49c77c58fea@mtl-events
 DESCRIPTION:Newspeak\n$37–43\nhttps://www.universe.com/events/clarion-ti
  ckets-PG6QTL
@@ -3323,7 +3283,7 @@ BEGIN:VEVENT
 SUMMARY:Through Line\, GoldPeach & Exiled to Life @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270126T200000
 DTEND;TZID=America/Montreal:20270126T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f1c3f9b5257e8e8436c1@mtl-events
 DESCRIPTION:Casa del Popolo\n$8\nhttps://casadelpopolo.com/en/events/2027-
  01-27-through-line-goldpeach-special-guests
@@ -3336,7 +3296,7 @@ SUMMARY:Milage : Les enfants vont être corrects (lancement) avec Kim Sava
  rd @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270127T200000
 DTEND;TZID=America/Montreal:20270127T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e9326d276db4e8a854f5@mtl-events
 DESCRIPTION:Casa del Popolo\n$19\nhttps://casadelpopolo.com/en/events/2027
  -01-28-milage-les-enfants-vont-etre-corrects-lancement-avec-kim-savard
@@ -3348,7 +3308,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270127T200000
 DTEND;TZID=America/Montreal:20270127T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:752011e4d0da039ebfe8@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/27/soire-o
  pen-jam-avec-growve
@@ -3359,7 +3319,7 @@ BEGIN:VEVENT
 SUMMARY:Ascension @ Le Red Room
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6212d1f14eeb555325f3@mtl-events
 DESCRIPTION:Le Red Room\nhttps://fr.ra.co/events/2603427
 LOCATION:Le Red Room
@@ -3369,7 +3329,7 @@ BEGIN:VEVENT
 SUMMARY:Ourson @ Système
 DTSTART;TZID=America/Montreal:20270128T190000
 DTEND;TZID=America/Montreal:20270128T235900
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6cda94909ac517f00917@mtl-events
 DESCRIPTION:Système\n$30\nhttps://ra.co/events/2572947
 LOCATION:Système
@@ -3379,7 +3339,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Mosimann @ Igloofest
 DTSTART;TZID=America/Montreal:20270128T193000
 DTEND;TZID=America/Montreal:20270128T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7d4906d48473d7945d53@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-3
@@ -3390,7 +3350,7 @@ BEGIN:VEVENT
 SUMMARY:Woody à la Casa Del Popolo @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270128T200000
 DTEND;TZID=America/Montreal:20270128T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f5e827d5e9d0660905c4@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -01-29-woody-a-la-casa-del-popolo
@@ -3402,7 +3362,7 @@ BEGIN:VEVENT
 SUMMARY:Hayden + Invité(e)s @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270128T200000
 DTEND;TZID=America/Montreal:20270128T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1ba5c52e3d1b269a8d99@mtl-events
 DESCRIPTION:Casa del Popolo\n$35\nhttps://casadelpopolo.com/en/events/2027
  -01-29-hayden-invite-e-s
@@ -3413,7 +3373,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Seven Lions\, Chris Luno @ Igloofest
 DTSTART;TZID=America/Montreal:20270129T193000
 DTEND;TZID=America/Montreal:20270129T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c3a7cb87d25856b59197@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-3
@@ -3424,7 +3384,7 @@ BEGIN:VEVENT
 SUMMARY:Andy Stott @ SAT
 DTSTART;TZID=America/Montreal:20270129T200000
 DTEND;TZID=America/Montreal:20270129T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fc9ab0e967864bb85013@mtl-events
 DESCRIPTION:SAT\n$24–33\nhttps://sat.qc.ca/en/events/andy-stott-2027
 LOCATION:SAT
@@ -3434,7 +3394,7 @@ BEGIN:VEVENT
 SUMMARY:Proleter w/ Special Guests @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270129T200000
 DTEND;TZID=America/Montreal:20270129T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4ea5949212ffc3a1bf17@mtl-events
 DESCRIPTION:Casa del Popolo\n$22\nhttps://casadelpopolo.com/en/events/2027
  -01-30-proleter-w-special-guests
@@ -3446,7 +3406,7 @@ BEGIN:VEVENT
 SUMMARY:Bog Wench + Kingdom of Birds + The Shoppe @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270129T200000
 DTEND;TZID=America/Montreal:20270129T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bdd3e7b5c0eb8152d159@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -01-30-bog-wench-kingdom-of-birds-the-shoppe
@@ -3458,7 +3418,7 @@ BEGIN:VEVENT
 SUMMARY:DJ SWISHA @ Newspeak
 DTSTART;TZID=America/Montreal:20270129T220000
 DTEND;TZID=America/Montreal:20270130T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:23f254cbe34a39213d47@mtl-events
 DESCRIPTION:Newspeak\n$34–39\nhttps://www.universe.com/events/dj-swisha-
  tickets-KNYQ4S
@@ -3469,7 +3429,7 @@ BEGIN:VEVENT
 SUMMARY:Klangkarussell Live: Americas 2027 Tour @ SAT
 DTSTART;TZID=America/Montreal:20270130T190000
 DTEND;TZID=America/Montreal:20270130T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c1a0c8bf312259ff07d6@mtl-events
 DESCRIPTION:SAT\n$24–34\nhttps://sat.qc.ca/en/events/klangkarussell-2027
 LOCATION:SAT
@@ -3479,7 +3439,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: deadmau5\, Rodriguez Jr. (DJ set) @ Igloofest
 DTSTART;TZID=America/Montreal:20270130T193000
 DTEND;TZID=America/Montreal:20270130T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d748fe584800674f5210@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-3
@@ -3490,7 +3450,7 @@ BEGIN:VEVENT
 SUMMARY:SILENCIO! + Pomegranate + WAG @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270130T200000
 DTEND;TZID=America/Montreal:20270130T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a57c92139699b3d4de57@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -01-31-silencio-pomegranate-wag
@@ -3502,7 +3462,7 @@ BEGIN:VEVENT
 SUMMARY:Joel Mason & Rose Angeline @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270130T200000
 DTEND;TZID=America/Montreal:20270130T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2b91a7c75c84af8346e8@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =493
@@ -3513,7 +3473,7 @@ BEGIN:VEVENT
 SUMMARY:Goudron + Nüshu + PUST @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270130T200000
 DTEND;TZID=America/Montreal:20270130T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:69320bd65a55c36a8c56@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/1/30/goudron
  --nshu--pust
@@ -3524,7 +3484,7 @@ BEGIN:VEVENT
 SUMMARY:Tom Gershwin Quartet @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270130T203000
 DTEND;TZID=America/Montreal:20270130T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b43637a0781a4d71ccde@mtl-events
 DESCRIPTION:Casa del Popolo\n$18\nhttps://casadelpopolo.com/en/events/2027
  -01-31-tom-gershwin-quartet
@@ -3535,7 +3495,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle x GLOSS — Frankie Teardrop • ZDBT • Syd Woz @ SAT
 DTSTART;TZID=America/Montreal:20270130T220000
 DTEND;TZID=America/Montreal:20270131T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6e8d611ccb3c3543eb26@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-gloss-w
  inter-2027
@@ -3546,7 +3506,7 @@ BEGIN:VEVENT
 SUMMARY:Galantis @ New City Gas
 DTSTART;TZID=America/Montreal:20270130T220000
 DTEND;TZID=America/Montreal:20270201T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a50f235770130a3b1ad6@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/galantis-218790/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -3556,7 +3516,7 @@ BEGIN:VEVENT
 SUMMARY:Cormac @ Newspeak
 DTSTART;TZID=America/Montreal:20270130T230000
 DTEND;TZID=America/Montreal:20270131T050000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:518b5d4422ca84d39cdf@mtl-events
 DESCRIPTION:Newspeak\n$34–47\nhttps://www.universe.com/events/cormac-tic
  kets-82ZS1T
@@ -3568,7 +3528,7 @@ SUMMARY:« Le Rythme Divin » avec Flona Kimia + Tiffany. P + Andréanne S
  imard @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270131T193000
 DTEND;TZID=America/Montreal:20270131T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d80fd438e0ce0b585c59@mtl-events
 DESCRIPTION:Turbo Haüs\n$15–20\nhttps://turbohaus.ca/calendrier/2027/1/
  31/-le-rythme-divin--avec-flona-kimia--tiffany-p--andranne-simard
@@ -3580,7 +3540,7 @@ BEGIN:VEVENT
 SUMMARY:Grippin @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270131T200000
 DTEND;TZID=America/Montreal:20270131T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2de18a60a19e13007766@mtl-events
 DESCRIPTION:Casa del Popolo\n$80\nhttps://casadelpopolo.com/en/events/2027
  -02-01-grippin
@@ -3591,7 +3551,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:19710e7b679f0a673a35@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/2/1/th
  e-backstage
@@ -3602,7 +3562,7 @@ BEGIN:VEVENT
 SUMMARY:feeble little horse @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270201T200000
 DTEND;TZID=America/Montreal:20270201T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:093e632942ceaaa3a73f@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$32–37\nhttps://www.theatrefairmount.co
  m/vnements/feeble-little-horse-theatre-fairmount/20261012-g3bn5-a4zkr-hwk6
@@ -3615,7 +3575,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270202T190000
 DTEND;TZID=America/Montreal:20270202T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:37cb5c6c2d1367ae2e09@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/2/soire-op
  en-has
@@ -3626,7 +3586,7 @@ BEGIN:VEVENT
 SUMMARY:TARA CLERKIN TRIO + HÉLÈNE BARBIER @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270202T200000
 DTEND;TZID=America/Montreal:20270202T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1ef1c413813026ff59b4@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -02-03-blue-skies-turn-black-presentent-tara-clerkin-trio
@@ -3638,7 +3598,7 @@ BEGIN:VEVENT
 SUMMARY:Marianne Beaulieu @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270202T200000
 DTEND;TZID=America/Montreal:20270202T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a9d64abf1da93be75fd3@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =469
@@ -3649,7 +3609,7 @@ BEGIN:VEVENT
 SUMMARY:Marianne Beaulieu @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270203T200000
 DTEND;TZID=America/Montreal:20270203T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4166cfc1d6c3a844e354@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =469
@@ -3660,7 +3620,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Fcukers (DJs)\, Marie Davidson (DJ set) @ Igloofest
 DTSTART;TZID=America/Montreal:20270204T193000
 DTEND;TZID=America/Montreal:20270204T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:402cc8a7ff0c35969bc9@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-4
@@ -3671,7 +3631,7 @@ BEGIN:VEVENT
 SUMMARY:LATE NIGHT THOUGHTS @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270204T200000
 DTEND;TZID=America/Montreal:20270204T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d5b67f389c7778064d74@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$32–37\nhttps://www.barleritzpdb.com/vnemen
  ts/late-night-thoughts-bar-le-ritz-pdb/20270204-25bhh-ngtlb-c2xwh-egb2b-hw
@@ -3685,7 +3645,7 @@ SUMMARY:Marianne Beaulieu présente "Are We There Yet ?" @ Le Verre Boutei
  lle
 DTSTART;TZID=America/Montreal:20270204T210000
 DTEND;TZID=America/Montreal:20270205T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:299e6afa53db7b0346c1@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =469
@@ -3696,7 +3656,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Boris Brejcha\, tINI @ Igloofest
 DTSTART;TZID=America/Montreal:20270205T193000
 DTEND;TZID=America/Montreal:20270205T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8de8f07aec92900ca194@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-4
@@ -3707,7 +3667,7 @@ BEGIN:VEVENT
 SUMMARY:Robin Schulz\, Marten Hørger @ New City Gas
 DTSTART;TZID=America/Montreal:20270205T220000
 DTEND;TZID=America/Montreal:20270206T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:343b397f1005433324ad@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/robin-schulz-mar
  ten-horger-217447/
@@ -3718,7 +3678,7 @@ BEGIN:VEVENT
 SUMMARY:ROMAIN GARCIA (DJ set) @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270205T220000
 DTEND;TZID=America/Montreal:20270206T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c02374f037db3965930d@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$31–36\nhttps://www.theatrefairmount.co
  m/vnements/romain-garcia-theatre-fairmount/20270205-g3bn5-a4zkr-hwk6t-44pc
@@ -3731,7 +3691,7 @@ BEGIN:VEVENT
 SUMMARY:GIRL ULTRA @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270206T190000
 DTEND;TZID=America/Montreal:20270206T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:70369ccea896b26d3bc0@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$34–39\nhttps://www.barleritzpdb.com/vnemen
  ts/girl-ultra-bar-le-ritz-pdb/20270206-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-z
@@ -3744,7 +3704,7 @@ BEGIN:VEVENT
 SUMMARY:Igloofest: Subtronics\, Miss Bashful @ Igloofest
 DTSTART;TZID=America/Montreal:20270206T193000
 DTEND;TZID=America/Montreal:20270206T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7295750d95d1d7a98e4f@mtl-events
 DESCRIPTION:Igloofest\nfrom $49 + tax\nhttps://igloofest.ca/en/festival/20
  27-week-end-4
@@ -3755,7 +3715,7 @@ BEGIN:VEVENT
 SUMMARY:Adam Baldwin @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270206T200000
 DTEND;TZID=America/Montreal:20270206T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2dd5abc79bad13edd8b4@mtl-events
 DESCRIPTION:Casa del Popolo\n$35\nhttps://casadelpopolo.com/en/events/2027
  -02-07-adam-baldwin
@@ -3767,7 +3727,7 @@ SUMMARY:Hockitay - Live at Casa del Popolo (+ Maybe Babs) @ Casa del Popol
  o
 DTSTART;TZID=America/Montreal:20270206T203000
 DTEND;TZID=America/Montreal:20270206T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7f757c4328352ee9ad99@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -02-07-hockitay-live-at-casa-del-popolo-maybe-babs
@@ -3779,7 +3739,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle — Jacques Greene • Cirque Cosmic @ SAT
 DTSTART;TZID=America/Montreal:20270206T220000
 DTEND;TZID=America/Montreal:20270207T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:96c617abf80883b247de@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-jacques-g
  reene-winter-2027
@@ -3790,7 +3750,7 @@ BEGIN:VEVENT
 SUMMARY:HILLS @ Newspeak
 DTSTART;TZID=America/Montreal:20270206T230000
 DTEND;TZID=America/Montreal:20270207T040000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5af7d482324d88b38fb5@mtl-events
 DESCRIPTION:Newspeak\n$37–47\nhttps://www.universe.com/events/hills-tick
  ets-C7R8LP
@@ -3801,7 +3761,7 @@ BEGIN:VEVENT
 SUMMARY:DANCE PARTY 2000 @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270206T230000
 DTEND;TZID=America/Montreal:20270207T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:23f144f0beb2ba6f0914@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$21–30\nhttps://www.barleritzpdb.com/vnemen
  ts/dance-party2000-bar-le-ritz-pdb/20270206-25bhh-ngtlb-c2xwh-egb2b-hwn-dt
@@ -3814,7 +3774,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:32f17dc4d40e4f01be69@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/2/8/th
  e-backstage
@@ -3826,7 +3786,7 @@ SUMMARY:Morgan Garrett avec/ Perfect Outfit & Dumb Chamber @ Casa del Popo
  lo
 DTSTART;TZID=America/Montreal:20270208T193000
 DTEND;TZID=America/Montreal:20270208T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8ccb59c11f04c8b6c162@mtl-events
 DESCRIPTION:Casa del Popolo\n$22\nhttps://casadelpopolo.com/en/events/2027
  -02-09-morgan-garrett-avec-perfect-outfit-dumb-chamber
@@ -3838,7 +3798,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270209T190000
 DTEND;TZID=America/Montreal:20270209T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dabf13266b1c2777c9f6@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/9/soire-op
  en-has
@@ -3849,7 +3809,7 @@ BEGIN:VEVENT
 SUMMARY:Satya - A Note To Myself @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270209T200000
 DTEND;TZID=America/Montreal:20270209T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5f5539aaae2189347933@mtl-events
 DESCRIPTION:Casa del Popolo\n$11\nhttps://casadelpopolo.com/en/events/2027
  -02-10-satya-a-note-to-myself
@@ -3860,7 +3820,7 @@ BEGIN:VEVENT
 SUMMARY:Les soirées SONOTUBE (2 de 3) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270210T193000
 DTEND;TZID=America/Montreal:20270210T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d958f5323ecbcfce30c9@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -02-11-les-soirees-sonotube-2-de-3
@@ -3873,7 +3833,7 @@ SUMMARY:Julia Mae Stone "From Here\, the River Flows North" @ Le Verre Bou
  teille
 DTSTART;TZID=America/Montreal:20270210T200000
 DTEND;TZID=America/Montreal:20270210T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a8daf0d3cda01a26f24b@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =495
@@ -3884,7 +3844,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270210T200000
 DTEND;TZID=America/Montreal:20270210T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4e1ab195b318c1b7222b@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/10/soire-o
  pen-jam-avec-growve
@@ -3895,7 +3855,7 @@ BEGIN:VEVENT
 SUMMARY:Black Lips + Balaclava + Lemongrab + Last Waltzon @ Le Belmont
 DTSTART;TZID=America/Montreal:20270211T190000
 DTEND;TZID=America/Montreal:20270211T235000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:84c365822ff468f19a15@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -3905,7 +3865,7 @@ BEGIN:VEVENT
 SUMMARY:MODESELEKTOR @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270211T190000
 DTEND;TZID=America/Montreal:20270211T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:257445af8e1cf0e1555f@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$47–52\nhttps://www.theatrefairmount.co
  m/vnements/modeselektor-theatre-fairmount/20270211-g3bn5-a4zkr-hwk6t-44pc7
@@ -3918,7 +3878,7 @@ BEGIN:VEVENT
 SUMMARY:Muhoza + Jaywood + Guests @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270211T200000
 DTEND;TZID=America/Montreal:20270211T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b2ab87315a385d67baa2@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -02-12-muhoza-jaywood-guests
@@ -3929,7 +3889,7 @@ BEGIN:VEVENT
 SUMMARY:No Joy + Xela Edna + Billie Lynx @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270211T203000
 DTEND;TZID=America/Montreal:20270211T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ad2464cd2c03d52eafc1@mtl-events
 DESCRIPTION:Casa del Popolo\n$25\nhttps://casadelpopolo.com/en/events/2027
  -02-12-no-joy-xela-edna-billie-lynx
@@ -3941,7 +3901,7 @@ BEGIN:VEVENT
 SUMMARY:BIG SIS + Virginie B + Zéa Calla @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270211T210000
 DTEND;TZID=America/Montreal:20270212T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1604513c818429df4811@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -02-12-big-sis-virginie-b-zea-calla
@@ -3954,7 +3914,7 @@ SUMMARY:Black Lips + Les Marinellis + Bad Waitress + Taxi Girls @ Le Belmo
  nt
 DTSTART;TZID=America/Montreal:20270212T190000
 DTEND;TZID=America/Montreal:20270212T235000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:793c379d97fde879762e@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
@@ -3964,7 +3924,7 @@ BEGIN:VEVENT
 SUMMARY:Zoon + Pnoom + Ways of Hiding @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270212T200000
 DTEND;TZID=America/Montreal:20270212T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:272ae78a47447cba79b1@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -02-13-zoon-pnoom-ways-of-hiding
@@ -3977,7 +3937,7 @@ SUMMARY:Mardi Gras Montréal : Le Winston Band & Less Toches @ Casa del Po
  polo
 DTSTART;TZID=America/Montreal:20270212T200000
 DTEND;TZID=America/Montreal:20270212T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d98b7655f9e746e4a081@mtl-events
 DESCRIPTION:Casa del Popolo\n$19\nhttps://casadelpopolo.com/en/events/2027
  -02-13-mardi-gras-montreal-le-winston-band-less-toches
@@ -3989,7 +3949,7 @@ BEGIN:VEVENT
 SUMMARY:U.S. Girls + Birds of Prrrey + Baby Berserk @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270212T203000
 DTEND;TZID=America/Montreal:20270212T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e9b9d653a02bc84630dd@mtl-events
 DESCRIPTION:Casa del Popolo\n$25\nhttps://casadelpopolo.com/en/events/2027
  -02-13-u-s-girls-birds-of-prrrey-baby-berserk
@@ -4001,7 +3961,7 @@ BEGIN:VEVENT
 SUMMARY:Nelligan + Jed Arbour + Carences @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270212T210000
 DTEND;TZID=America/Montreal:20270213T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6b0a72b7e9a65e20afcb@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -02-13-nelligan-jed-arbour-carences
@@ -4013,7 +3973,7 @@ BEGIN:VEVENT
 SUMMARY:All Night — DJ Hell (DE) • DJ Mini • Sierra @ SAT
 DTSTART;TZID=America/Montreal:20270212T220000
 DTEND;TZID=America/Montreal:20270213T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f4a62020d02956b21ed6@mtl-events
 DESCRIPTION:SAT\n$24–40\nhttps://sat.qc.ca/en/events/all-night-dj-hell-2
  027
@@ -4025,29 +3985,17 @@ SUMMARY:A Place to Bury Strangers + GLOIN + Alex Wilcox + Power Drop @ Le
  Belmont
 DTSTART;TZID=America/Montreal:20270213T190000
 DTEND;TZID=America/Montreal:20270213T235000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:37cc3f2f54a91120f6be@mtl-events
 DESCRIPTION:Le Belmont\nhttps://www.lebelmont.ca/evenements
 LOCATION:Le Belmont
 URL:https://www.lebelmont.ca/evenements
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Toody Cole & Her Band + Retail Simps + Lemongrab @ Casa del Popolo
-DTSTART;TZID=America/Montreal:20270213T200000
-DTEND;TZID=America/Montreal:20270213T230000
-DTSTAMP:20261217T014007Z
-UID:6ec68d78c5aee3632009@mtl-events
-DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2027
- -02-14-toody-cole-her-band-retail-simps-lemongrab
-LOCATION:La Sala Rossa
-URL:https://casadelpopolo.com/en/events/2027-02-14-toody-cole-her-band-ret
- ail-simps-lemongrab
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Anna Arrobas + Scarlett Rose + ebb @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270213T200000
 DTEND;TZID=America/Montreal:20270213T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:772aef2e5d797972df06@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -02-14-anna-arrobas-scarlett-rose-ebb
@@ -4056,22 +4004,22 @@ URL:https://casadelpopolo.com/en/events/2027-02-14-anna-arrobas-scarlett-r
  ose-ebb
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Computer Science + Dear Evangeline + UZU + Cheap @ Casa del Popolo
-DTSTART;TZID=America/Montreal:20270213T210000
-DTEND;TZID=America/Montreal:20270214T000000
-DTSTAMP:20261217T014007Z
-UID:a1997697b63c118ace08@mtl-events
-DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
- -02-14-computer-science-dear-evangeline-uzu-cheap
-LOCATION:La Toscadura
-URL:https://casadelpopolo.com/en/events/2027-02-14-computer-science-dear-e
- vangeline-uzu-cheap
+SUMMARY:Toody Cole & Her Band + Retail Simps + Lemongrab @ Casa del Popolo
+DTSTART;TZID=America/Montreal:20270213T200000
+DTEND;TZID=America/Montreal:20270213T230000
+DTSTAMP:20261217T160746Z
+UID:6ec68d78c5aee3632009@mtl-events
+DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2027
+ -02-14-toody-cole-her-band-retail-simps-lemongrab
+LOCATION:La Sala Rossa
+URL:https://casadelpopolo.com/en/events/2027-02-14-toody-cole-her-band-ret
+ ail-simps-lemongrab
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Slash Need + GENRE IS DEATH + Johny Couteau @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270213T210000
 DTEND;TZID=America/Montreal:20270214T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:93baf2c43bd6d6bf83eb@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -02-14-slash-need-genre-is-death-johny-couteau
@@ -4080,10 +4028,22 @@ URL:https://casadelpopolo.com/en/events/2027-02-14-slash-need-genre-is-dea
  th-johny-couteau
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Computer Science + Dear Evangeline + UZU + Cheap @ Casa del Popolo
+DTSTART;TZID=America/Montreal:20270213T210000
+DTEND;TZID=America/Montreal:20270214T000000
+DTSTAMP:20261217T160746Z
+UID:a1997697b63c118ace08@mtl-events
+DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
+ -02-14-computer-science-dear-evangeline-uzu-cheap
+LOCATION:La Toscadura
+URL:https://casadelpopolo.com/en/events/2027-02-14-computer-science-dear-e
+ vangeline-uzu-cheap
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dômesicle x Ferias — Alina b2b Guthrie @ SAT
 DTSTART;TZID=America/Montreal:20270213T220000
 DTEND;TZID=America/Montreal:20270214T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:dcfbcda00a6e525440bc@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-ferias-
  winter-2027
@@ -4094,7 +4054,7 @@ BEGIN:VEVENT
 SUMMARY:What So Not @ Newspeak
 DTSTART;TZID=America/Montreal:20270213T220000
 DTEND;TZID=America/Montreal:20270213T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5952f424adef1932f9a7@mtl-events
 DESCRIPTION:Newspeak\n$32–42\nhttps://www.universe.com/events/what-so-no
  t-tickets-W6MCV0
@@ -4105,7 +4065,7 @@ BEGIN:VEVENT
 SUMMARY:TWINSICK @ New City Gas
 DTSTART;TZID=America/Montreal:20270213T220000
 DTEND;TZID=America/Montreal:20270214T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2dc247f8b4acb2e2aa99@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/twinsick-206983/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -4116,7 +4076,7 @@ SUMMARY:ST-VALENTIN – Joe Evil Piano Show avec Vincent Peake + Steve & G
  inie Jackson (Soirée Candle Punk) @ Quai des Brumes
 DTSTART;TZID=America/Montreal:20270214T210000
 DTEND;TZID=America/Montreal:20270215T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bd60fcdfada063c850e8@mtl-events
 DESCRIPTION:Quai des Brumes\nhttps://macadam-shop.com/pages/joe-evil-piano
  -show
@@ -4127,7 +4087,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c2e610d3db9f994e6743@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/2/15/t
  he-backstage
@@ -4138,7 +4098,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270216T190000
 DTEND;TZID=America/Montreal:20270216T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4ca3704ed6b553d73aa6@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/16/soire-o
  pen-has
@@ -4149,7 +4109,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270217T200000
 DTEND;TZID=America/Montreal:20270217T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e21805b20ece325a5248@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/17/soire-o
  pen-jam-avec-growve
@@ -4160,7 +4120,7 @@ BEGIN:VEVENT
 SUMMARY:The Winamps – Pop-punk & alt rock 90 et 2000 @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270219T200000
 DTEND;TZID=America/Montreal:20270219T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:87912c9530a6fab891dd@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/19/the-win
  amps--pop-punk--alt-rock-90-et-2000
@@ -4172,7 +4132,7 @@ BEGIN:VEVENT
 SUMMARY:CLOĒ HUBBARD @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270219T200000
 DTEND;TZID=America/Montreal:20270219T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a948a2f7266899ed7f95@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$32–37\nhttps://www.barleritzpdb.com/vnemen
  ts/cloe-hubbard-bar-le-ritz-pdb/20270219-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz
@@ -4185,7 +4145,7 @@ BEGIN:VEVENT
 SUMMARY:Romare [LIVE] @ Newspeak
 DTSTART;TZID=America/Montreal:20270220T190000
 DTEND;TZID=America/Montreal:20270220T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:26d75adf4ecc52aab372@mtl-events
 DESCRIPTION:Newspeak\n$32–42\nhttps://www.universe.com/events/romare-liv
  e-tickets-V3QM9Y
@@ -4197,7 +4157,7 @@ SUMMARY:Children of Sabbath (Black Sabbath Cover) + Syanide Sisters @ Turb
  o Haüs
 DTSTART;TZID=America/Montreal:20270220T200000
 DTEND;TZID=America/Montreal:20270220T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5c612f02cd7e6a20de59@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/20/childre
  n-of-sabbath-black-sabbath-cover--syanide-sisters
@@ -4210,7 +4170,7 @@ SUMMARY:Dômesicle x Kizi Garden — K2D3 b2b Waner • Anatohl (live) •
   Inside Blur (live) • Naïko @ SAT
 DTSTART;TZID=America/Montreal:20270220T220000
 DTEND;TZID=America/Montreal:20270221T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:f1275749600dd78190df@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-kizi-ga
  rden-winter-2027
@@ -4221,7 +4181,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · THE BACKSTAGE @ Turbo Haüs
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:eb2c2fae583106c89092@mtl-events
 DESCRIPTION:Turbo Haüs\nFree\nhttps://turbohaus.ca/calendrier/2027/2/22/t
  he-backstage
@@ -4229,10 +4189,22 @@ LOCATION:Turbo Haüs
 URL:https://turbohaus.ca/calendrier/2027/2/22/the-backstage
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Quinteto Nuevo CD Launch @ Casa del Popolo
+DTSTART;TZID=America/Montreal:20270223T180000
+DTEND;TZID=America/Montreal:20270223T210000
+DTSTAMP:20261217T160746Z
+UID:d8c85cefafde6942ec91@mtl-events
+DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2027-02-2
+ 3-quinteto-nuevo-cd-launch
+LOCATION:Casa del Popolo
+URL:https://casadelpopolo.com/en/events/2027-02-23-quinteto-nuevo-cd-launc
+ h
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Soirée "Open Haüs" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270223T190000
 DTEND;TZID=America/Montreal:20270223T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a7547041bed1669e67e1@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/23/soire-o
  pen-has
@@ -4243,7 +4215,7 @@ BEGIN:VEVENT
 SUMMARY:PROTECT @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270223T200000
 DTEND;TZID=America/Montreal:20270223T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:05e1559b2a3fc7089f98@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$33\nhttps://www.theatrefairmount.com/vne
  ments/protect-theatre-fairmount/20270223-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2h
@@ -4257,7 +4229,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée "Open Jam avec Growve" @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270224T200000
 DTEND;TZID=America/Montreal:20270224T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:369d4c29386e728b6ad6@mtl-events
 DESCRIPTION:Turbo Haüs\nhttps://turbohaus.ca/calendrier/2027/2/24/soire-o
  pen-jam-avec-growve
@@ -4268,7 +4240,7 @@ BEGIN:VEVENT
 SUMMARY:MORMOR @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270224T200000
 DTEND;TZID=America/Montreal:20270224T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:aefe6dab53bdf3e75580@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$32–35\nhttps://www.barleritzpdb.com/vnemen
  ts/mor-mor-bar-le-ritz-pdb/20261202-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-zshe
@@ -4281,7 +4253,7 @@ BEGIN:VEVENT
 SUMMARY:mokina (+ friends) Jardim Celeste Album Launch @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270225T200000
 DTEND;TZID=America/Montreal:20270225T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:59565ba94bd39db53a6a@mtl-events
 DESCRIPTION:Casa del Popolo\n$22\nhttps://casadelpopolo.com/en/events/2027
  -02-26-mokina-friends-jardim-celeste-album-launch
@@ -4294,7 +4266,7 @@ SUMMARY:Mile End Tantshoyz + Glenti: A Yiddish and Greek Dance Party @ Cas
  a del Popolo
 DTSTART;TZID=America/Montreal:20270225T200000
 DTEND;TZID=America/Montreal:20270225T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:55590aacf3911c3c883b@mtl-events
 DESCRIPTION:Casa del Popolo\n$45\nhttps://casadelpopolo.com/en/events/2027
  -02-26-mile-end-tantshoyz-glenti-a-yiddish-and-greek-dance-party
@@ -4306,7 +4278,7 @@ BEGIN:VEVENT
 SUMMARY:BABYFXCE E @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270225T200000
 DTEND;TZID=America/Montreal:20270225T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a4be0d2160d075fee9ae@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$42–291\nhttps://www.theatrefairmount.c
  om/vnements/babyfxce-e-theatre-fairmount/20270225-g3bn5-a4zkr-hwk6t-44pc7-
@@ -4319,7 +4291,7 @@ BEGIN:VEVENT
 SUMMARY:Capable! + Lost Love @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20270226T200000
 DTEND;TZID=America/Montreal:20270226T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:64d0d0bd0d3c4839b7b8@mtl-events
 DESCRIPTION:Turbo Haüs\n$15\nhttps://turbohaus.ca/calendrier/2027/2/26/ca
  pable--lost-love
@@ -4330,7 +4302,7 @@ BEGIN:VEVENT
 SUMMARY:THE JACK WHARFF BAND @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270226T200000
 DTEND;TZID=America/Montreal:20270226T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:96b3b0c913630aa4ea3b@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$35–40\nhttps://www.barleritzpdb.com/vnemen
  ts/jack-wharff-bar-le-ritz-pdb/20270226-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-
@@ -4343,7 +4315,7 @@ BEGIN:VEVENT
 SUMMARY:MEI SEMONES @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270226T200000
 DTEND;TZID=America/Montreal:20270226T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6a857431320b19af7b96@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$34–97\nhttps://www.theatrefairmount.co
  m/vnements/mei-semones-theatre-fairmount/20270226-g3bn5-a4zkr-hwk6t-44pc7-
@@ -4356,7 +4328,7 @@ BEGIN:VEVENT
 SUMMARY:BRESH - MONTREAL @ New City Gas
 DTSTART;TZID=America/Montreal:20270226T210000
 DTEND;TZID=America/Montreal:20270227T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e8c79806432e2014262e@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/bresh-218105/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -4366,7 +4338,7 @@ BEGIN:VEVENT
 SUMMARY:POP PRINCESS: AN ADÉLA-INSPIRED DANCE NIGHT @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270226T230000
 DTEND;TZID=America/Montreal:20270227T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fa6a278bd45c3a126f16@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$19–22\nhttps://www.barleritzpdb.com/vnemen
  ts/adela-party-bar-le-ritz-pdb/20270226-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-
@@ -4379,7 +4351,7 @@ BEGIN:VEVENT
 SUMMARY:JONAH YANO @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270227T083000
 DTEND;TZID=America/Montreal:20270227T113000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:aecc7a223a367cf92833@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -02-27-jonah-yano
@@ -4390,7 +4362,7 @@ BEGIN:VEVENT
 SUMMARY:renforshort @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270227T193000
 DTEND;TZID=America/Montreal:20270227T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:94d61894ced6d580c99e@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$32–35\nhttps://www.barleritzpdb.com/vnemen
  ts/renforshort-bar-le-ritz-pdb/20270227-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-
@@ -4403,7 +4375,7 @@ BEGIN:VEVENT
 SUMMARY:Lucas Mason: The Take My Time Tour (extended) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270227T210000
 DTEND;TZID=America/Montreal:20270228T000000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ac3c3a390ffbaea7b7ee@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -02-28-lucas-mason-the-take-my-time-tour-extended
@@ -4415,7 +4387,7 @@ BEGIN:VEVENT
 SUMMARY:ELY OAKS @ New City Gas
 DTSTART;TZID=America/Montreal:20270227T220000
 DTEND;TZID=America/Montreal:20270228T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0bc63f97026ea3699a0e@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/ely-oaks-207891/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -4425,7 +4397,7 @@ BEGIN:VEVENT
 SUMMARY:Devault @ Newspeak
 DTSTART;TZID=America/Montreal:20270227T230000
 DTEND;TZID=America/Montreal:20270228T040000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:482e743ab27f4f2addd3@mtl-events
 DESCRIPTION:Newspeak\n$35–39\nhttps://www.universe.com/events/devault-ti
  ckets-BZFQHV
@@ -4436,7 +4408,7 @@ BEGIN:VEVENT
 SUMMARY:Klezmer Contra @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270228T143000
 DTEND;TZID=America/Montreal:20270228T173000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:98eafcc6b78c0ce80af7@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -02-28-klezmer-contra
@@ -4447,7 +4419,7 @@ BEGIN:VEVENT
 SUMMARY:KlezKabaret @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270228T190000
 DTEND;TZID=America/Montreal:20270228T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:58de2ad98286c83dc68c@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -03-01-klezkabaret
@@ -4459,7 +4431,7 @@ SUMMARY:The Last Waltz - The Band \\\\ Mountain Daisies et invité.es @ Le
   Verre Bouteille
 DTSTART;TZID=America/Montreal:20270228T200000
 DTEND;TZID=America/Montreal:20270228T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9ffdaedaf31e6db16fd2@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =480
@@ -4470,7 +4442,7 @@ BEGIN:VEVENT
 SUMMARY:Les Berta Boys Soirée Bingo Spectacle @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270302T200000
 DTEND;TZID=America/Montreal:20270302T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:622ce3c630b1a8f6af35@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =496
@@ -4481,7 +4453,7 @@ BEGIN:VEVENT
 SUMMARY:Etienne Dufresne | zigzag @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270303T200000
 DTEND;TZID=America/Montreal:20270303T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cd1863f53402a224cfb5@mtl-events
 DESCRIPTION:Casa del Popolo\n$23\nhttps://casadelpopolo.com/en/events/2027
  -03-04-etienne-dufresne-zigzag
@@ -4492,7 +4464,7 @@ BEGIN:VEVENT
 SUMMARY:Lancement de l’album LOUiSE de Noëm @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270304T200000
 DTEND;TZID=America/Montreal:20270304T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ee71f243a7aeb5c38d6b@mtl-events
 DESCRIPTION:Casa del Popolo\n$19\nhttps://casadelpopolo.com/en/events/2027
  -03-05-lancement-de-l-album-louise-de-noem
@@ -4504,7 +4476,7 @@ BEGIN:VEVENT
 SUMMARY:EARTH TO EVE @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270305T193000
 DTEND;TZID=America/Montreal:20270305T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b626325e77e7c6112ca6@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$32–115\nhttps://www.barleritzpdb.com/vneme
  nts/earth-to-eve-bar-le-ritz-pdb/20270305-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxb
@@ -4517,7 +4489,7 @@ BEGIN:VEVENT
 SUMMARY:ROAR @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270305T200000
 DTEND;TZID=America/Montreal:20270305T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8a0814879a642cb2dce1@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$42–48\nhttps://www.theatrefairmount.co
  m/vnements/roar-theatre-fairmount/20270305-g3bn5-a4zkr-hwk6t-44pc7-td99j-d
@@ -4532,7 +4504,7 @@ SUMMARY:Laurence Castera - Les choses qui nous liaient @ Le Verre Bouteill
  e
 DTSTART;TZID=America/Montreal:20270306T200000
 DTEND;TZID=America/Montreal:20270306T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d927526481e7e808c6f4@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =484
@@ -4543,7 +4515,7 @@ BEGIN:VEVENT
 SUMMARY:GUS DAPPERTON @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270306T200000
 DTEND;TZID=America/Montreal:20270306T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:c2bf51a63b4c700cec20@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$32–42\nhttps://www.theatrefairmount.co
  m/vnements/gus-dapperton-theatre-fairmount/20270306-g3bn5-a4zkr-hwk6t-44pc
@@ -4557,7 +4529,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle x T.I.T.S. — Philippa Pacho • No Police @ SAT
 DTSTART;TZID=America/Montreal:20270306T220000
 DTEND;TZID=America/Montreal:20270307T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0ea61a0250aef9491823@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-tits-wi
  nter-2027
@@ -4568,7 +4540,7 @@ BEGIN:VEVENT
 SUMMARY:Joshwa @ Newspeak
 DTSTART;TZID=America/Montreal:20270306T230000
 DTEND;TZID=America/Montreal:20270307T040000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:44851965cc3298797145@mtl-events
 DESCRIPTION:Newspeak\n$34–42\nhttps://www.universe.com/events/joshwa-tic
  kets-1B28LF
@@ -4579,7 +4551,7 @@ BEGIN:VEVENT
 SUMMARY:MODO-LIVE presents... JOHNNIE GUILBERT @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270310T190000
 DTEND;TZID=America/Montreal:20270310T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7de978859e6bc3ce8942@mtl-events
 DESCRIPTION:Casa del Popolo\n$83\nhttps://casadelpopolo.com/en/events/2027
  -03-11-modo-live-presents-johnnie-guilbert
@@ -4591,7 +4563,7 @@ BEGIN:VEVENT
 SUMMARY:Les soirées SONOTUBE (3 de 3) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270310T193000
 DTEND;TZID=America/Montreal:20270310T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:339b16d4386e2696d36b@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -03-11-les-soirees-sonotube-3-de-3
@@ -4603,7 +4575,7 @@ BEGIN:VEVENT
 SUMMARY:WAY DYNAMIC @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270310T200000
 DTEND;TZID=America/Montreal:20270310T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d5bf6fee597390db8ee6@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$29–32\nhttps://www.barleritzpdb.com/vnemen
  ts/way-dynamic-bar-le-ritz-pdb/20260921-25bhh-ngtlb-c2xwh-dc3y4eleh-s9aax
@@ -4615,7 +4587,7 @@ BEGIN:VEVENT
 SUMMARY:Islandman @ L'Escogriffe
 DTSTART;TZID=America/Montreal:20270310T203000
 DTEND;TZID=America/Montreal:20270310T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b989df4e2a371e844ed7@mtl-events
 DESCRIPTION:L'Escogriffe\nhttps://www.livenation.com/event/1Ad7Z_4GkMLucTz
  /islandman
@@ -4626,7 +4598,7 @@ BEGIN:VEVENT
 SUMMARY:LANCEMENT DE DEMAIN\, HIER DE CARLA CHANELLE @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270311T200000
 DTEND;TZID=America/Montreal:20270311T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5f0421001e430b3d0e4a@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$15–25\nhttps://www.barleritzpdb.com/vnemen
  ts/demain-hier-bar-le-ritz-pdb/20270311-25bhh-ngtlb-c2xwh-dc3y4eleh-s9aax-
@@ -4639,7 +4611,7 @@ BEGIN:VEVENT
 SUMMARY:CIGARETTES @ SUNSET @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270312T193000
 DTEND;TZID=America/Montreal:20270312T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bc11c233271ca7c7199e@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$37–42\nhttps://www.barleritzpdb.com/vnemen
  ts/cigarettes-sunset-bar-le-ritz-pdb/20270312-25bhh-ngtlb-c2xwh-egb2b-hwn-
@@ -4652,7 +4624,7 @@ BEGIN:VEVENT
 SUMMARY:LAND OF TALK x SOAK @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270312T203000
 DTEND;TZID=America/Montreal:20270312T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:12456be9c58fe148d7c9@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -03-13-land-of-talk-x-soak
@@ -4663,7 +4635,7 @@ BEGIN:VEVENT
 SUMMARY:Pierre Kwenders @ SAT
 DTSTART;TZID=America/Montreal:20270313T190000
 DTEND;TZID=America/Montreal:20270313T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e4ccd0ef78414986f139@mtl-events
 DESCRIPTION:SAT\n$30\nhttps://sat.qc.ca/en/events/pierre-kwenders-2026
 LOCATION:SAT
@@ -4673,7 +4645,7 @@ BEGIN:VEVENT
 SUMMARY:The Song that Saved my Life @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270313T193000
 DTEND;TZID=America/Montreal:20270313T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:65f44ab42f793f017cec@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -03-14-the-song-that-saved-my-life
@@ -4685,7 +4657,7 @@ BEGIN:VEVENT
 SUMMARY:HURRAY FOR THE RIFF RAFF @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270313T193000
 DTEND;TZID=America/Montreal:20270313T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8363a4c01b701b1ed861@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$39–44\nhttps://www.barleritzpdb.com/vnemen
  ts/hurray-for-the-riff-raff-bar-le-ritz-pdb/20270313-25bhh-ngtlb-c2xwh-egb
@@ -4699,7 +4671,7 @@ SUMMARY:Dômesicle x GABA collective — PELO b2b LEX FERENDA • LOLA SCO
  TT b3b DAMACADAM b3b BRI • NAË b2b SELECT @ SAT
 DTSTART;TZID=America/Montreal:20270313T220000
 DTEND;TZID=America/Montreal:20270314T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:595b3e87cd0075e03783@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-gaba-co
  llective-winter-2027
@@ -4710,7 +4682,7 @@ BEGIN:VEVENT
 SUMMARY:D.O.D @ New City Gas
 DTSTART;TZID=America/Montreal:20270313T220000
 DTEND;TZID=America/Montreal:20270314T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:994417a4178055745341@mtl-events
 DESCRIPTION:New City Gas\nhttps://newcitygas.com/en/event/d-o-d-211258/
 LOCATION:New City Gas\, 950 rue Ottawa
@@ -4720,7 +4692,7 @@ BEGIN:VEVENT
 SUMMARY:VALENCIA GRACE @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270314T203000
 DTEND;TZID=America/Montreal:20270314T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:acd33ecd94e95fade494@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$41–113\nhttps://www.barleritzpdb.com/vneme
  nts/valencia-grace-bar-le-ritz-pdb/20270314-25bhh-ngtlb-c2xwh-egb2b-hwn-dt
@@ -4733,7 +4705,7 @@ BEGIN:VEVENT
 SUMMARY:CHRIS COHEN @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270316T200000
 DTEND;TZID=America/Montreal:20270316T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:64ea802906a81651986e@mtl-events
 DESCRIPTION:Casa del Popolo\n$27\nhttps://casadelpopolo.com/en/events/2027
  -03-17-chris-cohen
@@ -4744,7 +4716,7 @@ BEGIN:VEVENT
 SUMMARY:Velours Velours seul sur scène @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270316T200000
 DTEND;TZID=America/Montreal:20270316T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4d0fbf695ae10cef1d8e@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =440
@@ -4755,7 +4727,7 @@ BEGIN:VEVENT
 SUMMARY:Jon & Roy w/ Special Guests @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270317T200000
 DTEND;TZID=America/Montreal:20270317T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9aa939946f150e088872@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -03-18-jon-roy-w-special-guests
@@ -4768,7 +4740,7 @@ SUMMARY:Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night
   #1 @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270317T200000
 DTEND;TZID=America/Montreal:20270317T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2bcc04f093f4b8219100@mtl-events
 DESCRIPTION:Casa del Popolo\n$22\nhttps://casadelpopolo.com/en/events/2027
  -03-18-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1
@@ -4780,7 +4752,7 @@ BEGIN:VEVENT
 SUMMARY:Velours Velours seul sur scène @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270317T200000
 DTEND;TZID=America/Montreal:20270317T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2f9d89df0c5a455e54fe@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =440
@@ -4791,7 +4763,7 @@ BEGIN:VEVENT
 SUMMARY:WASIA PROJECT @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270317T200000
 DTEND;TZID=America/Montreal:20270317T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:861d9878e39ee97e9ac4@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$50–260\nhttps://www.theatrefairmount.c
  om/vnements/wasia-project-theatre-fairmount/20270317-g3bn5-a4zkr-hwk6t-44p
@@ -4806,7 +4778,7 @@ SUMMARY:Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night
   #2 @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270318T200000
 DTEND;TZID=America/Montreal:20270318T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d83970cec32c37f1f476@mtl-events
 DESCRIPTION:Casa del Popolo\n$22\nhttps://casadelpopolo.com/en/events/2027
  -03-19-efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-2
@@ -4818,7 +4790,7 @@ BEGIN:VEVENT
 SUMMARY:Seán Dagher @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270318T200000
 DTEND;TZID=America/Montreal:20270318T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:0a4d03b3541cad46a38d@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -03-19-sean-dagher
@@ -4829,7 +4801,7 @@ BEGIN:VEVENT
 SUMMARY:Velours Velours seul sur scène @ Le Verre Bouteille
 DTSTART;TZID=America/Montreal:20270318T200000
 DTEND;TZID=America/Montreal:20270318T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:77d2310427078c886c1c@mtl-events
 DESCRIPTION:Le Verre Bouteille\nhttps://verrebouteille.com/showInfo.php?id
  =440
@@ -4840,7 +4812,7 @@ BEGIN:VEVENT
 SUMMARY:In Parallel @ Newspeak
 DTSTART;TZID=America/Montreal:20270318T200000
 DTEND;TZID=America/Montreal:20270319T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:decc95d798a1d37d97f3@mtl-events
 DESCRIPTION:Newspeak\n$32–42\nhttps://www.universe.com/events/in-paralle
  l-tickets-J5VP80
@@ -4851,7 +4823,7 @@ BEGIN:VEVENT
 SUMMARY:SUPERCHUNK @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270318T200000
 DTEND;TZID=America/Montreal:20270318T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:654782acbc42a0844534@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$37–42\nhttps://www.theatrefairmount.co
  m/vnements/superchunk-theatre-fairmount/20270318-g3bn5-a4zkr-hwk6t-44pc7-t
@@ -4865,7 +4837,7 @@ BEGIN:VEVENT
 SUMMARY:Gene Loves Jezebel with Special Guests @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270319T200000
 DTEND;TZID=America/Montreal:20270319T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ee5ab5298c1ad0dbf26f@mtl-events
 DESCRIPTION:Casa del Popolo\n$28\nhttps://casadelpopolo.com/en/events/2027
  -03-20-gene-loves-jezebel-with-special-guests
@@ -4877,7 +4849,7 @@ BEGIN:VEVENT
 SUMMARY:CAROLINE ROSE @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270319T200000
 DTEND;TZID=America/Montreal:20270319T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7e4bd7eda106b32758d9@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$34–37\nhttps://www.barleritzpdb.com/vnemen
  ts/caroline-rose-bar-le-ritz-pdb/20270319-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxb
@@ -4890,7 +4862,7 @@ BEGIN:VEVENT
 SUMMARY:DECLAN J DONOVAN @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270320T193000
 DTEND;TZID=America/Montreal:20270320T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fa595b790dbf907fd1e2@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$42–114\nhttps://www.barleritzpdb.com/vneme
  nts/declan-j-donovan-bar-le-ritz-pdb/20270320-25bhh-ngtlb-c2xwh-egb2b-hwn-
@@ -4903,7 +4875,7 @@ BEGIN:VEVENT
 SUMMARY:RYLEY WALKER @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270320T200000
 DTEND;TZID=America/Montreal:20270320T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a38c1b049d10355a4e71@mtl-events
 DESCRIPTION:Casa del Popolo\n$22\nhttps://casadelpopolo.com/en/events/2027
  -03-21-ryley-walker
@@ -4915,7 +4887,7 @@ SUMMARY:Blue Skies Turn Black présente: FLOWER FACE + Invité(e)s @ Casa
  del Popolo
 DTSTART;TZID=America/Montreal:20270320T203000
 DTEND;TZID=America/Montreal:20270320T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1876d0161f5b5416fe4c@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2026
  -12-11-blue-skies-turn-black-presente-flower-face-invite-e-s
@@ -4927,7 +4899,7 @@ BEGIN:VEVENT
 SUMMARY:Doom Gong @ L'Escogriffe
 DTSTART;TZID=America/Montreal:20270320T203000
 DTEND;TZID=America/Montreal:20270320T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e4a73cf91dbddc8577a3@mtl-events
 DESCRIPTION:L'Escogriffe\nhttps://www.livenation.com/event/1AsZkp7Gkdo_nJG
  /doom-gong
@@ -4939,7 +4911,7 @@ SUMMARY:Dômesicle x La Rama Records — Gene Tellem b4b Emiliano C b4b Kr
  is Guilty b4b Terrell @ SAT
 DTSTART;TZID=America/Montreal:20270320T220000
 DTEND;TZID=America/Montreal:20270321T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3d2446d25c82d1f5a3c3@mtl-events
 DESCRIPTION:SAT\n$18–33\nhttps://sat.qc.ca/en/events/domesicle-x-la-rama
  -records-winter-2027
@@ -4950,7 +4922,7 @@ BEGIN:VEVENT
 SUMMARY:Angrybaby @ Newspeak
 DTSTART;TZID=America/Montreal:20270320T220000
 DTEND;TZID=America/Montreal:20270321T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b69616cb7c2fc059741e@mtl-events
 DESCRIPTION:Newspeak\n$36–42\nhttps://www.universe.com/events/angrybaby-
  tickets-L7G081
@@ -4961,7 +4933,7 @@ BEGIN:VEVENT
 SUMMARY:Anthony Prégent @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270324T200000
 DTEND;TZID=America/Montreal:20270324T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ab8e33e8bc38964006bb@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -03-25-anthony-pregent
@@ -4972,7 +4944,7 @@ BEGIN:VEVENT
 SUMMARY:Skeete + Invité(e)s @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270324T200000
 DTEND;TZID=America/Montreal:20270324T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:79d8ff2cb41f11dd2ee2@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -03-25-skeete-invite-e-s
@@ -4983,7 +4955,7 @@ BEGIN:VEVENT
 SUMMARY:MARTIN LUKE BROWN @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270325T193000
 DTEND;TZID=America/Montreal:20270325T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:636e93be1352a1394b55@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$30–32\nhttps://www.barleritzpdb.com/vnemen
  ts/martin-luke-brown-bar-le-ritz-pdb/20270325-25bhh-ngtlb-c2xwh-egb2b-hwn-
@@ -4996,7 +4968,7 @@ BEGIN:VEVENT
 SUMMARY:CAMEL POWER CLUB @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270326T200000
 DTEND;TZID=America/Montreal:20270326T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6ed08a47cd96a047bc1b@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$37–42\nhttps://www.theatrefairmount.co
  m/vnements/camel-power-club-theatre-fairmount/20270326-g3bn5-a4zkr-hwk6t-4
@@ -5010,7 +4982,7 @@ BEGIN:VEVENT
 SUMMARY:THIS IS THE KIT @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270327T200000
 DTEND;TZID=America/Montreal:20270327T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:36572ea7384a47f8624f@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$36–42\nhttps://www.theatrefairmount.co
  m/vnements/this-is-the-kit-theatre-fairmount/20270327-g3bn5-a4zkr-hwk6t-44
@@ -5023,7 +4995,7 @@ BEGIN:VEVENT
 SUMMARY:Jersey @ SAT
 DTSTART;TZID=America/Montreal:20270327T220000
 DTEND;TZID=America/Montreal:20270328T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:88df69b06ff379f55456@mtl-events
 DESCRIPTION:SAT\n$36–41\nhttps://sat.qc.ca/en/events/jersey-2026
 LOCATION:SAT
@@ -5033,7 +5005,7 @@ BEGIN:VEVENT
 SUMMARY:YASUAKI SHIMIZU @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270328T200000
 DTEND;TZID=America/Montreal:20270328T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:965e2617f286e2da5d38@mtl-events
 DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2027
  -03-29-yasuaki-shimizu
@@ -5044,7 +5016,7 @@ BEGIN:VEVENT
 SUMMARY:KUMO 99 - UP FOR AIR TOUR @ Newspeak
 DTSTART;TZID=America/Montreal:20270329T190000
 DTEND;TZID=America/Montreal:20270329T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ec8cfa323ada19d2a0c1@mtl-events
 DESCRIPTION:Newspeak\n$34–39\nhttps://www.universe.com/events/kumo-99-ti
  ckets-TJ9CYD
@@ -5055,7 +5027,7 @@ BEGIN:VEVENT
 SUMMARY:Joanne Robertson + Kool Music @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270330T200000
 DTEND;TZID=America/Montreal:20270330T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cfb590f3f0dd8d6d8936@mtl-events
 DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2027
  -03-31-joanne-robertson-kool-music
@@ -5067,7 +5039,7 @@ BEGIN:VEVENT
 SUMMARY:CHARO RESPONSABLE @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270401T200000
 DTEND;TZID=America/Montreal:20270401T213000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8219f24ad855466e75cb@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$40\nhttps://www.theatrefairmount.com/vne
  ments/charo-res-theatre-fairmount/20270401-g3bn5-a4zkr-hwk6t-44pc7-td99j-d
@@ -5082,7 +5054,7 @@ SUMMARY:Shayfer James - Distress Call\, Andromeda Tour 2027 with Special G
  uest Candi Carpenter @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270402T200000
 DTEND;TZID=America/Montreal:20270402T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bfade2ac26fb056eee26@mtl-events
 DESCRIPTION:Casa del Popolo\n$24\nhttps://casadelpopolo.com/en/events/2027
  -04-03-shayfer-james
@@ -5093,7 +5065,7 @@ BEGIN:VEVENT
 SUMMARY:PETE & BAS @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270402T200000
 DTEND;TZID=America/Montreal:20270402T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:bc01154ca0624947e0d9@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$48–53\nhttps://www.theatrefairmount.co
  m/vnements/pete-bas-theatre-fairmount/20270402-g3bn5-a4zkr-hwk6t-44pc7-td9
@@ -5107,7 +5079,7 @@ BEGIN:VEVENT
 SUMMARY:VLAD HOLIDAY @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270402T203000
 DTEND;TZID=America/Montreal:20270402T233000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:de65284feec867dc65d5@mtl-events
 DESCRIPTION:Casa del Popolo\n$23\nhttps://casadelpopolo.com/en/events/2027
  -04-03-vlad-holiday
@@ -5118,7 +5090,7 @@ BEGIN:VEVENT
 SUMMARY:AKRIILA @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270403T190000
 DTEND;TZID=America/Montreal:20270403T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:fb6979c7517ff4f1b89c@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$36–42\nhttps://www.theatrefairmount.co
  m/vnements/akriila-theatre-fairmount/20270403-g3bn5-a4zkr-hwk6t-44pc7-td99
@@ -5132,7 +5104,7 @@ BEGIN:VEVENT
 SUMMARY:BRYAN ANDREWS @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270403T193000
 DTEND;TZID=America/Montreal:20270403T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5b1d8be195eec2b84347@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$34–37\nhttps://www.barleritzpdb.com/vnemen
  ts/bryan-andrews-bar-le-ritz-pdb/20270403-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxb
@@ -5146,7 +5118,7 @@ BEGIN:VEVENT
 SUMMARY:Club SAT — Adrian Sherwood (UK) (Live) • Honeydrip @ SAT
 DTSTART;TZID=America/Montreal:20270403T220000
 DTEND;TZID=America/Montreal:20270404T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9b8f220f0928ac157bda@mtl-events
 DESCRIPTION:SAT\n$30–35\nhttps://sat.qc.ca/en/events/club-sat-adrian-she
  rwood-honeydrip-2027
@@ -5157,7 +5129,7 @@ BEGIN:VEVENT
 SUMMARY:Neros Day at Disneyland @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270403T220000
 DTEND;TZID=America/Montreal:20270404T010000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:d6d09cb20c9e26da8d99@mtl-events
 DESCRIPTION:Casa del Popolo\n$30\nhttps://casadelpopolo.com/en/events/2027
  -04-04-neros-day-at-disneyland
@@ -5168,7 +5140,7 @@ BEGIN:VEVENT
 SUMMARY:Stephan Crump • solo bass @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270404T200000
 DTEND;TZID=America/Montreal:20270404T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5f4b230f6b5576412388@mtl-events
 DESCRIPTION:Casa del Popolo\n$25\nhttps://casadelpopolo.com/en/events/2027
  -04-05-stephan-crump-solo-bass
@@ -5179,7 +5151,7 @@ BEGIN:VEVENT
 SUMMARY:KNIFEPLAY + FOG LAKE + THE INFINITY RING @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270407T200000
 DTEND;TZID=America/Montreal:20270407T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:a8abe53d89e5c942e9ec@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -04-08-knifeplay-fog-lake-the-infinity-ring
@@ -5192,7 +5164,7 @@ SUMMARY:BENEFIT CONCERT FOR WOMEN AWARE / FEMMES AVERTIES @ Bar Le Ritz PD
  B
 DTSTART;TZID=America/Montreal:20270408T190000
 DTEND;TZID=America/Montreal:20270408T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8f226683205ffb3c75ab@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\nhttps://www.barleritzpdb.com/vnements/women-a
  ware-bar-le-ritz-pdb/20270408-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt3l-mmw6
@@ -5206,7 +5178,7 @@ BEGIN:VEVENT
 SUMMARY:Colin Léo - Léger Stress @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270408T200000
 DTEND;TZID=America/Montreal:20270408T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b674ac5e8812a63d613f@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -04-09-colin-leo-leger-stress
@@ -5217,7 +5189,7 @@ BEGIN:VEVENT
 SUMMARY:ELDER @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270410T200000
 DTEND;TZID=America/Montreal:20270410T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:834ea062596e9e88b06d@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$47\nhttps://www.theatrefairmount.com/vne
  ments/elder-theatre-fairmount/20270410-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd
@@ -5231,7 +5203,7 @@ BEGIN:VEVENT
 SUMMARY:Flamencodanza @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270411T190000
 DTEND;TZID=America/Montreal:20270411T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:3215a309b7363b3bb970@mtl-events
 DESCRIPTION:Casa del Popolo\n$20\nhttps://casadelpopolo.com/en/events/2027
  -04-11-flamencodanza
@@ -5242,7 +5214,7 @@ BEGIN:VEVENT
 SUMMARY:ORCA + KINJI @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270411T200000
 DTEND;TZID=America/Montreal:20270411T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8e219cc7743cfadaab85@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -04-12-orca-kinji
@@ -5253,7 +5225,7 @@ BEGIN:VEVENT
 SUMMARY:RIKAS @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270411T200000
 DTEND;TZID=America/Montreal:20270411T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b65a7b891f30c63700b0@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$29–32\nhttps://www.barleritzpdb.com/vnemen
  ts/rikas-bar-le-ritz-pdb/20270411-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt3l-
@@ -5266,7 +5238,7 @@ BEGIN:VEVENT
 SUMMARY:DELIVERY @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270412T200000
 DTEND;TZID=America/Montreal:20270412T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:7fcaa8868bbc1d0ff883@mtl-events
 DESCRIPTION:Casa del Popolo\n$26\nhttps://casadelpopolo.com/en/events/2027
  -04-13-delivery
@@ -5277,7 +5249,7 @@ BEGIN:VEVENT
 SUMMARY:CHASING ABBEY @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270417T200000
 DTEND;TZID=America/Montreal:20270417T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8b02efdd85633ab7a9c4@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$37–48\nhttps://www.theatrefairmount.co
  m/vnements/chasing-abbey-theatre-fairmount/20270417-g3bn5-a4zkr-hwk6t-44pc
@@ -5291,7 +5263,7 @@ BEGIN:VEVENT
 SUMMARY:Nurko @ Newspeak
 DTSTART;TZID=America/Montreal:20270417T220000
 DTEND;TZID=America/Montreal:20270418T030000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:37e1489bcf5f75f7ee15@mtl-events
 DESCRIPTION:Newspeak\n$31–36\nhttps://www.universe.com/events/nurko-tick
  ets-ZQDXFB
@@ -5302,7 +5274,7 @@ BEGIN:VEVENT
 SUMMARY:HOTEL MIRA @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270418T200000
 DTEND;TZID=America/Montreal:20270418T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1a22eaad86f83b7e452c@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$29–35\nhttps://www.barleritzpdb.com/vnemen
  ts/hotel-mira-bar-le-ritz-pdb/20270418-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-c
@@ -5315,7 +5287,7 @@ BEGIN:VEVENT
 SUMMARY:TEMPLES @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270421T210000
 DTEND;TZID=America/Montreal:20270421T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:5c873a38848c993a87be@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$40–43\nhttps://www.theatrefairmount.co
  m/vnements/temples-theatre-fairmount/20261128-g3bn5-a4zkr-hwk6t-44pc7-td99
@@ -5328,7 +5300,7 @@ BEGIN:VEVENT
 SUMMARY:SHAINA HAYES @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270422T200000
 DTEND;TZID=America/Montreal:20270422T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:e8abf33c3291253c555f@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$32\nhttps://www.theatrefairmount.com/vne
  ments/shaina-hayes-theatre-fairmount/20270422-g3bn5-a4zkr-hwk6t-44pc7-td99
@@ -5342,7 +5314,7 @@ BEGIN:VEVENT
 SUMMARY:COLLECT 200 @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270423T190000
 DTEND;TZID=America/Montreal:20270423T200000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:2a78072ff699ddd49da7@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$36–42\nhttps://www.theatrefairmount.co
  m/vnements/collect-200-theatre-fairmount/20261107-g3bn5-a4zkr-hwk6t-44pc7-
@@ -5355,7 +5327,7 @@ BEGIN:VEVENT
 SUMMARY:LA SANTA CECILIA w/ Special Guests @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270425T200000
 DTEND;TZID=America/Montreal:20270425T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:76b33c89449fc80c7716@mtl-events
 DESCRIPTION:Casa del Popolo\n$32\nhttps://casadelpopolo.com/en/events/2027
  -04-26-la-santa-cecilia-w-special-guests
@@ -5367,7 +5339,7 @@ BEGIN:VEVENT
 SUMMARY:PEEL DREAM MAGAZINE @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270428T200000
 DTEND;TZID=America/Montreal:20270428T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:6a63bfaeffa070b780ba@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$27–32\nhttps://www.barleritzpdb.com/vnemen
  ts/peel-dream-magazine-bar-le-ritz-pdb/20270428-25bhh-ngtlb-c2xwh-egb2b-hw
@@ -5381,7 +5353,7 @@ BEGIN:VEVENT
 SUMMARY:Klangphonics: the ZEST tour @ SAT
 DTSTART;TZID=America/Montreal:20270430T190000
 DTEND;TZID=America/Montreal:20270430T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:675288d4b7afccd8d83c@mtl-events
 DESCRIPTION:SAT\n$36–41\nhttps://sat.qc.ca/en/events/klangphonics-the-ze
  st-tour-2026
@@ -5392,7 +5364,7 @@ BEGIN:VEVENT
 SUMMARY:Via Castello East Canada Tour @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270430T193000
 DTEND;TZID=America/Montreal:20270430T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b732fde6bbc9f021cd28@mtl-events
 DESCRIPTION:Casa del Popolo\nhttps://casadelpopolo.com/en/events/2027-04-3
  0-via-castello-east-canada-tour
@@ -5404,7 +5376,7 @@ BEGIN:VEVENT
 SUMMARY:PV @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270501T203000
 DTEND;TZID=America/Montreal:20270501T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:9770c6b97c0209b2dcd6@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$41\nhttps://www.theatrefairmount.com/vne
  ments/pv-theatre-fairmount/20270501-g3bn5-a4zkr-hwk6t-44pc7-td99j-ancjy-rn
@@ -5417,7 +5389,7 @@ BEGIN:VEVENT
 SUMMARY:BROKEN BY THE SCREAM @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270503T190000
 DTEND;TZID=America/Montreal:20270503T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:8cdd884dfe7154f38455@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$42–47\nhttps://www.theatrefairmount.co
  m/vnements/broken-by-the-scream-theatre-fairmount/20270503-g3bn5-a4zkr-hwk
@@ -5430,7 +5402,7 @@ BEGIN:VEVENT
 SUMMARY:THE LIMIÑANAS @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270505T200000
 DTEND;TZID=America/Montreal:20270505T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:437ae91b89b04b8a6006@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$32–37\nhttps://www.theatrefairmount.co
  m/vnements/the-liminanas-theatre-fairmount/20261026-g3bn5-a4zkr-hwk6t-44pc
@@ -5443,7 +5415,7 @@ BEGIN:VEVENT
 SUMMARY:MADRA SALACH @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270506T200000
 DTEND;TZID=America/Montreal:20270506T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:1b2843972e596a12536f@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$34–37\nhttps://www.barleritzpdb.com/vnemen
  ts/madra-salach-bar-le-ritz-pdb/20270506-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz
@@ -5456,7 +5428,7 @@ BEGIN:VEVENT
 SUMMARY:LANCEY FOUX @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270507T200000
 DTEND;TZID=America/Montreal:20270507T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:db8e746450667f6d06dc@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$42–48\nhttps://www.theatrefairmount.co
  m/vnements/lancey-foux-theatre-fairmount/20270507-g3bn5-a4zkr-hwk6t-44pc7-
@@ -5469,7 +5441,7 @@ BEGIN:VEVENT
 SUMMARY:GURRIERS @ Bar Le Ritz PDB
 DTSTART;TZID=America/Montreal:20270508T200000
 DTEND;TZID=America/Montreal:20270508T223000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:ff016448a712e2db3450@mtl-events
 DESCRIPTION:Bar Le Ritz PDB\n$35–41\nhttps://www.barleritzpdb.com/vnemen
  ts/gurriers-bar-le-ritz-pdb/20270508-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt
@@ -5482,7 +5454,7 @@ BEGIN:VEVENT
 SUMMARY:JEAN BAPTISTE MAZOYER @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270508T203000
 DTEND;TZID=America/Montreal:20270508T220000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:314631c234f045396a6f@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$66\nhttps://www.theatrefairmount.com/vne
  ments/jeanbaptiste-mazoyer-theatre-fairmount/20270508-g3bn5-a4zkr-hwk6t-44
@@ -5495,7 +5467,7 @@ BEGIN:VEVENT
 SUMMARY:LENAIG À MONTRÉAL @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270513T203000
 DTEND;TZID=America/Montreal:20270513T213000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:4ad212e144b36cee8b09@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$41\nhttps://www.theatrefairmount.com/vne
  ments/lenaig-theatre-fairmount/20270513-g3bn5-a4zkr-hwk6t-44pc7-td99j-ancj
@@ -5508,7 +5480,7 @@ BEGIN:VEVENT
 SUMMARY:Jon Cohen + Guests (TBD) @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270514T200000
 DTEND;TZID=America/Montreal:20270514T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:66c81918404c772afc7e@mtl-events
 DESCRIPTION:Casa del Popolo\n$15\nhttps://casadelpopolo.com/en/events/2027
  -05-15-jon-cohen-guests-tbd
@@ -5519,7 +5491,7 @@ BEGIN:VEVENT
 SUMMARY:POINT NORTH @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270517T193000
 DTEND;TZID=America/Montreal:20270517T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:b73a97dd6899858749f7@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$41–46\nhttps://www.theatrefairmount.co
  m/vnements/point-north-theatre-fairmount/20270517-g3bn5-a4zkr-hwk6t-44pc7-
@@ -5532,7 +5504,7 @@ BEGIN:VEVENT
 SUMMARY:Hudson Freeman @ Casa del Popolo
 DTSTART;TZID=America/Montreal:20270520T200000
 DTEND;TZID=America/Montreal:20270520T230000
-DTSTAMP:20261217T014007Z
+DTSTAMP:20261217T160746Z
 UID:cc1c0931b20cb78dd31d@mtl-events
 DESCRIPTION:Casa del Popolo\n$28\nhttps://casadelpopolo.com/en/events/2027
  -05-21-hudson-freeman
