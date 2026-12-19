@@ -9,7 +9,7 @@ SUMMARY:Last day: Le Grand Marché de Noël de Montréal @ Place des Festi
  vals\, Quartier des spectacles
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:3eee69e82165a0185d95@mtl-events
 DESCRIPTION:Holiday markets\nFree\nhttps://www.mtl.org/fr/quoi-faire/festi
  vals-et-evenements/le-grand-marche-de-noel
@@ -22,7 +22,7 @@ SUMMARY:Last day: Le Village de Noël de Montréal @ Place du Marché Atwa
  ter\, 3325 rue Saint-Ambroise
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:0c8913a8cb7a0621d462@mtl-events
 DESCRIPTION:Holiday markets\nFree\nhttps://www.mtl.org/fr/quoi-faire/festi
  vals-et-evenements/le-village-de-noel-de-montreal
@@ -35,7 +35,7 @@ SUMMARY:Last day: Le temps des Fêtes au Marché Jean-Talon @ Marché Jean
  -Talon
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:fad610f58c38650de051@mtl-events
 DESCRIPTION:Marchés publics\nhttps://www.marchespublics-mtl.com/fr/evenem
  ents/le-temps-fetes-marche-jean-talon
@@ -48,7 +48,7 @@ SUMMARY:FREE · Ciné des Fêtes en pyjama : Le Grincheux @ Bibliothèques
   de Montréal
 DTSTART;TZID=America/Montreal:20261219T103000
 DTEND;TZID=America/Montreal:20261219T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:b1f9694a1a627a396207@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cine-des-fetes-en-pyjama-le-grincheux-122315
@@ -61,7 +61,7 @@ SUMMARY:FREE · Les bases de l’intelligence artificielle @ Other city ve
  nues
 DTSTART;TZID=America/Montreal:20261219T103000
 DTEND;TZID=America/Montreal:20261219T133000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:036de31eec9dbcae6eb6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/les-ba
  ses-de-lintelligence-artificielle-117774
@@ -73,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le Trio Java chante Noël a capella @ Other city venues
 DTSTART;TZID=America/Montreal:20261219T121500
 DTEND;TZID=America/Montreal:20261219T130000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:12a817ece2426cd7e858@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-tri
  o-java-chante-noel-capella-121342
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le Trio Java chante Noël a capella @ Other city venues
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T144500
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:5fe69a345e3d9d272604@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-tri
  o-java-chante-noel-capella-121346
@@ -96,7 +96,7 @@ SUMMARY:FREE · Le noël de Guirlande : Spectacle @ Bibliothèques de Mont
  réal
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:e67565adc9f5216f4bf0@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/le-noel-de-guirlande-spectacle-119780
@@ -108,7 +108,7 @@ SUMMARY:FREE · Spectacle « Le chat du père Noël » présenté par La p
  etite valise @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T144500
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:9da9a30964395c3fe9bd@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/spectacle-le-chat-du-pere-noel-presente-par-la-petite-valise-119408
@@ -120,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Création de bijoux fleurs en papier @ Other city venues
 DTSTART;TZID=America/Montreal:20261219T140000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:f36dbb9964a9b4db32eb@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/creati
  on-de-bijoux-fleurs-en-papier-124959
@@ -133,7 +133,7 @@ SUMMARY:FREE · Théâtre : Stella et l'étoile de Noël @ Bibliothèques
  de Montréal
 DTSTART;TZID=America/Montreal:20261219T150000
 DTEND;TZID=America/Montreal:20261219T160000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:9769c1b02a7d8f6f9cc2@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/theatre-stella-et-letoile-de-noel-119241
@@ -146,7 +146,7 @@ SUMMARY:FREE · Chants de Noël ambulants dans Outremont @ Other city venu
  es
 DTSTART;TZID=America/Montreal:20261219T160000
 DTEND;TZID=America/Montreal:20261219T170000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:a55aca5779d975c5ab46@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/chants
  -de-noel-ambulants-dans-outremont-123137
@@ -159,7 +159,7 @@ SUMMARY:FREE · Soirée de patinage des Fêtes offerte gratuitement à l'a
  réna Mont-Royal @ Other city venues
 DTSTART;TZID=America/Montreal:20261219T160000
 DTEND;TZID=America/Montreal:20261219T183000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:5cb3b3729c3e71ba7ed4@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/soiree
  -de-patinage-des-fetes-offerte-gratuitement-larena-mont-royal-122466
@@ -171,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Disco patin @ Other city venues
 DTSTART;TZID=America/Montreal:20261219T200000
 DTEND;TZID=America/Montreal:20261219T220000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:2a798c108789f1fc4583@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/disco-
  patin-120442
@@ -182,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Brrr! - Le Gros Orteil @ Other city venues
 DTSTART;TZID=America/Montreal:20261220T103000
 DTEND;TZID=America/Montreal:20261220T110000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:b13c33e6102462d097ab@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/brrr-l
  e-gros-orteil-121349
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Brrr! - Le Gros Orteil @ Other city venues
 DTSTART;TZID=America/Montreal:20261220T150000
 DTEND;TZID=America/Montreal:20261220T153000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:0a1d6ca0165835378d0c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/brrr-l
  e-gros-orteil-121353
@@ -204,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage et hockey @ Other city venues
 DTSTART;TZID=America/Montreal:20261221T110000
 DTEND;TZID=America/Montreal:20261221T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:801de7202f46a2461408@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-et-hockey-124199
@@ -215,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
 DTSTART;TZID=America/Montreal:20261221T110000
 DTEND;TZID=America/Montreal:20261221T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:7a381ef8d3808b6267db@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-pour-adultes-124193
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage @ Other city venues
 DTSTART;TZID=America/Montreal:20261222T110000
 DTEND;TZID=America/Montreal:20261222T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:72330c9cb3e9abf300cf@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-124204
@@ -238,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
 DTSTART;TZID=America/Montreal:20261222T110000
 DTEND;TZID=America/Montreal:20261222T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:ac4bc87dc28c488a1e4a@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-pour-adultes-124194
@@ -250,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Bibliocinéma @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261222T173000
 DTEND;TZID=America/Montreal:20261222T203000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:86df197990cd9ff54e13@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/bibliocinema-115954
@@ -261,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage et hockey @ Other city venues
 DTSTART;TZID=America/Montreal:20261223T110000
 DTEND;TZID=America/Montreal:20261223T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:1a0e67fb45bf696d74af@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-et-hockey-124201
@@ -272,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
 DTSTART;TZID=America/Montreal:20261223T110000
 DTEND;TZID=America/Montreal:20261223T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:b2d47a885a4f5645162d@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-pour-adultes-124195
@@ -284,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Magie sur glace @ Other city venues
 DTSTART;TZID=America/Montreal:20261224T110000
 DTEND;TZID=America/Montreal:20261224T150000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:6c6d397d2395699d6194@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/magie-
  sur-glace-122611
@@ -295,7 +295,7 @@ BEGIN:VEVENT
 SUMMARY:Célébrons Noël au café Viger! @ Other city venues
 DTSTART;TZID=America/Montreal:20261225T140000
 DTEND;TZID=America/Montreal:20261225T190000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:c77cd6147d216ee2ae9f@mtl-events
 DESCRIPTION:Other city venues\n$10\nhttps://montreal.ca/evenements/celebro
  ns-noel-au-cafe-viger-125132
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage et hockey @ Other city venues
 DTSTART;TZID=America/Montreal:20261227T110000
 DTEND;TZID=America/Montreal:20261227T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:13e903c58210c268e8f4@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-et-hockey-124202
@@ -317,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation à la ringuette @ Other city venues
 DTSTART;TZID=America/Montreal:20261227T110000
 DTEND;TZID=America/Montreal:20261227T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:fc5bc761657b144f6cbe@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-la-ringuette-124189
@@ -328,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage @ Other city venues
 DTSTART;TZID=America/Montreal:20261228T110000
 DTEND;TZID=America/Montreal:20261228T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:29d8dccc41202da17942@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-124205
@@ -339,7 +339,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
 DTSTART;TZID=America/Montreal:20261228T110000
 DTEND;TZID=America/Montreal:20261228T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:18482ac13ce08d7ec6c6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-pour-adultes-124196
@@ -351,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Ciné-bib pour adultes @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20261228T140000
 DTEND;TZID=America/Montreal:20261228T160000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:745e8cf4850bc44c487c@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cine-bib-pour-adultes-116742
@@ -362,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage et hockey @ Other city venues
 DTSTART;TZID=America/Montreal:20261229T110000
 DTEND;TZID=America/Montreal:20261229T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:5eadb1f22bc49a267b8e@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-et-hockey-124203
@@ -373,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation à la ringuette @ Other city venues
 DTSTART;TZID=America/Montreal:20261229T110000
 DTEND;TZID=America/Montreal:20261229T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:782ac38ebba0d37dd75d@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-la-ringuette-124190
@@ -384,7 +384,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage @ Other city venues
 DTSTART;TZID=America/Montreal:20261230T110000
 DTEND;TZID=America/Montreal:20261230T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:1f5c5c313dbbaf8623c5@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-124206
@@ -395,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
 DTSTART;TZID=America/Montreal:20261230T110000
 DTEND;TZID=America/Montreal:20261230T120000
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:1c2a41d133c820d29223@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-pour-adultes-124197
@@ -407,7 +407,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Parcours gonflable Wibit sur l'eau @ Other city venues
 DTSTART;TZID=America/Montreal:20270102T140000
 DTEND;TZID=America/Montreal:20270102T181500
-DTSTAMP:20261219T151418Z
+DTSTAMP:20261219T233338Z
 UID:5f1e45bebaaf7d94f146@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/parcou
  rs-gonflable-wibit-sur-leau-125779
