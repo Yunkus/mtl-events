@@ -5,56 +5,10 @@ X-WR-CALNAME:Montreal Socials
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:Vision board 2027 @ Soft Studio Days
-DTSTART;TZID=America/Montreal:20261219T183000
-DTEND;TZID=America/Montreal:20261219T213000
-DTSTAMP:20261219T233338Z
-UID:1fbb6fccd9bdf118442e@mtl-events
-DESCRIPTION:Soft Studio Days\n$32\nhttps://luma.com/drbw07zz
-LOCATION:Soft Studio Days\, 2000 av. Northcliffe #216
-URL:https://luma.com/drbw07zz
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Samedi Dansante - Saturday Dance Night! @ Petite Révolution
-DTSTART;TZID=America/Montreal:20261219T190000
-DTEND;TZID=America/Montreal:20261219T220000
-DTSTAMP:20261219T233338Z
-UID:df720bd190856d783901@mtl-events
-DESCRIPTION:Petite Révolution\n$12\nhttps://www.eventbrite.ca/e/samedi-da
- nsante-saturday-dance-night-tickets-2006876779471
-LOCATION:3817 R. Saint-Denis
-URL:https://www.eventbrite.ca/e/samedi-dansante-saturday-dance-night-ticke
- ts-2006876779471
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Conversation en Espagnol @ Petite Révolution
-DTSTART;TZID=America/Montreal:20261220T100000
-DTEND;TZID=America/Montreal:20261220T130000
-DTSTAMP:20261219T233338Z
-UID:c345fcda318e2fa9e645@mtl-events
-DESCRIPTION:Petite Révolution\nFree\nhttps://www.eventbrite.ca/e/conversa
- tion-en-espagnol-tickets-1978332196856
-LOCATION:3817 R. Saint-Denis
-URL:https://www.eventbrite.ca/e/conversation-en-espagnol-tickets-197833219
- 6856
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Conversation en Francais @ Petite Révolution
-DTSTART;TZID=America/Montreal:20261220T100000
-DTEND;TZID=America/Montreal:20261220T130000
-DTSTAMP:20261219T233338Z
-UID:256127733d37ba71fbe1@mtl-events
-DESCRIPTION:Petite Révolution\nFree\nhttps://www.eventbrite.ca/e/conversa
- tion-en-francais-tickets-1981359033205
-LOCATION:3817 R. Saint-Denis
-URL:https://www.eventbrite.ca/e/conversation-en-francais-tickets-198135903
- 3205
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Potluck & Dancing @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261220T180000
 DTEND;TZID=America/Montreal:20261220T210000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:077b7992685eb5d07e98@mtl-events
 DESCRIPTION:Petite Révolution\n$7\nhttps://www.eventbrite.ca/e/potluck-da
  ncing-tickets-2007375562344
@@ -65,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:LE QUIZ DES SIMPSONS @ Turbo Haüs
 DTSTART;TZID=America/Montreal:20261222T193000
 DTEND;TZID=America/Montreal:20261222T223000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:b0874798692b6e830cf3@mtl-events
 DESCRIPTION:Turbo Haüs\n$10\nhttps://turbohaus.ca/calendrier/2026/12/22/l
  e-quiz-des-simpsons
@@ -76,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Carols! @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261224T190000
 DTEND;TZID=America/Montreal:20261224T220000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:abe60a7df4d076bc311a@mtl-events
 DESCRIPTION:Petite Révolution\n$7\nhttps://www.eventbrite.ca/e/karaoke-ca
  rols-tickets-1981819386133
@@ -87,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Yuletide Holiday Party @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261225T220000
 DTEND;TZID=America/Montreal:20261226T010000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:697a358ede766d49bab5@mtl-events
 DESCRIPTION:Petite Révolution\n$12\nhttps://www.eventbrite.ca/e/yuletide-
  holiday-party-tickets-2005054326465
@@ -99,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Dinner - Souper @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261226T180000
 DTEND;TZID=America/Montreal:20261226T210000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:04e8f2f926d39c74c616@mtl-events
 DESCRIPTION:Petite Révolution\nFree\nhttps://www.eventbrite.ca/e/dinner-s
  ouper-tickets-1982189516202
@@ -107,10 +61,34 @@ LOCATION:3509 Boul. Saint-Laurent
 URL:https://www.eventbrite.ca/e/dinner-souper-tickets-1982189516202
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE · Conversation en Espagnol @ Petite Révolution
+DTSTART;TZID=America/Montreal:20261227T100000
+DTEND;TZID=America/Montreal:20261227T130000
+DTSTAMP:20261220T153115Z
+UID:0ed8048c2e042264285e@mtl-events
+DESCRIPTION:Petite Révolution\nFree\nhttps://www.eventbrite.ca/e/conversa
+ tion-en-espagnol-tickets-1978332196856
+LOCATION:3817 R. Saint-Denis
+URL:https://www.eventbrite.ca/e/conversation-en-espagnol-tickets-197833219
+ 6856
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Conversation en Francais @ Petite Révolution
+DTSTART;TZID=America/Montreal:20261227T100000
+DTEND;TZID=America/Montreal:20261227T130000
+DTSTAMP:20261220T153115Z
+UID:3975199c984528e5c090@mtl-events
+DESCRIPTION:Petite Révolution\nFree\nhttps://www.eventbrite.ca/e/conversa
+ tion-en-francais-tickets-1981359033205
+LOCATION:3817 R. Saint-Denis
+URL:https://www.eventbrite.ca/e/conversation-en-francais-tickets-198135903
+ 3205
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:O Christmas Tea: A British Comedy @ 15h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261229T150000
 DTEND;TZID=America/Montreal:20261229T180000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:ce3586e7038e5700edcc@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57985/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -120,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:O Christmas Tea: A British Comedy @ 19h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261229T193000
 DTEND;TZID=America/Montreal:20261229T223000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:a6c25c72b365f7e38534@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57988/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -130,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:O Christmas Tea: A British Comedy @ 15h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261230T150000
 DTEND;TZID=America/Montreal:20261230T180000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:292f87275e77f912bb35@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57991/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -140,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:O Christmas Tea: A British Comedy @ 19h30 @ Rave.ca
 DTSTART;TZID=America/Montreal:20261230T193000
 DTEND;TZID=America/Montreal:20261230T223000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:bb4695bc7b8e77c01d60@mtl-events
 DESCRIPTION:Rave.ca\nhttps://www.rave.ca/en/event/57993/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -150,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:O Christmas Tea: A British Comedy @ 11h @ Théâtre Jean-Duceppe
 DTSTART;TZID=America/Montreal:20261231T110000
 DTEND;TZID=America/Montreal:20261231T140000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:85a1f6afa870c8de144c@mtl-events
 DESCRIPTION:Théâtre Jean-Duceppe\nhttps://www.rave.ca/en/event/57996/
 LOCATION:Théâtre Jean-Duceppe\, 175 Sainte-Catherine Street West
@@ -160,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Reveillon du Nouvel An - New Year's Eve Party @ Petite Révolution
 DTSTART;TZID=America/Montreal:20261231T180000
 DTEND;TZID=America/Montreal:20261231T210000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:3fb4fa9c0c39bc49d3cc@mtl-events
 DESCRIPTION:Petite Révolution\n$12\nhttps://www.eventbrite.ca/e/reveillon
  -du-nouvel-an-new-years-eve-party-tickets-2004448715065
@@ -173,7 +151,7 @@ SUMMARY:SUNDAY WEEKEND WRAP-UP | Social Mixer + Stand-up Comedy Show in Mo
  ntreal @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270103T193000
 DTEND;TZID=America/Montreal:20270103T213000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:e5d2d6e4fcec398c2d3a@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/sunday-wee
  kend-wrap-up-social-mixer-stand-up-comedy-show-in-montreal-tickets-2004632
@@ -183,11 +161,23 @@ URL:https://www.eventbrite.ca/e/sunday-weekend-wrap-up-social-mixer-stand-
  up-comedy-show-in-montreal-tickets-2004632871883
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Samedi Dansante - Saturday Dance Night! @ Petite Révolution
+DTSTART;TZID=America/Montreal:20270116T190000
+DTEND;TZID=America/Montreal:20270116T220000
+DTSTAMP:20261220T153115Z
+UID:f15fc60e64ecb6399e0b@mtl-events
+DESCRIPTION:Petite Révolution\n$12\nhttps://www.eventbrite.ca/e/samedi-da
+ nsante-saturday-dance-night-tickets-2006876779471
+LOCATION:3817 R. Saint-Denis
+URL:https://www.eventbrite.ca/e/samedi-dansante-saturday-dance-night-ticke
+ ts-2006876779471
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SUNDAY WEEKEND WRAP-UP | Social Mixer + Stand-up Comedy Show in Mo
  ntreal @ Laugh It Off
 DTSTART;TZID=America/Montreal:20270207T193000
 DTEND;TZID=America/Montreal:20270207T213000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:489e280094aa567f45a8@mtl-events
 DESCRIPTION:Laugh It Off\n$14–20\nhttps://www.eventbrite.ca/e/sunday-wee
  kend-wrap-up-social-mixer-stand-up-comedy-show-in-montreal-tickets-2004632
@@ -200,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:La Buvette @ MBAM
 DTSTART;TZID=America/Montreal:20270211T180000
 DTEND;TZID=America/Montreal:20270211T220000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:38d56840e436ace22ce2@mtl-events
 DESCRIPTION:MBAM\n$32\nhttps://www.mbam.qc.ca/en/activities/la-buvette-202
  7/
@@ -211,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:ZAINAB JOHNSON @ Théâtre Fairmount
 DTSTART;TZID=America/Montreal:20270320T200000
 DTEND;TZID=America/Montreal:20270320T233000
-DTSTAMP:20261219T233338Z
+DTSTAMP:20261220T153115Z
 UID:08b594a762018040e666@mtl-events
 DESCRIPTION:Théâtre Fairmount\n$40\nhttps://www.theatrefairmount.com/vne
  ments/zainab-johnson-theatre-fairmount/20270320-g3bn5-a4zkr-hwk6t-44pc7-td
