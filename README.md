@@ -213,7 +213,7 @@ Each event in the venue list below goes to **Music** unless:
 | Espace Transmission | espacetransmission.ca/événements ('14.11.24. …' entries; currently only past ones) and, for its parties, Resident Advisor venue 235410 (Music) |
 | MBAM (La Buvette) — Socials tab | each date has its own page (`/activities/la-buvette-DD-MM-YY/`), found through the museum's calendar pages (`/en/calendar/?page=N`; the sitemap took ~50 s and stopped listing them); date from its schema.org data, time / length / price from its text. `mbam_series()` can follow other series. |
 | McCord After Hours — Socials tab | the page's "Next event" spot; nothing is listed until it shows a date (now: "Stay tuned!") |
-| Montreal Art Center | montrealartcenter.com/our-events (Wix events). Film screenings go to the Film tab; exhibitions and events here. |
+| Montreal Art Center | montrealartcenter.com/our-events (Wix events), which includes the film club; each event links to its own page. Film screenings go to the Film tab; exhibitions and events here. |
 
 ### Film tab (`docs/movies.ics`)
 

@@ -376,8 +376,10 @@ def turbo_haus() -> list[Ev]:
 
 
 def wix_events(url: str, source: str, location: str) -> list[Ev]:
-    """A Wix Events page: each event's data has "scheduling":{"config":{… "startDate", "endDate"} … "title"."""
+    """A Wix Events page: each event's data has "scheduling":{"config":{… "startDate", "endDate"} … "title" … "slug".
+    Links to the event's own page (/event-details/<slug>) when the listing links there too, else to the listing."""
     html = get(url).text
+    site = re.match(r"https?://[^/]+", url).group(0)
     out, seen = [], set()
     pat = re.compile(r'"scheduling":\{"config":\{[^{}]*?"startDate":"([^"]+)","endDate":"([^"]+)".*?'
                      r'"title":"((?:[^"\\]|\\.)*)"', re.S)
@@ -387,7 +389,13 @@ def wix_events(url: str, source: str, location: str) -> list[Ev]:
         if key in seen:
             continue
         seen.add(key)
-        out.append(Ev(source, title, iso(m.group(1)), url, iso(m.group(2)), location))
+        rest = html[m.end():].split('"scheduling":', 1)[0]   # this event's data only, not the next one's
+        slug = re.search(r'"slug":"([^"\\]+)"', rest)
+        page = f"/event-details/{slug.group(1)}" if slug else ""
+        own = page and re.search(re.escape(page) + r"(?![\w-])", html)
+        img = re.search(r'"mainImage":\{[^{}]*?"url":("(?:[^"\\]|\\.)*")', rest)   # the event's own poster
+        out.append(Ev(source, title, iso(m.group(1)), site + page if own else url, iso(m.group(2)), location,
+                      image=json.loads(img.group(1)) if img else ""))
     return out
 
 
@@ -3084,7 +3092,8 @@ def fill_page_info(events: list[Ev], budget: int = 250) -> None:
             return ""
         img = meta("og:image", "twitter:image")
         return url, {"image": urljoin(url, img) if img else "",
-                     "about": meta("og:description", "twitter:description", "description")}
+                     # Wix descriptions: the text, the image's address, the text again: keep the first
+                     "about": re.sub(r"(?s)\s*https?://static\.wixstatic\.com.*", "", meta("og:description", "twitter:description", "description"))}
 
     with ThreadPoolExecutor(8) as pool:
         for url, info in pool.map(fetch, todo):
