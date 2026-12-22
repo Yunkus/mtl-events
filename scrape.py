@@ -2807,13 +2807,13 @@ def bar_type(e: Ev) -> str:
     """Trivia / Karaoke / Comedy / Open Mic / Performance (bands, DJs) for an event in the Bar tab.
     Open mics of any kind (music or comedy) are "Open Mic"; "Comedy" is the stand-up shows."""
     text = f"{e.source} {e.kind} {e.title}"
-    if re.search(r"(?i)trivia|quiz", text):
+    if re.search(r"(?i)trivia|\bquiz", text):
         return "Trivia"
     if re.search(r"(?i)karaok", text):
         return "Karaoke"
     if e.source in ("Comedy Open Mics", "Music Open Mics", "Jam-In") or re.search(r"(?i)open\s*mi(?:c|ke)|\bjams?\b", text):
         return "Open Mic"   # jams too: anyone can get up and play
-    if e.source == "Laugh It Off" or re.search(r"(?i)comed|com[ée]die|humou?r|stand.?up|roast", text):
+    if e.source == "Laugh It Off" or re.search(r"(?i)comed|com[ée]die|humou?r|stand.?up|\broast\b", text):
         return "Comedy"
     return "Performance"
 CITY_SOURCES = {"Ville de Montréal", "Maisons de la culture", "Bibliothèques de Montréal", "Other city venues",
