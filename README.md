@@ -49,7 +49,8 @@ On the page: Tonight, This weekend, Early shows / Late night (10 pm+), Free / Un
 known price stay listed, marked "price unknown"), and an **Area** row on every tab: the neighbourhoods with events
 there, the 8 biggest, the rest behind "More". Each event also shows its neighbourhood. Every count, including
 the counts on the tabs, follows the other active filters and the search box, so a combination with no results
-shows 0 before you tap it. Venues with nothing upcoming
+shows 0 before you tap it. Filters reset on the first visit of each new day (Montreal time); saved events, the
+open tab and the list / map choice are kept. Venues with nothing upcoming
 get no button.
 
 ## Oysters tab

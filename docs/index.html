@@ -423,6 +423,20 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
 };
+const TZ = "America/Montreal";
+const keyFmt = new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit", timeZone: TZ });
+const today = keyFmt.format(new Date());
+// Filters last for the day: the first visit of each new day (Montreal time) starts with none set.
+// Saved events, the open tab and list / map stay as they were.
+if (store.get("filterDay", null) !== today) {
+  try { ["onlyChips", "museumView", "placeKinds", "priceFilter", "freeOnly"].forEach(k => localStorage.removeItem(k)); } catch (e) {}
+  store.set("filterDay", today);
+}
+// A page left open overnight reloads when you come back to it, which also brings in the new day's events
+const newDay = () => { if (!document.hidden && keyFmt.format(new Date()) !== today) location.reload(); };
+document.addEventListener("visibilitychange", newDay);
+window.addEventListener("focus", newDay);
+window.addEventListener("pageshow", newDay);
 // Venue / Bar-type chips pick what to show: per tab, the ticked chips' events only, or everything when none is ticked
 let only = store.get("onlyChips", {});
 if (typeof only !== "object" || Array.isArray(only) || !only) only = {};
@@ -443,14 +457,11 @@ let picksOnly = false;
 let picked = new Set(store.get("picked", []));
 let view = store.get("view", "list") === "map" ? "map" : "list";   // "list" | "map"
 
-const TZ = "America/Montreal";
 const dayFmt = new Intl.DateTimeFormat("en-CA", { weekday: "long", month: "long", day: "numeric", timeZone: TZ });
 const shortFmt = new Intl.DateTimeFormat("en-CA", { month: "short", day: "numeric", timeZone: TZ });
 const shortYFmt = new Intl.DateTimeFormat("en-CA", { month: "short", day: "numeric", year: "numeric", timeZone: TZ });
 const timeFmt = new Intl.DateTimeFormat("en-CA", { hour: "numeric", minute: "2-digit", timeZone: TZ });
-const keyFmt = new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit", timeZone: TZ });
 const noon = s => new Date(s + "T12:00:00-05:00");   // plain dates: anchor at local noon so they land on the right day
-const today = keyFmt.format(new Date());
 
 function parse(e) {
   const d = e.all_day ? noon(e.start) : new Date(e.start);
