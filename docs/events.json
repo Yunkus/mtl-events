@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T11:54-05:00",
+ "generated": "2026-12-23T19:50-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 340
+   "count": 342
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 521
+   "count": 532
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -29,12 +29,12 @@
   "jazz": {
    "title": "Montreal Jazz",
    "feed": "jazz.ics",
-   "count": 121
+   "count": 122
   },
   "classical": {
    "title": "Montreal Classical",
    "feed": "classical.ics",
-   "count": 262
+   "count": 278
   },
   "city": {
    "title": "Montreal City",
@@ -44,7 +44,7 @@
   "classes": {
    "title": "Montreal Classes",
    "feed": "classes.ics",
-   "count": 123
+   "count": 131
   },
   "movies": {
    "title": "Montreal Film",
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 29,
+   "zero_streak": 30,
    "zero_alerted": true
   },
   "Casa del Popolo": {
@@ -119,17 +119,17 @@
   },
   "Bistro à Jojo": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "tab": "jazz",
-   "last_count": 36,
+   "last_count": 37,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Brutopia": {
    "ok": true,
-   "count": 7,
+   "count": 17,
    "tab": "bars",
-   "last_count": 7,
+   "last_count": 17,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 45,
+   "zero_streak": 46,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -178,7 +178,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 14,
+   "zero_streak": 15,
    "zero_alerted": true
   },
   "Le Marché Vintage": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 19,
+   "zero_streak": 20,
    "zero_alerted": true
   },
   "Stereo": {
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 19,
+   "zero_streak": 20,
    "zero_alerted": true
   },
   "Soft Studio Days": {
@@ -234,7 +234,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 8,
+   "zero_streak": 9,
    "zero_alerted": true
   },
   "Laugh It Off": {
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 115,
+   "zero_streak": 116,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 68,
+   "zero_streak": 69,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 28,
+   "zero_streak": 29,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,7 +314,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 22,
+   "zero_streak": 23,
    "zero_alerted": true
   },
   "Blue Room": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 105,
+   "zero_streak": 106,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 100,
+   "zero_streak": 101,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -362,22 +362,22 @@
    "count": 0,
    "tab": "city",
    "last_count": 1,
-   "zero_streak": 6,
+   "zero_streak": 7,
    "zero_alerted": false
   },
   "Ateliers & Saveurs": {
    "ok": true,
-   "count": 52,
+   "count": 53,
    "tab": "classes",
-   "last_count": 52,
+   "last_count": 53,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Les Affûtés": {
    "ok": true,
-   "count": 69,
+   "count": 76,
    "tab": "classes",
-   "last_count": 69,
+   "last_count": 76,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -407,9 +407,9 @@
   },
   "New City Gas": {
    "ok": true,
-   "count": 12,
+   "count": 14,
    "tab": "music",
-   "last_count": 12,
+   "last_count": 14,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 115,
+   "zero_streak": 116,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -426,7 +426,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 201,
-   "zero_streak": 6,
+   "zero_streak": 7,
    "zero_alerted": false
   },
   "White Wall Studio": {
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 42,
+   "zero_streak": 43,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 51,
+   "zero_streak": 52,
    "zero_alerted": true
   },
   "La Récré": {
@@ -450,7 +450,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 21,
+   "zero_streak": 22,
    "zero_alerted": true
   },
   "Union Française": {
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 105,
+   "zero_streak": 106,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -599,9 +599,9 @@
   },
   "McGill Schulich": {
    "ok": true,
-   "count": 150,
+   "count": 167,
    "tab": "classical",
-   "last_count": 150,
+   "last_count": 167,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -627,7 +627,7 @@
    "tab": "movies",
    "kept": 6,
    "last_count": 36,
-   "fail_streak": 24
+   "fail_streak": 25
   },
   "Cinémathèque québécoise": {
    "ok": true,
@@ -1354,7 +1354,7 @@
    "genres": [
     "Electronic"
    ],
-   "image": "img/5debd32f603d9a16.webp",
+   "image": "img/00e7ae2aa4328593.webp",
    "lat": 45.49513,
    "lng": -73.55752,
    "hood": "Griffintown",
@@ -1990,7 +1990,7 @@
    "title": "Oscorp Jungle",
    "start": "2027-01-02T22:00:00-05:00",
    "url": "https://ra.co/events/2613699",
-   "end": "2027-12-03T06:00:00-05:00",
+   "end": "2027-01-03T06:00:00-05:00",
    "location": "Système",
    "kind": "",
    "free": null,
@@ -3112,6 +3112,29 @@
    "added": "2026-12-22"
   },
   {
+   "source": "New City Gas",
+   "title": "Cedric Gervais, Chrissandro, Malena",
+   "start": "2027-01-15T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/cedric-gervais-219792/",
+   "end": "2027-01-16T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/3262947b104a583b.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "cd7b802007f931d44c40",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Bar Datcha",
    "title": "NONSTOP Breakglass presents: Bass of Bengal",
    "start": "2027-01-15T23:00:00-05:00",
@@ -3337,6 +3360,29 @@
    "id": "07d607b226c6bee7f11c",
    "about": "Tulum vibes, Montreal winter.\n\nIan De Palma x Wndrhs bring the jungle to Blue Room on Saturday, January 16: afro house, latin house and melodic techno, organic textures and tropical rhythms all night long.\n\nTali Rose\n\nIan De Palma\n\nAdï\n\nDRE\n\nBlue Room, 3956 Boul. Saint-Laurent, Montréal, QC H2W 1Y3 3rd Floor",
    "added": "2026-12-21"
+  },
+  {
+   "source": "New City Gas",
+   "title": "Sapian, Mezz b2b Eviatar",
+   "start": "2027-01-16T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/sapian-219793/",
+   "end": "2027-01-17T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/eee484073aec1d11.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "ad81d757a5153bb59136",
+   "added": "2026-12-23"
   },
   {
    "source": "Casa del Popolo",
@@ -8682,7 +8728,7 @@
   },
   {
    "source": "Bistro à Jojo",
-   "title": "Alex Laverdière",
+   "title": "Mick Martel",
    "start": "2026-12-23T17:00:00-05:00",
    "url": "",
    "end": "2026-12-23T21:00:00-05:00",
@@ -8701,9 +8747,9 @@
    "group": "Performance",
    "all_day": false,
    "tab": "bars",
-   "id": "05f263a58d42e6eec3b0",
+   "id": "a7558b22c4ac8951fb79",
    "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
-   "added": "2026-12-02"
+   "added": "2026-12-23"
   },
   {
    "source": "Trivia Nights",
@@ -12986,6 +13032,28 @@
    "added": "2026-12-05"
   },
   {
+   "source": "Brutopia",
+   "title": "Jono Townsend Duo",
+   "start": "2027-01-01T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "3a7f076a24101499c41f",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Taverne Bar La Remise",
    "start": "2027-01-01T22:00:00-05:00",
@@ -13098,6 +13166,28 @@
    "tab": "bars",
    "id": "221e944e2cf2d4c3f7c6",
    "added": "2026-12-10"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Cobra Kai",
+   "start": "2027-01-02T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "a25aa48dfd1d457be4ff",
+   "added": "2026-12-23"
   },
   {
    "source": "Karaoke Nights",
@@ -13497,6 +13587,28 @@
    "tab": "bars",
    "id": "bb9c8c494dd9cd56aa11",
    "added": "2026-12-10"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Open Mic with FUZION",
+   "start": "2027-01-03T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Open Mic",
+   "all_day": false,
+   "tab": "bars",
+   "id": "8b335182cd192d2a6905",
+   "added": "2026-12-23"
   },
   {
    "source": "Bistro à Jojo",
@@ -14218,6 +14330,28 @@
    "tab": "bars",
    "id": "63caa9f362b8f301c300",
    "added": "2026-12-10"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Happy Hour Monday Madnes with The Green Pgantom",
+   "start": "2027-01-04T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "90ca7be36471a5c99b55",
+   "added": "2026-12-23"
   },
   {
    "source": "Comedy Open Mics",
@@ -15322,6 +15456,28 @@
    "added": "2026-12-10"
   },
   {
+   "source": "Brutopia",
+   "title": "Steve Creep",
+   "start": "2027-01-06T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "ef2fa476b8f2d844225b",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Music Open Mics",
    "title": "Music Open Mic at Grumpys Bar",
    "start": "2027-01-06T22:00:00-05:00",
@@ -15694,6 +15850,28 @@
    "added": "2026-12-11"
   },
   {
+   "source": "Brutopia",
+   "title": "Mike Hand",
+   "start": "2027-01-07T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "2922ba393ae62e79c857",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Brasserie des Patriotes",
    "start": "2027-01-07T22:00:00-05:00",
@@ -15939,6 +16117,28 @@
    "added": "2026-12-12"
   },
   {
+   "source": "Brutopia",
+   "title": "Space Base",
+   "start": "2027-01-08T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "026372e574ba050452a4",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Taverne Bar La Remise",
    "start": "2027-01-08T22:00:00-05:00",
@@ -16051,6 +16251,28 @@
    "tab": "bars",
    "id": "8af4e5711056ebc693d8",
    "added": "2026-12-13"
+  },
+  {
+   "source": "Brutopia",
+   "title": "FUNKTION",
+   "start": "2027-01-09T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "93f56a20695feffd937c",
+   "added": "2026-12-23"
   },
   {
    "source": "Karaoke Nights",
@@ -16450,6 +16672,28 @@
    "tab": "bars",
    "id": "3531d83c64214f9ad62c",
    "added": "2026-12-15"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Open Mic with Chris Clarke",
+   "start": "2027-01-10T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Open Mic",
+   "all_day": false,
+   "tab": "bars",
+   "id": "c769e8ab4007832aff88",
+   "added": "2026-12-23"
   },
   {
    "source": "Bistro à Jojo",
@@ -17173,6 +17417,30 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Brutopia",
+   "title": "Monday Madness Trivia with The Green Phantom",
+   "start": "2027-01-11T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "Trivia",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Trivia",
+   "all_day": false,
+   "tab": "bars",
+   "id": "7eb07f9d27bd36a1f5e5",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Comedy Open Mics",
    "title": "Comedy Open Mic at Hurley's Irish Pub",
    "start": "2027-01-11T22:30:00-05:00",
@@ -17770,6 +18038,31 @@
    "tab": "bars",
    "id": "13d853d6360aaf1340e7",
    "added": "2026-12-16"
+  },
+  {
+   "source": "Bistro à Jojo",
+   "title": "Dwane Dixon",
+   "start": "2027-01-13T17:00:00-05:00",
+   "url": "",
+   "end": "2027-01-13T21:00:00-05:00",
+   "location": "Bistro à Jojo, 1627 rue St-Denis",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.51589,
+   "lng": -73.56645,
+   "hood": "Quartier Latin",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "4d9344acf832d2e2ddf1",
+   "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
+   "added": "2026-12-23"
   },
   {
    "source": "Trivia Nights",
@@ -26458,6 +26751,29 @@
    "added": "2026-11-26"
   },
   {
+   "source": "McGill Schulich",
+   "title": "Jazz Guitar Class Concert",
+   "start": "2027-04-14T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/jazz-guitar-class-concert-376236",
+   "end": "2027-04-14T22:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "21887e0f2c9e1e2c6750",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Upstairs Jazz",
    "title": "Caity Gyorgy & Mark Limacher duo",
    "start": "2027-05-21T19:00:00-04:00",
@@ -31086,6 +31402,29 @@
    "added": "2026-11-26"
   },
   {
+   "source": "McGill Schulich",
+   "title": "Chamber Music Ensembles",
+   "start": "2027-04-11T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/chamber-music-ensembles-376224",
+   "end": "2027-04-11T19:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Chamber Music"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "7828532b0464710819ed",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Place des Arts",
    "title": "Three Pianos Playing Mozart",
    "start": "2027-04-11T19:30:00-04:00",
@@ -31111,6 +31450,214 @@
    "added": "2026-11-26"
   },
   {
+   "source": "McGill Schulich",
+   "title": "Chamber Music Ensembles",
+   "start": "2027-04-11T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/chamber-music-ensembles-376225",
+   "end": "2027-04-11T22:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Chamber Music"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "85cac19c6fad2f8219a4",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Post-Graduate Artist Diploma Recital: Elizabeth Faust, soprano",
+   "start": "2027-04-12T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/post-graduate-artist-diploma-recital-elizabeth-faust-soprano-376227",
+   "end": "2027-04-12T18:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal",
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "494e02c7e7d8d65ee42b",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Song Interpretation I Class Concert",
+   "start": "2027-04-12T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/song-interpretation-i-class-concert-376228",
+   "end": "2027-04-12T19:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "b08cb332a09953b1c717",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Song Interpretation I Class Concert",
+   "start": "2027-04-12T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/song-interpretation-i-class-concert-376229",
+   "end": "2027-04-12T22:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "0792667044b43f85e258",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Song Interpretation II Class Concert",
+   "start": "2027-04-13T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/song-interpretation-ii-class-concert-376231",
+   "end": "2027-04-13T19:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "75b488a2307ece1accab",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Chamber Music Ensembles",
+   "start": "2027-04-13T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/chamber-music-ensembles-376234",
+   "end": "2027-04-13T19:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Chamber Music"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "bab60174974dfc9810f5",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Harp Class Concert",
+   "start": "2027-04-13T19:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/harp-class-concert-376233",
+   "end": "2027-04-13T21:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "5726fa4510f0f8afc188",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Song Interpretation II Class Concert",
+   "start": "2027-04-13T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/song-interpretation-ii-class-concert-376232",
+   "end": "2027-04-13T22:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "9c6597bbf24c916fff04",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Chamber Music Ensembles",
+   "start": "2027-04-13T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/chamber-music-ensembles-376235",
+   "end": "2027-04-13T22:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Chamber Music"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "54802ed12d39df36bfcc",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Place des Arts",
    "title": "Trio of the Atelier lyrique de l’Opéra de Montréal",
    "start": "2027-04-14T12:10:00-04:00",
@@ -31131,6 +31678,30 @@
    "id": "51556f9856734fc5d533",
    "about": "Three rising stars of the Canadian operatic scene in concert at Montreal's Piano Nobile in April 2027. Tickets on the official Place des Arts website!",
    "added": "2026-12-17"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Master's Recital: Ana Neocleous, choral conductor",
+   "start": "2027-04-14T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/masters-recital-ana-neocleous-choral-conductor-376237",
+   "end": "2027-04-14T18:30:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal",
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "300b7ebae35136a42aa8",
+   "added": "2026-12-23"
   },
   {
    "source": "Place des Arts",
@@ -31179,6 +31750,31 @@
    "id": "dd162da49ced65c0c5be",
    "about": "Rafael Payare conducts the opera in a concert version at Montreal's Maison symphonique in April 2027. Tickets on the official Place des Arts website!",
    "added": "2026-11-26"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Doctoral Recital: Marie-Noëlle Choquette, baroque flute",
+   "start": "2027-04-15T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/doctoral-recital-marie-noelle-choquette-baroque-flute-376238",
+   "end": "2027-04-15T21:30:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Solo & Recitals",
+    "Early Music",
+    "Holiday Season"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "8d18916fb10f872d56f7",
+   "added": "2026-12-23"
   },
   {
    "source": "Place des Arts",
@@ -31370,6 +31966,54 @@
    "added": "2026-11-26"
   },
   {
+   "source": "McGill Schulich",
+   "title": "Post-Graduate Artist Diploma Recital: Aline Gilbert-Thévard, baroque cello",
+   "start": "2027-05-01T15:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/post-graduate-artist-diploma-recital-aline-gilbert-thevard-baroque-cello-376239",
+   "end": "2027-05-01T16:30:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Solo & Recitals",
+    "Early Music"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "0ef7527ae1ed4cac6323",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Master's Recital: Gabriella Bell-Divincenzo, mezzo-soprano",
+   "start": "2027-05-01T17:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/masters-recital-gabriella-bell-divincenzo-mezzo-soprano-376240",
+   "end": "2027-05-01T18:00:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal",
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "92a19ed79fa7dee82389",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Opéra de Montréal",
    "title": "Rigoletto",
    "start": "2027-05-01T19:30:00-04:00",
@@ -31538,6 +32182,29 @@
    "added": "2026-11-26"
   },
   {
+   "source": "McGill Schulich",
+   "title": "Master's Recital: Sylvan Wilkinson, saxophone",
+   "start": "2027-05-04T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/masters-recital-sylvan-wilkinson-saxophone-376241",
+   "end": "2027-05-04T21:30:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "0abf2bf1cd27a733bc1c",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Place des Arts",
    "title": "Bach: Between Shadow and Light",
    "start": "2027-05-04T20:00:00-04:00",
@@ -31632,6 +32299,30 @@
    "id": "36240fd194cd32cecdb7",
    "about": "The world’s greatest young pianists gather in an electrifying concert at Montreal's Maison symphonique in May 2027. Tickets on the official Place des Arts website!",
    "added": "2026-11-26"
+  },
+  {
+   "source": "McGill Schulich",
+   "title": "Master's Recital: Zoé Boucherville-Dickson, soprano",
+   "start": "2027-05-05T20:00:00-04:00",
+   "url": "https://www.mcgill.ca/music/channels/event/masters-recital-zoe-boucherville-dickson-soprano-376242",
+   "end": "2027-05-05T21:30:00-04:00",
+   "location": "Schulich School of Music, McGill (555 rue Sherbrooke O)",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Choral & Vocal",
+    "Solo & Recitals"
+   ],
+   "image": "",
+   "lat": 45.50527,
+   "lng": -73.57471,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classical",
+   "id": "56011378089a45e2eac6",
+   "added": "2026-12-23"
   },
   {
    "source": "Place des Arts",
@@ -33136,96 +33827,6 @@
    "added": "2026-12-20"
   },
   {
-   "source": "Les Affûtés",
-   "title": "Carving decorative plant propagators in solid wood",
-   "start": "2026-12-23T13:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/circular/learn-to-carve-decorative-wooden-plant-propagators/",
-   "end": "2026-12-23T16:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$89 + tax",
-   "price_lo": 89.0,
-   "genres": [],
-   "image": "img/29aed0e96b35a923.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "0fa13b527deeca01a25d",
-   "about": "Circular Economy Woodworking",
-   "added": "2026-12-11"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Make a personalized T-shirt",
-   "start": "2026-12-23T17:30:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/sewing/make-personalized-t-shirt/",
-   "end": "2026-12-23T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/fdf3a029662984b8.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "2be45b12768cda44e359",
-   "about": "Sewing",
-   "added": "2026-12-10"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Make your own sled",
-   "start": "2026-12-23T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/seasonal-winter/carpentry-gliding-make-your-sled/",
-   "end": "2026-12-23T22:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/1fcb474c76514fde.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "d3738a3491fdff1fcf2c",
-   "about": "Seasonal - Winter Woodworking",
-   "added": "2026-12-09"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Korean Cooking – Mastering the Classics: Bibimbap, Hotteok and Pajeon",
-   "start": "2026-12-23T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/korean-cooking/",
-   "end": "2026-12-23T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/578121a3979db2af.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "6cd929373142093045b1",
-   "about": "Cooking",
-   "added": "2026-12-09"
-  },
-  {
    "source": "Petite Révolution",
    "title": "Soiree Salsa - Cours & Social",
    "start": "2026-12-23T18:30:00-05:00",
@@ -33959,6 +34560,31 @@
   },
   {
    "source": "Ateliers & Saveurs",
+   "title": "Menu Chic Et Accord Mets/Vins: Moelleux au chocolat noir, cœur de chocolat blanc, crème anglaise à la vanille",
+   "start": "2026-12-28T18:00:00-05:00",
+   "url": "https://www.ateliersetsaveurs.com/cours/detail/12271/savourez-un-menu-en-3-services-chacun-accompagne-dun-vin-parfaitement-accorde-choisis-avec-soin-par-nos-sommeliers/63227",
+   "end": "2026-12-28T21:00:00-05:00",
+   "location": "Ateliers & Saveurs Plateau Mont-Royal",
+   "kind": "Cooking class",
+   "free": false,
+   "price": "$140",
+   "price_lo": 140.0,
+   "genres": [
+    "Art & Workshops",
+    "Food & Drink"
+   ],
+   "image": "img/a6d82d0f6b5a7f59.webp",
+   "lat": 45.52163,
+   "lng": -73.59011,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "classes",
+   "id": "4dfeda2a6abf416b2274",
+   "about": "Régalez-vous avec notre cours de cuisine menu chic et accord mets/vins le 28 décembre 18:00 à 21:00.",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Ateliers & Saveurs",
    "title": "Collection Voyage: Les grands vins d'Italie ! BAROLO, FRANCIACORTA, AMARONE, CHIANTI, BRUNELLO, BOLGHERI.",
    "start": "2026-12-28T18:00:00-05:00",
    "url": "https://www.ateliersetsaveurs.com/cours/detail/12249/les-grands-vins-ditalie-barolo-franciacorta-amarone-chianti-brunello-bolgheri/63122",
@@ -34148,6 +34774,31 @@
    "id": "8abeb06160c18fd551ee",
    "about": "Régalez-vous avec notre cours de cuisine chef, tu m'inspires le 29 décembre 11:00 à 13:00.",
    "added": "2026-12-15"
+  },
+  {
+   "source": "Ateliers & Saveurs",
+   "title": "Les Fameux Tapas Chics: Beignet passion, ananas caramélisé au rhum, sucre glace",
+   "start": "2026-12-29T14:00:00-05:00",
+   "url": "https://www.ateliersetsaveurs.com/cours/detail/20732/un-verre-de-vin-ou-de-bulles-offert/62985",
+   "end": "2026-12-29T17:00:00-05:00",
+   "location": "Ateliers & Saveurs Vieux-Montréal",
+   "kind": "Cooking class",
+   "free": false,
+   "price": "$110",
+   "price_lo": 110.0,
+   "genres": [
+    "Art & Workshops",
+    "Food & Drink"
+   ],
+   "image": "img/35bfaad6032e61a5.webp",
+   "lat": 45.50335,
+   "lng": -73.55653,
+   "hood": "Old Montreal",
+   "all_day": false,
+   "tab": "classes",
+   "id": "57dd6b2ea4e3ebbe7077",
+   "about": "Régalez-vous avec notre cours de cuisine les fameux tapas chics le 29 décembre 14:00 à 17:00.",
+   "added": "2026-12-23"
   },
   {
    "source": "Ateliers & Saveurs",
@@ -35383,28 +36034,6 @@
    "added": "2026-12-21"
   },
   {
-   "source": "Les Affûtés",
-   "title": "Make a cutting board",
-   "start": "2027-01-04T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/circular/make-a-cutting-board/",
-   "end": "2027-01-04T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/a589ac0a31a31ba9.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "ecd30dde7c70c0c96769",
-   "about": "Circular Economy Woodworking",
-   "added": "2026-12-21"
-  },
-  {
    "source": "Ateliers & Saveurs",
    "title": "L’Authenticité Du Fait Maison: Agnolotti maison à la ricotta et aux épinards, beurre citronné",
    "start": "2027-01-04T18:00:00-05:00",
@@ -35451,30 +36080,6 @@
    "all_day": false,
    "tab": "classes",
    "id": "8993ee9d9126a40d8449",
-   "added": "2026-12-21"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Collection Découverte: La Fabuleuse Histoire du Vin, À la découverte des origines du vin.",
-   "start": "2027-01-04T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/18848/la-fabuleuse-histoire-du-vin-a-la-decouverte-des-origines-du-vin/63641",
-   "end": "2027-01-04T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Wine tasting",
-   "free": false,
-   "price": "$95",
-   "price_lo": 95.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/12bd0659c07e533c.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "437da88b25f652951f74",
    "added": "2026-12-21"
   },
   {
@@ -35951,6 +36556,101 @@
    "added": "2026-12-22"
   },
   {
+   "source": "Les Affûtés",
+   "title": "Making breads of the world – Panettone, kouglof, brioche and orange marmalade",
+   "start": "2027-01-06T13:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/making-panettone-kouglof-orange-marmalade/",
+   "end": "2027-01-06T16:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$119 + tax",
+   "price_lo": 119.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/eeabc82c0b41da54.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "5b175f168454adc37301",
+   "about": "Cooking Seasonal - Winter",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Carving decorative plant propagators in solid wood",
+   "start": "2027-01-06T13:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/learn-to-carve-decorative-wooden-plant-propagators/",
+   "end": "2027-01-06T16:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/29aed0e96b35a923.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "16e75aaa55f03f509f63",
+   "about": "Circular Economy Woodworking",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Create your own brass earrings or pendant",
+   "start": "2027-01-06T13:30:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/make-brass-earrings-pendant/",
+   "end": "2027-01-06T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Metal",
+    "Art & Workshops"
+   ],
+   "image": "img/752d4651ac31734f.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "4c6d498999b8270b5134",
+   "about": "Crafts Jewelry Metal",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Making homemade charcuterie: filet mignon, terrine and sausage",
+   "start": "2027-01-06T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-sausage/",
+   "end": "2027-01-06T17:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/1623dc16def6a6c9.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "4b3a80a83dad2d18e64c",
+   "about": "Cooking",
+   "added": "2026-12-23"
+  },
+  {
    "source": "Ateliers & Saveurs",
    "title": "Cuisine Du Monde: Brigadeiros tradicional (Truffes au chocolat)",
    "start": "2027-01-06T18:00:00-05:00",
@@ -36069,6 +36769,188 @@
    "all_day": false,
    "tab": "classes",
    "id": "c8725d520ddd21b0f912",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Woodworking Course – Assembly",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/woodworking/assembly-course/",
+   "end": "2027-01-06T22:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$399 + tax",
+   "price_lo": 399.0,
+   "genres": [],
+   "image": "img/e6c46e11b2de0fbf.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "ce1bb49cf24474b41eda",
+   "about": "Woodworking",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Carving level I – Sculpting your butter knife",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/carving-level-i-sculpting-butter-knife/",
+   "end": "2027-01-06T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/9797cd1cde1278c6.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "579c700f2984dd6d13f4",
+   "about": "Crafts Woodworking",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Canning: learning to preserve food (pickling, sterilization, canning)",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-learning-preserve-food-canning/",
+   "end": "2027-01-06T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/2051c5ee91de0d0f.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "a7b444b50d345140ae63",
+   "about": "Cooking",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Making your own body creams and lotions",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cosmetic/body-cream-lotion/",
+   "end": "2027-01-06T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$85 + tax",
+   "price_lo": 85.0,
+   "genres": [],
+   "image": "img/b4c8e8f77e69924d.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "54943c6a292933c7902a",
+   "about": "Cosmetic",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Screen printing from A to Z – Become self-sufficient and print your ideas",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/graphic-art/screen-printing-a-z/",
+   "end": "2027-01-06T21:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/af999b55f0d4316f.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "d083d332a6050620d16f",
+   "about": "Graphic Art",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Artisanal soap making – design techniques",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/artisanal-soap-making-design-techniques/",
+   "end": "2027-01-06T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [],
+   "image": "img/670892c34fb1f1ba.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "52f5ff8c58d48e7e13a1",
+   "about": "Circular Economy Cosmetic",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Making your own chocolate bars – tempering, molding, and decorating techniques",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/chocolate-bars/",
+   "end": "2027-01-06T21:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/bbbb92e8d95ab3d6.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "96025045c95f2c571f7c",
+   "about": "Cooking",
+   "added": "2026-12-23"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Make a solid wood box to store your tools and accessories",
+   "start": "2027-01-06T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/woodworking/make-a-solid-wood-box-to-store-your-tools-and-accessories/",
+   "end": "2027-01-06T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/ee919b633007c114.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "89cd72623326ce82b39c",
+   "about": "Woodworking",
    "added": "2026-12-23"
   },
   {
@@ -47560,7 +48442,7 @@
    "title": "Fatherland",
    "start": "2027-01-04T16:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/fatherland/",
-   "end": null,
+   "end": "2027-01-04T17:52:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47574,6 +48456,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "b10935161aa83c35bac9",
+   "about": "At the height of the Cold War, the writer Thomas Mann and his daughter—actress, writer, and rally driver—Erika embark on a road trip in a black Buick cruiser across a divided Germany in ruins, traveling from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar.",
    "added": "2026-12-23"
   },
   {
@@ -47625,7 +48508,7 @@
    "title": "The Lineup",
    "start": "2027-01-04T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/the-lineup/",
-   "end": null,
+   "end": "2027-01-04T19:26:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47639,6 +48522,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "3524b2595e277c5234de",
+   "about": "Drug traffickers hide heroin in trinkets bought by tourists in Hong Kong. When three of these tourists arrive in San Francisco, the trafficking duo Dancer and Julian tail them to retrieve the drugs, but the police are aware of their scheme...",
    "added": "2026-12-23"
   },
   {
@@ -47866,7 +48750,7 @@
    "title": "Punch-Drunk Love",
    "start": "2027-01-04T20:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/punch-drunk-love/",
-   "end": null,
+   "end": "2027-01-04T21:35:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47880,6 +48764,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "fae7018be4c8c366603f",
+   "about": "Barry Egan is a shy thirty-something who has never been able to break free. Burdened by his seven sisters, he has never taken the time to seek love. Everything changes when one of his sisters introduces him to a peculiar young woman named Lena.",
    "added": "2026-12-23"
   },
   {
@@ -48305,7 +49190,7 @@
    "title": "Possible Love",
    "start": "2027-01-05T14:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/possible-love/",
-   "end": null,
+   "end": "2027-01-05T16:44:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48319,6 +49204,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "81bc20f9e4daea3cce30",
+   "about": "A story of two married couples — a laid-off worker and his spouse, and a documentary filmmaker and her spouse — crossing paths to film a documentary and facing their different lives and hidden desires.",
    "added": "2026-12-23"
   },
   {
@@ -48809,7 +49695,7 @@
    "title": "Fatherland",
    "start": "2027-01-05T19:15:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/fatherland/",
-   "end": null,
+   "end": "2027-01-05T20:37:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48823,6 +49709,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "93c1027b75c4ea69b974",
+   "about": "At the height of the Cold War, the writer Thomas Mann and his daughter—actress, writer, and rally driver—Erika embark on a road trip in a black Buick cruiser across a divided Germany in ruins, traveling from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar.",
    "added": "2026-12-23"
   },
   {
@@ -49049,7 +49936,7 @@
    "title": "Fatherland",
    "start": "2027-01-06T14:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/fatherland/",
-   "end": null,
+   "end": "2027-01-06T15:22:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49063,6 +49950,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "aed08464e44ece513d33",
+   "about": "At the height of the Cold War, the writer Thomas Mann and his daughter—actress, writer, and rally driver—Erika embark on a road trip in a black Buick cruiser across a divided Germany in ruins, traveling from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar.",
    "added": "2026-12-23"
   },
   {
@@ -49113,7 +50001,7 @@
    "title": "Possible Love",
    "start": "2027-01-06T19:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/possible-love/",
-   "end": null,
+   "end": "2027-01-06T21:44:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49127,6 +50015,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "d1c2ad417767e88a7d27",
+   "about": "A story of two married couples — a laid-off worker and his spouse, and a documentary filmmaker and her spouse — crossing paths to film a documentary and facing their different lives and hidden desires.",
    "added": "2026-12-23"
   },
   {
@@ -49241,7 +50130,7 @@
    "title": "Fatherland",
    "start": "2027-01-07T19:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/fatherland/",
-   "end": null,
+   "end": "2027-01-07T20:22:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49255,6 +50144,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "17750466f22519862b5f",
+   "about": "At the height of the Cold War, the writer Thomas Mann and his daughter—actress, writer, and rally driver—Erika embark on a road trip in a black Buick cruiser across a divided Germany in ruins, traveling from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar.",
    "added": "2026-12-23"
   },
   {
