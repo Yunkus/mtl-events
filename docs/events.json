@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:53-05:00",
+ "generated": "2026-12-25T19:36-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 535
+   "count": 536
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -44,12 +44,12 @@
   "classes": {
    "title": "Montreal Classes",
    "feed": "classes.ics",
-   "count": 140
+   "count": 153
   },
   "movies": {
    "title": "Montreal Film",
    "feed": "movies.ics",
-   "count": 621
+   "count": 622
   }
  },
  "sources": {
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 33,
+   "zero_streak": 34,
    "zero_alerted": true
   },
   "Casa del Popolo": {
@@ -119,9 +119,9 @@
   },
   "Bistro à Jojo": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "tab": "jazz",
-   "last_count": 36,
+   "last_count": 37,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -159,9 +159,9 @@
   },
   "Club Balattou": {
    "ok": true,
-   "count": 17,
+   "count": 18,
    "tab": "music",
-   "last_count": 17,
+   "last_count": 18,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 49,
+   "zero_streak": 50,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -178,7 +178,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 18,
+   "zero_streak": 19,
    "zero_alerted": true
   },
   "Le Marché Vintage": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 23,
+   "zero_streak": 24,
    "zero_alerted": true
   },
   "Stereo": {
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 23,
+   "zero_streak": 24,
    "zero_alerted": true
   },
   "Soft Studio Days": {
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 119,
+   "zero_streak": 120,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 32,
+   "zero_streak": 33,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,7 +314,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 26,
+   "zero_streak": 27,
    "zero_alerted": true
   },
   "Blue Room": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 109,
+   "zero_streak": 110,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 104,
+   "zero_streak": 105,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -362,22 +362,22 @@
    "count": 0,
    "tab": "city",
    "last_count": 1,
-   "zero_streak": 10,
+   "zero_streak": 11,
    "zero_alerted": true
   },
   "Ateliers & Saveurs": {
    "ok": true,
-   "count": 59,
+   "count": 58,
    "tab": "classes",
-   "last_count": 59,
+   "last_count": 58,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Les Affûtés": {
    "ok": true,
-   "count": 78,
+   "count": 92,
    "tab": "classes",
-   "last_count": 78,
+   "last_count": 92,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -391,9 +391,9 @@
   },
   "StereoBar": {
    "ok": true,
-   "count": 3,
+   "count": 2,
    "tab": "music",
-   "last_count": 3,
+   "last_count": 2,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 119,
+   "zero_streak": 120,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -426,7 +426,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 201,
-   "zero_streak": 10,
+   "zero_streak": 11,
    "zero_alerted": true
   },
   "White Wall Studio": {
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 46,
+   "zero_streak": 47,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 55,
+   "zero_streak": 56,
    "zero_alerted": true
   },
   "La Récré": {
@@ -450,7 +450,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 25,
+   "zero_streak": 26,
    "zero_alerted": true
   },
   "Union Française": {
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 109,
+   "zero_streak": 110,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -627,13 +627,13 @@
    "tab": "movies",
    "kept": 4,
    "last_count": 36,
-   "fail_streak": 28
+   "fail_streak": 29
   },
   "Cinémathèque québécoise": {
    "ok": true,
-   "count": 24,
+   "count": 25,
    "tab": "movies",
-   "last_count": 24,
+   "last_count": 25,
    "zero_streak": 0,
    "zero_alerted": false
   }
@@ -723,31 +723,6 @@
    "tab": "music",
    "id": "039582e2746226474cd6",
    "added": "2026-12-08"
-  },
-  {
-   "source": "StereoBar",
-   "title": "Ugly Sweater Xmas x In Too Deep: Manu - Manuel Falardeau - Latour",
-   "start": "2026-12-25T22:00:00-05:00",
-   "url": "https://ra.co/events/2589222",
-   "end": "2026-12-26T03:00:00-05:00",
-   "location": "StereoBar",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "House",
-    "Electronic",
-    "Holiday Season"
-   ],
-   "image": "img/4f5cc7de72133f9f.webp",
-   "lat": 45.51604,
-   "lng": -73.55821,
-   "hood": "Village",
-   "all_day": false,
-   "tab": "music",
-   "id": "15a154e42b1497c0537b",
-   "added": ""
   },
   {
    "source": "Le Red Room",
@@ -4275,6 +4250,30 @@
    "tab": "music",
    "id": "4ea5949212ffc3a1bf17",
    "added": ""
+  },
+  {
+   "source": "Club Balattou",
+   "title": "Ginola Lélé & Mawara Band",
+   "start": "2027-01-29T21:00:00-05:00",
+   "url": "https://www.balattou.com/event-details/ginola-lele-mawara-band-1",
+   "end": "2027-01-29T23:00:00-05:00",
+   "location": "Club Balattou, 4372 boul. Saint-Laurent",
+   "kind": "",
+   "free": false,
+   "price": "$15",
+   "price_lo": 15.0,
+   "genres": [
+    "Live Music"
+   ],
+   "image": "img/73314641e2740e9c.webp",
+   "lat": 45.51913,
+   "lng": -73.58458,
+   "hood": "Plateau",
+   "all_day": false,
+   "tab": "music",
+   "id": "6da2ef33e90f50b69aca",
+   "about": "Ginola Lélé, de son vrai nom Mohamed Mara, est un artiste chanteur, danseur et percussionniste originaire de Guinée. Installé au Québec depuis 2009, il est le fondateur du groupe artistique Benkadi, avec lequel il fait découvrir les rythmes, les danses et les traditions africaines.",
+   "added": "2026-12-25"
   },
   {
    "source": "Newspeak",
@@ -18061,6 +18060,31 @@
    "tab": "bars",
    "id": "12e5bd7e530bd328e24f",
    "added": "2026-12-19"
+  },
+  {
+   "source": "Bistro à Jojo",
+   "title": "Stef Dumont",
+   "start": "2027-01-15T17:00:00-05:00",
+   "url": "",
+   "end": "2027-01-15T21:00:00-05:00",
+   "location": "Bistro à Jojo, 1627 rue St-Denis",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.51589,
+   "lng": -73.56645,
+   "hood": "Quartier Latin",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "c86ec004a4d01e9d7804",
+   "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
+   "added": "2026-12-25"
   },
   {
    "source": "Karaoke Nights",
@@ -34898,6 +34922,30 @@
   },
   {
    "source": "Les Affûtés",
+   "title": "Learn to embroider better than your Grandma",
+   "start": "2026-12-30T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/broderie/learn-to-embroider-better-than-grandma/",
+   "end": "2026-12-30T17:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/1541c80045e6a783.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "7395e0db08083484f526",
+   "about": "Broderie Crafts Needle & Fabric",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
    "title": "Introduction to gold leaf gilding – Make a frame or Christmas ornaments",
    "start": "2026-12-30T14:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/decorative-art/introduction-to-gold-leaf-gilding-create-a-gold-leaf-picture-frame/",
@@ -35022,31 +35070,6 @@
   },
   {
    "source": "Ateliers & Saveurs",
-   "title": "Le Menu Gourmand: Crème Diplomate, biscuits doigts de dame, fruits rouges, coulis de fraise",
-   "start": "2026-12-30T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/18944/recevoir-comme-un-chef-a-la-maison-un-verre-de-bulles-offert/63318",
-   "end": "2026-12-30T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$120",
-   "price_lo": 120.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/2e900dd1069b119f.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "1a7382d4e4dd9681c176",
-   "about": "Régalez-vous avec notre cours de cuisine le menu gourmand le 30 décembre 18:00 à 21:00.",
-   "added": "2026-12-16"
-  },
-  {
-   "source": "Ateliers & Saveurs",
    "title": "Produit D'Exception À L'Honneur !: Brioche fondante à la vanille, chantilly au foie gras et au bourbon, gelée de vin rouge épicé.",
    "start": "2026-12-30T18:00:00-05:00",
    "url": "https://www.ateliersetsaveurs.com/cours/detail/20931/le-foie-gras-cuisinez-ce-merveilleux-produit-dans-un-delicieux-menu-3-services/63317",
@@ -35092,30 +35115,6 @@
    "all_day": false,
    "tab": "classes",
    "id": "e82ae7e8a6f226b2336c",
-   "added": "2026-12-16"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Making homemade charcuterie: filet mignon, terrine and sausage",
-   "start": "2026-12-30T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-sausage/",
-   "end": "2026-12-30T21:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/1623dc16def6a6c9.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "38cc78f80ca22e941f54",
-   "about": "Cooking",
    "added": "2026-12-16"
   },
   {
@@ -37172,6 +37171,54 @@
    "added": "2026-12-25"
   },
   {
+   "source": "Les Affûtés",
+   "title": "Welding – Making your own metal shelf",
+   "start": "2027-01-08T13:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/welding/welding-making-metal-shelf/",
+   "end": "2027-01-08T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$119 + tax",
+   "price_lo": 119.0,
+   "genres": [
+    "Metal"
+   ],
+   "image": "img/13adc0c34007885c.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "068c9855d6c78ab69f20",
+   "about": "Metal",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Vietnamese cuisine – Cooking classic dishes: fresh spring rolls, Bò Bún, and Bánh Mì",
+   "start": "2027-01-08T13:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/vietnamese-cuisine-cooking-classic-dishes-fresh-spring-rolls-bo-bun-and-banh-mi/",
+   "end": "2027-01-08T16:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/2fb3db7165e69fc0.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "5a151d998c5c492244aa",
+   "about": "Cooking",
+   "added": "2026-12-25"
+  },
+  {
    "source": "Bibliothèques de Montréal",
    "title": "Atelier d’écriture optimiste",
    "start": "2027-01-08T14:00:00-05:00",
@@ -37193,6 +37240,96 @@
    "tab": "classes",
    "id": "6a14a738ad42e8430022",
    "about": "Découvrez l'écriture optimiste, une branche de l’écriture autobiographique qui vise à souligner les rencontres, les surprises, les événements heureux que l’on vit au quotidien.",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Anchor anything to a wall",
+   "start": "2027-01-08T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/anchor-anything-in-a-wall/",
+   "end": "2027-01-08T17:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/2be30151f696f522.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "7c42ebe769e5b9453123",
+   "about": "Renovation",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Introduction to interior design: optimization of spaces",
+   "start": "2027-01-08T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/introduction-interior-design-optimization-spaces/",
+   "end": "2027-01-08T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$79 + tax",
+   "price_lo": 79.0,
+   "genres": [],
+   "image": "img/31b7d2e0a3052b13.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "5a8fb2e47cc2c892157d",
+   "about": "Renovation",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Patisserie – Perfectly prepare classic pastries (chocolate mousse, madeleine, financier)",
+   "start": "2027-01-08T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/making-chocolate-mousse-madeleine-financier-2/",
+   "end": "2027-01-08T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/ff6d26e73404828e.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "2568a0718cf90915b417",
+   "about": "Cooking",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Understanding how to use and maintain a sewing machine",
+   "start": "2027-01-08T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/repair/understanding-how-use-maintain-sewing-machine/",
+   "end": "2027-01-08T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/de06a98eefa09282.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "269f2ee78a2d3937df0e",
+   "about": "Reparation Sewing",
    "added": "2026-12-25"
   },
   {
@@ -37267,6 +37404,192 @@
    "tab": "classes",
    "id": "7c6e8a5330aeebe0c437",
    "about": "Régalez-vous avec notre dégustation de vin collection voyage le 08 janvier 18:00 à 21:00.",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Learning how to use the essential DIY tools",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/knowing-how-to-use-essential-diy-tools/",
+   "end": "2027-01-08T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/389387a1896de800.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "382b90846e0baa9b440d",
+   "about": "Renovation Woodworking",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Sewing workshop – Sewing a hoodie",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/needle-fabric/sewing-workshop-sewing-a-hoodie/",
+   "end": "2027-01-08T22:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/32ee851eaf793721.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "6f449b3499b7e4a72780",
+   "about": "Needle & Fabric Sewing",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Choose and install your floor covering",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/choose-install-floor-covering/",
+   "end": "2027-01-08T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [],
+   "image": "img/d9b111fd222d5d29.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "bbc3eea7775bf1babc29",
+   "about": "Renovation",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Bodywork – Rust repair and finishing",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/welding/bodywork-rust-repair/",
+   "end": "2027-01-08T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$119 + tax",
+   "price_lo": 119.0,
+   "genres": [
+    "Metal"
+   ],
+   "image": "img/e2dcf8e5f69a9bf5.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "deb1fefa3847b141d13e",
+   "about": "Metal Reparation",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Make your own reversible quilted sleeveless jacket",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/sewing/make-your-own-reversible-quilted-sleeveless-jacket/",
+   "end": "2027-01-08T21:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [],
+   "image": "img/142fc0f0324fb85e.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "445d5e040ef207d78961",
+   "about": "Sewing",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Carfting Your Own Fresh Pasta – Advanced Techniques",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/fresh-pasta-level-2-advanced-techniques/",
+   "end": "2027-01-08T21:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/e4bd9e7ef5bfa07d.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "83e514e7c31d0a77ffbf",
+   "about": "Cooking",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Upholstery training – Reupholstering kitchen chairs",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/upholstery-training-reupholstering-kitchen-chairs/",
+   "end": "2027-01-08T20:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$169 + tax",
+   "price_lo": 169.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/e022f2aec15487ce.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "196f4f5f4bea45ad1ced",
+   "about": "Crafts Needle & Fabric",
+   "added": "2026-12-25"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Drawing and painting course—Learn the basics and explore different techniques (mixed media)",
+   "start": "2027-01-08T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/decorative-art/drawing-painting-course/",
+   "end": "2027-01-09T00:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$429 + tax",
+   "price_lo": 429.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/e90067c9a1e122c2.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "b4d8bde076abe283badb",
+   "about": "Decorative art Graphic Art",
    "added": "2026-12-25"
   },
   {
@@ -49088,7 +49411,7 @@
    "title": "Happy End",
    "start": "2027-01-06T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/happy-end/",
-   "end": null,
+   "end": "2027-01-06T19:13:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49102,6 +49425,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "91c7c9c6c1e6ebaa6af4",
+   "about": "Bedřich the butcher is beheaded for murdering his wife Julie. This is how Oldřich Lipský’s astonishing comedy begins: with the end. The film then unfolds entirely backward in order to explain what led to this tragic end.",
    "added": "2026-12-23"
   },
   {
@@ -49329,7 +49653,7 @@
    "title": "Hard Eight",
    "start": "2027-01-06T19:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/hard-eight/",
-   "end": null,
+   "end": "2027-01-06T21:26:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -49343,6 +49667,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "15e5b96feff07e30028f",
+   "about": "John lost everything gambling in Vegas, and he needs $6,000 to bury his mother. By chance, he meets Sydney, an elegant-looking middle-aged man who decides to take him under his wing and help him become a professional gambler. Along the way, John falls in love with a waitress who is going through a difficult time.",
    "added": "2026-12-23"
   },
   {
@@ -50010,7 +50335,7 @@
    "title": "Entretien avec Anne Claire Poirier",
    "start": "2027-01-07T16:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/entretien-avec-anne-claire-poirier/",
-   "end": null,
+   "end": "2027-01-07T17:22:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -50024,6 +50349,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "20021481ba32b9ca002c",
+   "about": "This film explores the career of Anne Claire Poirier, a pioneer of Quebec cinema, offering a humorous yet insightful look back at her unique journey. Familiar voices—people who have worked with her throughout her career—share their impressions and anecdotes to enrich this tribute.",
    "added": "2026-12-23"
   },
   {
@@ -50360,7 +50686,7 @@
    "title": "Long Live the Republic!",
    "start": "2027-01-07T19:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/long-live-the-republic/",
-   "end": null,
+   "end": "2027-01-07T21:57:00-05:00",
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -50374,6 +50700,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "9044a2a15f162cb432af",
+   "about": "Just like the bike that’s too big for him in the opening scene of Long Live the Republic!, Oldřich, the 12-year-old protagonist, finds himself in the midst of a world that’s way beyond him: the end of World War II, in the spring of 1945.",
    "added": "2026-12-23"
   },
   {
@@ -50677,6 +51004,27 @@
    "tab": "movies",
    "id": "a9363a30f4a0bef1121c",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Cinémathèque québécoise",
+   "title": "Gandahar",
+   "start": "2027-01-10T15:00:00-05:00",
+   "url": "https://www.cinematheque.qc.ca/en/cinema/gandahar/",
+   "end": null,
+   "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/50630d75242111fe.webp",
+   "lat": 45.5149,
+   "lng": -73.5624,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "movies",
+   "id": "2976204aae778fcd4a92",
+   "added": "2026-12-25"
   },
   {
    "source": "Montreal Art Center",
