@@ -9,7 +9,7 @@ SUMMARY:Last day: Le Grand Marché de Noël de Montréal @ Place des Festi
  vals\, Quartier des spectacles
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:3eee69e82165a0185d95@mtl-events
 DESCRIPTION:Holiday markets\nFree\nhttps://www.mtl.org/fr/quoi-faire/festi
  vals-et-evenements/le-grand-marche-de-noel
@@ -18,44 +18,10 @@ URL:https://www.mtl.org/fr/quoi-faire/festivals-et-evenements/le-grand-mar
  che-de-noel
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FREE · Initiation au patinage @ Other city venues
-DTSTART;TZID=America/Montreal:20261228T110000
-DTEND;TZID=America/Montreal:20261228T120000
-DTSTAMP:20261229T031658Z
-UID:29d8dccc41202da17942@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
- tion-au-patinage-124205
-LOCATION:Aréna Mont-Royal
-URL:https://montreal.ca/evenements/initiation-au-patinage-124205
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
-DTSTART;TZID=America/Montreal:20261228T110000
-DTEND;TZID=America/Montreal:20261228T120000
-DTSTAMP:20261229T031658Z
-UID:18482ac13ce08d7ec6c6@mtl-events
-DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
- tion-au-patinage-pour-adultes-124196
-LOCATION:Aréna des Patineuses
-URL:https://montreal.ca/evenements/initiation-au-patinage-pour-adultes-124
- 196
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FREE · Ciné-bib pour adultes @ Bibliothèques de Montréal
-DTSTART;TZID=America/Montreal:20261228T140000
-DTEND;TZID=America/Montreal:20261228T160000
-DTSTAMP:20261229T031658Z
-UID:745e8cf4850bc44c487c@mtl-events
-DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
- nts/cine-bib-pour-adultes-116742
-LOCATION:Bibliothèque Langelier
-URL:https://montreal.ca/evenements/cine-bib-pour-adultes-116742
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage et hockey @ Other city venues
 DTSTART;TZID=America/Montreal:20261229T110000
 DTEND;TZID=America/Montreal:20261229T120000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:5eadb1f22bc49a267b8e@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-et-hockey-124203
@@ -66,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation à la ringuette @ Other city venues
 DTSTART;TZID=America/Montreal:20261229T110000
 DTEND;TZID=America/Montreal:20261229T120000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:782ac38ebba0d37dd75d@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-la-ringuette-124190
@@ -77,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage @ Other city venues
 DTSTART;TZID=America/Montreal:20261230T110000
 DTEND;TZID=America/Montreal:20261230T120000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:1f5c5c313dbbaf8623c5@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-124206
@@ -88,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Initiation au patinage pour adultes @ Other city venues
 DTSTART;TZID=America/Montreal:20261230T110000
 DTEND;TZID=America/Montreal:20261230T120000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:1c2a41d133c820d29223@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-patinage-pour-adultes-124197
@@ -100,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Ça bouge chez les animaux @ Other city venues
 DTSTART;TZID=America/Montreal:20261230T130000
 DTEND;TZID=America/Montreal:20261230T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:f3e01740eb22bf2ed744@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/ca-bou
  ge-chez-les-animaux-126219
@@ -111,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270102T100000
 DTEND;TZID=America/Montreal:20270102T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:1e935658e7b80f7096dc@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126211
@@ -122,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Parcours gonflable Wibit sur l'eau @ Other city venues
 DTSTART;TZID=America/Montreal:20270102T140000
 DTEND;TZID=America/Montreal:20270102T181500
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:5f1e45bebaaf7d94f146@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/parcou
  rs-gonflable-wibit-sur-leau-125779
@@ -134,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270103T100000
 DTEND;TZID=America/Montreal:20270103T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:ce313c5a96d970141718@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126229
@@ -145,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · La nature se garde au chaud @ Other city venues
 DTSTART;TZID=America/Montreal:20270103T130000
 DTEND;TZID=America/Montreal:20270103T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:191f84e37fc12e9ad8b9@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/la-nat
  ure-se-garde-au-chaud-126200
@@ -156,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Parcours gonflable Wibit sur l'eau @ Other city venues
 DTSTART;TZID=America/Montreal:20270103T140000
 DTEND;TZID=America/Montreal:20270103T181500
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:0b22f3171a738a7d8c01@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/parcou
  rs-gonflable-wibit-sur-leau-125780
@@ -169,7 +135,7 @@ SUMMARY:FREE · Vernissage de l'exposition Yiwen n Uxxamiw : Une de mes Ma
  isons - Clara Tissot @ Other city venues
 DTSTART;TZID=America/Montreal:20270107T170000
 DTEND;TZID=America/Montreal:20270107T190000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:cce4072ac313ec46c1c7@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/vernis
  sage-de-lexposition-yiwen-n-uxxamiw-une-de-mes-maisons-clara-tissot-123840
@@ -182,7 +148,7 @@ SUMMARY:FREE · Club de lecture de la bibliothèque Mordecai-Richler @ Bib
  liothèques de Montréal
 DTSTART;TZID=America/Montreal:20270108T140000
 DTEND;TZID=America/Montreal:20270108T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:cea295d84a384f4400a5@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-la-bibliotheque-mordecai-richler-122396
@@ -194,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T100000
 DTEND;TZID=America/Montreal:20270109T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:8c3ca82a779bfabd1ac7@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126214
@@ -205,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Introduction à la machine à coudre @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T103000
 DTEND;TZID=America/Montreal:20270109T133000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:333e03a9cf3ab341e7f5@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/introd
  uction-la-machine-coudre-122625
@@ -216,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Journée partage - Couture @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T130000
 DTEND;TZID=America/Montreal:20270109T170000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:590a15912608421d704c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/journe
  e-partage-couture-123516
@@ -228,7 +194,7 @@ SUMMARY:FREE · Randonnée pédestre – Plein air Interculturel @ Other c
  ity venues
 DTSTART;TZID=America/Montreal:20270109T130000
 DTEND;TZID=America/Montreal:20270109T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:dcd6cfa8940711ca6e1c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/randon
  nee-pedestre-plein-air-interculturel-126212
@@ -240,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · En rodage – Charles Pellerin @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T204500
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:4b32881e928f7f3281be@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/en-rod
  age-charles-pellerin-122194
@@ -251,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270110T100000
 DTEND;TZID=America/Montreal:20270110T160000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:cf9dc0c736fd39f300d6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126231
@@ -263,7 +229,7 @@ SUMMARY:FREE · Initiation au ski de fond dans le parc La Fontaine @ Other
   city venues
 DTSTART;TZID=America/Montreal:20270110T133000
 DTEND;TZID=America/Montreal:20270110T143000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:5adc118fc72cb83136f6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-ski-de-fond-dans-le-parc-la-fontaine-126173
@@ -276,12 +242,60 @@ SUMMARY:FREE · Club de lecture du lundi après-midi @ Bibliothèques de M
  ontréal
 DTSTART;TZID=America/Montreal:20270111T133000
 DTEND;TZID=America/Montreal:20270111T163000
-DTSTAMP:20261229T031658Z
+DTSTAMP:20261229T173452Z
 UID:a749f8ebd797c8a1c4a9@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-du-lundi-apres-midi-121046
 LOCATION:Bibliothèque Langelier
 URL:https://montreal.ca/evenements/club-de-lecture-du-lundi-apres-midi-121
  046
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Éveil à la lecture @ Bibliothèques de Montréal
+DTSTART;TZID=America/Montreal:20270112T103000
+DTEND;TZID=America/Montreal:20270112T113000
+DTSTAMP:20261229T173452Z
+UID:7d2f56f4749cc78c2bcd@mtl-events
+DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
+ nts/eveil-la-lecture-124909
+LOCATION:Bibliothèque de Saint-Léonard
+URL:https://montreal.ca/evenements/eveil-la-lecture-124909
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Café rencontre des personnes aînées @ Bibliothèques de
+  Montréal
+DTSTART;TZID=America/Montreal:20270112T133000
+DTEND;TZID=America/Montreal:20270112T153000
+DTSTAMP:20261229T173452Z
+UID:2bb46608ca1a268b7309@mtl-events
+DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
+ nts/cafe-rencontre-des-personnes-ainees-121886
+LOCATION:Bibliothèque Saul-Bellow
+URL:https://montreal.ca/evenements/cafe-rencontre-des-personnes-ainees-121
+ 886
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Assemblée publique - dossiers divers @ Other city venues
+DTSTART;TZID=America/Montreal:20270112T180000
+DTEND;TZID=America/Montreal:20270112T210000
+DTSTAMP:20261229T173452Z
+UID:939e84e127ec5ee61df7@mtl-events
+DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/assemb
+ lee-publique-dossiers-divers-124609
+LOCATION:Mairie d'arrondissement du Plateau-Mont-Royal
+URL:https://montreal.ca/evenements/assemblee-publique-dossiers-divers-1246
+ 09
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE · Club de lecture du mardi soir @ Bibliothèques de Montréa
+ l
+DTSTART;TZID=America/Montreal:20270112T180000
+DTEND;TZID=America/Montreal:20270112T194500
+DTSTAMP:20261229T173452Z
+UID:e31f7549a095b6208836@mtl-events
+DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
+ nts/club-de-lecture-du-mardi-soir-121052
+LOCATION:Bibliothèque Langelier
+URL:https://montreal.ca/evenements/club-de-lecture-du-mardi-soir-121052
 END:VEVENT
 END:VCALENDAR
