@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-28T15:22-05:00",
+ "generated": "2026-12-28T22:16-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 345
+   "count": 344
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 529
+   "count": 539
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -44,7 +44,7 @@
   "classes": {
    "title": "Montreal Classes",
    "feed": "classes.ics",
-   "count": 173
+   "count": 174
   },
   "movies": {
    "title": "Montreal Film",
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 39,
+   "zero_streak": 40,
    "zero_alerted": true
   },
   "Casa del Popolo": {
@@ -119,17 +119,17 @@
   },
   "Bistro à Jojo": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "tab": "jazz",
-   "last_count": 36,
+   "last_count": 37,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Brutopia": {
    "ok": true,
-   "count": 18,
+   "count": 27,
    "tab": "bars",
-   "last_count": 18,
+   "last_count": 27,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 55,
+   "zero_streak": 56,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -178,7 +178,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 24,
+   "zero_streak": 25,
    "zero_alerted": true
   },
   "Le Marché Vintage": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 29,
+   "zero_streak": 30,
    "zero_alerted": true
   },
   "Stereo": {
@@ -207,9 +207,9 @@
   },
   "Turbo Haüs": {
    "ok": true,
-   "count": 33,
+   "count": 32,
    "tab": "music",
-   "last_count": 33,
+   "last_count": 32,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 29,
+   "zero_streak": 30,
    "zero_alerted": true
   },
   "Soft Studio Days": {
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 125,
+   "zero_streak": 126,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 78,
+   "zero_streak": 79,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 38,
+   "zero_streak": 39,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,7 +314,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 32,
+   "zero_streak": 33,
    "zero_alerted": true
   },
   "Blue Room": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 115,
+   "zero_streak": 116,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 110,
+   "zero_streak": 111,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -362,22 +362,22 @@
    "count": 0,
    "tab": "city",
    "last_count": 1,
-   "zero_streak": 16,
+   "zero_streak": 17,
    "zero_alerted": true
   },
   "Ateliers & Saveurs": {
    "ok": true,
-   "count": 59,
+   "count": 56,
    "tab": "classes",
-   "last_count": 59,
+   "last_count": 56,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Les Affûtés": {
    "ok": true,
-   "count": 110,
+   "count": 114,
    "tab": "classes",
-   "last_count": 110,
+   "last_count": 114,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 125,
+   "zero_streak": 126,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -426,14 +426,14 @@
    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.rave.ca/en/calendar/2026/december/28/",
    "tab": "music",
    "last_count": 201,
-   "fail_streak": 5
+   "fail_streak": 6
   },
   "White Wall Studio": {
    "ok": true,
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 52,
+   "zero_streak": 53,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -441,7 +441,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 61,
+   "zero_streak": 62,
    "zero_alerted": true
   },
   "La Récré": {
@@ -449,7 +449,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 31,
+   "zero_streak": 32,
    "zero_alerted": true
   },
   "Union Française": {
@@ -569,7 +569,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 115,
+   "zero_streak": 116,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -626,7 +626,7 @@
    "tab": "movies",
    "kept": 1,
    "last_count": 36,
-   "fail_streak": 34
+   "fail_streak": 35
   },
   "Cinémathèque québécoise": {
    "ok": true,
@@ -747,6 +747,7 @@
    "all_day": true,
    "tab": "music",
    "id": "dba3e688744356c5cd5d",
+   "about": "Découvrez une multitude d'événements dans votre région et faites plaisir à vos proches. Achetez des billets en quelques clics.",
    "added": "2026-12-28"
   },
   {
@@ -1342,7 +1343,32 @@
    "all_day": true,
    "tab": "music",
    "id": "6d7a76ac14fd51beeb62",
+   "about": "Découvrez une multitude d'événements dans votre région et faites plaisir à vos proches. Achetez des billets en quelques clics.",
    "added": "2026-12-09"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Matti Korus + Katie Clarke + ONETYPE",
+   "start": "2027-01-02T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/2/matti-korus--katie-clarke--onetype",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b44315318adb4845.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "f7f651c6fcace263af29",
+   "added": "2026-12-28"
   },
   {
    "source": "Club Balattou",
@@ -2355,30 +2381,6 @@
   },
   {
    "source": "Turbo Haüs",
-   "title": "THE BACKSTAGE",
-   "start": "2027-01-11",
-   "url": "https://turbohaus.ca/calendrier/2027/1/11/the-backstage",
-   "end": null,
-   "location": "Turbo Haüs",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Punk & Hardcore",
-    "Rock & Indie"
-   ],
-   "image": "img/a7c5c48986e57c1c.webp",
-   "lat": 45.51605,
-   "lng": -73.56592,
-   "hood": "Quartier Latin",
-   "all_day": true,
-   "tab": "music",
-   "id": "d4108f633ef830da969a",
-   "added": "2026-11-28"
-  },
-  {
-   "source": "Turbo Haüs",
    "title": "Soirée \"Open Haüs\"",
    "start": "2027-01-12T19:00:00-05:00",
    "url": "https://turbohaus.ca/calendrier/2027/1/12/soire-open-has",
@@ -3045,29 +3047,6 @@
    "added": "2026-12-23"
   },
   {
-   "source": "Système",
-   "title": "Les Soirées Système",
-   "start": "2027-01-17T18:00:00-05:00",
-   "url": "https://ra.co/events/2617777",
-   "end": "2027-01-18T01:00:00-05:00",
-   "location": "Système",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "",
-   "lat": 45.54052,
-   "lng": -73.6125,
-   "hood": "Petite-Patrie",
-   "all_day": false,
-   "tab": "music",
-   "id": "d05bbf9a20f63d1622fd",
-   "added": "2026-12-28"
-  },
-  {
    "source": "Casa del Popolo",
    "title": "H ii Regions + ⛈🛰⛈ (weather Satellite) + Lily Finnegan ( drums ) + Sam Shalabi ( guitar )",
    "start": "2027-01-17T20:00:00-05:00",
@@ -3087,6 +3066,29 @@
    "tab": "music",
    "id": "b16a1991216544ea7c52",
    "added": ""
+  },
+  {
+   "source": "Système",
+   "title": "Les Soirées Système",
+   "start": "2027-01-17T20:00:00-05:00",
+   "url": "https://ra.co/events/2617777",
+   "end": "2027-01-18T01:00:00-05:00",
+   "location": "Système",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "",
+   "lat": 45.54052,
+   "lng": -73.6125,
+   "hood": "Petite-Patrie",
+   "all_day": false,
+   "tab": "music",
+   "id": "88ba2e1ec66a65d84ed4",
+   "added": "2026-12-28"
   },
   {
    "source": "Club Balattou",
@@ -3133,30 +3135,6 @@
    "tab": "music",
    "id": "8b9233c5ac31e8da4e45",
    "added": "2026-11-26"
-  },
-  {
-   "source": "Turbo Haüs",
-   "title": "THE BACKSTAGE",
-   "start": "2027-01-18",
-   "url": "https://turbohaus.ca/calendrier/2027/1/18/the-backstage",
-   "end": null,
-   "location": "Turbo Haüs",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Punk & Hardcore",
-    "Rock & Indie"
-   ],
-   "image": "img/a7c5c48986e57c1c.webp",
-   "lat": 45.51605,
-   "lng": -73.56592,
-   "hood": "Quartier Latin",
-   "all_day": true,
-   "tab": "music",
-   "id": "ee69b77c725a89252361",
-   "added": "2026-11-28"
   },
   {
    "source": "Casa del Popolo",
@@ -3757,30 +3735,6 @@
    "added": "2026-12-21"
   },
   {
-   "source": "Turbo Haüs",
-   "title": "THE BACKSTAGE",
-   "start": "2027-01-25",
-   "url": "https://turbohaus.ca/calendrier/2027/1/25/the-backstage",
-   "end": null,
-   "location": "Turbo Haüs",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Punk & Hardcore",
-    "Rock & Indie"
-   ],
-   "image": "img/a7c5c48986e57c1c.webp",
-   "lat": 45.51605,
-   "lng": -73.56592,
-   "hood": "Quartier Latin",
-   "all_day": true,
-   "tab": "music",
-   "id": "0215ab93751c3fbf6d6f",
-   "added": "2026-11-28"
-  },
-  {
    "source": "Newspeak",
    "title": "KatzPascale",
    "start": "2027-01-25T19:00:00-05:00",
@@ -4187,6 +4141,30 @@
    "tab": "music",
    "id": "bdd3e7b5c0eb8152d159",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Camomille + Caméléonne",
+   "start": "2027-01-29T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/1/29/camomille--camlonne",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/6677573f0346ab97.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "9c83b2455fb832fae6ba",
+   "added": "2026-12-28"
   },
   {
    "source": "Club Balattou",
@@ -14144,7 +14122,7 @@
   },
   {
    "source": "Brutopia",
-   "title": "Mike Hand",
+   "title": "Jeff Starz",
    "start": "2027-01-07T22:00:00-05:00",
    "url": "https://www.brutopia.net/entertainment",
    "end": null,
@@ -17229,7 +17207,7 @@
   },
   {
    "source": "Brutopia",
-   "title": "Erik Fines",
+   "title": "Mike Hand",
    "start": "2027-01-14T22:00:00-05:00",
    "url": "https://www.brutopia.net/entertainment",
    "end": null,
@@ -18120,6 +18098,31 @@
    "added": "2026-12-24"
   },
   {
+   "source": "Bistro à Jojo",
+   "title": "Mick Martel",
+   "start": "2027-01-18T17:00:00-05:00",
+   "url": "",
+   "end": "2027-01-19T00:00:00-05:00",
+   "location": "Bistro à Jojo, 1627 rue St-Denis",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.51589,
+   "lng": -73.56645,
+   "hood": "Quartier Latin",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "20fa0a2b3e1433f95db1",
+   "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
+   "added": "2026-12-28"
+  },
+  {
    "source": "Trivia Nights",
    "title": "Trivia Night at Microbrasserie 4 Origines",
    "start": "2027-01-18T19:00:00-05:00",
@@ -18839,6 +18842,30 @@
    "tab": "bars",
    "id": "02b3da76266915b8a4c1",
    "added": "2026-12-22"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Monday Madness Trivia with The Green Phantom",
+   "start": "2027-01-18T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "Trivia",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Trivia",
+   "all_day": false,
+   "tab": "bars",
+   "id": "708e500e86555c4d1b95",
+   "added": "2026-12-28"
   },
   {
    "source": "Comedy Open Mics",
@@ -19892,6 +19919,28 @@
    "added": "2026-12-24"
   },
   {
+   "source": "Brutopia",
+   "title": "CHAZ",
+   "start": "2027-01-20T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "0ffeb93e50c203b392ad",
+   "added": "2026-12-28"
+  },
+  {
    "source": "Music Open Mics",
    "title": "Music Open Mic at Grumpys Bar",
    "start": "2027-01-20T22:00:00-05:00",
@@ -20214,6 +20263,28 @@
    "added": "2026-12-25"
   },
   {
+   "source": "Brutopia",
+   "title": "Erik Fines",
+   "start": "2027-01-21T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "3221cc83a5918514646a",
+   "added": "2026-12-28"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Brasserie des Patriotes",
    "start": "2027-01-21T22:00:00-05:00",
@@ -20434,6 +20505,28 @@
    "added": "2026-12-26"
   },
   {
+   "source": "Brutopia",
+   "title": "Jono Townsend Duo",
+   "start": "2027-01-22T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "89733be122474c89688b",
+   "added": "2026-12-28"
+  },
+  {
    "source": "Karaoke Nights",
    "title": "Karaoke Night at Taverne Bar La Remise",
    "start": "2027-01-22T22:00:00-05:00",
@@ -20521,6 +20614,28 @@
    "tab": "bars",
    "id": "53a56076773a412901b9",
    "added": "2026-12-27"
+  },
+  {
+   "source": "Brutopia",
+   "title": "STOUT",
+   "start": "2027-01-23T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "935fc95b1022ec0b9f0d",
+   "added": "2026-12-28"
   },
   {
    "source": "Karaoke Nights",
@@ -20897,6 +21012,28 @@
    "added": "2026-12-28"
   },
   {
+   "source": "Brutopia",
+   "title": "Open Mic with Mike Hand",
+   "start": "2027-01-24T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Open Mic",
+   "all_day": false,
+   "tab": "bars",
+   "id": "c2060635207f324fefa8",
+   "added": "2026-12-28"
+  },
+  {
    "source": "Laugh It Off",
    "title": "MONDAY Stand-Up Comedy Show | FREE Comedy Show in Montreal",
    "start": "2027-01-25T20:00:00-05:00",
@@ -20919,6 +21056,30 @@
    "tab": "bars",
    "id": "24d84e135e43ae41a608",
    "added": "2026-11-27"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Monday Madness Trivia with The Green Phantom",
+   "start": "2027-01-25T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "Trivia",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Talks & Quizzes"
+   ],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Trivia",
+   "all_day": false,
+   "tab": "bars",
+   "id": "57d3d561d5fa3b13ec5c",
+   "added": "2026-12-28"
   },
   {
    "source": "Laugh It Off",
@@ -20991,6 +21152,50 @@
    "tab": "bars",
    "id": "e5f87aef081675915b41",
    "added": "2026-11-29"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Reid Thomas",
+   "start": "2027-01-27T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "3136264c53e1e0b5d6f7",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Brutopia",
+   "title": "Jono Townsend",
+   "start": "2027-01-28T22:00:00-05:00",
+   "url": "https://www.brutopia.net/entertainment",
+   "end": null,
+   "location": "Brutopia, 1219 rue Crescent",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "",
+   "lat": 45.4969,
+   "lng": -73.57686,
+   "hood": "Downtown",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "b9e628a0337e17ea1627",
+   "added": "2026-12-28"
   },
   {
    "source": "Laugh It Off",
@@ -34074,52 +34279,6 @@
   },
   {
    "source": "Les Affûtés",
-   "title": "Introduction to sushi: Making maki, nigiri and california rolls",
-   "start": "2026-12-28T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-make-sushi-like-a-chef/",
-   "end": "2026-12-28T21:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/a646a60c0b5d006d.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "e73f4ab77fb8b7083721",
-   "about": "Cooking",
-   "added": "2026-12-16"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Creating a terrarium of cacti and succulents",
-   "start": "2026-12-28T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/horticulture/creating-a-terrarium-of-cacti-and-succulents/",
-   "end": "2026-12-28T21:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$99 + tax",
-   "price_lo": 99.0,
-   "genres": [],
-   "image": "img/d56de55b453ccd07.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "fad83e124c5f3f1518c3",
-   "about": "Horticulture",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Les Affûtés",
    "title": "Making homemade charcuterie: filet mignon, terrine and sausage",
    "start": "2026-12-29T09:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-sausage/",
@@ -34165,31 +34324,6 @@
    "tab": "classes",
    "id": "b03adcfc78516805057f",
    "about": "Crafts Jewelry Metal",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "L’Authenticité Du Fait Maison: Concassé de tomates, boulettes de veau au mascarpone et basilic frais",
-   "start": "2026-12-29T14:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/19710/mamma-mia-les-pates-fraiches-du-week-end-1-verre-de-vin-italien-offert/63873",
-   "end": "2026-12-29T17:00:00-05:00",
-   "location": "Ateliers & Saveurs Plateau Mont-Royal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$110",
-   "price_lo": 110.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/533aa2fc0f424d6b.webp",
-   "lat": 45.52163,
-   "lng": -73.59011,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "classes",
-   "id": "8c7e5610fc82d74347b2",
-   "about": "Régalez-vous avec notre cours de cuisine l’authenticité du fait maison le 29 décembre 14:00 à 17:00.",
    "added": "2026-12-15"
   },
   {
@@ -34239,30 +34373,6 @@
    "tab": "classes",
    "id": "8cf98ebab95095663367",
    "about": "Graphic Art",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Collection Tout Sur Une Region: Grande Dégustation de Champagne !",
-   "start": "2026-12-29T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/19476/grande-degustation-de-champagne/63125",
-   "end": "2026-12-29T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Wine tasting",
-   "free": false,
-   "price": "$150",
-   "price_lo": 150.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/7358f9adc5699e8d.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "bc18e6b0a336696b0375",
    "added": "2026-12-15"
   },
   {
@@ -34657,30 +34767,6 @@
    "added": "2026-12-27"
   },
   {
-   "source": "Les Affûtés",
-   "title": "Making homemade charcuterie: filet mignon, terrine and sausage",
-   "start": "2026-12-30T18:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-making-homemade-charcuterie-filet-mignon-terrine-sausage/",
-   "end": "2026-12-30T21:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/1623dc16def6a6c9.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "38cc78f80ca22e941f54",
-   "about": "Cooking",
-   "added": "2026-12-27"
-  },
-  {
    "source": "Petite Révolution",
    "title": "Soiree Salsa - Cours & Social",
    "start": "2026-12-30T18:30:00-05:00",
@@ -35040,31 +35126,6 @@
    "id": "0e6d4f2fe9eef6b69d85",
    "about": "Régalez-vous avec notre cours de cocktail samedi daiquiri !! le 02 janvier 15:30 à 17:00.",
    "added": "2026-12-19"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Desserts De Chefs À L'Assiette !: Gâteau aux carottes épicés, fromage à la crème, ruban de carottes à l'orange",
-   "start": "2027-01-03T09:30:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/23573/les-douceurs-reconfortantes/63350",
-   "end": "2027-01-03T12:30:00-05:00",
-   "location": "Ateliers & Saveurs Plateau Mont-Royal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$100",
-   "price_lo": 100.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/97cd9bbb15482db8.webp",
-   "lat": 45.52163,
-   "lng": -73.59011,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "classes",
-   "id": "6d5e9ea334d396d5d1dc",
-   "about": "Régalez-vous avec notre cours de cuisine desserts de chefs à l'assiette ! le 03 janvier 09:30 à 12:30.",
-   "added": "2026-12-20"
   },
   {
    "source": "Les Affûtés",
@@ -35499,30 +35560,6 @@
    "tab": "classes",
    "id": "2a2a85bc108734a2febc",
    "about": "Circular Economy Decorative art Seasonal - Christmas",
-   "added": "2026-12-22"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Korean Cooking – Mastering the Classics: Bibimbap, Hotteok and Pajeon",
-   "start": "2027-01-05T13:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/cooking/korean-cooking/",
-   "end": "2027-01-05T16:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "img/578121a3979db2af.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "71ae2947377d4429741e",
-   "about": "Cooking",
    "added": "2026-12-22"
   },
   {
@@ -36825,7 +36862,7 @@
   },
   {
    "source": "Ateliers & Saveurs",
-   "title": "100% Terroir: Noroi en cocktail...",
+   "title": "100% Terroir: Hot Apéro !",
    "start": "2027-01-08T18:00:00-05:00",
    "url": "https://www.ateliersetsaveurs.com/cours/detail/20592/100-terroir-avec-la-distillerie-noroi/63664",
    "end": "2027-01-08T20:00:00-05:00",
@@ -36845,6 +36882,7 @@
    "all_day": false,
    "tab": "classes",
    "id": "a4c016cfb7b4ba31d92d",
+   "about": "Régalez-vous avec notre cours de cocktail 100% terroir le 08 janvier 18:00 à 20:00.",
    "added": "2026-12-25"
   },
   {
@@ -37653,6 +37691,30 @@
   },
   {
    "source": "Les Affûtés",
+   "title": "Carving level I – Sculpting your spoon",
+   "start": "2027-01-10T10:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/carving-level-i-sculpting-spoon/",
+   "end": "2027-01-10T13:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/16916de7927dda37.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "7397ae7cb10089e333ae",
+   "about": "Crafts Woodworking",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
    "title": "Labo-fûté – Woodturning lathe – Free project",
    "start": "2027-01-10T10:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/labs/labo-fute-woodturning-lathe-free-project/",
@@ -38191,6 +38253,164 @@
    "tab": "classes",
    "id": "c8592b26992256b4a352",
    "about": "Régalez-vous avec notre dégustation de vin collection découverte le 11 janvier 18:00 à 21:00.",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Create your own wooden balance board",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/woodworking/create-own-wooden-balance-board/",
+   "end": "2027-01-11T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$119 + tax",
+   "price_lo": 119.0,
+   "genres": [],
+   "image": "img/03089e2f02b8f646.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "7b3c6b90b0b9c8a8a5ed",
+   "about": "Woodworking",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Wood and hardware course – The modules",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/woodworking/parcours-bois-et-quincaillerie-les-modules/",
+   "end": "2027-01-11T22:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$399 + tax",
+   "price_lo": 399.0,
+   "genres": [],
+   "image": "img/d2ae86691da16172.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "6cc7395f67fcc7357fb9",
+   "about": "Woodworking",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Building a gypsum wall",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/building-a-gypsum-wall/",
+   "end": "2027-01-11T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/678d4b3aa5e5bf5b.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "27297c33781d6424d81f",
+   "about": "Renovation",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Create a solid perfume to suit you",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cosmetic/create-solid-perfume/",
+   "end": "2027-01-11T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$95 + tax",
+   "price_lo": 95.0,
+   "genres": [],
+   "image": "img/2728972f6500d1e8.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "9b5a07fa7447afff7b87",
+   "about": "Cosmetic",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Propagating, training, and understanding the art of bonsai",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/horticulture/propagating-training-and-understanding-the-art-of-bonsai/",
+   "end": "2027-01-11T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [],
+   "image": "img/c64ebbe5c92def74.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "2455c9357207fba3788a",
+   "about": "Horticulture",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Introductory quilting course to make your dream blanket",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/quilting-course-blanket/",
+   "end": "2027-01-11T22:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$339 + tax",
+   "price_lo": 339.0,
+   "genres": [],
+   "image": "img/6a49c945739eccd6.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "a3507ab70141707ddbef",
+   "about": "Circular Economy Needle & Fabric",
+   "added": "2026-12-28"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Discover the world of Japanese tea and sweets: Mochi and Matcha",
+   "start": "2027-01-11T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/mochi-and-matcha/",
+   "end": "2027-01-11T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Food & Drink"
+   ],
+   "image": "img/4933e489222bd572.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "5dcc9dae8c52735eb25e",
+   "about": "Cooking",
    "added": "2026-12-28"
   },
   {
@@ -47438,7 +47658,7 @@
    "title": "Hard Eight",
    "start": "2027-01-06T19:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/hard-eight/",
-   "end": "2027-01-06T21:26:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -47452,7 +47672,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "15e5b96feff07e30028f",
-   "about": "John lost everything gambling in Vegas, and he needs $6,000 to bury his mother. By chance, he meets Sydney, an elegant-looking middle-aged man who decides to take him under his wing and help him become a professional gambler. Along the way, John falls in love with a waitress who is going through a difficult time.",
    "added": "2026-12-23"
   },
   {
@@ -48120,7 +48339,7 @@
    "title": "Entretien avec Anne Claire Poirier",
    "start": "2027-01-07T16:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/entretien-avec-anne-claire-poirier/",
-   "end": "2027-01-07T17:22:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48134,7 +48353,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "20021481ba32b9ca002c",
-   "about": "This film explores the career of Anne Claire Poirier, a pioneer of Quebec cinema, offering a humorous yet insightful look back at her unique journey. Familiar voices—people who have worked with her throughout her career—share their impressions and anecdotes to enrich this tribute.",
    "added": "2026-12-23"
   },
   {
@@ -48230,7 +48448,7 @@
    "title": "Mother-to-Be",
    "start": "2027-01-07T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/mother-to-be/",
-   "end": "2027-01-07T19:15:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48244,7 +48462,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "fca2cfebde6b1465ad6c",
-   "about": "Can a woman fully achieve self-realization while at the same time giving herself to the role of wife and mother? This is one question raised in this film documentary. Introspective, partly biographical, the film delves into the emotions of joy, anticipation and anxiety that a young mother experiences during the last several weeks before the birth of her second child.",
    "added": "2026-12-23"
   },
   {
@@ -48472,7 +48689,7 @@
    "title": "Long Live the Republic!",
    "start": "2027-01-07T19:45:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/long-live-the-republic/",
-   "end": "2027-01-07T21:57:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48486,7 +48703,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "9044a2a15f162cb432af",
-   "about": "Just like the bike that’s too big for him in the opening scene of Long Live the Republic!, Oldřich, the 12-year-old protagonist, finds himself in the midst of a world that’s way beyond him: the end of World War II, in the spring of 1945.",
    "added": "2026-12-23"
   },
   {
@@ -48670,7 +48886,7 @@
    "title": "Baby Doll",
    "start": "2027-01-08T18:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/baby-doll/",
-   "end": "2027-01-08T19:55:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48684,7 +48900,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "be2620df10a5c27e867d",
-   "about": "Silva Vacarro and Archie Lee Meighan are two cotton farmers who are rivals. The situation gets worse when Baby Doll, Archie Lee's wife, also takes an interest in Silva.",
    "added": "2026-12-23"
   },
   {
@@ -48713,7 +48928,7 @@
    "title": "Boogie Nights",
    "start": "2027-01-08T20:30:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/boogie-nights/",
-   "end": "2027-01-08T23:05:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48727,7 +48942,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "8c6ef496336e924edc61",
-   "about": "A pornographic film director discovers a young talent in a nightclub. For a while, the success is there. But the 1980s, money, drugs and the arrival of VHS put an end to the carefree years of glory.",
    "added": "2026-12-23"
   },
   {
@@ -48756,7 +48970,7 @@
    "title": "Il y a longtemps que je t'aime",
    "start": "2027-01-09T15:00:00-05:00",
    "url": "https://www.cinematheque.qc.ca/en/cinema/il-y-a-longtemps-que-je-taime/",
-   "end": "2027-01-09T16:26:00-05:00",
+   "end": null,
    "location": "Cinémathèque québécoise, 335 boul. de Maisonneuve Est",
    "kind": "",
    "free": null,
@@ -48770,7 +48984,6 @@
    "all_day": false,
    "tab": "movies",
    "id": "8e62aa0936d906b1f8e9",
-   "about": "Il y a longtemps que je t'aime is a documentary using archival footage that draws on the NFB’s first 50 years to show how women were portrayed there—more often than not by men. Featuring about a hundred clips from more than 60 films, the documentary lets the images and films speak for themselves.",
    "added": "2026-12-24"
   },
   {

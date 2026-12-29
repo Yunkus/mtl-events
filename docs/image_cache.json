@@ -575,10 +575,6 @@
 "image": "https://turbohaus.ca/api/media/file/growve-1200x630.webp",
 "about": "Soirée \"Open Jam avec Growve\" · Wednesday, January 6, 2027 · Turbo Haüs, Montréal"
 },
-"https://turbohaus.ca/calendrier/2027/1/11/the-backstage": {
-"image": "https://turbohaus.ca/api/media/file/the-backstage-1200x630.jpg",
-"about": "THE BACKSTAGE · Monday, January 11, 2027 · Turbo Haüs, Montréal"
-},
 "https://turbohaus.ca/calendrier/2027/1/12/soire-open-has": {
 "image": "https://turbohaus.ca/api/media/file/open_haus-1200x630.webp",
 "about": "Soirée \"Open Haüs\" · Tuesday, January 12, 2027 · Turbo Haüs, Montréal"
@@ -587,10 +583,6 @@
 "image": "https://turbohaus.ca/api/media/file/growve-1200x630.webp",
 "about": "Soirée \"Open Jam avec Growve\" · Wednesday, January 13, 2027 · Turbo Haüs, Montréal"
 },
-"https://turbohaus.ca/calendrier/2027/1/18/the-backstage": {
-"image": "https://turbohaus.ca/api/media/file/the-backstage-1200x630.jpg",
-"about": "THE BACKSTAGE · Monday, January 18, 2027 · Turbo Haüs, Montréal"
-},
 "https://turbohaus.ca/calendrier/2027/1/19/soire-open-has": {
 "image": "https://turbohaus.ca/api/media/file/open_haus-1200x630.webp",
 "about": "Soirée \"Open Haüs\" · Tuesday, January 19, 2027 · Turbo Haüs, Montréal"
@@ -598,10 +590,6 @@
 "https://turbohaus.ca/calendrier/2027/1/20/soire-open-jam-avec-growve": {
 "image": "https://turbohaus.ca/api/media/file/growve-1200x630.webp",
 "about": "Soirée \"Open Jam avec Growve\" · Wednesday, January 20, 2027 · Turbo Haüs, Montréal"
-},
-"https://turbohaus.ca/calendrier/2027/1/25/the-backstage": {
-"image": "https://turbohaus.ca/api/media/file/the-backstage-1200x630.jpg",
-"about": "THE BACKSTAGE · Monday, January 25, 2027 · Turbo Haüs, Montréal"
 },
 "https://turbohaus.ca/calendrier/2027/1/26/soire-open-has": {
 "image": "https://turbohaus.ca/api/media/file/open_haus-1200x630.webp",
@@ -1058,14 +1046,6 @@
 "https://casadelpopolo.com/en/events/2027-04-12-orca-kinji": {
 "image": "",
 "about": "Montreal concert venues"
-},
-"https://www.ateliersetsaveurs.com/cours/detail/19710/mamma-mia-les-pates-fraiches-du-week-end-1-verre-de-vin-italien-offert/63873": {
-"image": "https://www.ateliersetsaveurs.com/uploads/courses/pictures/large/10097-20240213061721.jpg",
-"about": "Régalez-vous avec notre cours de cuisine #63873 l’authenticité du fait maison le 29 décembre 14:00 à 17:00."
-},
-"https://www.ateliersetsaveurs.com/cours/detail/19476/grande-degustation-de-champagne/63125": {
-"image": "https://www.ateliersetsaveurs.com/uploads/courses/pictures/large/11928-20261028051258.jpg",
-"about": "Régalez-vous avec notre dégustation de vin #63125 collection tout sur une region le 29 décembre 18:00 à 21:00."
 },
 "https://cinemacinema.ca/fr/films/l-homme-loup-2301": {
 "image": "https://img.cinemacinema.ca/Affiches/parc/Werwulf_FR.jpg",
@@ -1607,10 +1587,6 @@
 "image": "https://www.upstairsjazz.com/wp-content/uploads/2025/07/caity-gorge-scaled.jpg",
 "about": "Caity Gyorgy (pronounced George) is a 2 time JUNO award winning Canadian vocalist known for singing bebop and swing music. She has performed at jazz clubs and festivals across Canada,..."
 },
-"https://www.ateliersetsaveurs.com/cours/detail/23573/les-douceurs-reconfortantes/63350": {
-"image": "https://www.ateliersetsaveurs.com/uploads/courses/pictures/large/11942-20261105022438.jpg",
-"about": "Régalez-vous avec notre cours de cuisine #63350 desserts de chefs à l'assiette ! le 03 janvier 09:30 à 12:30."
-},
 "https://www.ateliersetsaveurs.com/cours/detail/21158/un-verre-de-vin-ou-de-bulles-offert/63477": {
 "image": "https://www.ateliersetsaveurs.com/uploads/courses/pictures/large/10917-20241204062621.jpg",
 "about": "Régalez-vous avec notre cours de cuisine #63477 les fameux tapas chics le 03 janvier 11:30 à 14:30."
@@ -2122,5 +2098,13 @@
 "https://www.cinematheque.qc.ca/en/cinema/happy-end/": {
 "image": "https://www.cinematheque.qc.ca/workspace/uploads/projections/happy-end-fr-1795036847.jpg",
 "about": "Bedřich the butcher is beheaded for murdering his wife Julie. This is how Oldřich Lipský’s astonishing comedy begins: with the end. The film then unfolds entirely backward in order to explain what led to this tragic end."
+},
+"https://turbohaus.ca/calendrier/2027/1/2/matti-korus--katie-clarke--onetype": {
+"image": "https://turbohaus.ca/api/media/file/matti-korus-katie-clarke-onetype-1200x630.png",
+"about": "Matti Korus, Katie Clarke, ONETYPE · Saturday, January 2, 2027 · Turbo Haüs, Montréal"
+},
+"https://turbohaus.ca/calendrier/2027/1/29/camomille--camlonne": {
+"image": "https://turbohaus.ca/api/media/file/camomille-cameleonne-1200x630.jpg",
+"about": "Camomille, Caméléonne · Friday, January 29, 2027 · Turbo Haüs, Montréal"
 }
 }
