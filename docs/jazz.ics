@@ -5,22 +5,10 @@ X-WR-CALNAME:Montreal Jazz
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-WR-TIMEZONE:America/Montreal
 BEGIN:VEVENT
-SUMMARY:Alex Bellegarde Trio invite Guillaume Carpentier + Jam Session @ D
- ièse Onze
-DTSTART;TZID=America/Montreal:20261229T200000
-DTEND;TZID=America/Montreal:20261229T230000
-DTSTAMP:20261230T014005Z
-UID:f386ebded89353a80ed3@mtl-events
-DESCRIPTION:Dièse Onze\n$8\nhttp://www.dieseonze.com/calendrier.php?l=fr#
- 2026-12-29
-LOCATION:Dièse Onze\, 4115-A rue St-Denis
-URL:http://www.dieseonze.com/calendrier.php?l=fr#2026-12-29
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Rocky & Friends @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261230T220000
 DTEND;TZID=America/Montreal:20261231T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:09cd6523727917178b5f@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -29,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:Party du Jour de l’an ** Les Marshalls** @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20261231T223000
 DTEND;TZID=America/Montreal:20270101T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:cc8b1969dd8835a74dce@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -38,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Matt Rock @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270101T223000
 DTEND;TZID=America/Montreal:20270102T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:f1c7e3d0c6c1f829ffe1@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -47,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:Soul Review : Save the Children @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270102T190000
 DTEND;TZID=America/Montreal:20270102T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:d3cb770e5c6961a0439b@mtl-events
 DESCRIPTION:Dièse Onze\n$15–25\nhttp://www.dieseonze.com/calendrier.php
  ?l=fr#2027-01-02
@@ -58,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:Wang Dang Doodle @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270102T223000
 DTEND;TZID=America/Montreal:20270103T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:cd22a8c273406207b1df@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -67,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:Coral Egan Trio @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270103T190000
 DTEND;TZID=America/Montreal:20270103T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:210a6a6f768a0d064d42@mtl-events
 DESCRIPTION:Dièse Onze\n$14\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-03
@@ -78,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Unkle Groove @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270103T223000
 DTEND;TZID=America/Montreal:20270104T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:474fed2d2553b76dd918@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -87,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Jazz Latin Quartet @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270104T190000
 DTEND;TZID=America/Montreal:20270104T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:7de961ada178105a1e19@mtl-events
 DESCRIPTION:Dièse Onze\n$12\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-04
@@ -99,7 +87,7 @@ SUMMARY:Les Mardis Big Band avec Yves Turgeon et le Big Band YT @ Dièse O
  nze
 DTSTART;TZID=America/Montreal:20270105T190000
 DTEND;TZID=America/Montreal:20270105T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:817cfb292d07148b3f03@mtl-events
 DESCRIPTION:Dièse Onze\n$15\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-05
@@ -111,7 +99,7 @@ SUMMARY:Alex Bellegarde Trio invite Jeremie Leon + Jam Session @ Dièse On
  ze
 DTSTART;TZID=America/Montreal:20270105T213000
 DTEND;TZID=America/Montreal:20270106T003000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:3a82a50677a9bb3f5b7f@mtl-events
 DESCRIPTION:Dièse Onze\n$8\nhttp://www.dieseonze.com/calendrier.php?l=fr#
  2027-01-05
@@ -122,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Rocky & Friends @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270106T220000
 DTEND;TZID=America/Montreal:20270107T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:85a1d6b2bacf44e44c2f@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -131,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:Yannick Rieu Quartet @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270107T190000
 DTEND;TZID=America/Montreal:20270107T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:9cbe550fce45c6e3f318@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-07
@@ -142,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:Fredy Freedom @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270107T220000
 DTEND;TZID=America/Montreal:20270108T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:9a87d6d795c5190c4718@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -151,7 +139,7 @@ BEGIN:VEVENT
 SUMMARY:David Binney Quartet 1 @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270108T190000
 DTEND;TZID=America/Montreal:20270108T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:0eacba2abfa43413dce7@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-08
@@ -162,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Jeanne Hery Big Band @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270108T223000
 DTEND;TZID=America/Montreal:20270109T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:cab7a28260d0053a445f@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -171,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:David Binney Quartet 2 @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270109T190000
 DTEND;TZID=America/Montreal:20270109T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:5b93fb62ce7d6dbd481d@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-09
@@ -182,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:Shane Murphy @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270109T223000
 DTEND;TZID=America/Montreal:20270110T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:49226219d1c8b0967e7f@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -191,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Coral Egan Trio @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270110T190000
 DTEND;TZID=America/Montreal:20270110T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:cb18e8c8c8b3cdcc7a63@mtl-events
 DESCRIPTION:Dièse Onze\n$14\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-10
@@ -202,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:Alec McElcheran Band @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270110T223000
 DTEND;TZID=America/Montreal:20270111T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:2b9c2728a5779824d1bf@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -211,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Jazz Latin Quartet @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270111T190000
 DTEND;TZID=America/Montreal:20270111T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:86e3814cb6452c7ed2ea@mtl-events
 DESCRIPTION:Dièse Onze\n$12\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-11
@@ -222,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mardis Big Band avec Joe Sullivan @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270112T190000
 DTEND;TZID=America/Montreal:20270112T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:dfa05ab9630e7eb55f95@mtl-events
 DESCRIPTION:Dièse Onze\n$15\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-12
@@ -234,7 +222,7 @@ SUMMARY:Alex Bellegarde Trio invite Patrice Luneau+ Jam Session @ Dièse O
  nze
 DTSTART;TZID=America/Montreal:20270112T213000
 DTEND;TZID=America/Montreal:20270113T003000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:7a913b4583352bcf6853@mtl-events
 DESCRIPTION:Dièse Onze\n$8\nhttp://www.dieseonze.com/calendrier.php?l=fr#
  2027-01-12
@@ -245,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:Rocky & Friends @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270113T220000
 DTEND;TZID=America/Montreal:20270114T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:7b169ecc7a1996fd2bea@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -255,7 +243,7 @@ SUMMARY:L Ensemble de Saxophonistes de L Orchestre National de Jazz de Mon
  treal @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270114T190000
 DTEND;TZID=America/Montreal:20270114T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:186e96d1dc84fbee2c85@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-14
@@ -266,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:D & The Boys @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270114T220000
 DTEND;TZID=America/Montreal:20270115T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:a10d276f2d4c99c79299@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -275,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:Macdonald Reiter Bianchi @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270115T190000
 DTEND;TZID=America/Montreal:20270115T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:d08b9b0b14ea14a9ed04@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-15
@@ -286,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:Unkle Groove @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270115T223000
 DTEND;TZID=America/Montreal:20270116T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:0f962cc65eabd780a522@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -295,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:Macdonald Reiter Bianchi @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270116T190000
 DTEND;TZID=America/Montreal:20270116T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:75f27ccea88b4b32ce97@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-16
@@ -306,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Matt Rock @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270116T223000
 DTEND;TZID=America/Montreal:20270117T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:60edf2cd401c4ac088b7@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -315,7 +303,7 @@ BEGIN:VEVENT
 SUMMARY:Coral Egan Trio @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270117T190000
 DTEND;TZID=America/Montreal:20270117T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:d29d88d1fd4a42f22831@mtl-events
 DESCRIPTION:Dièse Onze\n$14\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-17
@@ -326,7 +314,7 @@ BEGIN:VEVENT
 SUMMARY:Fredy Freedom Band @ Bistro à Jojo
 DTSTART;TZID=America/Montreal:20270117T223000
 DTEND;TZID=America/Montreal:20270118T030000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:59e5f829c028dbd89f9a@mtl-events
 DESCRIPTION:Bistro à Jojo
 LOCATION:Bistro à Jojo\, 1627 rue St-Denis
@@ -336,7 +324,7 @@ SUMMARY:Alex Bellegarde Trio invite Alex Francoeur + Jam Session @ Dièse
  Onze
 DTSTART;TZID=America/Montreal:20270119T213000
 DTEND;TZID=America/Montreal:20270120T003000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:9eb650472e0889e13847@mtl-events
 DESCRIPTION:Dièse Onze\n$8\nhttp://www.dieseonze.com/calendrier.php?l=fr#
  2027-01-19
@@ -347,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:Coral Egan Trio @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270124T190000
 DTEND;TZID=America/Montreal:20270124T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:d745c08d11e03c7ef335@mtl-events
 DESCRIPTION:Dièse Onze\n$14\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-24
@@ -359,7 +347,7 @@ SUMMARY:Alex Bellegarde Trio invite Paymon Vegh + Jam Session @ Dièse Onz
  e
 DTSTART;TZID=America/Montreal:20270126T213000
 DTEND;TZID=America/Montreal:20270127T003000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:a5ff17198033868b9a6e@mtl-events
 DESCRIPTION:Dièse Onze\n$8\nhttp://www.dieseonze.com/calendrier.php?l=fr#
  2027-01-26
@@ -370,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270129T190000
 DTEND;TZID=America/Montreal:20270129T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:0906ef3a7cbb9d526a1c@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376106
@@ -381,7 +369,7 @@ BEGIN:VEVENT
 SUMMARY:Coral Egan Trio @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270131T190000
 DTEND;TZID=America/Montreal:20270131T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:ccf825127d5832b2d51a@mtl-events
 DESCRIPTION:Dièse Onze\n$14\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-01-31
@@ -392,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270205T190000
 DTEND;TZID=America/Montreal:20270205T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:3057577fa6b469dc54a8@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376108
@@ -404,7 +392,7 @@ SUMMARY:Normand Guilbeault Ensemble Presente Hommage A Mingus @ Dièse Onz
  e
 DTSTART;TZID=America/Montreal:20270206T190000
 DTEND;TZID=America/Montreal:20270206T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:c5428e948393982f5175@mtl-events
 DESCRIPTION:Dièse Onze\n$20\nhttp://www.dieseonze.com/calendrier.php?l=fr
  #2027-02-06
@@ -415,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270212T190000
 DTEND;TZID=America/Montreal:20270212T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:4cc8edc9d536e2be0a09@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376110
@@ -426,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Chamber Jazz Ensemble I @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270215T193000
 DTEND;TZID=America/Montreal:20270215T210000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:6316c79b9472cfced6b5@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-chamber-jazz-ensemble-i-374088
@@ -438,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Chamber Jazz Ensembles II and III @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270217T193000
 DTEND;TZID=America/Montreal:20270217T210000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:624429c96fdc4f00139e@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-chamber-jazz-ensembles-ii-and-iii-374106
@@ -450,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270219T190000
 DTEND;TZID=America/Montreal:20270219T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:576eee00b2461320f045@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376114
@@ -462,7 +450,7 @@ SUMMARY:McGill Jazz Orchestra II | Coltrane and Miles at 100: A Black Hist
  ory Month Celebration @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270224T193000
 DTEND;TZID=America/Montreal:20270224T210000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:652a16fb806cebadf3ba@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-jazz-orchestra-ii-coltrane-and-miles-100-black-history-month-celebrat
@@ -475,7 +463,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270226T190000
 DTEND;TZID=America/Montreal:20270226T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:7369d1b72cdb8bca5e6b@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376148
@@ -486,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Jazz Voice Class Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270312T190000
 DTEND;TZID=America/Montreal:20270312T210000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:8c8eac960d7c42ee45ca@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/jazz-voice-class-concert-376153
@@ -498,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270312T190000
 DTEND;TZID=America/Montreal:20270312T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:4a3ef31947441a9590f8@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376152
@@ -510,7 +498,7 @@ SUMMARY:McGill Jazz Orchestra I | Marianne Trudel: La Trajectoire de la Lu
  mière - New work for Jazz Orchestra @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270315T193000
 DTEND;TZID=America/Montreal:20270315T210000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:e08937bc3dd74e379ad0@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-jazz-orchestra-i-marianne-trudel-la-trajectoire-de-la-lumiere-new-wor
@@ -523,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz Combos @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270319T190000
 DTEND;TZID=America/Montreal:20270319T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:1a8e02908d60ffec5f5d@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/ja
  zz-combos-376158
@@ -535,7 +523,7 @@ SUMMARY:Les Mardis Big Band avec Ron DI Lauro Presente le Vic Vogel Big Ba
  nd @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270323T190000
 DTEND;TZID=America/Montreal:20270323T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:ca8aacc77918d265a35f@mtl-events
 DESCRIPTION:Dièse Onze\nhttp://www.dieseonze.com/calendrier.php?l=fr#2027
  -03-23
@@ -546,7 +534,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Chamber Jazz Ensemble I @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270405T193000
 DTEND;TZID=America/Montreal:20270405T213000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:e2cf83ff2163b115259f@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-chamber-jazz-ensemble-i-374039
@@ -559,7 +547,7 @@ SUMMARY:McGill Jazz Orchestra II | Fresh Sound\, New Talent: New works for
   the Jazz Orchestra @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270407T193000
 DTEND;TZID=America/Montreal:20270407T213000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:6223087d0c79f2d1cf4e@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-jazz-orchestra-ii-fresh-sound-new-talent-new-works-jazz-orchestra-374
@@ -572,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Chamber Jazz Ensembles II and III @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270409T193000
 DTEND;TZID=America/Montreal:20270409T213000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:ce9c95a22956da09303c@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-chamber-jazz-ensembles-ii-and-iii-374044
@@ -585,7 +573,7 @@ SUMMARY:McGill Jazz Orchestra I | Ella Fitzgerald & Diane Schuur: Voices o
  f Swing @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270412T193000
 DTEND;TZID=America/Montreal:20270412T213000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:a5af3588383d46cdec9f@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-jazz-orchestra-i-ella-fitzgerald-diane-schuur-voices-swing-374049
@@ -597,7 +585,7 @@ BEGIN:VEVENT
 SUMMARY:McGill Jazz Choir @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270414T193000
 DTEND;TZID=America/Montreal:20270414T213000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:04fbc6e9544c74e9e2d2@mtl-events
 DESCRIPTION:McGill Schulich\nhttps://www.mcgill.ca/music/channels/event/mc
  gill-jazz-choir-374053
@@ -608,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Jazz Guitar Class Concert @ McGill Schulich
 DTSTART;TZID=America/Montreal:20270414T200000
 DTEND;TZID=America/Montreal:20270414T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:21887e0f2c9e1e2c6750@mtl-events
 DESCRIPTION:McGill Schulich\nFree\nhttps://www.mcgill.ca/music/channels/ev
  ent/jazz-guitar-class-concert-376236
@@ -621,7 +609,7 @@ SUMMARY:Les Mardis Big Band avec Ron DI Lauro Presente le Vic Vogel Big Ba
  nd @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270622T190000
 DTEND;TZID=America/Montreal:20270622T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:4d6c60b255ba0379f3ec@mtl-events
 DESCRIPTION:Dièse Onze\nhttp://www.dieseonze.com/calendrier.php?l=fr#2027
  -06-22
@@ -633,7 +621,7 @@ SUMMARY:Les Mardis Big Band avec Ron DI Lauro Presente le Vic Vogel Big Ba
  nd @ Dièse Onze
 DTSTART;TZID=America/Montreal:20270824T190000
 DTEND;TZID=America/Montreal:20270824T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:dc396a972f00cf8ba7a7@mtl-events
 DESCRIPTION:Dièse Onze\nhttp://www.dieseonze.com/calendrier.php?l=fr#2027
  -08-24
@@ -645,7 +633,7 @@ SUMMARY:Les Mardis Big Band avec Ron DI Lauro Presente le Vic Vogel Big Ba
  nd @ Dièse Onze
 DTSTART;TZID=America/Montreal:20271123T190000
 DTEND;TZID=America/Montreal:20271123T220000
-DTSTAMP:20261230T014005Z
+DTSTAMP:20261230T172049Z
 UID:41a0ace6be4581779d5a@mtl-events
 DESCRIPTION:Dièse Onze\nhttp://www.dieseonze.com/calendrier.php?l=fr#2027
  -11-23
