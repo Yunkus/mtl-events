@@ -2371,33 +2371,44 @@ def cinema_cinema(days: int = 14) -> list[Ev]:
 
 
 def cinema_moderne() -> list[Ev]:
-    """Cinéma Moderne's /horaire month calendar (this month and next)."""
-    base = "https://www.cinemamoderne.com/horaire/"
-    today = date.today()
-    nxt = date(today.year + today.month // 12, today.month % 12 + 1, 1)
-    out, seen = [], set()
-    for url in (base, f"{base}{nxt.year}/{nxt.month:02d}"):
-        s = soup(url)
-        for ev in s.select("div.cm-Cal__day__event"):
-            a = ev.select_one(".cm-Cal__day__event__title a[href]")
-            meta = ev.select_one(".cm-Card__meta .tablet-inline") or ev.select_one(".cm-Card__meta")
-            title_el = ev.select_one(".cm-Card__title")
-            if not (a and meta and title_el):
-                continue
-            m = re.search(r"(\d{1,2})\s+([a-zéû]+)", meta.get_text().lower())
-            t = parse_time(meta.get_text())
+    """Cinéma Moderne: the homepage's "À l'affiche" lists every film with all its dated showtimes (the /horaire page
+    only loads one day at a time); each film page adds the running time and a synopsis."""
+    films, shows = {}, {}
+    for card in soup("https://cinemamoderne.com/").select(".alaffiche__movie"):
+        a = card.select_one("a.alaffiche__movie-titlelink[href]")
+        if not a:
+            continue
+        pic = card.select_one(".alaffiche__movie-image[style]")
+        img = re.search(r"url\(['\"]?([^)'\"]+)", pic["style"]) if pic else None
+        films[a["href"]] = {"title": clean(a.get_text(" ")), "image": img.group(1) if img else ""}
+        for rep in card.select(".alaffiche__movie-rep"):
+            txt = clean(rep.select_one(".alaffiche__movie-time").get_text(" ")) if rep.select_one(".alaffiche__movie-time") else ""
+            m, t = re.search(r"(\d{1,2})(?:er)?\s+([a-zéû]+)", txt.lower()), parse_time(txt)   # "Vendredi 8 janvier, 17h00"
             if not m or m.group(2) not in FR_MONTHS or not t:
                 continue
             mo, dy = FR_MONTHS[m.group(2)], int(m.group(1))
-            start = datetime.combine(date(guess_year(mo, dy), mo, dy), t, TZ)
-            key = (a["href"], start)
-            if key in seen:
-                continue
-            seen.add(key)
-            dur = re.search(r"\b(\d{1,3})\s*minutes", ev.get_text(" "))
-            out.append(Ev("Cinéma Moderne", clean(title_el.get_text(" ")), start, a["href"],
-                          start + timedelta(minutes=int(dur.group(1))) if dur else None, "Cinéma Moderne"))
-    return out
+            fmt = rep.select_one(".alaffiche__movie-format")
+            version = clean(fmt.get_text(" ")).strip("()").split("·")[0].strip() if fmt else ""   # "(VOA · Dernière séance)"
+            title = films[a["href"]]["title"] + (f" ({version})" if version else "")
+            if "complet" in txt.lower():
+                title += " (complet / sold out)"
+            shows[a["href"], datetime.combine(date(guess_year(mo, dy), mo, dy), t, TZ)] = title
+    if not shows:   # never empty in practice: count it as a failed read, so the previous listings stay
+        raise RuntimeError("no showtimes found on the homepage (layout changed?)")
+    for href in {h for h, _ in shows}:
+        f = films[href]
+        try:
+            page = soup(href)
+        except Exception:
+            continue
+        meta = page.select_one("meta[property='og:description']")
+        f["desc"] = clean(meta["content"]) if meta and meta.get("content") else ""
+        dur = re.search(r"Durée\s+(\d{1,3})\s*min", page.get_text(" "))
+        f["minutes"] = int(dur.group(1)) if dur else 0
+    return [Ev("Cinéma Moderne", title, start, href,
+               start + timedelta(minutes=films[href]["minutes"]) if films[href].get("minutes") else None,
+               "Cinéma Moderne", image=films[href]["image"], desc=films[href].get("desc", ""))
+            for (href, start), title in shows.items()]
 
 
 CQ_WHEN = re.compile(r"([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\s+at\s+(\d{1,2}):(\d{2})")
