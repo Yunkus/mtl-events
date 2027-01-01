@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31T12:35-05:00",
+ "generated": "2026-12-31T20:41-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 341
+   "count": 358
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,12 +14,12 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 539
+   "count": 540
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
    "feed": "oysters.ics",
-   "count": 66
+   "count": 63
   },
   "museums": {
    "title": "Montreal Exhibitions",
@@ -29,7 +29,7 @@
   "jazz": {
    "title": "Montreal Jazz",
    "feed": "jazz.ics",
-   "count": 58
+   "count": 125
   },
   "classical": {
    "title": "Montreal Classical",
@@ -44,7 +44,7 @@
   "classes": {
    "title": "Montreal Classes",
    "feed": "classes.ics",
-   "count": 181
+   "count": 190
   },
   "movies": {
    "title": "Montreal Film",
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 45,
+   "zero_streak": 46,
    "zero_alerted": true
   },
   "Casa del Popolo": {
@@ -87,17 +87,17 @@
   },
   "Vino Disco": {
    "ok": true,
-   "count": 2,
+   "count": 1,
    "tab": "music",
-   "last_count": 2,
+   "last_count": 1,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Bar Datcha": {
    "ok": true,
-   "count": 15,
+   "count": 14,
    "tab": "music",
-   "last_count": 15,
+   "last_count": 14,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -119,34 +119,34 @@
   },
   "Bistro à Jojo": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "tab": "jazz",
-   "last_count": 36,
+   "last_count": 37,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Brutopia": {
    "ok": true,
-   "count": 28,
+   "count": 27,
    "tab": "bars",
-   "last_count": 28,
+   "last_count": 27,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Bootlegger": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='barbootlegger.com', port=443): Max retries exceeded with url: /event/ (Caused by NewConnectionError(\"HTTPSConnection(host='barbootlegger.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "ok": true,
+   "count": 1,
    "tab": "bars",
-   "kept": 4,
    "last_count": 1,
-   "fail_streak": 1
+   "zero_streak": 0,
+   "zero_alerted": false
   },
   "Upstairs Jazz": {
    "ok": true,
-   "count": 0,
+   "count": 67,
    "tab": "jazz",
-   "last_count": 68,
-   "zero_streak": 1,
+   "last_count": 67,
+   "zero_streak": 0,
    "zero_alerted": false
   },
   "Le Verre Bouteille": {
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 61,
+   "zero_streak": 62,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -178,7 +178,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 30,
+   "zero_streak": 31,
    "zero_alerted": true
   },
   "Le Marché Vintage": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 35,
+   "zero_streak": 36,
    "zero_alerted": true
   },
   "Stereo": {
@@ -199,17 +199,17 @@
   },
   "Salon Daomé": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "tab": "music",
-   "last_count": 4,
+   "last_count": 3,
    "zero_streak": 0,
    "zero_alerted": false
   },
   "Turbo Haüs": {
    "ok": true,
-   "count": 33,
+   "count": 44,
    "tab": "music",
-   "last_count": 33,
+   "last_count": 44,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 35,
+   "zero_streak": 36,
    "zero_alerted": true
   },
   "Soft Studio Days": {
@@ -239,9 +239,9 @@
   },
   "Laugh It Off": {
    "ok": true,
-   "count": 29,
+   "count": 30,
    "tab": "bars",
-   "last_count": 29,
+   "last_count": 30,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 131,
+   "zero_streak": 132,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 84,
+   "zero_streak": 85,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 44,
+   "zero_streak": 45,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,14 +314,14 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 38,
+   "zero_streak": 39,
    "zero_alerted": true
   },
   "Blue Room": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "tab": "music",
-   "last_count": 4,
+   "last_count": 3,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 121,
+   "zero_streak": 122,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 116,
+   "zero_streak": 117,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -362,24 +362,24 @@
    "count": 0,
    "tab": "city",
    "last_count": 1,
-   "zero_streak": 22,
+   "zero_streak": 23,
    "zero_alerted": true
   },
   "Ateliers & Saveurs": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ateliersetsaveurs.com', port=443): Max retries exceeded with url: /agenda/cours-de-cuisine (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ateliersetsaveurs.com', port=443) at 0x7f9f5fb6eab0>, 'Connection to www.ateliersetsaveurs.com timed out.",
+   "ok": true,
+   "count": 49,
    "tab": "classes",
-   "kept": 49,
    "last_count": 49,
-   "fail_streak": 1
+   "zero_streak": 0,
+   "zero_alerted": false
   },
   "Les Affûtés": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "ok": true,
+   "count": 134,
    "tab": "classes",
-   "kept": 125,
-   "last_count": 125,
-   "fail_streak": 1
+   "last_count": 134,
+   "zero_streak": 0,
+   "zero_alerted": false
   },
   "Petite Révolution": {
    "ok": true,
@@ -391,10 +391,10 @@
   },
   "StereoBar": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 0,
+   "zero_streak": 1,
    "zero_alerted": false
   },
   "Système": {
@@ -407,10 +407,10 @@
   },
   "New City Gas": {
    "ok": true,
-   "count": 0,
+   "count": 12,
    "tab": "music",
-   "last_count": 13,
-   "zero_streak": 1,
+   "last_count": 12,
+   "zero_streak": 0,
    "zero_alerted": false
   },
   "Eastern Bloc": {
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 131,
+   "zero_streak": 132,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -426,14 +426,14 @@
    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.rave.ca/en/calendar/2026/december/31/",
    "tab": "music",
    "last_count": 201,
-   "fail_streak": 11
+   "fail_streak": 12
   },
   "White Wall Studio": {
    "ok": true,
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 58,
+   "zero_streak": 59,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -441,7 +441,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 67,
+   "zero_streak": 68,
    "zero_alerted": true
   },
   "La Récré": {
@@ -449,15 +449,15 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 37,
+   "zero_streak": 38,
    "zero_alerted": true
   },
   "Union Française": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 0,
+   "zero_streak": 1,
    "zero_alerted": false
   },
   "Trivia Nights": {
@@ -569,7 +569,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 121,
+   "zero_streak": 122,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -622,10 +622,10 @@
   },
   "Cinéma Moderne": {
    "ok": false,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://cinemamoderne.com/horaire/2027/01",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://cinemamoderne.com/horaire/2027/02",
    "tab": "movies",
    "last_count": 36,
-   "fail_streak": 40
+   "fail_streak": 41
   },
   "Cinémathèque québécoise": {
    "ok": true,
@@ -678,81 +678,6 @@
  ],
  "events": [
   {
-   "source": "Le Red Room",
-   "title": "NYE 2027",
-   "start": "2026-12-31",
-   "url": "https://thepointofsale.com/tickets/nye2027",
-   "end": null,
-   "location": "Le Red Room",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Techno",
-    "Electronic"
-   ],
-   "image": "img/90fbbba7bc3a343b.webp",
-   "lat": 45.51632,
-   "lng": -73.56588,
-   "hood": "Quartier Latin",
-   "all_day": true,
-   "tab": "music",
-   "id": "ac9ecdd678cc6e1c303b",
-   "about": "Discover a multitude of events in your area and please your loved ones. Buy tickets in just a few clicks.",
-   "added": "2026-12-19"
-  },
-  {
-   "source": "Vino Disco",
-   "title": "Y2K'27 -> NYE LIKE IT'S 1999",
-   "start": "2026-12-31T20:00:00-05:00",
-   "url": "https://ra.co/events/2606518",
-   "end": "2027-01-01T06:00:00-05:00",
-   "location": "Vino Disco",
-   "kind": "",
-   "free": false,
-   "price": "$30",
-   "price_lo": 30.0,
-   "genres": [
-    "Afro & Latin",
-    "Electronic"
-   ],
-   "image": "img/0f90f2ada023c263.webp",
-   "lat": 45.50915,
-   "lng": -73.56287,
-   "hood": "Quartier des spectacles",
-   "all_day": false,
-   "tab": "music",
-   "id": "8d0c54e4d32dc73e1312",
-   "about": "THIS IS NOT A DRILL.\n\nVino Disco & Peer Pressure invite you to system crash into the New Year.\n\nMillennial club sounds by\n\nA-ROCK\n\nSHAYDAKISS\n\nHATCHMATIK\n\nKYLE KALMA\n\nANTI ANTI\n\n+ special guest LUNICE.\n\nHosted by DL JONES.\n\nExtended alcohol permit for extra firewall protection.\n\n8 PM to 6 AM.\n\nTickets 25$ with Day of door price at 30$ and 40$ after 3am…",
-   "added": "2026-12-10"
-  },
-  {
-   "source": "Turbo Haüs",
-   "title": "GROWVE : Édition Nouvel An // NYE Special edition",
-   "start": "2026-12-31T20:00:00-05:00",
-   "url": "https://turbohaus.ca/calendrier/2026/12/31/growve--dition-nouvel-an--nye-special-edition",
-   "end": null,
-   "location": "Turbo Haüs",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Punk & Hardcore",
-    "Rock & Indie",
-    "Holiday Season"
-   ],
-   "image": "img/dcc9c47018a67951.webp",
-   "lat": 45.51605,
-   "lng": -73.56592,
-   "hood": "Quartier Latin",
-   "all_day": false,
-   "tab": "music",
-   "id": "81aa87a72801bdeabc8d",
-   "added": "2026-11-28"
-  },
-  {
    "source": "Quai des Brumes",
    "title": "◊ JOUR DE L’AN AU QUAI ◊",
    "start": "2026-12-31T20:00:00-05:00",
@@ -796,6 +721,29 @@
    "tab": "music",
    "id": "c2ce63758d49dc08aafe",
    "added": "2026-12-08"
+  },
+  {
+   "source": "New City Gas",
+   "title": "NYE 2027: Bakermat, Vandelux (DJ set)",
+   "start": "2026-12-31T21:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/bakermat-vandelux-dj-set-214225/",
+   "end": "2027-01-01T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/cef7caeb1ab61601.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "9093d0621d0f2e51cc47",
+   "added": "2026-12-31"
   },
   {
    "source": "SAT",
@@ -842,55 +790,6 @@
    "added": "2026-12-08"
   },
   {
-   "source": "Bar Datcha",
-   "title": "DATCHA NONSTOP: Reso NYE: Tali Rose, Duza, Back5pin, Colmee b2b DUROCHER",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://ra.co/events/2590274",
-   "end": "2027-01-01T06:00:00-05:00",
-   "location": "Bar Datcha",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic"
-   ],
-   "image": "img/1a0c96fbb4448fd9.webp",
-   "lat": 45.52188,
-   "lng": -73.59365,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "music",
-   "id": "821231da9ec005f7dd05",
-   "added": ""
-  },
-  {
-   "source": "Salon Daomé",
-   "title": "Nouvel An - NYE - Magda, Akufen, Nathan Burns, Artphorm b2b Dimitry",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://ra.co/events/2595089",
-   "end": "2027-01-01T06:00:00-05:00",
-   "location": "Salon Daomé",
-   "kind": "",
-   "free": false,
-   "price": "$40",
-   "price_lo": 40.0,
-   "genres": [
-    "House",
-    "Electronic",
-    "Holiday Season"
-   ],
-   "image": "img/b254ae418c1313d6.webp",
-   "lat": 45.52007,
-   "lng": -73.58583,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "a698113a6b213b5c229e",
-   "about": "31.12 — NOUVEL AN AU SALON DAOMÉ\n\n2026 : nos 25 ans, une salle transformée, et surtout vous. Les habitués, les nouveaux, ceux qui restent jusqu'aux dernières lumières. Merci de garder cette salle vivante.",
-   "added": "2026-11-26"
-  },
-  {
    "source": "Le Belmont",
    "title": "NYE 27 NOCHE DE CASINO",
    "start": "2026-12-31T22:00:00-05:00",
@@ -913,105 +812,6 @@
    "tab": "music",
    "id": "97e8dcc677037e086c2d",
    "added": "2026-12-15"
-  },
-  {
-   "source": "Blue Room",
-   "title": "New Years Eve Party: Better Off Dancin'",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://ra.co/events/2606124",
-   "end": "2027-01-01T03:00:00-05:00",
-   "location": "Blue Room",
-   "kind": "",
-   "free": false,
-   "price": "$12",
-   "price_lo": 12.0,
-   "genres": [
-    "Electronic",
-    "Holiday Season"
-   ],
-   "image": "img/378a75236549d76f.webp",
-   "lat": 45.51657,
-   "lng": -73.57904,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "music",
-   "id": "aaa24c93c47ff31d8517",
-   "about": "Better Off Dancin’ – New Year’s Eve at Blue Room\n\nWhat better way to start the year off than dancin? Alessandroid and Shtarek are taking us into 2027 with special guest Evan C.\n\nDoors open at 8pm with welcome cocktails and drink specials from 8-12\n\nNo fillers, no heady tracks, just feel-good music of all styles, all night long.\n\nCome dance it in with us.",
-   "added": "2026-12-10"
-  },
-  {
-   "source": "StereoBar",
-   "title": "NYE: Vision x StereoBar - 29H Non Stop",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://ra.co/events/2611471",
-   "end": "2027-01-02T03:00:00-05:00",
-   "location": "StereoBar",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "House",
-    "Electronic"
-   ],
-   "image": "img/d5473355804661fc.webp",
-   "lat": 45.51604,
-   "lng": -73.55821,
-   "hood": "Village",
-   "all_day": false,
-   "tab": "music",
-   "id": "b93677dd845fd5b67805",
-   "added": "2026-12-17"
-  },
-  {
-   "source": "Système",
-   "title": "A Ferias New Year",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://ra.co/events/2593197",
-   "end": "2027-01-01T08:00:00-05:00",
-   "location": "Système",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [
-    "Electronic",
-    "Holiday Season"
-   ],
-   "image": "img/e2d861c55013e040.webp",
-   "lat": 45.54052,
-   "lng": -73.6125,
-   "hood": "Petite-Patrie",
-   "all_day": false,
-   "tab": "music",
-   "id": "1124e6c6d9c224bb15dc",
-   "about": "a ferias new year.\n\nmusique par famille + amis.",
-   "added": ""
-  },
-  {
-   "source": "Union Française",
-   "title": "Atmos NYE 2027",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://ra.co/events/2612158",
-   "end": "2027-01-01T11:00:00-05:00",
-   "location": "Union Française de Montréal",
-   "kind": "",
-   "free": false,
-   "price": "$66–77",
-   "price_lo": 66.0,
-   "genres": [
-    "House",
-    "Electronic"
-   ],
-   "image": "img/4129f4873648fd71.webp",
-   "lat": 45.51227,
-   "lng": -73.55555,
-   "hood": "Village",
-   "all_day": false,
-   "tab": "music",
-   "id": "bed79793ecf06ecff604",
-   "about": "Laisse toute la place à ton alter ego, cette version de toi plus libre et plus vraie. Viens avec ta gang ou en solo : ici, les inconnus de minuit deviennent les complices du lever du soleil.\n\nPour le Nouvel An, Atmos investit les quatre étages de l'Union Française de Montréal avec quatre univers sonores, de 22 h 22 à 11 h 11. La même exploration qu'à Atmos Fest, cette fois à l'intérieur.",
-   "added": "2026-12-18"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -1037,6 +837,29 @@
    "id": "cb207ebacd826d1e920d",
    "about": "Présenté par SUPER TASTE Portes: 10PM | Spectacle: 10PM | 18+",
    "added": ""
+  },
+  {
+   "source": "New City Gas",
+   "title": "PAUZA, Paskal Daze, Mezz | NYE 2027",
+   "start": "2026-12-31T22:30:00-05:00",
+   "url": "https://newcitygas.com/en/event/pauza-214314/",
+   "end": "2027-01-01T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/8111e898c1d4fdb1.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "d03e2961cfe5205639c6",
+   "added": "2026-12-31"
   },
   {
    "source": "Le Red Room",
@@ -1176,6 +999,7 @@
    "all_day": true,
    "tab": "music",
    "id": "6d7a76ac14fd51beeb62",
+   "about": "Découvrez une multitude d'événements dans votre région et faites plaisir à vos proches. Achetez des billets en quelques clics.",
    "added": "2026-12-09"
   },
   {
@@ -2653,6 +2477,29 @@
    "added": "2026-12-26"
   },
   {
+   "source": "New City Gas",
+   "title": "Cedric Gervais, Chrissandro, Malena",
+   "start": "2027-01-15T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/cedric-gervais-219792/",
+   "end": "2027-01-16T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/3262947b104a583b.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "cd7b802007f931d44c40",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Salon Daomé",
    "title": "SLAPPED Salon Daomé – Celebrating the Many Faces of SLAPPED",
    "start": "2027-01-15T22:30:00-05:00",
@@ -2952,6 +2799,29 @@
    "id": "c7122fad1fc0ebcebe73",
    "about": "Martyn Bootyspoon and chago_91 on the decks at Système from 10pm till late.",
    "added": "2026-12-26"
+  },
+  {
+   "source": "New City Gas",
+   "title": "Sapian, Mezz b2b Eviatar",
+   "start": "2027-01-16T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/sapian-219793/",
+   "end": "2027-01-17T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/eee484073aec1d11.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "ad81d757a5153bb59136",
+   "added": "2026-12-31"
   },
   {
    "source": "Casa del Popolo",
@@ -3457,6 +3327,29 @@
    "id": "024f8d9743b0447a100f",
    "about": "Le Rotary Club and Groovy Castle join forces to welcome Italian duo Eternal Love to Système on January 22, as part of their Canadian weekend, with a second stop in Toronto.",
    "added": "2026-12-26"
+  },
+  {
+   "source": "New City Gas",
+   "title": "[DSTRKT] OMNOM",
+   "start": "2027-01-22T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/omnom-216797/",
+   "end": "2027-01-23T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/64385acbb80a0310.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "b6fa1525e69027c21124",
+   "added": "2026-12-31"
   },
   {
    "source": "Igloofest",
@@ -4005,6 +3898,7 @@
    "all_day": true,
    "tab": "music",
    "id": "94e0e83f318315def932",
+   "about": "Découvrez une multitude d'événements dans votre région et faites plaisir à vos proches. Achetez des billets en quelques clics.",
    "added": "2026-12-31"
   },
   {
@@ -4211,6 +4105,29 @@
    "tab": "music",
    "id": "21f6d8d32655c7ae8cc4",
    "added": "2026-12-26"
+  },
+  {
+   "source": "New City Gas",
+   "title": "[DSTRKT] KOROLOVA",
+   "start": "2027-01-29T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/korolova-219362/",
+   "end": "2027-01-30T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/8e2de019563502b8.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "bc5011489537dac2cc29",
+   "added": "2026-12-31"
   },
   {
    "source": "Bar Datcha",
@@ -4440,6 +4357,52 @@
    "tab": "music",
    "id": "6e8d611ccb3c3543eb26",
    "added": ""
+  },
+  {
+   "source": "Système",
+   "title": "Doo",
+   "start": "2027-01-30T22:00:00-05:00",
+   "url": "https://ra.co/events/2620907",
+   "end": "2027-01-31T06:00:00-05:00",
+   "location": "Système",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "",
+   "lat": 45.54052,
+   "lng": -73.6125,
+   "hood": "Petite-Patrie",
+   "all_day": false,
+   "tab": "music",
+   "id": "2d0979a5b0c64a50ac70",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "New City Gas",
+   "title": "Galantis",
+   "start": "2027-01-30T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/galantis-218790/",
+   "end": "2027-02-01T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/9b04289357c5d1e9.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "a50f235770130a3b1ad6",
+   "added": "2026-12-31"
   },
   {
    "source": "Bar Datcha",
@@ -4847,6 +4810,29 @@
    "id": "8de8f07aec92900ca194",
    "about": "Sapporo stage: Boris Brejcha 11 pm · DREYA V 9:30 pm · Kolophane 7:30 pm\n\nVidéotron stage (KNTC): tINI 9 pm · Dimitry b2b Lara Bee 7:30 pm",
    "added": "2026-11-26"
+  },
+  {
+   "source": "New City Gas",
+   "title": "Robin Schulz, Marten Hørger",
+   "start": "2027-02-05T22:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/robin-schulz-marten-horger-217447/",
+   "end": "2027-02-06T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/b917fc59ee35b1f8.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "343b397f1005433324ad",
+   "added": "2026-12-31"
   },
   {
    "source": "Théâtre Fairmount",
@@ -5583,6 +5569,29 @@
    "added": "2026-11-26"
   },
   {
+   "source": "New City Gas",
+   "title": "TWINSICK",
+   "start": "2027-02-13T21:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/twinsick-206983/",
+   "end": "2027-02-14T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/1a28d38b1aa0b48d.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "0ee844fcd79896e2fbbc",
+   "added": "2026-12-31"
+  },
+  {
    "source": "SAT",
    "title": "Dômesicle x Ferias — Alina b2b Guthrie",
    "start": "2027-02-13T22:00:00-05:00",
@@ -6230,6 +6239,29 @@
    "added": ""
   },
   {
+   "source": "New City Gas",
+   "title": "BRESH - MONTREAL",
+   "start": "2027-02-26T21:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/bresh-218105/",
+   "end": "2027-02-27T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/689503899cdd5a7a.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "e8c79806432e2014262e",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bar Le Ritz PDB",
    "title": "POP PRINCESS: AN ADÉLA-INSPIRED DANCE NIGHT",
    "start": "2027-02-26T23:00:00.179000-05:00",
@@ -6317,6 +6349,29 @@
    "tab": "music",
    "id": "ac3c3a390ffbaea7b7ee",
    "added": ""
+  },
+  {
+   "source": "New City Gas",
+   "title": "ELY OAKS",
+   "start": "2027-02-27T21:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/ely-oaks-207891/",
+   "end": "2027-02-28T03:00:00-05:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/2eb5aeed7f07683f.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "0752b9aeff994a739dca",
+   "added": "2026-12-31"
   },
   {
    "source": "Newspeak",
@@ -6428,6 +6483,54 @@
    "added": "2026-12-28"
   },
   {
+   "source": "Turbo Haüs",
+   "title": "THE BACKSTAGE",
+   "start": "2027-03-01",
+   "url": "https://turbohaus.ca/calendrier/2027/3/1/the-backstage",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a7c5c48986e57c1c.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "music",
+   "id": "cce3bdb26ff30f6ec610",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-03-02T19:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/2/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "23de46a2d15808b3ba14",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Etienne Dufresne | zigzag",
    "start": "2027-03-03T20:00:00-05:00",
@@ -6447,6 +6550,30 @@
    "tab": "music",
    "id": "cd1863f53402a224cfb5",
    "added": "2026-12-10"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-03-03T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/3/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "0b5dc730d05e9fa0a07b",
+   "added": "2026-12-31"
   },
   {
    "source": "Casa del Popolo",
@@ -6605,6 +6732,30 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-03-09T19:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/9/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "18a7150ca5ed69b2f62e",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "MODO-LIVE presents... JOHNNIE GUILBERT",
    "start": "2027-03-10T19:00:00-05:00",
@@ -6645,6 +6796,30 @@
    "tab": "music",
    "id": "339b16d4386e2696d36b",
    "added": "2026-12-15"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-03-10T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/10/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "273ad298a302d5fefff5",
+   "added": "2026-12-31"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -6825,6 +7000,53 @@
    "added": "2026-12-09"
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Reckless Upstarts + The Stress + Ain't Right + Over The Hill",
+   "start": "2027-03-13T20:00:00-05:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/13/reckless-upstarts--the-stress--aint-right--over-the-hill",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/9f1685a761647867.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "64e73128a7baa25e25e9",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "New City Gas",
+   "title": "D.O.D",
+   "start": "2027-03-13T21:00:00-05:00",
+   "url": "https://newcitygas.com/en/event/d-o-d-211258/",
+   "end": "2027-03-14T03:00:00-04:00",
+   "location": "New City Gas, 950 rue Ottawa",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Electronic"
+   ],
+   "image": "img/7857851c4d042210.webp",
+   "lat": 45.49513,
+   "lng": -73.55752,
+   "hood": "Griffintown",
+   "all_day": false,
+   "tab": "music",
+   "id": "e0e7da908224ac2e6f09",
+   "added": "2026-12-31"
+  },
+  {
    "source": "SAT",
    "title": "Dômesicle x GABA collective — PELO b2b LEX FERENDA • LOLA SCOTT b3b DAMACADAM b3b BRI • NAË b2b SELECT",
    "start": "2027-03-13T22:00:00-05:00",
@@ -6893,6 +7115,30 @@
    "id": "acd33ecd94e95fade494",
    "about": "Présenté par Blue Skies Turn Black Avec: Invité(e)s Portes: 7:30PM | Spectacle: 8:30PM | 18+",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-03-16T19:00:00-04:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/16/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "2426d9981caeb7785309",
+   "added": "2026-12-31"
   },
   {
    "source": "Casa del Popolo",
@@ -6998,6 +7244,30 @@
    "tab": "music",
    "id": "2f9d89df0c5a455e54fe",
    "added": "2026-12-02"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-03-17T20:00:00-04:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/17/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "3e8e63f7a460ffe61f67",
+   "added": "2026-12-31"
   },
   {
    "source": "Théâtre Fairmount",
@@ -7310,6 +7580,30 @@
    "added": ""
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-03-23T19:00:00-04:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/23/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "75dffdd5f5ea821c3dad",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Anthony Prégent",
    "start": "2027-03-24T20:00:00-04:00",
@@ -7371,6 +7665,30 @@
    "tab": "music",
    "id": "5d1848cddd5d7506ca00",
    "added": "2026-12-18"
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-03-24T20:00:00-04:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/24/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "6502f443f52ced6c445d",
+   "added": "2026-12-31"
   },
   {
    "source": "Bar Le Ritz PDB",
@@ -7508,6 +7826,30 @@
    "added": "2026-12-04"
   },
   {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Haüs\"",
+   "start": "2027-03-30T19:00:00-04:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/30/soire-open-has",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/a003e94d5e8c7788.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "d7d55a01d97fceb10b13",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Casa del Popolo",
    "title": "Joanne Robertson + Kool Music",
    "start": "2027-03-30T20:00:00-04:00",
@@ -7527,6 +7869,30 @@
    "tab": "music",
    "id": "cfb590f3f0dd8d6d8936",
    "added": ""
+  },
+  {
+   "source": "Turbo Haüs",
+   "title": "Soirée \"Open Jam avec Growve\"",
+   "start": "2027-03-31T20:00:00-04:00",
+   "url": "https://turbohaus.ca/calendrier/2027/3/31/soire-open-jam-avec-growve",
+   "end": null,
+   "location": "Turbo Haüs",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Punk & Hardcore",
+    "Rock & Indie"
+   ],
+   "image": "img/b67b01aac9dc312a.webp",
+   "lat": 45.51605,
+   "lng": -73.56592,
+   "hood": "Quartier Latin",
+   "all_day": false,
+   "tab": "music",
+   "id": "7fa162c5a4712cf183ed",
+   "added": "2026-12-31"
   },
   {
    "source": "Théâtre Fairmount",
@@ -8422,6 +8788,31 @@
    "added": "2026-12-18"
   },
   {
+   "source": "Le Red Room",
+   "title": "NYE 2027",
+   "start": "2027-12-31",
+   "url": "https://thepointofsale.com/tickets/nye2027",
+   "end": null,
+   "location": "Le Red Room",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Techno",
+    "Electronic"
+   ],
+   "image": "img/90fbbba7bc3a343b.webp",
+   "lat": 45.51632,
+   "lng": -73.56588,
+   "hood": "Quartier Latin",
+   "all_day": true,
+   "tab": "music",
+   "id": "7515cfdecb1e779197c4",
+   "about": "Discover a multitude of events in your area and please your loved ones. Buy tickets in just a few clicks.",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Petite Révolution",
    "title": "Reveillon du Nouvel An - New Year's Eve Party",
    "start": "2026-12-31T18:00:00-05:00",
@@ -8450,7 +8841,7 @@
    "title": "A New Years Crafting",
    "start": "2026-12-31T22:00:00-05:00",
    "url": "https://luma.com/glx7wajl",
-   "end": "2027-01-01T03:00:00-05:00",
+   "end": "2027-01-01T01:00:00-05:00",
    "location": "Soft Studio Days, 2000 av. Northcliffe #216",
    "kind": "",
    "free": false,
@@ -8831,6 +9222,7 @@
    "lat": 45.51458,
    "lng": -73.57376,
    "hood": "Plateau",
+   "group": "Performance",
    "all_day": false,
    "tab": "bars",
    "id": "24ac7d173d7c017dd26d",
@@ -9092,30 +9484,6 @@
    "tab": "bars",
    "id": "5719b7469ec9ad6e86a5",
    "added": "2026-12-04"
-  },
-  {
-   "source": "Brutopia",
-   "title": "Brutopia's New Year Eve Bash featuring West Over Clarke",
-   "start": "2026-12-31T22:00:00-05:00",
-   "url": "https://www.brutopia.net/entertainment",
-   "end": null,
-   "location": "Brutopia, 1219 rue Crescent",
-   "kind": "",
-   "free": true,
-   "price": "",
-   "price_lo": 0.0,
-   "genres": [
-    "Holiday Season"
-   ],
-   "image": "",
-   "lat": 45.4969,
-   "lng": -73.57686,
-   "hood": "Downtown",
-   "group": "Performance",
-   "all_day": false,
-   "tab": "bars",
-   "id": "d2654f24e7bcd096b7e5",
-   "added": "2026-11-27"
   },
   {
    "source": "Karaoke Nights",
@@ -10976,7 +11344,6 @@
    "all_day": false,
    "tab": "bars",
    "id": "2929b061f4a61ab5202f",
-   "about": "Join us at Memento on the Lachine Canal for a night of stand-up comedy, craft beer, waterfront views and some of Montreal's funniest comics.",
    "added": "2026-12-11"
   },
   {
@@ -18048,6 +18415,31 @@
    "added": "2026-12-24"
   },
   {
+   "source": "Bistro à Jojo",
+   "title": "Fredy Freedom",
+   "start": "2027-01-21T17:00:00-05:00",
+   "url": "",
+   "end": "2027-01-21T21:00:00-05:00",
+   "location": "Bistro à Jojo, 1627 rue St-Denis",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "",
+   "lat": 45.51589,
+   "lng": -73.56645,
+   "hood": "Quartier Latin",
+   "group": "Performance",
+   "all_day": false,
+   "tab": "bars",
+   "id": "77a05273f9632bd0b511",
+   "about": "Early acoustic set (blues, rock, folk, chanson). Free, tips welcome.",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Music Open Mics",
    "title": "Music Open Mic at Mariposa Cafe",
    "start": "2027-01-21T18:00:00-05:00",
@@ -21113,7 +21505,6 @@
    "all_day": false,
    "tab": "bars",
    "id": "daa5123765042c3ef6fd",
-   "about": "Join us at Memento on the Lachine Canal for a night of stand-up comedy, craft beer, waterfront views and some of Montreal's funniest comics.",
    "added": "2026-12-11"
   },
   {
@@ -21428,6 +21819,30 @@
    "added": "2026-12-29"
   },
   {
+   "source": "Laugh It Off",
+   "title": "MONDAY Pro Standup Comedy, March 1 | The Canal Comedy Show in Montreal",
+   "start": "2027-03-01T20:00:00-05:00",
+   "url": "https://www.eventbrite.ca/e/monday-pro-standup-comedy-march-1-the-canal-comedy-show-in-montreal-tickets-2005095993091",
+   "end": "2027-03-01T21:30:00-05:00",
+   "location": "Memento! - Brasserie Artisanale",
+   "kind": "",
+   "free": false,
+   "price": "$14–20",
+   "price_lo": 13.77,
+   "genres": [
+    "Comedy"
+   ],
+   "image": "img/f42285804e5213b7.webp",
+   "lat": 45.48171,
+   "lng": -73.57013,
+   "hood": "Pointe-Saint-Charles",
+   "group": "Comedy",
+   "all_day": false,
+   "tab": "bars",
+   "id": "a58482ab091359a5c171",
+   "added": "2026-12-31"
+  },
+  {
    "source": "La Part des Anges",
    "title": "$1 oysters",
    "start": "2026-12-31T17:00:00-05:00",
@@ -21665,30 +22080,6 @@
    "tab": "oysters",
    "id": "c3481d8022f9793672b8",
    "about": "All evening, Sundays and Mondays.\n\nConfirmed by Restomontreal, Jan 2026; checked Nov 26, 2026. Deals change with the season, so call ahead.",
-   "added": "2026-12-15"
-  },
-  {
-   "source": "Bootlegger",
-   "title": "$1 oysters",
-   "start": "2027-01-03T17:00:00-05:00",
-   "url": "https://barbootlegger.com/one-dollar-oysters-montreal/",
-   "end": null,
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "Oyster deal",
-   "free": false,
-   "price": "$1 / oyster",
-   "price_lo": 1.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "oysters",
-   "id": "b6ce96d8d24d2e568ea5",
-   "about": "Sundays (jazz night), while supplies last; the bar says to come early and reserve. Depends on arrivals.\n\nConfirmed by the bar's own site (Sept 2026) and Restomontreal (Aug 2026); checked Nov 26, 2026. Deals change with the season, so call ahead.",
    "added": "2026-12-15"
   },
   {
@@ -22196,30 +22587,6 @@
    "added": "2026-12-21"
   },
   {
-   "source": "Bootlegger",
-   "title": "$1 oysters",
-   "start": "2027-01-10T17:00:00-05:00",
-   "url": "https://barbootlegger.com/one-dollar-oysters-montreal/",
-   "end": null,
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "Oyster deal",
-   "free": false,
-   "price": "$1 / oyster",
-   "price_lo": 1.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "oysters",
-   "id": "d2598146816d25988daa",
-   "about": "Sundays (jazz night), while supplies last; the bar says to come early and reserve. Depends on arrivals.\n\nConfirmed by the bar's own site (Sept 2026) and Restomontreal (Aug 2026); checked Nov 26, 2026. Deals change with the season, so call ahead.",
-   "added": "2026-12-21"
-  },
-  {
    "source": "La Part des Anges",
    "title": "$1 oysters",
    "start": "2027-01-10T17:00:00-05:00",
@@ -22721,30 +23088,6 @@
    "tab": "oysters",
    "id": "5adf170160789e24ca8a",
    "about": "All evening, Sundays and Mondays.\n\nConfirmed by Restomontreal, Jan 2026; checked Nov 26, 2026. Deals change with the season, so call ahead.",
-   "added": "2026-12-28"
-  },
-  {
-   "source": "Bootlegger",
-   "title": "$1 oysters",
-   "start": "2027-01-17T17:00:00-05:00",
-   "url": "https://barbootlegger.com/one-dollar-oysters-montreal/",
-   "end": null,
-   "location": "Bootlegger, 3481 boul. Saint-Laurent",
-   "kind": "Oyster deal",
-   "free": false,
-   "price": "$1 / oyster",
-   "price_lo": 1.0,
-   "genres": [
-    "Food & Drink"
-   ],
-   "image": "",
-   "lat": 45.51458,
-   "lng": -73.57376,
-   "hood": "Plateau",
-   "all_day": false,
-   "tab": "oysters",
-   "id": "d62ba50adf2e08d5ec77",
-   "about": "Sundays (jazz night), while supplies last; the bar says to come early and reserve. Depends on arrivals.\n\nConfirmed by the bar's own site (Sept 2026) and Restomontreal (Aug 2026); checked Nov 26, 2026. Deals change with the season, so call ahead.",
    "added": "2026-12-28"
   },
   {
@@ -24218,6 +24561,31 @@
    "added": ""
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "New Year's Eve with Dawn Tyler Watson",
+   "start": "2026-12-31T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/new-years-eve-2021-with-dawn-tyler-watson/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Holiday Season"
+   ],
+   "image": "img/894c424ff99d4d21.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "ef1afb5c7f75b80552ed",
+   "about": "Celebrate New Year’s Eve at the Upstairs with vocalist Dawn Tyler Watson and her band! New Year’s Eve Menu Starter: Country Salad Or Shrimp Bisque Main course, choice of: –...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Party du Jour de l’an ** Les Marshalls**",
    "start": "2026-12-31T22:30:00-05:00",
@@ -24239,6 +24607,30 @@
    "tab": "jazz",
    "id": "cc8b1969dd8835a74dce",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "GUILLAUME MARTINEAU plays the beatles",
+   "start": "2027-01-01T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/guillaume-martineau-quartet-tribute-to-nirvana/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3788cfed5d2b38a9.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "36c1843b85d721aeccc5",
+   "about": "Guillaume Martineau has pursued many years of professional studies in classical piano. Guillaume as a classical pianist received many honors including winning first prize at the Canadian Music Competion in...",
+   "added": "2026-12-31"
   },
   {
    "source": "Bistro à Jojo",
@@ -24287,6 +24679,30 @@
    "id": "d3cb770e5c6961a0439b",
    "about": "Clerel Djamen - voix\n\nDavid Vandervort - claviers\n\nCharles William Mpondo - guitare\n\nHendry Massamba - percussions\n\nFred Doston - basse\n\nRonny Desinor - batterie\n\n1er spectacle 19h\n\n2ieme spectacle 21h30",
    "added": "2026-12-16"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "DONALD DOGBO Quintet - Ségui Sô",
+   "start": "2027-01-02T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/donald-dogbo-quintet/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/48bb068811eeac86.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "220ee4950f253b4f26f0",
+   "about": "Ségui Sô — which means “Return to the Roots” in the Bété language — is a musical project deeply rooted in tradition while embracing modernity. Through this album, Donald Dogbo...",
+   "added": "2026-12-31"
   },
   {
    "source": "Bistro à Jojo",
@@ -24432,6 +24848,29 @@
    "added": "2026-12-29"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with Taurey Butler",
+   "start": "2027-01-06T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-pierre-francois/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/352e884976396a2f.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "9fc584462b803abce263",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Rocky & Friends",
    "start": "2027-01-06T22:00:00-05:00",
@@ -24477,6 +24916,29 @@
    "id": "9cbe550fce45c6e3f318",
    "about": "Yannick Rieu - saxophone\n\nJonathan Cayer - piano\n\nMorgan Moore - contrebasse\n\nAl Bourgeois - batterie\n\nSpectacles à 19h et 21h30\n\n1er spectacle 19h\n\n2ieme spectacle 21h30",
    "added": "2026-12-17"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Otis - Ali Blues Group",
+   "start": "2027-01-07T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/otis-ali/var/ri-3.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/97140bbc9a3a23e1.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "4c0a891e5b7503d6daac",
+   "added": "2026-12-31"
   },
   {
    "source": "Bistro à Jojo",
@@ -24526,6 +24988,30 @@
    "added": "2026-12-17"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "David Marino",
+   "start": "2027-01-08T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/valentines-day-with-david-marino/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/77924741e6fd30c7.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "d5c1ff26c741c053e6f9",
+   "about": "David Marino is a rising international star singer from Canada who specializes in traditional pop styles of singing, from the Great American Songbook to Broadway classics. David has been achieving...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Jeanne Hery Big Band",
    "start": "2027-01-08T22:30:00-05:00",
@@ -24573,6 +25059,31 @@
    "added": "2026-12-17"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Diavinci's Code - afro-cuban quintet",
+   "start": "2027-01-09T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/diavincis-code-afro-cuban-sextet/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Afro & Latin",
+    "Jazz & Blues"
+   ],
+   "image": "img/5bfed1bc54405d92.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "67b9fcaba651c62b9e09",
+   "about": "Diavi is an experienced trumpetist, composer, arranger and band leader coming from Cuba who has the intention of bringing his Afro-Cuban Contemporary Jazz to Montreal’s scene, having a warm mix...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Shane Murphy",
    "start": "2027-01-09T22:30:00-05:00",
@@ -24618,6 +25129,29 @@
    "id": "cb18e8c8c8b3cdcc7a63",
    "about": "Coral Egan - voix\n\nDan Thouin - piano\n\nGuy Boivert - contrebasse\n\nSpectacles à 19h et 21h",
    "added": "2026-12-15"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "KEVIN DEAN PRESENTS THE NEXT GENERATION",
+   "start": "2027-01-10T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/kevin-dean-presents-the-next-generation-4/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/5482201a0f448af5.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "1d32541f686dd1b28be5",
+   "added": "2026-12-31"
   },
   {
    "source": "Bistro à Jojo",
@@ -24716,6 +25250,29 @@
    "added": "2026-12-29"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with Afgan Rasul",
+   "start": "2027-01-13T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-al-mclean/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/24be8995febb433d.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "9f3e56f66a6f36db99c1",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Rocky & Friends",
    "start": "2027-01-13T22:00:00-05:00",
@@ -24761,6 +25318,30 @@
    "id": "186e96d1dc84fbee2c85",
    "about": "Les saxophonistes :\n\nJean Pierre Zanella\n\nSamuel Blais\n\nAndré Leroux\n\nFrank Lazano\n\nAlexandre Coté\n\naccompgnés de :\n\nMarianne Trudel - piano\n\nRemi-Jean Leblanc - contrebasse\n\nKevin Warren - batterie\n\n1er spectacle 19h\n\n2ieme spectacle 21h30",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Andy Rubal Cuban jazz - Tribute to Buena Vista Social Club",
+   "start": "2027-01-14T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/andy-rubal-cuban-jazz-tribute-to-buena-vista-social-club-3/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Electronic"
+   ],
+   "image": "img/f48cac56636f2f19.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "b020c3decdd18fd5c42c",
+   "added": "2026-12-31"
   },
   {
    "source": "Bistro à Jojo",
@@ -24810,6 +25391,30 @@
    "added": "2026-12-17"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Mike Bruzzese Quartet",
+   "start": "2027-01-15T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mike-bruzzese-quartet/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/fe8740b8db243ea0.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "2dd45888f0a44cbbba46",
+   "about": "An active figure in Montreal’s vibrant music scene, Mike performs regularly both as a bandleader and a sideman. He has also appeared at prominent jazz venues across Canada. His performance...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Unkle Groove",
    "start": "2027-01-15T22:30:00-05:00",
@@ -24855,6 +25460,30 @@
    "id": "75f27ccea88b4b32ce97",
    "about": "Kirk MacDonald - saxophone\n\nPat Bianchi - orgue\n\nBernd Reiter - batterie\n\nSpectacles à 19h et 21h30\n\n1er spectacle 19h\n\n2ieme spectacle 21h30",
    "added": "2026-12-17"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Jules's Classical Quintet",
+   "start": "2027-01-16T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/juless-quartet/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/007f9cfa28510613.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "6bb7bd4cad42eb9be1bc",
+   "about": "Julian Shively is a virtuosic pianist and cellist whose artistry spans a wide range of genres and influences. A graduate of McGill University with degrees in both jazz piano and...",
+   "added": "2026-12-31"
   },
   {
    "source": "Bistro à Jojo",
@@ -24904,6 +25533,30 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "The Jazz Mofos",
+   "start": "2027-01-17T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/the-jazz-mofos/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/f0bf642785de2ef9.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "ca999efebcc0a8d02df6",
+   "about": "The Jazz Mofos (Franco Proietti: sax, Cordell Henebury: guitar, Shaun Ryan: bass & Brandon Goodwin: drums) are an outfit that’s been playing in and around Montreal since 2016. They approach...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Fredy Freedom Band",
    "start": "2027-01-17T22:30:00-05:00",
@@ -24925,6 +25578,29 @@
    "tab": "jazz",
    "id": "59e5f829c028dbd89f9a",
    "added": "2026-12-28"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-01-19T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "c9540718748bdf2f7024",
+   "added": "2026-12-31"
   },
   {
    "source": "Dièse Onze",
@@ -24951,6 +25627,29 @@
    "added": "2026-12-29"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with Steve Amirault",
+   "start": "2027-01-20T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-4/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/24be8995febb433d.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "44ba3e9be8a2cadc3a0b",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Bistro à Jojo",
    "title": "Rocky & Friends",
    "start": "2027-01-20T22:00:00-05:00",
@@ -24971,6 +25670,78 @@
    "all_day": false,
    "tab": "jazz",
    "id": "64b7b2df7a5971512db4",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Ritmo Picante",
+   "start": "2027-01-21T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/ritmo-picante/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3a09862e431c5ab3.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "58f6ccf21caf5e40ffb6",
+   "about": "Ritmo Picante is a Montréal-based Latin jazz quartet that brings together the rich rhythms of Latin America and the freedom of jazz improvisation. Inspired by artists like Michel Camilo, Eddie...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Jean-Pierre Zanella Quartet - 30 years without Jobim",
+   "start": "2027-01-22T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/jean-pierre-zanella-quartet-30-years-without-jobim/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/ed42ca9dafebffaf.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "c27d43a7c1f92a2b201a",
+   "about": "To commemorate the 30th anniversary of the death of one of the great masters of Brazilian music Antonio Carlos Jobim, Jean-Pierre Zanella and his quartet will reread his repertoire. Musicians:...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Emma Smith",
+   "start": "2027-01-23T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/emma-smith/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/f5724a99bf0725c3.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "43272458b0f8615f809a",
+   "about": "Award-winning British jazz vocalist Emma Smith is established as one of the most compelling voices on the international stage. A regular at iconic venues including Ronnie Scott’s, Birdland, Blue Note...",
    "added": "2026-12-31"
   },
   {
@@ -24998,6 +25769,53 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Greg Amirault & Greg Clayton Quartet",
+   "start": "2027-01-24T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/greg-amirault-greg-clayton-quartet/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/5af5e47aa8b02ae9.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "0161e5ac76bb689bce11",
+   "about": "Two of Montreal finest jazz guitarists Greg Clayton (Canadian National Jazz Awards nominee) and Greg Amirault (ECMA Jazz Award nominee) team up to bring you an evening of jazz standards...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-01-26T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-1.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "a1b93b837eebd73e692a",
+   "added": "2026-12-31"
+  },
+  {
    "source": "Dièse Onze",
    "title": "Alex Bellegarde Trio invite Paymon Vegh + Jam Session",
    "start": "2027-01-26T21:30:00-05:00",
@@ -25022,6 +25840,100 @@
    "added": "2026-12-29"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-01-27T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "2c6508b1a22ed01e507e",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with Marianne Trudel",
+   "start": "2027-01-27T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-3/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/8c4a69b462be8009.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "f3dadf1d3541ae59c7d3",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "TAUREY BUTLER TRIO",
+   "start": "2027-01-28T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/taurey-butler-trio-4/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/23ed15e3857c3cfe.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "fa1d8abe7c79e82e2ab4",
+   "about": "Taurey Butler is a phenomenal jazz pianist of the highest calibre. Hailing from East Orange, New Jersey, he has played in numerous cities across the world from Hong Kong to...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Tangent: – Adam Nussbaum / Adrean Farrugia / Adrian Vedady",
+   "start": "2027-01-29T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/tangentadam-nussbaum-adrean-farrugia-adrian-vedady/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d3edad072376f36f.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "438dff2ddea31b8a6cf2",
+   "about": "Tangent comes from the Latin tangere which means “to touch”. Figuratively the term “go off on a tangent” implies a sudden change of course, which is often the truest spirit...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "Jazz Combos",
    "start": "2027-01-29T19:00:00-05:00",
@@ -25043,6 +25955,30 @@
    "tab": "jazz",
    "id": "0906ef3a7cbb9d526a1c",
    "added": "2026-12-17"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Tevet Sela Quartet",
+   "start": "2027-01-30T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/tevet-sela-quartet-album-launch/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/8ef2cc726fdf4e6e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "99637bd4d250c01086dc",
+   "about": "Alto saxophonist Tevet Sela brings a wealth and breadth of influences to his playing that few musicians possess. The adept and dexterous post bopper’s music is often drenched in blues,...",
+   "added": "2026-12-31"
   },
   {
    "source": "Dièse Onze",
@@ -25069,6 +26005,147 @@
    "added": "2026-12-15"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Avalanche - Tribute to Leonard Cohen",
+   "start": "2027-01-31T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/avalanche-tribute-to-leonard-cohen/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/9e85aabbdc44803b.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "810c062794f3f18158f9",
+   "about": "This tribute named *AVALANCHE *was put together 4 years ago by Leonard cohen aficionado Jerry Torres. Over 75 shows later it has gained recognition amongst Leonard Cohen die hard fans...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-02-02T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-2.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "b0c94f5fd20bedab7efc",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-02-03T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-1.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "f7c978abe495ef7fc996",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with joe Sullivan",
+   "start": "2027-02-03T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-paul-shrofel/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/54eef43431d436f8.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "676767dad61e46a1d2cf",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Peter Bernstein / Larry Goldings / Bill Stewart trio",
+   "start": "2027-02-04T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/peter-bernstein-larry-goldings-bill-stewart-trio/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3ef11a5ae996086a.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "8a858899a65476d8892a",
+   "about": "The trio of guitarist Peter Bernstein, organist Larry Goldings and drummer Bill Stewart is the longest-lived and most virtuosic organ trio in existence. Celebrating three decades as a band, they...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Dawn Tyler Watson Quartet",
+   "start": "2027-02-05T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/dawn-tyler-watson-quartet/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/cf6710fcf2179dc4.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "3b77420f6fdfdb57ecfa",
+   "about": "Juno Award-winning Singer-Songwriter Dawn Tyler Watson has earned her place among the International Blues elite. She adopted Montreal as her home after earning her BFA in Jazz Studies and Theatre...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "Jazz Combos",
    "start": "2027-02-05T19:00:00-05:00",
@@ -25090,6 +26167,30 @@
    "tab": "jazz",
    "id": "3057577fa6b469dc54a8",
    "added": "2026-12-17"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Antonio Fusco Trio feat. Mike Bruzzese – REIMAGINING BILL EVANS",
+   "start": "2027-02-06T09:19:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/antonio-fusco-trio-feat-mike-bruzzesereimagining-bill-evans/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/71bf880451bf51bd.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "2b079bb5692818afd00d",
+   "about": "Antonio Fusco is much more than a drummer: he is a constantly evolving creative force, a passionate educator, and a composer capable of transforming every stage into a space for...",
+   "added": "2026-12-31"
   },
   {
    "source": "Dièse Onze",
@@ -25116,6 +26217,146 @@
    "added": "2026-12-22"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Dizzy & Fay",
+   "start": "2027-02-07T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/dizzy-fay/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/9ac9bea56a0cd1c0.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "a46d2ce5a02059f5ea41",
+   "about": "Dizzy & Fay is the newest project from songwriters Mark Lalama and Amanda Walther. Based in Southern Ontario the piano/vocal duo has released two full-length recordings of original music and...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-02-09T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-3.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "be28a71aa9873f2466a1",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-02-10T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-2.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "1ea8e10121e0d760a73c",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with Al McLean",
+   "start": "2027-02-10T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-jean-michel-pilc/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/8c4a69b462be8009.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "d0edfb3b586d53861179",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Otis - Ali Blues Group",
+   "start": "2027-02-11T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/otis-ali/var/ri-4.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/97140bbc9a3a23e1.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "917e80d2d30d1159d95b",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Ranee Lee / Nathan Hiltz Duo",
+   "start": "2027-02-12T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/justin-time-40th-anniversary-ranee-lee/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/890d483f4d895a29.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "08b74079229fda86d104",
+   "about": "Ranee Lee is now celebrating thirty-five years in Montreal where she enjoys a successful, multi faceted career as one of Canada’s most popular jazz vocalists, an award-winning actress, a songwriter,...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "Jazz Combos",
    "start": "2027-02-12T19:00:00-05:00",
@@ -25137,6 +26378,54 @@
    "tab": "jazz",
    "id": "4cc8edc9d536e2be0a09",
    "added": "2026-12-17"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Tia Brazda",
+   "start": "2027-02-13T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/tia-brazda/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/8c19f447c7fdf631.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "8b99e9ae67df6002e5c1",
+   "about": "One of Canada’s most recognizable voices in jazz, Tia Brazda’s jazz-pop gems and speakeasy style have made a sparkling impression from Montreux to Montreal, paying homage to the golden era...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Valentine's with Isabella Hallia",
+   "start": "2027-02-14T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/isabella-hallia/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/3347843087366640.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "820a11e52dc06b6b1f55",
+   "about": "Isabella Hallia is a 25-year-old Montreal-based musician. She has been singing since the age of 5 and has never stopped pursuing her passion. She has been developing her musicianship in...",
+   "added": "2026-12-31"
   },
   {
    "source": "McGill Schulich",
@@ -25162,6 +26451,75 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-02-16T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-4.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "60dfbe3a1dc8f1bcdd5e",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-02-17T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-3.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "c83b1547617a0e47ca3d",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with Remi Boduc",
+   "start": "2027-02-17T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-7/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/24be8995febb433d.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "b094adbe4a5a7949a7e9",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "McGill Chamber Jazz Ensembles II and III",
    "start": "2027-02-17T19:30:00-05:00",
@@ -25183,6 +26541,30 @@
    "tab": "jazz",
    "id": "624429c96fdc4f00139e",
    "added": "2026-11-26"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Andy Rubal Cuban jazz - Tribute to Buena Vista Social Club",
+   "start": "2027-02-18T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/andy-rubal-cuban-jazz-quartet-tribute-to-buena-vista-social-club-2/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Electronic"
+   ],
+   "image": "img/f48cac56636f2f19.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "7fab56ff893d9afbb8c9",
+   "added": "2026-12-31"
   },
   {
    "source": "McGill Schulich",
@@ -25208,6 +26590,122 @@
    "added": "2026-12-18"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Six Strings Stories - Invitation Series – Carlos Jiménez & Steve Cardenas",
+   "start": "2027-02-20T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/six-strings-stories-invitation-seriescarlos-jimenez-steve-cardenas/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/15d06e636127bf97.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "94d7abdb7c4b9b67e610",
+   "about": "Guitarist Steve Cardenas began his musical career in Kansas City and has been an integral part of the New York City jazz community since 1995. Steve has performed and recorded...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "KEVIN DEAN PRESENTS THE NEXT GENERATION",
+   "start": "2027-02-21T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/kevin-dean-presents-the-next-generation-2/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/5482201a0f448af5.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "688a633ede251490f5d6",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-02-23T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-5.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "baf496e0c565d8b6bb5e",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-02-24T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-4.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "f503600299c955875dda",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with mathieu Soucy",
+   "start": "2027-02-24T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-6/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/8c4a69b462be8009.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "95f208bc5c44417f0cc6",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "McGill Jazz Orchestra II | Coltrane and Miles at 100: A Black History Month Celebration",
    "start": "2027-02-24T19:30:00-05:00",
@@ -25231,6 +26729,30 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "TAUREY BUTLER TRIO",
+   "start": "2027-02-25T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/taurey-butler-trio-11/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/23ed15e3857c3cfe.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "a5bc542e33e89f8afe46",
+   "about": "Taurey Butler is a phenomenal jazz pianist of the highest calibre. Hailing from East Orange, New Jersey, he has played in numerous cities across the world from Hong Kong to...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "Jazz Combos",
    "start": "2027-02-26T19:00:00-05:00",
@@ -25252,6 +26774,265 @@
    "tab": "jazz",
    "id": "7369d1b72cdb8bca5e6b",
    "added": "2026-12-21"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Stan Getz centenary concert – Jeremy Sandfelder Quintet",
+   "start": "2027-02-27T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/jeremy-sandfelder-plays-stan-getz-chick-corea-captain-marvel/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/59c287f3f752dfee.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "e26e4ce0d723e8d5053c",
+   "about": "Jeremy Sandfelder is a saxophonist, clarinetist, composer and educator based in Montreal. Inspired by the music of Stan Getz and Lester Young, Sandfelder is making a name for himself as...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Trüko Trio - flamenco jazz",
+   "start": "2027-02-28T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/truko-trio-flamenco-jazz/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Flamenco",
+    "Jazz & Blues"
+   ],
+   "image": "img/03023635b569fe0a.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "c015edc3012f2dec4f76",
+   "about": "Trüko is a musical journey proposed by Michaël Cotnoir, guitarist with multiple styles including gypsy jazz, Mathieu Langlois from the world of jazz/flamenco and Hanser Santos Gomez who contributes enormously...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-03-02T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-6.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "f33ba655dcd1b31f75b6",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-03-03T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-5.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "b77dbd93a555138b5de8",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with special guest",
+   "start": "2027-03-03T19:30:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-10/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/352e884976396a2f.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "80a6e50e1b02ca4ed327",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Otis - Ali Blues Group",
+   "start": "2027-03-04T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/otis-ali/var/ri-5.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/97140bbc9a3a23e1.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "8afe967e0801f93c8178",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Simon Denizart Quartet",
+   "start": "2027-03-06T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/simon-denizart-quartetalbum-launch-piece-of-mind/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/7c81df68cb88feb0.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "4fe89f05cba367c3388f",
+   "about": "With Piece of Mind, pianist and composer Simon Denizart presents a powerful, introspective performance drawing on jazz, classical and electronic influences. Both lyrical and percussive, his piano playing thrives on...",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "McGill Jazz Combos",
+   "start": "2027-03-09T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/mcgill-jazz-combos-3/var/ri-7.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/df9311caa5e01c07.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "40b3d57d0d9bd44f4e50",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-03-10T17:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-6.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "72728b3c25362657b1ff",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Andy Rubal Cuban jazz - Tribute to Buena Vista Social Club",
+   "start": "2027-03-11T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/andy-rubal-cuban-jazz-tribute-to-buena-vista-social-club-4/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues",
+    "Electronic"
+   ],
+   "image": "img/f48cac56636f2f19.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "b5fe1930bdb1008241e2",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Jim Doxas quartet feat. Robi Botos – Celebrating John Coltrane",
+   "start": "2027-03-12T19:00:00-05:00",
+   "url": "https://www.upstairsjazz.com/events/serie-invitation-jim-doxas-quartet-robi-botos/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/9d3145400235bf9e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "dd867470bda1f9ee0d2a",
+   "about": "ROBI BOTOS has been hailed as one of the most diverse multi-instrumentalists of this generation. From the hard-bop style of Bill Evans and Herbie Hancock, to the swing of Oscar...",
+   "added": "2026-12-31"
   },
   {
    "source": "McGill Schulich",
@@ -25300,6 +27081,29 @@
    "added": "2026-12-21"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "KEVIN DEAN PRESENTS THE NEXT GENERATION",
+   "start": "2027-03-14T19:00:00-04:00",
+   "url": "https://www.upstairsjazz.com/events/kevin-dean-presents-the-next-generation/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/5482201a0f448af5.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "f20f62737c278cf58cb5",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "McGill Jazz Orchestra I | Marianne Trudel: La Trajectoire de la Lumière - New work for Jazz Orchestra",
    "start": "2027-03-15T19:30:00-04:00",
@@ -25323,6 +27127,53 @@
    "added": "2026-11-26"
   },
   {
+   "source": "Upstairs Jazz",
+   "title": "Concordia Student Jazz Jam",
+   "start": "2027-03-17T17:00:00-04:00",
+   "url": "https://www.upstairsjazz.com/events/concordia-student-jazz-jam/var/ri-7.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/d03ee1a3a0d46c7e.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "0e5a37945c143ea03eb6",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Ron Di Lauro Sextet: Kind of Blue",
+   "start": "2027-03-19T19:00:00-04:00",
+   "url": "https://www.upstairsjazz.com/events/festival-international-de-jazz-de-montreal-ron-di-lauro-sextet-kind-of-blue/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/aa0ff7a10b6fde32.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "ecb71762d56790f9351b",
+   "about": "Working at the heart of the national jazz scene for over 30 years, Montreal trumpeter Ron Di Lauro has made his name for both his versatility and technical mastery. Musicians...",
+   "added": "2026-12-31"
+  },
+  {
    "source": "McGill Schulich",
    "title": "Jazz Combos",
    "start": "2027-03-19T19:00:00-04:00",
@@ -25344,6 +27195,30 @@
    "tab": "jazz",
    "id": "1a8e02908d60ffec5f5d",
    "added": "2026-12-22"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Rachel Therrien & Kulusé Souriant Quartet",
+   "start": "2027-03-20T19:00:00-04:00",
+   "url": "https://www.upstairsjazz.com/events/rachel-therrien-sextet-latin-jazz-project/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/73ca1d91a3069fc4.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "458be40be14cb3a6b069",
+   "about": "Bringing together their creative artistic visions, trumpeter Rachel Therrien and drummer Kulusé Souriant embark on a new musical adventure at the crossroads of the Caribbean and New-York jazz scenes. Both...",
+   "added": "2026-12-31"
   },
   {
    "source": "Dièse Onze",
@@ -25506,6 +27381,53 @@
    "tab": "jazz",
    "id": "21887e0f2c9e1e2c6750",
    "added": "2026-12-23"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Upstairs Jam Session hosted by Jim Doxas with special guest",
+   "start": "2027-04-28T19:30:00-04:00",
+   "url": "https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-10/var/ri-1.l-L1",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/352e884976396a2f.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "50a17cfc1453ee303c6c",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Upstairs Jazz",
+   "title": "Caity Gyorgy & Mark Limacher duo",
+   "start": "2027-05-21T19:00:00-04:00",
+   "url": "https://www.upstairsjazz.com/events/caity-gyorgy-mark-limacher-duo/",
+   "end": null,
+   "location": "Upstairs Jazz Bar & Grill, 1254 rue Mackay",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [
+    "Jazz & Blues"
+   ],
+   "image": "img/c7cb8d8d30c5e3e6.webp",
+   "lat": 45.49533,
+   "lng": -73.57642,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "jazz",
+   "id": "19454187cae7b9c7f83f",
+   "about": "Caity Gyorgy (pronounced George) is a 2 time JUNO award winning Canadian vocalist known for singing bebop and swing music. She has performed at jazz clubs and festivals across Canada,...",
+   "added": "2026-12-31"
   },
   {
    "source": "Dièse Onze",
@@ -32739,50 +34661,6 @@
   },
   {
    "source": "Les Affûtés",
-   "title": "Make your own solid wood plant stand",
-   "start": "2026-12-31T09:30:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/circular/make-solid-wood-plant-stand/",
-   "end": "2026-12-31T13:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$89 + tax",
-   "price_lo": 89.0,
-   "genres": [],
-   "image": "img/6cdd3f4890286aa7.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "af5c06d79a2fde4f163e",
-   "about": "Circular Economy Horticulture Woodworking",
-   "added": "2026-12-17"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Propagating, training, and understanding the art of bonsai",
-   "start": "2026-12-31T14:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/horticulture/propagating-training-and-understanding-the-art-of-bonsai/",
-   "end": "2026-12-31T17:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$109 + tax",
-   "price_lo": 109.0,
-   "genres": [],
-   "image": "img/c64ebbe5c92def74.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "052b0dcb1b4a20c2724c",
-   "about": "Horticulture",
-   "added": "2026-12-17"
-  },
-  {
-   "source": "Les Affûtés",
    "title": "Discover the world of Japanese tea and sweets: Mochi and Matcha",
    "start": "2027-01-01T14:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/cooking/mochi-and-matcha/",
@@ -32852,30 +34730,6 @@
    "tab": "classes",
    "id": "4bb5d389ece92da8927c",
    "about": "Renovation",
-   "added": "2026-12-19"
-  },
-  {
-   "source": "Les Affûtés",
-   "title": "Learn to embroider better than your Grandma",
-   "start": "2027-01-02T10:00:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/broderie/learn-to-embroider-better-than-grandma/",
-   "end": "2027-01-02T13:00:00-05:00",
-   "location": "Les Affûtés Village, 1385 rue Ontario E",
-   "kind": "",
-   "free": false,
-   "price": "$89 + tax",
-   "price_lo": 89.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/1541c80045e6a783.webp",
-   "lat": 45.52342,
-   "lng": -73.56116,
-   "hood": "Centre-Sud",
-   "all_day": false,
-   "tab": "classes",
-   "id": "23a1f6f001b7c3295a91",
-   "about": "Broderie Crafts Needle & Fabric",
    "added": "2026-12-19"
   },
   {
@@ -33195,31 +35049,6 @@
    "added": "2026-12-21"
   },
   {
-   "source": "Les Affûtés",
-   "title": "Making a textured silver ring",
-   "start": "2027-01-04T13:30:00-05:00",
-   "url": "https://www.les-affutes.ca/en/workshops/crafts/initiation-a-la-joaillerie-make-a-customizable-textured-ring-in-sterling-silver/",
-   "end": "2027-01-04T17:00:00-05:00",
-   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
-   "kind": "",
-   "free": false,
-   "price": "$149 + tax",
-   "price_lo": 149.0,
-   "genres": [
-    "Metal",
-    "Art & Workshops"
-   ],
-   "image": "img/07f1e25a21eaa6eb.webp",
-   "lat": 45.52907,
-   "lng": -73.6119,
-   "hood": "Little Italy",
-   "all_day": false,
-   "tab": "classes",
-   "id": "8a21d276b4b8296cff7d",
-   "about": "Crafts Jewelry Metal",
-   "added": "2026-12-30"
-  },
-  {
    "source": "Ateliers & Saveurs",
    "title": "L’Authenticité Du Fait Maison: Agnolotti maison à la ricotta et aux épinards, beurre citronné",
    "start": "2027-01-04T18:00:00-05:00",
@@ -33457,30 +35286,6 @@
    "tab": "classes",
    "id": "1642afcf36e33e50e984",
    "about": "Woodworking",
-   "added": "2026-12-22"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Cuisine Du Monde: Pastilla à l'effiloché de poulet, amandes rôties et épinards",
-   "start": "2027-01-05T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/5905/marrakech-voyage-au-maroc-et-maghreb/63479",
-   "end": "2027-01-05T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Time Out Market",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$105",
-   "price_lo": 105.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/a4ab52cbfb2e82ae.webp",
-   "lat": 45.503,
-   "lng": -73.57128,
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "classes",
-   "id": "daf906b90918a9865186",
    "added": "2026-12-22"
   },
   {
@@ -35760,6 +37565,28 @@
   },
   {
    "source": "Les Affûtés",
+   "title": "Exploring watercolor painting to immortalize travel memories",
+   "start": "2027-01-10T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/graphic-art/watercolor-painting-travel-memories/",
+   "end": "2027-01-10T17:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/4254e678f60d7a6d.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "0d0a9a57408bc666817a",
+   "about": "Graphic Art",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
    "title": "Abstract painting – transforming chaos into a colorful work of art",
    "start": "2027-01-10T14:00:00-05:00",
    "url": "https://www.les-affutes.ca/en/workshops/graphic-art/abstract-painting-transforming-chaos-into-a-colorful-work-of-art/",
@@ -36033,30 +37860,6 @@
    "tab": "classes",
    "id": "e02cebfc3e0a42017532",
    "about": "Labs Seasonal - Halloween Sewing",
-   "added": "2026-12-28"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Cuisine Du Monde: Nouilles Rāmen",
-   "start": "2027-01-11T18:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/16887/izakaya-voyage-au-japon-pays-du-soleil-levant-un-cocktail-aux-saveurs-asiatiques-a-votre-arrivee/63402",
-   "end": "2027-01-11T21:00:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$110",
-   "price_lo": 110.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/e2f45b7cca39a4ca.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "54f058997a91addd6d65",
    "added": "2026-12-28"
   },
   {
@@ -37021,6 +38824,341 @@
    "id": "838a9ce9a93901474ec7",
    "about": "Cooking",
    "added": "2026-12-30"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Basketry – Making a backpack basket",
+   "start": "2027-01-14T09:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/basketry/basketry-level-2-making-a-backpack-basket/",
+   "end": "2027-01-14T13:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$129 + tax",
+   "price_lo": 129.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/b59c6f6ef0c5d319.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "3655bd5807c97721ea6b",
+   "about": "Basketry Crafts Fiber & Braiding",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Tiling like a pro",
+   "start": "2027-01-14T10:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/tiling-like-a-pros/",
+   "end": "2027-01-14T13:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [],
+   "image": "img/f670369b61d3fbca.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "c0289f8debf481d0eb46",
+   "about": "Renovation",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Plumbing training – Combo levels 1 and 2",
+   "start": "2027-01-14T10:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/plumbing-training-combo-level-1-and-2/",
+   "end": "2027-01-14T12:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$199 + tax",
+   "price_lo": 199.0,
+   "genres": [],
+   "image": "img/a1337a4f23fa8036.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "ecc5f380c94435abd657",
+   "about": "Renovation",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Ateliers & Saveurs",
+   "title": "Midi Express: Pommes de terre frites maison",
+   "start": "2027-01-14T12:00:00-05:00",
+   "url": "https://www.ateliersetsaveurs.com/cours/detail/14521/incroyable-pause-diner-30-min-de-cours-de-cuisine-30-min-de-degustation-1h-de-plaisir/63488",
+   "end": "2027-01-14T13:00:00-05:00",
+   "location": "Ateliers & Saveurs Vieux-Montréal",
+   "kind": "Cooking class",
+   "free": false,
+   "price": "$35",
+   "price_lo": 35.0,
+   "genres": [
+    "Art & Workshops",
+    "Food & Drink"
+   ],
+   "image": "img/62caa0d93f707369.webp",
+   "lat": 45.50335,
+   "lng": -73.55653,
+   "hood": "Old Montreal",
+   "all_day": false,
+   "tab": "classes",
+   "id": "b26f4337373cd44dae7c",
+   "about": "Régalez-vous avec notre cours de cuisine midi express le 14 janvier 12:00 à 13:00.",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Ateliers & Saveurs",
+   "title": "Midi Express: Escalope de veau à la Milanaise, salade Panzanella",
+   "start": "2027-01-14T12:00:00-05:00",
+   "url": "https://www.ateliersetsaveurs.com/cours/detail/20153/incroyable-pause-diner-30-min-de-cours-de-cuisine-30-min-de-degustation-1h-de-plaisir/63547",
+   "end": "2027-01-14T13:00:00-05:00",
+   "location": "Ateliers & Saveurs Time Out Market",
+   "kind": "Cooking class",
+   "free": false,
+   "price": "$35",
+   "price_lo": 35.0,
+   "genres": [
+    "Art & Workshops",
+    "Food & Drink"
+   ],
+   "image": "img/9174f7af61f782ab.webp",
+   "lat": 45.503,
+   "lng": -73.57128,
+   "hood": "Downtown",
+   "all_day": false,
+   "tab": "classes",
+   "id": "5d2a9361ee27fd1f9eab",
+   "about": "Régalez-vous avec notre cours de cuisine midi express le 14 janvier 12:00 à 13:00.",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Mastering the art of preservation: Making jams, jellies and syrups",
+   "start": "2027-01-14T13:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/mastering-art-preservation-making-jams-jellies-syrups/",
+   "end": "2027-01-14T16:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/8b58773e66ad1a2e.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "fc472a3345f387fb5cdb",
+   "about": "Cooking",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Discover knife sharpening",
+   "start": "2027-01-14T13:30:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/crafts/discover-knife-sharpening/",
+   "end": "2027-01-14T16:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [
+    "Disco",
+    "Metal",
+    "Electronic",
+    "Art & Workshops"
+   ],
+   "image": "img/6f61f50bbc3a0c0a.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "349bd85820b5a2ac5dcb",
+   "about": "Crafts Metal Reparation",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Learn how to restore wooden furniture",
+   "start": "2027-01-14T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/restore-wooden-furniture-finishing-products/",
+   "end": "2027-01-14T17:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$99 + tax",
+   "price_lo": 99.0,
+   "genres": [],
+   "image": "img/4848cb0058ef0774.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "184a93641e36d78086b4",
+   "about": "Renovation Reparation Woodworking",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Discover the flavors of Vietnam through Phở soup (Tonkinese)",
+   "start": "2027-01-14T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/discover-the-flavors-of-vietnam-through-pho-soup-tonkinese/",
+   "end": "2027-01-14T17:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Food & Drink"
+   ],
+   "image": "img/5549858285bc5f6a.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "cee193602c2040741899",
+   "about": "Cooking",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Building a miniature house",
+   "start": "2027-01-14T14:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/circular/building-a-miniature-house/",
+   "end": "2027-01-14T17:30:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$89 + tax",
+   "price_lo": 89.0,
+   "genres": [
+    "House",
+    "Electronic",
+    "Holiday Season"
+   ],
+   "image": "img/5c6b02fc098741af.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "5396061a4401b045cb4c",
+   "about": "Circular Economy Decorative art Seasonal - Christmas",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Introduction to interior design: Matching colors and materials",
+   "start": "2027-01-14T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/renovation/introduction-to-interior-design-the-layouts/",
+   "end": "2027-01-14T21:00:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$79 + tax",
+   "price_lo": 79.0,
+   "genres": [],
+   "image": "img/17a4641cc7a5225c.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "b36d4082449df272a83a",
+   "about": "Renovation",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Introduction to sushi: Making maki, nigiri and california rolls",
+   "start": "2027-01-14T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-make-sushi-like-a-chef/",
+   "end": "2027-01-14T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/a646a60c0b5d006d.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "f3c16f10715e74afa07d",
+   "about": "Cooking",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Indian cooking technique, thali: Naan bread, roasting and cold emulsion",
+   "start": "2027-01-14T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/cooking/cooking-indian-cooking-technique-thali-naan-bread-roasting-cold-emulsion/",
+   "end": "2027-01-14T21:30:00-05:00",
+   "location": "Les Affûtés Mile-Ex, 6540 rue Waverly",
+   "kind": "",
+   "free": false,
+   "price": "$109 + tax",
+   "price_lo": 109.0,
+   "genres": [
+    "Food & Drink"
+   ],
+   "image": "img/894e8c49c2ec246e.webp",
+   "lat": 45.52907,
+   "lng": -73.6119,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "classes",
+   "id": "b38d44f10cb9a9c6b69d",
+   "about": "Cooking",
+   "added": "2026-12-31"
+  },
+  {
+   "source": "Les Affûtés",
+   "title": "Wood class – Advanced woodworking techniques",
+   "start": "2027-01-14T18:00:00-05:00",
+   "url": "https://www.les-affutes.ca/en/workshops/woodworking/wood-class-advanced-woodworking-techniques/",
+   "end": "2027-01-14T21:00:00-05:00",
+   "location": "Les Affûtés Village, 1385 rue Ontario E",
+   "kind": "",
+   "free": false,
+   "price": "$1–9 + tax",
+   "price_lo": 1.29,
+   "genres": [],
+   "image": "img/94aabff79966768b.webp",
+   "lat": 45.52342,
+   "lng": -73.56116,
+   "hood": "Centre-Sud",
+   "all_day": false,
+   "tab": "classes",
+   "id": "506a54bd68dbc324f69f",
+   "about": "Woodworking",
+   "added": "2026-12-31"
   },
   {
    "source": "Cinéma Beaubien",
@@ -44081,6 +46219,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "20021481ba32b9ca002c",
+   "about": "This film explores the career of Anne Claire Poirier, a pioneer of Quebec cinema, offering a humorous yet insightful look back at her unique journey. Familiar voices—people who have worked with her throughout her career—share their impressions and anecdotes to enrich this tribute.",
    "added": "2026-12-23"
   },
   {
@@ -44432,6 +46571,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "9044a2a15f162cb432af",
+   "about": "Just like the bike that’s too big for him in the opening scene of Long Live the Republic!, Oldřich, the 12-year-old protagonist, finds himself in the midst of a world that’s way beyond him: the end of World War II, in the spring of 1945.",
    "added": "2026-12-23"
   },
   {
@@ -44629,6 +46769,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "be2620df10a5c27e867d",
+   "about": "Silva Vacarro and Archie Lee Meighan are two cotton farmers who are rivals. The situation gets worse when Baby Doll, Archie Lee's wife, also takes an interest in Silva.",
    "added": "2026-12-23"
   },
   {
@@ -44671,6 +46812,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "8c6ef496336e924edc61",
+   "about": "A pornographic film director discovers a young talent in a nightclub. For a while, the success is there. But the 1980s, money, drugs and the arrival of VHS put an end to the carefree years of glory.",
    "added": "2026-12-23"
   },
   {
@@ -44713,6 +46855,7 @@
    "all_day": false,
    "tab": "movies",
    "id": "8e62aa0936d906b1f8e9",
+   "about": "Il y a longtemps que je t'aime is a documentary using archival footage that draws on the NFB’s first 50 years to show how women were portrayed there—more often than not by men. Featuring about a hundred clips from more than 60 films, the documentary lets the images and films speak for themselves.",
    "added": "2026-12-24"
   },
   {

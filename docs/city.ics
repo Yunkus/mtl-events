@@ -9,7 +9,7 @@ SUMMARY:Last day: Le Grand Marché de Noël de Montréal @ Place des Festi
  vals\, Quartier des spectacles
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:3eee69e82165a0185d95@mtl-events
 DESCRIPTION:Holiday markets\nFree\nhttps://www.mtl.org/fr/quoi-faire/festi
  vals-et-evenements/le-grand-marche-de-noel
@@ -21,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270102T100000
 DTEND;TZID=America/Montreal:20270102T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:1e935658e7b80f7096dc@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126211
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Parcours gonflable Wibit sur l'eau @ Other city venues
 DTSTART;TZID=America/Montreal:20270102T140000
 DTEND;TZID=America/Montreal:20270102T181500
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:5f1e45bebaaf7d94f146@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/parcou
  rs-gonflable-wibit-sur-leau-125779
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270103T100000
 DTEND;TZID=America/Montreal:20270103T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:ce313c5a96d970141718@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126229
@@ -55,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · La nature se garde au chaud @ Other city venues
 DTSTART;TZID=America/Montreal:20270103T130000
 DTEND;TZID=America/Montreal:20270103T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:191f84e37fc12e9ad8b9@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/la-nat
  ure-se-garde-au-chaud-126200
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Parcours gonflable Wibit sur l'eau @ Other city venues
 DTSTART;TZID=America/Montreal:20270103T140000
 DTEND;TZID=America/Montreal:20270103T181500
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:0b22f3171a738a7d8c01@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/parcou
  rs-gonflable-wibit-sur-leau-125780
@@ -79,7 +79,7 @@ SUMMARY:FREE · Vernissage de l'exposition Yiwen n Uxxamiw : Une de mes Ma
  isons - Clara Tissot @ Other city venues
 DTSTART;TZID=America/Montreal:20270107T170000
 DTEND;TZID=America/Montreal:20270107T190000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:cce4072ac313ec46c1c7@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/vernis
  sage-de-lexposition-yiwen-n-uxxamiw-une-de-mes-maisons-clara-tissot-123840
@@ -92,7 +92,7 @@ SUMMARY:FREE · Club de lecture de la bibliothèque Mordecai-Richler @ Bib
  liothèques de Montréal
 DTSTART;TZID=America/Montreal:20270108T140000
 DTEND;TZID=America/Montreal:20270108T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:cea295d84a384f4400a5@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-de-la-bibliotheque-mordecai-richler-122396
@@ -104,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T100000
 DTEND;TZID=America/Montreal:20270109T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:8c3ca82a779bfabd1ac7@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126214
@@ -115,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Introduction à la machine à coudre @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T103000
 DTEND;TZID=America/Montreal:20270109T133000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:333e03a9cf3ab341e7f5@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/introd
  uction-la-machine-coudre-122625
@@ -126,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Journée partage - Couture @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T130000
 DTEND;TZID=America/Montreal:20270109T170000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:590a15912608421d704c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/journe
  e-partage-couture-123516
@@ -138,7 +138,7 @@ SUMMARY:FREE · Randonnée pédestre – Plein air Interculturel @ Other c
  ity venues
 DTSTART;TZID=America/Montreal:20270109T130000
 DTEND;TZID=America/Montreal:20270109T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:dcd6cfa8940711ca6e1c@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/randon
  nee-pedestre-plein-air-interculturel-126212
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · En rodage – Charles Pellerin @ Other city venues
 DTSTART;TZID=America/Montreal:20270109T193000
 DTEND;TZID=America/Montreal:20270109T204500
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:4b32881e928f7f3281be@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/en-rod
  age-charles-pellerin-122194
@@ -161,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Le mois du fatbike @ Other city venues
 DTSTART;TZID=America/Montreal:20270110T100000
 DTEND;TZID=America/Montreal:20270110T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:cf9dc0c736fd39f300d6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/le-moi
  s-du-fatbike-126231
@@ -173,7 +173,7 @@ SUMMARY:FREE · Initiation au ski de fond dans le parc La Fontaine @ Other
   city venues
 DTSTART;TZID=America/Montreal:20270110T133000
 DTEND;TZID=America/Montreal:20270110T143000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:5adc118fc72cb83136f6@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/initia
  tion-au-ski-de-fond-dans-le-parc-la-fontaine-126173
@@ -186,7 +186,7 @@ SUMMARY:FREE · Club de lecture du lundi après-midi @ Bibliothèques de M
  ontréal
 DTSTART;TZID=America/Montreal:20270111T133000
 DTEND;TZID=America/Montreal:20270111T163000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:a749f8ebd797c8a1c4a9@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-du-lundi-apres-midi-121046
@@ -198,7 +198,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Éveil à la lecture @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20270112T103000
 DTEND;TZID=America/Montreal:20270112T113000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:7d2f56f4749cc78c2bcd@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/eveil-la-lecture-124909
@@ -210,7 +210,7 @@ SUMMARY:FREE · Café rencontre des personnes aînées @ Bibliothèques de
   Montréal
 DTSTART;TZID=America/Montreal:20270112T133000
 DTEND;TZID=America/Montreal:20270112T153000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:2bb46608ca1a268b7309@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/cafe-rencontre-des-personnes-ainees-121886
@@ -222,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Assemblée publique - dossiers divers @ Other city venues
 DTSTART;TZID=America/Montreal:20270112T180000
 DTEND;TZID=America/Montreal:20270112T210000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:939e84e127ec5ee61df7@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/assemb
  lee-publique-dossiers-divers-124609
@@ -235,7 +235,7 @@ SUMMARY:FREE · Club de lecture du mardi soir @ Bibliothèques de Montréa
  l
 DTSTART;TZID=America/Montreal:20270112T180000
 DTEND;TZID=America/Montreal:20270112T194500
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:e31f7549a095b6208836@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-du-mardi-soir-121052
@@ -247,7 +247,7 @@ SUMMARY:FREE · Les mercredis cinéma : Marie\, reine d'Écosse @ Biblioth
  èques de Montréal
 DTSTART;TZID=America/Montreal:20270113T130000
 DTEND;TZID=America/Montreal:20270113T153000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:fbde9b2f61ea0b432c87@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/les-mercredis-cinema-marie-reine-decosse-125615
@@ -259,7 +259,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Montréal\, ma belle - Xiaodan He @ Other city venues
 DTSTART;TZID=America/Montreal:20270113T133000
 DTEND;TZID=America/Montreal:20270113T153000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:98856a1a4ce506bafac8@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/montre
  al-ma-belle-xiaodan-he-122699
@@ -270,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Club de lecture pour adultes @ Bibliothèques de Montréal
 DTSTART;TZID=America/Montreal:20270113T183000
 DTEND;TZID=America/Montreal:20270113T200000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:0482a8787fc00f799ab9@mtl-events
 DESCRIPTION:Bibliothèques de Montréal\nFree\nhttps://montreal.ca/eveneme
  nts/club-de-lecture-pour-adultes-126620
@@ -281,7 +281,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Montréal\, ma belle - Xiaodan He @ Other city venues
 DTSTART;TZID=America/Montreal:20270113T190000
 DTEND;TZID=America/Montreal:20270113T210000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:2809750212c7c8930ff0@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/montre
  al-ma-belle-xiaodan-he-122700
@@ -292,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Marche nordique @ Other city venues
 DTSTART;TZID=America/Montreal:20270114T093000
 DTEND;TZID=America/Montreal:20270114T103000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:20387fcfc42eec6cefb5@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/marche
  -nordique-123720
@@ -303,7 +303,7 @@ BEGIN:VEVENT
 SUMMARY:FREE · Clinique de soutien informatique @ Other city venues
 DTSTART;TZID=America/Montreal:20270114T130000
 DTEND;TZID=America/Montreal:20270114T160000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:d106b03822171b089536@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/cliniq
  ue-de-soutien-informatique-124798
@@ -315,7 +315,7 @@ SUMMARY:FREE · Trace ton chemin - Organisme C.A.U.S.E. @ Other city venue
  s
 DTSTART;TZID=America/Montreal:20270114T190000
 DTEND;TZID=America/Montreal:20270114T210000
-DTSTAMP:20261231T173502Z
+DTSTAMP:20270101T014157Z
 UID:c3272eca8fa2543a01ee@mtl-events
 DESCRIPTION:Other city venues\nFree\nhttps://montreal.ca/evenements/trace-
  ton-chemin-organisme-cause-120981
