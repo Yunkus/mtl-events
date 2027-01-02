@@ -482,24 +482,14 @@ def clock(s: str) -> time | None:
 
 
 def salle_bourgie() -> list[Ev]:
-    """Bourgie Hall (the Museum of Fine Arts' concert hall): its concert list (/en/bourgie-hall/?page=N) links each
-    concert's page; the page has the date(s) and time ('Thursday December 10, 2026 at 07:30 pm'), the prices
+    """Bourgie Hall (the Museum of Fine Arts' concert hall): its calendar (/en/bourgie-hall/calendar/, the whole season) links
+    each concert's page; the page has the date(s) and time ('Thursday December 10, 2026 at 07:30 pm'), the prices
     ('General public: $75') and a schema.org description. Talks are left out."""
     from concurrent.futures import ThreadPoolExecutor
-    cards, seen = {}, set()
-    for n in range(1, 9):
-        s = soup(f"https://www.mbam.qc.ca/en/bourgie-hall/?page={n}")
-        found = 0
-        for a in s.find_all("a", href=re.compile(r"^/en/activities/")):
-            u = "https://www.mbam.qc.ca" + a["href"].split("?")[0]
-            if u in seen:
-                continue
-            seen.add(u)
-            found += 1
-            series = a.find(string=re.compile(r"^\s*●"))
-            cards[u] = clean(series).lstrip("● ") if series else ""
-        if not found:
-            break
+    cards = {}
+    for a in soup("https://www.mbam.qc.ca/en/bourgie-hall/calendar/").find_all("a", href=re.compile(r"^/en/activities/")):
+        series = a.find(string=re.compile(r"^\s*●"))
+        cards.setdefault("https://www.mbam.qc.ca" + a["href"].split("?")[0], clean(series).lstrip("● ") if series else "")
 
     def read(item):
         u, series = item
@@ -1173,45 +1163,48 @@ def brutopia() -> list[Ev]:
 
 
 RAVE_CACHE = OUT / "rave_cache.json"   # rave.ca event id -> what its page says; each page re-read at most every 3 days
-RAVE_WHEN = re.compile(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4}) @ (\d{1,2}):(\d{2})([ap]m)")
 
 
-def rave_ca(budget: int = 150) -> list[Ev]:
-    """Rave.ca's events calendar. Its page for a date (/en/calendar/2026/november/27/) lists about a month of nights
-    from that day, so today's date is put in the address on every run. Montreal listings only. Each event's own page
-    gives the time ("Fri Nov 27, 2026 @ 7:30pm till …"), the address and the description; those are read once and
-    remembered in docs/rave_cache.json. Nights another source already lists are dropped later (dedupe_aggregator)."""
+def rave_ca(budget: int = 150, days: int = 31) -> list[Ev]:
+    """Rave.ca's events calendar: its page for a month (/en/calendar/2027/january/1/all/canada/) has every night of that
+    month, by day and city; this month and next are read, up to `days` ahead. Montreal listings only. Each event's own
+    page gives the start and end, the address and the description; those are read once and remembered in
+    docs/rave_cache.json. Nights another source already lists are dropped later (dedupe_aggregator).
+    Flyers are never fetched (robots.txt)."""
     from concurrent.futures import ThreadPoolExecutor
     today = datetime.now(TZ).date()
+    last = today + timedelta(days=days)
     base = "https://www.rave.ca/en"
-    s = soup(f"{base}/calendar/{today.year}/{today.strftime('%B').lower()}/{today.day}/")
-    day, city, rows = None, "", []
-    head = re.compile(r"^[A-Z][a-z]+day, ([A-Z][a-z]+) (\d{1,2}) (\d{4})$")
-    for node in s.descendants:
-        if isinstance(node, str):
-            t = clean(node)
-            m = head.match(t)
-            if m:
-                day = date(int(m.group(3)), EN_MONTHS[m.group(1).lower()], int(m.group(2)))
-            elif t.startswith("Canada, ") or t.startswith("USA, ") or t == "A Planet Called Earth":
-                city = t
-            continue
-        if node.name != "a" or not re.search(r"/en/event/\d+/", node.get("href", "")) or not day:
-            continue
-        if city != "Canada, Quebec, Montreal" or day < today:
-            continue
-        tr = node.find_parent("tr")
-        venue = tr.find("a", href=re.compile(r"/locations_info/")) if tr else None
-        span = node.find("span")
-        rows.append((day, clean(node.get_text(" ")), node["href"], clean(venue.get_text(" ")) if venue else "",
-                     (span.get("class") or [""])[0].replace("events_", "") if span else ""))
+    rows = []
+    for y, mo in dict.fromkeys([(today.year, today.month), (last.year, last.month)]):
+        month = date(y, mo, 1).strftime("%B").lower()
+        for box in soup(f"{base}/calendar/{y}/{month}/1/all/canada/").select("div.calendar-day[id^='calendar-date-']"):
+            day, city = date.fromisoformat(box["id"][-10:]), ""
+            if not today <= day <= last:
+                continue
+            for node in box.select(".calendar-location, article.calendar-event"):
+                if "calendar-location" in node["class"]:
+                    city = clean(node.get_text(" "))
+                    continue
+                a = node.select_one("a.calendar-event-link[href*='/event/']")
+                if not a or not re.match(r"(?i)montr[ée]al\b", city):
+                    continue
+                venue = node.select_one(".calendar-venue a")
+                box_cls = " ".join(node.select_one(".calendar-event-title").get("class", [])) if node.select_one(".calendar-event-title") else ""
+                cat = re.search(r"events_(\w+)", box_cls)
+                hour = node.select_one(".calendar-start")
+                hour = re.search(r"@\s*(.+)", clean(hour.get_text(" "))) if hour else None   # "Doors 21:00 · @ 22h"
+                rows.append((day, clean(a.get_text(" ")), a["href"], clean(venue.get_text(" ")) if venue else "",
+                             cat.group(1) if cat else "", parse_time(hour.group(1)) if hour else None))
+    if not rows:   # never empty in practice: count it as a failed read, so the previous listings stay
+        raise RuntimeError("no Montreal events found in the calendar (layout changed?)")
 
     try:
         cache = json.loads(RAVE_CACHE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         cache = {}
     eid = lambda url: re.search(r"/event/(\d+)/", url).group(1)
-    stale = lambda i: i not in cache or (today - date.fromisoformat(cache[i]["day"])).days >= 3
+    stale = lambda i: "times" not in cache.get(i, {}) or (today - date.fromisoformat(cache[i]["day"])).days >= 3
     todo = list(dict.fromkeys(eid(r[2]) for r in rows if stale(eid(r[2]))))[:budget]
 
     def read(i):
@@ -1221,19 +1214,14 @@ def rave_ca(budget: int = 150) -> list[Ev]:
             return i, None
         for x in p(["script", "style"]):
             x.decompose()
-        lines = [clean(x) for x in p.get_text("\n").split("\n") if clean(x)]
-        def after(label, stop):
-            if label not in lines:
-                return []
-            k = lines.index(label) + 1
-            out = []
-            while k < len(lines) and lines[k] not in stop:
-                out.append(lines[k]); k += 1
-            return out
-        when = " ".join(after("Time:", {"Location:", "Description:"}))
-        loc = " ".join(after("Location:", {"Description:", "Added:"})).replace(" ,", ",")
-        desc = "\n".join(after("Description:", {"Added:", "Updates:"}))
-        return i, {"day": today.isoformat(), "when": when, "location": loc, "desc": desc}
+        times = [x["datetime"] for row in p.select(".rave-event-schedule > div")
+                 if not row.get_text(" ").strip().startswith("Doors") for x in row.select("time[datetime]")]
+        place = p.select_one(".rave-event-venue-contact")
+        parts = [clean(x) for x in place.get_text("\n").split("\n") if clean(x)] if place else []
+        parts = [re.sub(r",\s*Canada$", "", x) for x in parts if not re.match(r"(?i)montr[ée]al, Qu[ée]bec", x)]
+        about = p.select_one(".rave-event-description")
+        desc = "\n".join(clean(x) for x in about.get_text("\n").split("\n") if clean(x)) if about else ""
+        return i, {"day": today.isoformat(), "times": times, "location": ", ".join(parts), "desc": desc}
     with ThreadPoolExecutor(4) as pool:
         for i, info in pool.map(read, todo):
             if info:
@@ -1242,21 +1230,19 @@ def rave_ca(budget: int = 150) -> list[Ev]:
     cache = {i: v for i, v in cache.items() if i in live}
     RAVE_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
 
-    def stamp(m):
-        h = int(m.group(4)) % 12 + (12 if m.group(6) == "pm" else 0)
-        return datetime(int(m.group(3)), {k[:3]: v for k, v in EN_MONTHS.items()}[m.group(1).lower()], int(m.group(2)), h, int(m.group(5)), tzinfo=TZ)
     out, seen = [], set()
-    for day, title, url, venue, cat in rows:
+    for day, title, url, venue, cat, hour in rows:
         info = cache.get(eid(url), {})
-        times = [stamp(m) for m in RAVE_WHEN.finditer(info.get("when", ""))]
-        start = times[0] if times and times[0].date() == day else day
+        times = [datetime.fromisoformat(x).replace(tzinfo=TZ) for x in info.get("times", [])]
+        start = times[0] if times and times[0].date() == day else datetime.combine(day, hour, TZ) if hour else day
         end = times[1] if len(times) > 1 and isinstance(start, datetime) and times[1] > start else None
         if (url, day) in seen or re.fullmatch(r"(?i)[a-z]+day", title):   # a few listings are titled just "Saturday"
             continue
         seen.add((url, day))
         title = re.sub(r"\s*,\s*,+", ",", title).strip(" ,")
         loc = info.get("location") or venue
-        loc = re.split(r"\s+(?:\+?1\s*)?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}|\s+\[|\s+\S+@", loc)[0].strip(" ,")   # no phone / email
+        loc = re.split(r"\s+(?:\+?1\s*)?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}|\s+\[|\s+\S+@|,?\s+(?:https?://|www\.)", loc)[0]   # no phone / email / site
+        loc = re.sub(r"(?i),?\s*\b(?:t|tel|tél|phone)\s*[:.]?\s*$", "", loc.strip(" ,")) if re.search(r"(?i)\b(?:t|tel|tél|phone)\s*:?\s*$", loc) else loc.strip(" ,")
         if re.search(r"//|#\d{1,2}[a-z]{3}\d", loc):   # "Friday #27nov26 // 11h-6h // TBA": address secret until the day
             loc = venue or "Location TBA"
         elif re.match(r"(?i)TBA\b", loc):
@@ -3510,6 +3496,9 @@ def main() -> int:
             try:
                 evs = [e for e in fn() if last_moment(e) >= cutoff and sane_date(e)]
                 evs = clean_events(evs)   # passes out, venue/date out of titles, same-slot repeats merged
+                known = sum(last_moment(e) >= cutoff for _, e in previous.get(name, []))
+                if collapsed(len(evs), known):
+                    raise RuntimeError(f"found only {len(evs)} events, but {known} it listed before are still to come (layout changed?)")
                 for e in evs:   # no price data, but the title says it's free
                     if e.free is None and e.kind != "exhibition" and FREE_TEXT.search(e.title):
                         e.free, e.price_lo = True, 0.0
@@ -3594,8 +3583,15 @@ def previous_listings() -> dict[str, list[tuple[str, Ev]]]:
                    d.get("about", ""), via=d.get("via", ""))
         except (KeyError, ValueError, TypeError):
             continue
-        out.setdefault(d.get("via") or d["source"], []).append((d.get("tab", ""), e))   # filed under the source that read it
+        name = "Oyster deals" if d.get("tab") == "oysters" else d.get("via") or d["source"]   # a bar's oyster nights aren't from its own site
+        out.setdefault(name, []).append((d.get("tab", ""), e))   # filed under the source that read it
     return out
+
+
+def collapsed(found: int, known: int) -> bool:
+    """A page that suddenly lists under 30% of the nights we know are still to come has usually been redesigned, not
+    cancelled: main() treats that as a failed read, so the earlier listings stay and check_health reports it."""
+    return known >= 10 and found < 0.3 * known
 
 
 def check_health(status: dict) -> list[str]:
