@@ -1932,19 +1932,30 @@ def dare_dare() -> list[Ev]:
             continue
         sub = li.select_one(".sub")
         name = title + (f" — {clean(sub.get_text())}" if sub and clean(sub.get_text()) else "")
+        pic = li.select_one("div.img img[src]")
+        image = base + pic["src"] if pic and clean(pic.get("alt")) == title else ""   # the <li>s are nested: only its own picture
         if end and end > start:
-            out.append(Ev("DARE-DARE", name, start, base + a["href"], end, "DARE-DARE", "exhibition"))
+            out.append(Ev("DARE-DARE", name, start, base + a["href"], end, "DARE-DARE", "exhibition", image=image))
         else:
-            out.append(Ev("DARE-DARE", name, start, base + a["href"], location="DARE-DARE", kind="Event"))
+            out.append(Ev("DARE-DARE", name, start, base + a["href"], location="DARE-DARE", kind="Event", image=image))
     return out
 
 
 def fais_moi_lart() -> list[Ev]:
     """Fais-moi l'art 'En cours & à venir': blocks of  title / artist / 'Du 4 au 19 décembre 2026' /
-    'Vernissage le 4 décembre 2026, de 18h à 21h'. Shows become exhibitions, vernissages become events."""
+    'Vernissage le 4 décembre 2026, de 18h à 21h'. Shows become exhibitions, vernissages become events.
+    Each show's picture comes just before its title."""
     url = "https://www.faismoilart.org/en-cours"
     s = soup(url)
-    lines = [clean(l) for l in (s.find("main") or s).get_text("\n").split("\n") if clean(l)]
+    for im in s.select("img"):
+        src = im.get("data-src") or im.get("src") or ""
+        im.replace_with(f"\nIMG {src}\n" if src.startswith("http") else "")
+    lines, pics, pic = [], [], ""   # pics[i] = the picture above line i
+    for l in map(clean, (s.find("main") or s).get_text("\n").split("\n")):
+        if l.startswith("IMG http"):
+            pic = l[4:] + "?format=1000w"
+        elif l:
+            lines.append(l); pics.append(pic)
     meta = re.compile(r"^(?:en cours|à venir…?|station libre\s*\|?|www\.|https?://)", re.I)
     span = re.compile(r"^Du\s+(\d{1,2})(?:\s*(?:er)?\s+([a-zéû]+))?\s+au\s+(.+\d{4})", re.I)
     out = []
@@ -1965,30 +1976,51 @@ def fais_moi_lart() -> list[Ev]:
             names.insert(0, l)
         names = names[-2:]
         title = " — ".join(names) if names else "Exposition"
-        out.append(Ev("Fais-moi l'art", title, start, url, end, "Fais-moi l'art", "exhibition"))
+        out.append(Ev("Fais-moi l'art", title, start, url, end, "Fais-moi l'art", "exhibition", image=pics[i]))
         nxt = lines[i + 1] if i + 1 < len(lines) else ""
         if nxt.lower().startswith("vernissage"):
             d = fr_date(nxt, end.year)
             if d:
                 out.append(Ev("Fais-moi l'art", f"Vernissage: {title}", local(d, parse_time(nxt)), url,
-                              location="Fais-moi l'art", kind="Vernissage"))
+                              location="Fais-moi l'art", kind="Vernissage", image=pics[i]))
     return out
 
 
 def occurrence() -> list[Ev]:
-    """Occurrence (Squarespace pages). Exhibitions carry their dates in the title ('… | 06.11.-12.12.2026');
-    events say the date in their text ('Le jeudi 26 novembre, de 17 h à 19 h'), so the newest few are opened."""
+    """Occurrence (Squarespace pages). Exhibitions carry their dates in the title ('… | 06.11.-12.12.2026'); the small
+    gallery's shows ("Les inéluctables") and the openings have them in the text ('Du 16 janvier au 13 mars 2027 |
+    Vernissage: 15 janvier, à partir de 17 h'). Shows opening the same evening share one vernissage. Events say the
+    date in their text ('Le jeudi 26 novembre, de 17 h à 19 h'), so the newest few are opened."""
     base = "https://occurrence.ca"
-    out = []
-    for it in get(base + "/expositions", params={"format": "json"}).json().get("items", []):
-        m = re.search(r"(\d{1,2})\.(\d{1,2})\.?\s*[-–]\s*(\d{1,2})\.(\d{1,2})\.(\d{4})", it.get("title") or "")
-        if not m:
-            continue
-        d1, m1, d2, m2, y = map(int, m.groups())
-        end = date(y, m2, d2)
-        start = date(y - (1 if m1 > m2 else 0), m1, d1)
-        title = " — ".join(p.strip() for p in (it["title"][:m.start()]).split("|") if p.strip())
-        out.append(Ev("Occurrence", title, start, base + it["fullUrl"], end, "Occurrence", "exhibition"))
+    out, openings = [], {}
+    for path in ("/expositions", "/les-ineluctables"):
+        for it in get(base + path, params={"format": "json"}).json().get("items", []):
+            full = it.get("title") or ""
+            text = clean(BeautifulSoup(it.get("body") or "", "html.parser").get_text(" "))
+            m = re.search(r"(\d{1,2})\.(\d{1,2})\.?\s*[-–]\s*(\d{1,2})\.(\d{1,2})\.(\d{4})", full)
+            if m:
+                d1, m1, d2, m2, y = map(int, m.groups())
+                start, end, full = date(y - (1 if m1 > m2 else 0), m1, d1), date(y, m2, d2), full[:m.start()]
+            else:
+                m = re.search(r"\bdu\s+(\d{1,2})\s*(?:er)?\s+([a-zéû]+)(?:\s+\d{4})?\s+au\s+(\d{1,2}\s*(?:er)?\s+[a-zéû]+\s+\d{4})", text, re.I)
+                end = fr_date(m.group(3)) if m else None
+                if not end or m.group(2).lower() not in FR_MONTHS:
+                    continue
+                mo = FR_MONTHS[m.group(2).lower()]
+                start = date(end.year - (1 if mo > end.month else 0), mo, int(m.group(1)))
+            title = " — ".join(p.strip() for p in full.split("|") if p.strip() and not re.match(r"(?i)les in[ée]luctables", p.strip()))
+            ev = Ev("Occurrence", title, start, base + it["fullUrl"], end, "Occurrence", "exhibition", image=it.get("assetUrl") or "")
+            out.append(ev)
+            v = re.search(r"\bvernissage\s*(?:le|:)?\s*(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)?\s*"
+                          r"(\d{1,2}\s*(?:er)?\s+[a-zéû]+)[^|.]{0,25}?\b(\d{1,2})\s*h\s*(\d{2})?", text, re.I)
+            d = fr_date(v.group(1), start.year) if v else None
+            if d and d > start + timedelta(days=60):   # a December opening for a January show
+                d = date(d.year - 1, d.month, d.day)
+            if d:
+                openings.setdefault(local(d, time(int(v.group(2)), int(v.group(3) or 0))), []).append(ev)
+    for when, shows in openings.items():
+        out.append(Ev("Occurrence", "Vernissage: " + " + ".join(e.title for e in shows), when, shows[0].url,
+                      location="Occurrence", kind="Vernissage", image=shows[0].image))
     items = get(base + "/evenements", params={"format": "json"}).json().get("items", [])
     for it in items[:6]:   # newest first; older ones are past
         try:
@@ -2013,33 +2045,64 @@ def occurrence() -> list[Ev]:
 
 
 def foil() -> list[Ev]:
-    """FOIL / Finer Objects in Life (gallery + café, Shopify). The homepage 'events' list has 'november 26' and a
-    title per row; each row's detail panel (inside a <template>) has 'info: 6pm - 10pm'. No year: guessed."""
+    """FOIL / Finer Objects in Life (gallery + café, Shopify). The homepage 'events' list has a date ('november 26',
+    '18 février', or 'until january 6' for the show that's on) and a title per row; each row's detail panel (inside a
+    <template>) has the time ('6pm - 10pm'), the text and a picture. No year: guessed. Typos in the month
+    ('janurary') are matched to the closest one. A show gives no opening day: the day we first saw it is kept."""
+    from difflib import get_close_matches
     base = "https://finerobjectsinlife.com"
     s = soup(base + "/")
+    shown = {e.url: e for _, e in previous_listings().get("FOIL", []) if e.kind == "exhibition"}
+    today = datetime.now(TZ).date()
     out = []
     for row in s.select("a.hev__row"):
         d_el, t_el = row.select_one(".hev__date"), row.select_one(".hev__title")
         if not (d_el and t_el):
             continue
-        m = re.search(r"([a-z]+)\s+(\d{1,2})", d_el.get_text().lower())
-        if not m or m.group(1) not in EN_MONTHS:
+        when = clean(d_el.get_text()).lower()
+        m = re.search(r"([^\W\d]{3,})\.?\s+(\d{1,2})\b", re.sub(r"\b(?:until|jusqu'au|jusqu’au)\b", "", when))
+        if m:
+            word, dy = m.group(1), int(m.group(2))
+        else:
+            m = re.search(r"(\d{1,2})\s*(?:er)?\s+([^\W\d]{3,})", when)
+            if not m:
+                continue
+            word, dy = m.group(2), int(m.group(1))
+        months = {**EN_MONTHS, **FR_MONTHS}
+        near = get_close_matches(word, months, 1, 0.8)
+        if not near:
             continue
-        mo, dy = EN_MONTHS[m.group(1)], int(m.group(2))
-        info = ""
+        mo = months[near[0]]
+        t, desc, image = None, "", ""
         tpl = s.find("template", attrs={"data-ev-tpl": row.get("data-ev")})
         if tpl:   # template content isn't parsed as children: re-read it
             inner = BeautifulSoup(tpl.decode_contents(), "html.parser")
-            for dv in inner.select("dl.evd > div"):
-                dt = dv.find("dt")
-                if dt and clean(dt.get_text()).lower() == "info":
-                    info = clean(dv.find("dd").get_text(" ")) if dv.find("dd") else ""
-        t = parse_time(info)
+            fields = {clean(dv.find("dt").get_text()).lower(): clean(dv.find("dd").get_text(" "))
+                      for dv in inner.select("dl.evd > div") if dv.find("dt") and dv.find("dd")}
+            t = parse_time(fields.get("time") or "") or parse_time(fields.get("info") or "")
+            desc = fields.get("info") or ""
+            if len(desc) < 40:   # only the hours: the text sits outside the list
+                for x in inner.select("dl.evd, a, button, h1, h2, h3"):
+                    x.decompose()
+                desc = clean(inner.get_text(" "))
+            desc = re.sub(r"^\d{1,2}\s*[ap]m\s*-\s*\d{1,2}\s*[ap]m\s*", "", desc)
+            if desc.lower().startswith(when):   # the panel repeats the row's date first
+                desc = desc[len(when):].strip()
+            pic = inner.select_one("img[src]")
+            image = re.sub(r"^//", "https://", pic["src"]) if pic else ""
         title = clean(t_el.get_text())
-        kind = "Vernissage" if re.search(r"opening|vernissage", title, re.I) else "Event"
-        out.append(Ev("FOIL", title, local(date(guess_year(mo, dy), mo, dy), t),
-                      f"{base}/#event-{row.get('data-slug')}" if row.get("data-slug") else base + "/#events",
-                      location="FOIL, 6560 rue Waverly", kind=kind))
+        url = f"{base}/#event-{row.get('data-slug')}" if row.get("data-slug") else base + "/#events"
+        day = date(guess_year(mo, dy), mo, dy)
+        if re.search(r"\buntil\b|\bjusqu", when):
+            start = min(shown[url].start if url in shown else today, day)
+            title = re.sub(r"(?i)^(?:exhibition|exposition)\s*[/:]\s*", "", title)
+            ev = Ev("FOIL", title, start, url, day, "FOIL, 6560 rue Waverly", "exhibition")
+        else:
+            kind = "Vernissage" if re.search(r"opening|vernissage", title, re.I) else "Event"
+            title = re.sub(r"(?i)^vernissage\s*/\s*", "Vernissage: ", title)
+            ev = Ev("FOIL", title, local(day, t), url, location="FOIL, 6560 rue Waverly", kind=kind)
+        ev.desc, ev.image = desc, image
+        out.append(priced(ev, True) if re.search(r"(?i)activit[ée] gratuite|free (?:entry|admission|event)", desc) else ev)
     return out
 
 

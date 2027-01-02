@@ -43,7 +43,7 @@ Stand-up shows billed under a name only are caught by the presenter (Outback, Ju
 the description, or `COMEDIANS` in `scrape.py` (add a name there if one lands in Music).
 
 In Exhibitions, the views are On now / Coming up / Events, and Museums vs Galleries can be
-switched separately (Musées Montréal counts as museums; the rest are galleries and art centres).
+switched separately (Musées Montréal counts as museums, except the galleries it lists: Galerie de l'UQAM, Stewart Hall, L'Artothèque, PHI; the rest are galleries and art centres).
 
 On the page: Tonight, This weekend, Early shows / Late night (10 pm+), Free / Under $20 (events with no
 known price stay listed, marked "price unknown"), and an **Area** row on every tab: the neighbourhoods with events
@@ -208,9 +208,9 @@ Each event in the venue list below goes to **Music** unless:
 |---|---|
 | Musées Montréal | museesmontreal.org listing API. Dated events plus temporary/upcoming exhibitions; permanent exhibitions have no dates and are skipped. In the feed, each exhibition appears twice: on its opening day (if it hasn't opened yet) and on its last day. |
 | DARE-DARE | dare-dare.org program list (start date + 'start — end'); calls for projects and the season umbrella skipped |
-| Occurrence | occurrence.ca: exhibition dates from their titles ('06.11.-12.12.2026'); events from the date in their text |
+| Occurrence | occurrence.ca `/expositions` and `/les-ineluctables` (the small gallery): dates from the titles ('06.11.-12.12.2026') or the text, one vernissage per opening night; events from the date in their text |
 | Fais-moi l'art | faismoilart.org/en-cours: 'Du 4 au 19 décembre 2026' blocks → exhibitions, 'Vernissage le …' → events |
-| FOIL (Finer Objects in Life) | homepage events list (date + title per row, time from each row's detail panel) |
+| FOIL (Finer Objects in Life) | homepage events list (English or French date + title per row; time, text and picture from each row's detail panel). 'until january 6' rows are exhibitions |
 | Espace Transmission | espacetransmission.ca/événements ('14.11.24. …' entries; currently only past ones) and, for its parties, Resident Advisor venue 235410 (Music) |
 | MBAM (La Buvette) — Socials tab | each date has its own page (`/activities/la-buvette-DD-MM-YY/`), found through the museum's calendar pages (`/en/calendar/?page=N`; the sitemap took ~50 s and stopped listing them); date from its schema.org data, time / length / price from its text. `mbam_series()` can follow other series. |
 | McCord After Hours — Socials tab | the page's "Next event" spot; nothing is listed until it shows a date (now: "Stay tuned!") |

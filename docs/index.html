@@ -446,7 +446,9 @@ const chipOk = e => { const o = onlyIn(e.tab); return !o.length || o.includes(ch
 let museumView = { events: "events", exhibitions: "now" }[store.get("museumView", "now")] || store.get("museumView", "now");
 let placeKinds = new Set(store.get("placeKinds", ["museum", "gallery"]));
 const MUSEUM_SOURCES = new Set(["Musées Montréal", "MBAM", "McCord Museum"]);   // everything else in that tab is a gallery / art centre
-const placeKind = e => (MUSEUM_SOURCES.has(e.source) ? "museum" : "gallery");
+// …and so are the galleries in Musées Montréal's listing (Galerie de l'UQAM, Stewart Hall, L'Artothèque, PHI)
+const GALLERY_PLACE = /\bgaler(?:ie|y)\b|\bgallery\b|artoth[eè]que|^PHI\b/i;
+const placeKind = e => (MUSEUM_SOURCES.has(e.source) && !GALLERY_PLACE.test(e.location || "") ? "museum" : "gallery");
 // quick filters: price ("any" | "free" | "under20"), when ("any" | "tonight" | "weekend"),
 // start time ("any" | "early" | "late"), neighbourhoods (any of the ticked ones)
 let price = store.get("priceFilter", store.get("freeOnly", false) ? "free" : "any");
