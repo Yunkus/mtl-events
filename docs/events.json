@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T19:38-05:00",
+ "generated": "2027-01-01T19:44-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 526
+   "count": 527
   },
   "other": {
    "title": "Montreal Socials",
@@ -24,7 +24,7 @@
   "museums": {
    "title": "Montreal Exhibitions",
    "feed": "museums.ics",
-   "count": 57
+   "count": 61
   },
   "jazz": {
    "title": "Montreal Jazz",
@@ -39,7 +39,7 @@
   "city": {
    "title": "Montreal City",
    "feed": "city.ics",
-   "count": 29
+   "count": 30
   },
   "classes": {
    "title": "Montreal Classes",
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 49,
+   "zero_streak": 50,
    "zero_alerted": true
   },
   "Casa del Popolo": {
@@ -138,7 +138,7 @@
    "count": 0,
    "tab": "bars",
    "last_count": 1,
-   "zero_streak": 3,
+   "zero_streak": 4,
    "zero_alerted": false
   },
   "Upstairs Jazz": {
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 65,
+   "zero_streak": 66,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -178,7 +178,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 34,
+   "zero_streak": 35,
    "zero_alerted": true
   },
   "Le Marché Vintage": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 39,
+   "zero_streak": 40,
    "zero_alerted": true
   },
   "Stereo": {
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 39,
+   "zero_streak": 40,
    "zero_alerted": true
   },
   "Soft Studio Days": {
@@ -234,7 +234,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 3,
+   "zero_streak": 4,
    "zero_alerted": false
   },
   "Laugh It Off": {
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 135,
+   "zero_streak": 136,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 88,
+   "zero_streak": 89,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 48,
+   "zero_streak": 49,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,7 +314,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 42,
+   "zero_streak": 43,
    "zero_alerted": true
   },
   "Blue Room": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 125,
+   "zero_streak": 126,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,14 +346,14 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 120,
+   "zero_streak": 121,
    "zero_alerted": true
   },
   "Ville de Montréal": {
    "ok": true,
-   "count": 34,
+   "count": 35,
    "tab": "city",
-   "last_count": 34,
+   "last_count": 35,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -362,7 +362,7 @@
    "count": 0,
    "tab": "city",
    "last_count": 1,
-   "zero_streak": 26,
+   "zero_streak": 27,
    "zero_alerted": true
   },
   "Ateliers & Saveurs": {
@@ -394,7 +394,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Système": {
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 135,
+   "zero_streak": 136,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 62,
+   "zero_streak": 63,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 71,
+   "zero_streak": 72,
    "zero_alerted": true
   },
   "La Récré": {
@@ -450,7 +450,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 41,
+   "zero_streak": 42,
    "zero_alerted": true
   },
   "Union Française": {
@@ -458,7 +458,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Trivia Nights": {
@@ -543,9 +543,9 @@
   },
   "Occurrence": {
    "ok": true,
-   "count": 1,
+   "count": 3,
    "tab": "museums",
-   "last_count": 1,
+   "last_count": 3,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -559,9 +559,9 @@
   },
   "FOIL": {
    "ok": true,
-   "count": 2,
+   "count": 4,
    "tab": "museums",
-   "last_count": 2,
+   "last_count": 4,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 125,
+   "zero_streak": 126,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -3422,6 +3422,29 @@
    "tab": "music",
    "id": "0dbc4bc03d2be9a8c385",
    "added": "2026-12-27"
+  },
+  {
+   "source": "3509 Boul. Saint-Laurent",
+   "title": "Karaoke Carols!",
+   "start": "2027-01-14T19:00:00-05:00",
+   "url": "https://www.rave.ca/en/event/59296/",
+   "end": "2027-01-14T22:00:00-05:00",
+   "location": "3509 Boul. Saint-Laurent, 3509 Boulevard Saint-Laurent",
+   "kind": "",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "",
+   "lat": 45.51339,
+   "lng": -73.57103,
+   "hood": "Plateau",
+   "via": "Rave.ca",
+   "all_day": false,
+   "tab": "music",
+   "id": "7bee6f7112be660868db",
+   "about": "Venez vous faire des amis et chanter ensemble ! Come make friends and sing together!",
+   "added": "2027-01-01"
   },
   {
    "source": "Breakglass Studio",
@@ -7806,12 +7829,12 @@
    "title": "Igloofête",
    "start": "2027-01-30T13:00:00-05:00",
    "url": "https://www.rave.ca/en/event/59196/",
-   "end": null,
-   "location": "Quai Jacques-Cartier",
+   "end": "2027-01-30T17:00:00-05:00",
+   "location": "Quai Jacques-Cartier, 333 rue de la Commune E",
    "kind": "",
-   "free": null,
+   "free": true,
    "price": "",
-   "price_lo": null,
+   "price_lo": 0.0,
    "genres": [],
    "image": "",
    "lat": 45.50752,
@@ -7821,7 +7844,7 @@
    "all_day": false,
    "tab": "music",
    "id": "a876a4a2cc07f0f0d69c",
-   "about": "other",
+   "about": "A free afternoon at the Igloofest site on Quai Jacques-Cartier with DJs, the Loop DJ workshop, giant games and winter challenges. Open to all ages. No ticket required. The DJ lineup will be announced later.",
    "added": "2027-01-01"
   },
   {
@@ -7830,7 +7853,7 @@
    "start": "2027-01-30T15:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58085/",
    "end": null,
-   "location": "Théâtre Jean-Duceppe",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -7846,7 +7869,7 @@
    "all_day": false,
    "tab": "music",
    "id": "3265bf0dd398e379af7a",
-   "about": "concerts",
+   "about": "Blanche arrives at the apartment of her younger sister Stella like a shipwreck survivor clinging to a lifeboat: with what remains of her will and at risk of capsizing everything. Stella lives with Stanley in a 300-square-foot apartment; their love is all-consuming, volatile, toxic.",
    "added": "2027-01-01"
   },
   {
@@ -7875,24 +7898,24 @@
    "title": "5 À 7 Musicaux: Vision Diversité",
    "start": "2027-01-30T17:30:00-05:00",
    "url": "https://www.rave.ca/en/event/58086/",
-   "end": null,
-   "location": "Salon Urbain",
+   "end": "2027-01-30T19:30:00-05:00",
+   "location": "Salon Urbain, 1600 Saint-Urbain Street",
    "kind": "",
-   "free": null,
+   "free": true,
    "price": "",
-   "price_lo": null,
+   "price_lo": 0.0,
    "genres": [
     "Live Music"
    ],
    "image": "",
-   "lat": 45.51679,
-   "lng": -73.58305,
-   "hood": "Plateau",
+   "lat": 45.50932,
+   "lng": -73.56682,
+   "hood": "Quartier des spectacles",
    "via": "Rave.ca",
    "all_day": false,
    "tab": "music",
    "id": "8a0d155b99f292f1ab5d",
-   "about": "concerts",
+   "about": "From Thursday to Saturday, join us for these laid-back events, where everyone is welcome!\n\nFor this fourth series of 5 à 7 musicaux concerts, artists from Vision Diversité will take you on a journey through their musical hybrids. It’s an invitation to discover musical trends that go beyond simply exploring the traditions and rhythms of world music.\n\n5:30 PM to 7:30 PM\n\nFree\n\nplacedesarts.com\n\nplacedesarts.com",
    "added": "2027-01-01"
   },
   {
@@ -7900,8 +7923,8 @@
    "title": "Klangkarusell: Kaleidoscope Live Tour 2027",
    "start": "2027-01-30T19:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57300/",
-   "end": null,
-   "location": "Société des arts technologiques",
+   "end": "2027-01-30T23:59:00-05:00",
+   "location": "Société des arts technologiques, 1201 Boulevard Saint-Laurent",
    "kind": "",
    "free": null,
    "price": "",
@@ -7915,7 +7938,7 @@
    "all_day": false,
    "tab": "music",
    "id": "f3a60d35c5a624b63aa3",
-   "about": "clubs",
+   "about": "MODO-LIVE présente:\n\nKlangkarusell : Kaleidoscope Live Tour 2027\n\n+ invitées spéciaux\n\nPionnier de la tropical house et auteur du succès « Sonnentanz (Sun Don’t Shine) », le duo autrichien Klangkarussell cumule plus de 2 milliards de lectures en continu. Son plus récent album, Petrichor (2025), a donné naissance à un spectacle immersif, Kaleidoscope Live, qui sera présenté live à la SAT ce 30 janvier!",
    "added": "2027-01-01"
   },
   {
@@ -8039,7 +8062,7 @@
    "start": "2027-01-30T20:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58091/",
    "end": null,
-   "location": "Ludger-Duvernay Theatre",
+   "location": "Ludger-Duvernay Theatre, 1182 Saint-Laurent Boulevard",
    "kind": "",
    "free": null,
    "price": "",
@@ -8048,11 +8071,14 @@
     "Live Music"
    ],
    "image": "",
+   "lat": 45.50912,
+   "lng": -73.56253,
+   "hood": "Quartier des spectacles",
    "via": "Rave.ca",
    "all_day": false,
    "tab": "music",
    "id": "4e0b09cc5840143e80b8",
-   "about": "concerts",
+   "about": "The Duplex, the hilarious comedy that triumphed in Paris, is coming to Quebec for the very first time! This play by Didier Caron, featuring the excellent actors Pascale Desrochers, Sylvain Marcel, Valérie Blais, and François Massicotte, promises a healthy dose of madness, bursts of laughter… and neighbours who didn't see it coming!",
    "added": "2027-01-01"
   },
   {
@@ -8061,7 +8087,7 @@
    "start": "2027-01-30T20:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58090/",
    "end": null,
-   "location": "Théâtre Jean-Duceppe",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -8077,7 +8103,7 @@
    "all_day": false,
    "tab": "music",
    "id": "71849a58c160f3e5a216",
-   "about": "concerts",
+   "about": "Blanche arrives at the apartment of her younger sister Stella like a shipwreck survivor clinging to a lifeboat: with what remains of her will and at risk of capsizing everything. Stella lives with Stanley in a 300-square-foot apartment; their love is all-consuming, volatile, toxic.",
    "added": "2027-01-01"
   },
   {
@@ -8111,9 +8137,9 @@
    "end": null,
    "location": "Petit Campus",
    "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
+   "free": false,
+   "price": "$28–30",
+   "price_lo": 28.0,
    "genres": [
     "Live Music"
    ],
@@ -8125,7 +8151,7 @@
    "all_day": false,
    "tab": "music",
    "id": "fcb388a78de1c2dae7eb",
-   "about": "concerts",
+   "about": "Billets: 28$ * · À la porte: 30$ *\n\nspectacles.cafecampus.com",
    "added": "2027-01-01"
   },
   {
@@ -8134,7 +8160,7 @@
    "start": "2027-01-30T20:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58092/",
    "end": null,
-   "location": "Théâtre Maisonneuve",
+   "location": "Théâtre Maisonneuve, 175 Rue Sainte-Catherine O",
    "kind": "",
    "free": null,
    "price": "",
@@ -8150,7 +8176,7 @@
    "all_day": false,
    "tab": "music",
    "id": "cf4c8896570e4b10c051",
-   "about": "concerts",
+   "about": "Following Québécois Tabarnak and Des putes et des voleurs—both winners of the Comedy Show of the Year award at the ADISQ Gala, a first in 45 years to win two years in a row—Adib Alkhalidey returns with Comme les Mongols à Baghdad.",
    "added": "2027-01-01"
   },
   {
@@ -8257,7 +8283,7 @@
    "start": "2027-01-30T21:00:00-05:00",
    "url": "https://www.rave.ca/en/event/59197/",
    "end": null,
-   "location": "LOFT 14",
+   "location": "LOFT 14, 1439 ST-ANDRÉ",
    "kind": "",
    "free": null,
    "price": "",
@@ -8267,11 +8293,14 @@
     "Electronic"
    ],
    "image": "",
+   "lat": 45.51671,
+   "lng": -73.55854,
+   "hood": "Village",
    "via": "Rave.ca",
    "all_day": false,
    "tab": "music",
    "id": "f85d3d584c95e5aacfb0",
-   "about": "clubs",
+   "about": "House Kitchen and Angular Society present Chicago DJ Felix Da Housecat with Delavelour and Tali Rose at Loft 14. House and electro.\n\nEstimated start: 9 pm. The organizers have yet to confirm the time and ticket details.\n\nEvent announcement:\n\ninstagram.com",
    "added": "2027-01-01"
   },
   {
@@ -8371,8 +8400,8 @@
    "title": "Mtl Dub: Sound Meeting #2 - Brica Brac Sound Feat. Marky Lyrical, Yarra Sound Feat. Dan Fyah Bea",
    "start": "2027-01-30T22:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58944/",
-   "end": null,
-   "location": "Le Ministère",
+   "end": "2027-01-31T03:00:00-05:00",
+   "location": "Le Ministère, 4521 St Laurent Blvd",
    "kind": "",
    "free": null,
    "price": "",
@@ -8389,7 +8418,7 @@
    "all_day": false,
    "tab": "music",
    "id": "65226b071fbe3290d36d",
-   "about": "clubs",
+   "about": "FR:\n\nBACK FOR ROUND TWO!\n\nUn an après leur première rencontre au Ministère, les deux Soundsystems Québécois remettent ça!\n\nLe samedi 30 janvier 2027, Brica Brac Sound ft. Marky Lyrical et Yarra Sound ft. Dan Fiyah Beats seront de retour au Ministère pour un nouveau face-à-face Reggae Dub d’anthologie!",
    "added": "2027-01-01"
   },
   {
@@ -8397,8 +8426,8 @@
    "title": "ÎLESONIQ Présente: ATLiens - Destruction Of A UFO Tour",
    "start": "2027-01-30T22:00:00-05:00",
    "url": "https://www.rave.ca/en/event/57892/",
-   "end": null,
-   "location": "MTELUS",
+   "end": "2027-01-31T03:00:00-05:00",
+   "location": "MTELUS, 59, rue Sainte-Catherine Est",
    "kind": "",
    "free": null,
    "price": "",
@@ -8414,7 +8443,7 @@
    "all_day": false,
    "tab": "music",
    "id": "94a59982da6251ffe86f",
-   "about": "concerts",
+   "about": "ATLiens\n\nWith: SQISHI B2B MUERTE, YAKZ B3B VICIOUS B3B SISTO\n\nevenko.ca\n\nticketmaster.ca",
    "added": "2027-01-01"
   },
   {
@@ -8469,7 +8498,7 @@
    "start": "2027-01-31T11:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58093/",
    "end": null,
-   "location": "Cinquième Salle",
+   "location": "Cinquième Salle, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -8485,7 +8514,7 @@
    "all_day": false,
    "tab": "music",
    "id": "7cc1765e85382f08d5dd",
-   "about": "concerts",
+   "about": "A modern, tender, and funny show.\n\nThese little police officers want to maintain peace and order, but they are the very definition of emotional disorder and confusion. In this hilarious show that combines clowning, acrobatics, and vocal harmonies with exaggerated comedic stunts, falls, and absurd farce, the duo of Dominique Grenier and Marie-Michèle Pharand will undeniably entertain the crowd!\n\nCAD 23.00…",
    "added": "2027-01-01"
   },
   {
@@ -8494,7 +8523,7 @@
    "start": "2027-01-31T14:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58094/",
    "end": null,
-   "location": "Cinquième Salle",
+   "location": "Cinquième Salle, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -8510,7 +8539,7 @@
    "all_day": false,
    "tab": "music",
    "id": "89be76bcaf009b9ddf3a",
-   "about": "concerts",
+   "about": "A modern, tender, and funny show.\n\nThese little police officers want to maintain peace and order, but they are the very definition of emotional disorder and confusion. In this hilarious show that combines clowning, acrobatics, and vocal harmonies with exaggerated comedic stunts, falls, and absurd farce, the duo of Dominique Grenier and Marie-Michèle Pharand will undeniably entertain the crowd!\n\nCAD 23.00…",
    "added": "2027-01-01"
   },
   {
@@ -8519,7 +8548,7 @@
    "start": "2027-01-31T15:00:00-05:00",
    "url": "https://www.rave.ca/en/event/58096/",
    "end": null,
-   "location": "Théâtre Jean-Duceppe",
+   "location": "Théâtre Jean-Duceppe, 175 Sainte-Catherine Street West",
    "kind": "",
    "free": null,
    "price": "",
@@ -8535,7 +8564,7 @@
    "all_day": false,
    "tab": "music",
    "id": "9141ac152ef25edd4b9f",
-   "about": "concerts",
+   "about": "Blanche arrives at the apartment of her younger sister Stella like a shipwreck survivor clinging to a lifeboat: with what remains of her will and at risk of capsizing everything. Stella lives with Stanley in a 300-square-foot apartment; their love is all-consuming, volatile, toxic.",
    "added": "2027-01-01"
   },
   {
@@ -8568,7 +8597,7 @@
    "start": "2027-01-31T19:30:00-05:00",
    "url": "https://www.rave.ca/en/event/58097/",
    "end": null,
-   "location": "Salle Wilfrid-Pelletier",
+   "location": "Salle Wilfrid-Pelletier, 175, rue Sainte-Catherine Ouest",
    "kind": "",
    "free": null,
    "price": "",
@@ -8585,7 +8614,7 @@
    "all_day": false,
    "tab": "music",
    "id": "f398aca61c8f00b68db1",
-   "about": "concerts",
+   "about": "The 22nd Phoenix Canadian Chinese New Year Gala is a journey through thousands of years of Chinese civilization—an immersive voyage where history and art converge.",
    "added": "2027-01-01"
   },
   {
@@ -8704,8 +8733,8 @@
    "title": "No Sleep",
    "start": "2027-02-01T10:00:00-05:00",
    "url": "https://www.rave.ca/en/event/59293/",
-   "end": null,
-   "location": "3655 Boul. Saint-Laurent",
+   "end": "2027-02-02T12:00:00-05:00",
+   "location": "3655 Boul. Saint-Laurent, 3655 Boulevard Saint-Laurent",
    "kind": "",
    "free": null,
    "price": "",
@@ -8719,7 +8748,7 @@
    "all_day": false,
    "tab": "music",
    "id": "43e08ffc1ec9fbbb4d7c",
-   "about": "clubs",
+   "about": "NO SLEEP – LOCALE 101\n\nMontréal, on ne dort pas cette nuit !\n\nVendredi 1er janvier |\n\n22H 3655 Boulevard Saint-Laurent",
    "added": "2027-01-01"
   },
   {
@@ -8730,9 +8759,9 @@
    "end": null,
    "location": "Petit Campus",
    "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
+   "free": false,
+   "price": "$7–10",
+   "price_lo": 7.0,
    "genres": [
     "Experimental"
    ],
@@ -8744,7 +8773,7 @@
    "all_day": false,
    "tab": "music",
    "id": "e1ad61898c6f5c169f17",
-   "about": "concerts",
+   "about": "Billets: 7$ * · À la porte: 10$ *\n\nspectacles.cafecampus.com\n\nfacebook.com",
    "added": "2027-01-01"
   },
   {
@@ -13088,25 +13117,25 @@
   },
   {
    "source": "Petite Révolution",
-   "title": "Karaoke Carols!",
+   "title": "Karaoke Night!",
    "start": "2027-01-14T19:00:00-05:00",
-   "url": "https://www.eventbrite.ca/e/karaoke-carols-tickets-1981819386133",
+   "url": "https://www.eventbrite.ca/e/karaoke-night-tickets-1981819386133",
    "end": "2027-01-14T19:00:00-05:00",
-   "location": "3509 Boul. Saint-Laurent",
+   "location": "3817 R. Saint-Denis",
    "kind": "",
    "free": false,
    "price": "$7",
    "price_lo": 6.66,
    "genres": [],
    "image": "img/4dd5f509ed6ff812.webp",
-   "lat": 45.51339,
-   "lng": -73.57103,
+   "lat": 45.51955,
+   "lng": -73.57286,
    "hood": "Plateau",
    "all_day": false,
    "tab": "other",
-   "id": "bb044d7b433a722445d3",
+   "id": "d95a382c0f231a63dec2",
    "about": "Venez vous faire des amis et chanter ensemble ! Come make friends and sing together!",
-   "added": "2026-12-29"
+   "added": "2027-01-01"
   },
   {
    "source": "Petite Révolution",
@@ -28203,7 +28232,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "",
+   "image": "img/ce26b60bd0518ac9.webp",
    "all_day": true,
    "tab": "museums",
    "id": "647b71fd1c474a03e104",
@@ -28252,6 +28281,28 @@
    "id": "26639ae320d710f5c12a",
    "about": "This new exhibition at the Redpath Museum features botanical illustrations by Herbert Gerald Macklin, whose works demonstrate a remarkable attention to detail. The paintings selected for the exhibition come from the McGill University Herbarium’s collection of botanical illustrations.",
    "added": "2026-12-15"
+  },
+  {
+   "source": "FOIL",
+   "title": "asémique géométrique by oski woyo",
+   "start": "2027-01-01",
+   "url": "https://finerobjectsinlife.com/#event-exhibition-asemique-geometrique-by-oski-woyo",
+   "end": "2027-01-06",
+   "location": "FOIL, 6560 rue Waverly",
+   "kind": "exhibition",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/f506a646afb8945f.webp",
+   "lat": 45.52901,
+   "lng": -73.61232,
+   "hood": "Little Italy",
+   "all_day": true,
+   "tab": "museums",
+   "id": "62bf13f4e2c4744ecd78",
+   "about": "Asémique Géométrique brings two visual languages into dialogue in the work of Oski Awoyo (Olivier Vilaire). One takes the form of marks that resemble writing while withholding their meaning. The other takes shape through arcs, planes, and nested structures. Through painting and drawing, the exhibition explores how these languages intersect and how gesture, silence, and memory can inhabit space.",
+   "added": "2027-01-01"
   },
   {
    "source": "Musées Montréal",
@@ -28317,28 +28368,6 @@
    "added": "2026-12-15"
   },
   {
-   "source": "FOIL",
-   "title": "exhibition / asémique géométrique by oski woyo",
-   "start": "2027-01-06",
-   "url": "https://finerobjectsinlife.com/#event-exhibition-asemique-geometrique-by-oski-woyo",
-   "end": null,
-   "location": "FOIL, 6560 rue Waverly",
-   "kind": "Event",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "img/cdec7f519af3c214.webp",
-   "lat": 45.52901,
-   "lng": -73.61232,
-   "hood": "Little Italy",
-   "all_day": true,
-   "tab": "museums",
-   "id": "f0d65262ca7a4415e848",
-   "about": "An online boutique by Foil, curating books, magazines, crafted objects, and more.",
-   "added": "2026-12-06"
-  },
-  {
    "source": "Musées Montréal",
    "title": "CELEBRATION OF THE THREE KINGS (French)",
    "start": "2027-01-09",
@@ -28382,6 +28411,28 @@
    "added": "2026-12-06"
   },
   {
+   "source": "FOIL",
+   "title": "Vernissage: Odd Things Around Us by Frédéric Duquette",
+   "start": "2027-01-14T18:00:00-05:00",
+   "url": "https://finerobjectsinlife.com/#event-vernissage-odd-things-around-us-by-frederic-duquette",
+   "end": null,
+   "location": "FOIL, 6560 rue Waverly",
+   "kind": "Vernissage",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/638097dca8ccad2f.webp",
+   "lat": 45.52901,
+   "lng": -73.61232,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "museums",
+   "id": "f39d20008785a226dbc7",
+   "about": "Spent 15 years strictly in the digital world. With everything moving so fast into the AI era lately, I just felt this massive urge to disconnect, get my hands dirty, and actually build something with physical materials again. This series is the result of that reset just oil pastels on paper and canvas, no digital undo buttons, no screens.",
+   "added": "2027-01-01"
+  },
+  {
    "source": "Montreal Art Center",
    "title": "Open Mic / New Talents with Rully Marten",
    "start": "2027-01-14T18:30:00-05:00",
@@ -28404,6 +28455,28 @@
    "added": "2026-12-21"
   },
   {
+   "source": "Occurrence",
+   "title": "Vernissage: Esquisses et rêverie pour un jardin en devenir — Catherine Tremblay + Andras Csaszar — Mes archives",
+   "start": "2027-01-15T17:00:00-05:00",
+   "url": "https://occurrence.ca/expositions/esquisses",
+   "end": null,
+   "location": "Occurrence",
+   "kind": "Vernissage",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/429bd370053fb464.webp",
+   "lat": 45.52719,
+   "lng": -73.59564,
+   "hood": "Mile End",
+   "all_day": false,
+   "tab": "museums",
+   "id": "b17dfbb72fb4fbc6e92d",
+   "about": "du 16 janvier au 13 mars 2027 | Vernissage le vendredi 15 janvier à partir de 17h. From January 16 to March 13, 2027 | Opening reception: Friday January 15, starting at 5 pm. Occurrence a le plaisir de présenter l’exposition Esquisses et rêverie pour un jardin en devenir de",
+   "added": "2027-01-01"
+  },
+  {
    "source": "DARE-DARE",
    "title": "Marcela Szwarc — Le troc comme forme d’art",
    "start": "2027-01-16",
@@ -28415,7 +28488,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "",
+   "image": "img/cc60f8967ab5a5ec.webp",
    "all_day": true,
    "tab": "museums",
    "id": "61bc6796aea064ce73d1",
@@ -28433,7 +28506,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "img/161197eb9baaadcc.webp",
+   "image": "img/429bd370053fb464.webp",
    "lat": 45.52719,
    "lng": -73.59564,
    "hood": "Mile End",
@@ -28442,6 +28515,28 @@
    "id": "be09b9224bc60e2c7b1a",
    "about": "du 16 janvier au 13 mars 2027 | Vernissage le vendredi 15 janvier à partir de 17h. From January 16 to March 13, 2027 | Opening reception: Friday January 15, starting at 5 pm. Occurrence a le plaisir de présenter l’exposition Esquisses et rêverie pour un jardin en devenir de",
    "added": "2026-12-11"
+  },
+  {
+   "source": "Occurrence",
+   "title": "Andras Csaszar — Mes archives",
+   "start": "2027-01-16",
+   "url": "https://occurrence.ca/les-ineluctables/andrascsaszar",
+   "end": "2027-03-13",
+   "location": "Occurrence",
+   "kind": "exhibition",
+   "free": null,
+   "price": "",
+   "price_lo": null,
+   "genres": [],
+   "image": "img/00def404fec90ad2.webp",
+   "lat": 45.52719,
+   "lng": -73.59564,
+   "hood": "Mile End",
+   "all_day": true,
+   "tab": "museums",
+   "id": "44e98e71992ed759dbe5",
+   "about": "Du 16 janvier au 13 mars 2027 | Vernissage: 15 janvier, à partir de 17 h. From January 16 to March 13 | Opening: January 15, starting at 5 pm. Dans cette série, l’artiste Andras Csaszar explore des images issues de ses archives personnelles, des compositions qui suscitent son intérêt et",
+   "added": "2027-01-01"
   },
   {
    "source": "Montreal Art Center",
@@ -28528,7 +28623,7 @@
    "all_day": false,
    "tab": "museums",
    "id": "35494951c0e3d5e2725b",
-   "about": "An online boutique by Foil, curating books, magazines, crafted objects, and more.",
+   "about": "Join us at Foil Gallery on February 6 for an intimate conversation with Frédéric Duquette (Fvckrender), followed by a private tour of his exhibition *Odd Things Around Us*. Discover the artist’s transition from digital art to pastel, the creative process behind his new body of work, and his fascination with the strangeness hidden within the ordinary.",
    "added": "2026-12-30"
   },
   {
@@ -28543,7 +28638,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "",
+   "image": "img/48487bdafeec50f4.webp",
    "all_day": true,
    "tab": "museums",
    "id": "4b3649166c717f5475ee",
@@ -28561,7 +28656,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "",
+   "image": "img/48487bdafeec50f4.webp",
    "all_day": false,
    "tab": "museums",
    "id": "d60bb9b1f319c65c79c8",
@@ -28588,6 +28683,28 @@
    "id": "09e8f2893b49b80f2acd",
    "about": "For Black History Month, learn how Black communities have contributed to Montréal through stories that shape our city’s memory.",
    "added": "2026-12-03"
+  },
+  {
+   "source": "FOIL",
+   "title": "apéro pastel",
+   "start": "2027-02-18T18:00:00-05:00",
+   "url": "https://finerobjectsinlife.com/#event-apero-pastel",
+   "end": null,
+   "location": "FOIL, 6560 rue Waverly",
+   "kind": "Event",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [],
+   "image": "img/cdec7f519af3c214.webp",
+   "lat": 45.52901,
+   "lng": -73.61232,
+   "hood": "Little Italy",
+   "all_day": false,
+   "tab": "museums",
+   "id": "0fb95b74e3e79154cbdb",
+   "about": "Dans le cadre de l’exposition L’étrange dans l’ordinaire de Frédéric Duquette (Fvckrender), Foil Gallery vous invite à un apéro créatif autour du pastel. Un verre à la main, venez expérimenter, dessiner et laisser libre cours à votre créativité dans une ambiance conviviale. 18 février · 18 h à 20 h Activité gratuite, matériel fourni. Aucune expérience requise.",
+   "added": "2027-01-01"
   },
   {
    "source": "Musées Montréal",
@@ -28623,7 +28740,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "",
+   "image": "img/78c89c454b3c7b75.webp",
    "all_day": true,
    "tab": "museums",
    "id": "b53531650f98902dcf07",
@@ -28641,7 +28758,7 @@
    "price": "",
    "price_lo": null,
    "genres": [],
-   "image": "",
+   "image": "img/78c89c454b3c7b75.webp",
    "all_day": false,
    "tab": "museums",
    "id": "9a5022937b343b2ea46a",
@@ -39954,24 +40071,22 @@
   },
   {
    "source": "Other city venues",
-   "title": "Journée partage - Couture",
-   "start": "2027-01-09T13:00:00-05:00",
-   "url": "https://montreal.ca/evenements/journee-partage-couture-123516",
-   "end": "2027-01-09T17:00:00-05:00",
+   "title": "Introduction à la machine à coudre",
+   "start": "2027-01-09T10:30:00-05:00",
+   "url": "https://montreal.ca/evenements/introduction-la-machine-coudre-122625",
+   "end": null,
    "location": "Fabricathèque du Sud-Ouest",
    "kind": "",
    "free": true,
    "price": "",
    "price_lo": 0.0,
-   "genres": [
-    "Art & Workshops"
-   ],
-   "image": "img/4556fd73281fcc12.webp",
+   "genres": [],
+   "image": "img/5147650d3c801653.webp",
    "all_day": false,
    "tab": "city",
-   "id": "590a15912608421d704c",
-   "about": "Apprenez de nouveaux trucs en partageant vos astuces!",
-   "added": "2026-12-26"
+   "id": "333e03a9cf3ab341e7f5",
+   "about": "Apprenez les bases de la machine à coudre à la Fabricathèque du Sud-Ouest.",
+   "added": "2027-01-01"
   },
   {
    "source": "Other city venues",
@@ -39990,6 +40105,27 @@
    "tab": "city",
    "id": "dcd6cfa8940711ca6e1c",
    "about": "Rejoignez-nous cet hiver pour une randonnée interculturelle exceptionnelle au Parc-nature de l'Île-de-la-Visitation.",
+   "added": "2026-12-26"
+  },
+  {
+   "source": "Other city venues",
+   "title": "Journée partage - Couture",
+   "start": "2027-01-09T13:00:00-05:00",
+   "url": "https://montreal.ca/evenements/journee-partage-couture-123516",
+   "end": "2027-01-09T17:00:00-05:00",
+   "location": "Fabricathèque du Sud-Ouest",
+   "kind": "",
+   "free": true,
+   "price": "",
+   "price_lo": 0.0,
+   "genres": [
+    "Art & Workshops"
+   ],
+   "image": "img/4556fd73281fcc12.webp",
+   "all_day": false,
+   "tab": "city",
+   "id": "590a15912608421d704c",
+   "about": "Apprenez de nouveaux trucs en partageant vos astuces!",
    "added": "2026-12-26"
   },
   {
