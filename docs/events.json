@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T19:44-05:00",
+ "generated": "2027-01-01T20:42-05:00",
  "tabs": {
   "music": {
    "title": "Montreal Music",
    "feed": "music.ics",
-   "count": 527
+   "count": 526
   },
   "other": {
    "title": "Montreal Socials",
@@ -14,7 +14,7 @@
   "bars": {
    "title": "Montreal Bar",
    "feed": "bars.ics",
-   "count": 539
+   "count": 540
   },
   "oysters": {
    "title": "Montreal Oyster Deals",
@@ -44,7 +44,7 @@
   "classes": {
    "title": "Montreal Classes",
    "feed": "classes.ics",
-   "count": 197
+   "count": 193
   },
   "movies": {
    "title": "Montreal Film",
@@ -66,7 +66,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 50,
+   "zero_streak": 51,
    "zero_alerted": true
   },
   "Casa del Popolo": {
@@ -138,7 +138,7 @@
    "count": 0,
    "tab": "bars",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Upstairs Jazz": {
@@ -170,7 +170,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 66,
+   "zero_streak": 67,
    "zero_alerted": true
   },
   "5 à Set": {
@@ -178,7 +178,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 35,
+   "zero_streak": 36,
    "zero_alerted": true
   },
   "Le Marché Vintage": {
@@ -186,7 +186,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 40,
+   "zero_streak": 41,
    "zero_alerted": true
   },
   "Stereo": {
@@ -226,7 +226,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 40,
+   "zero_streak": 41,
    "zero_alerted": true
   },
   "Soft Studio Days": {
@@ -234,14 +234,14 @@
    "count": 0,
    "tab": "other",
    "last_count": 1,
-   "zero_streak": 4,
+   "zero_streak": 5,
    "zero_alerted": false
   },
   "Laugh It Off": {
    "ok": true,
-   "count": 30,
+   "count": 31,
    "tab": "bars",
-   "last_count": 30,
+   "last_count": 31,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -258,7 +258,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 136,
+   "zero_streak": 137,
    "zero_alerted": true
   },
   "Bar Le Ritz PDB": {
@@ -290,7 +290,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 89,
+   "zero_streak": 90,
    "zero_alerted": true
   },
   "Ausgang Plaza": {
@@ -298,7 +298,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 49,
+   "zero_streak": 50,
    "zero_alerted": true
   },
   "Quai des Brumes": {
@@ -314,7 +314,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 43,
+   "zero_streak": 44,
    "zero_alerted": true
   },
   "Blue Room": {
@@ -330,7 +330,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 126,
+   "zero_streak": 127,
    "zero_alerted": true
   },
   "MBAM La Buvette": {
@@ -346,7 +346,7 @@
    "count": 0,
    "tab": "other",
    "last_count": 0,
-   "zero_streak": 121,
+   "zero_streak": 122,
    "zero_alerted": true
   },
   "Ville de Montréal": {
@@ -362,14 +362,14 @@
    "count": 0,
    "tab": "city",
    "last_count": 1,
-   "zero_streak": 27,
+   "zero_streak": 28,
    "zero_alerted": true
   },
   "Ateliers & Saveurs": {
    "ok": true,
-   "count": 47,
+   "count": 43,
    "tab": "classes",
-   "last_count": 47,
+   "last_count": 43,
    "zero_streak": 0,
    "zero_alerted": false
   },
@@ -394,7 +394,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 5,
+   "zero_streak": 6,
    "zero_alerted": false
   },
   "Système": {
@@ -418,7 +418,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 136,
+   "zero_streak": 137,
    "zero_alerted": true
   },
   "Rave.ca": {
@@ -434,7 +434,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 63,
+   "zero_streak": 64,
    "zero_alerted": true
   },
   "Brasserie Beaubien": {
@@ -442,7 +442,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 0,
-   "zero_streak": 72,
+   "zero_streak": 73,
    "zero_alerted": true
   },
   "La Récré": {
@@ -450,7 +450,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 42,
+   "zero_streak": 43,
    "zero_alerted": true
   },
   "Union Française": {
@@ -458,7 +458,7 @@
    "count": 0,
    "tab": "music",
    "last_count": 1,
-   "zero_streak": 5,
+   "zero_streak": 6,
    "zero_alerted": false
   },
   "Trivia Nights": {
@@ -570,7 +570,7 @@
    "count": 0,
    "tab": "museums",
    "last_count": 0,
-   "zero_streak": 126,
+   "zero_streak": 127,
    "zero_alerted": true
   },
   "Montreal Art Center": {
@@ -3422,29 +3422,6 @@
    "tab": "music",
    "id": "0dbc4bc03d2be9a8c385",
    "added": "2026-12-27"
-  },
-  {
-   "source": "3509 Boul. Saint-Laurent",
-   "title": "Karaoke Carols!",
-   "start": "2027-01-14T19:00:00-05:00",
-   "url": "https://www.rave.ca/en/event/59296/",
-   "end": "2027-01-14T22:00:00-05:00",
-   "location": "3509 Boul. Saint-Laurent, 3509 Boulevard Saint-Laurent",
-   "kind": "",
-   "free": null,
-   "price": "",
-   "price_lo": null,
-   "genres": [],
-   "image": "",
-   "lat": 45.51339,
-   "lng": -73.57103,
-   "hood": "Plateau",
-   "via": "Rave.ca",
-   "all_day": false,
-   "tab": "music",
-   "id": "7bee6f7112be660868db",
-   "about": "Venez vous faire des amis et chanter ensemble ! Come make friends and sing together!",
-   "added": "2027-01-01"
   },
   {
    "source": "Breakglass Studio",
@@ -13117,23 +13094,23 @@
   },
   {
    "source": "Petite Révolution",
-   "title": "Karaoke Night!",
+   "title": "Karaoke Carols!",
    "start": "2027-01-14T19:00:00-05:00",
-   "url": "https://www.eventbrite.ca/e/karaoke-night-tickets-1981819386133",
+   "url": "https://www.eventbrite.ca/e/karaoke-carols-tickets-1981819386133",
    "end": "2027-01-14T19:00:00-05:00",
-   "location": "3817 R. Saint-Denis",
+   "location": "3509 Boul. Saint-Laurent",
    "kind": "",
    "free": false,
    "price": "$7",
    "price_lo": 6.66,
    "genres": [],
    "image": "img/4dd5f509ed6ff812.webp",
-   "lat": 45.51955,
-   "lng": -73.57286,
+   "lat": 45.51339,
+   "lng": -73.57103,
    "hood": "Plateau",
    "all_day": false,
    "tab": "other",
-   "id": "d95a382c0f231a63dec2",
+   "id": "bb044d7b433a722445d3",
    "about": "Venez vous faire des amis et chanter ensemble ! Come make friends and sing together!",
    "added": "2027-01-01"
   },
@@ -25979,6 +25956,30 @@
    "tab": "bars",
    "id": "a58482ab091359a5c171",
    "added": "2026-12-31"
+  },
+  {
+   "source": "Laugh It Off",
+   "title": "TUESDAY Night Pro Stand-Up Comedy | The Main Comedy Night in Montreal",
+   "start": "2027-03-02T20:00:00-05:00",
+   "url": "https://www.eventbrite.ca/e/tuesday-night-pro-stand-up-comedy-the-main-comedy-night-in-montreal-tickets-2004692067940",
+   "end": "2027-03-02T22:00:00-05:00",
+   "location": "Bootlegger Cocktail Bar & Cuisine Montréal",
+   "kind": "",
+   "free": false,
+   "price": "$14–20",
+   "price_lo": 13.77,
+   "genres": [
+    "Comedy"
+   ],
+   "image": "img/970de4172d02b051.webp",
+   "lat": 45.51458,
+   "lng": -73.57376,
+   "hood": "Plateau",
+   "group": "Comedy",
+   "all_day": false,
+   "tab": "bars",
+   "id": "54d008ed82d12fa3ee90",
+   "added": "2027-01-01"
   },
   {
    "source": "La Part des Anges",
@@ -40546,31 +40547,6 @@
    "added": "2027-01-01"
   },
   {
-   "source": "Ateliers & Saveurs",
-   "title": "Desserts De Chefs À L'Assiette !: Forêt-noire en étages, cerises au kirsch, glace vanille et copeaux de gianduja",
-   "start": "2027-01-02T09:30:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/23572/les-classiques-reinventes/63347",
-   "end": "2027-01-02T12:30:00-05:00",
-   "location": "Ateliers & Saveurs Vieux-Montréal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$100",
-   "price_lo": 100.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/7b7c02b4635c910f.webp",
-   "lat": 45.50335,
-   "lng": -73.55653,
-   "hood": "Old Montreal",
-   "all_day": false,
-   "tab": "classes",
-   "id": "76a5fa55b96defb14e0c",
-   "about": "Régalez-vous avec notre cours de cuisine desserts de chefs à l'assiette ! le 02 janvier 09:30 à 12:30.",
-   "added": "2026-12-19"
-  },
-  {
    "source": "Les Affûtés",
    "title": "Tiling like a pro",
    "start": "2027-01-02T10:00:00-05:00",
@@ -40641,56 +40617,6 @@
    "added": "2026-12-24"
   },
   {
-   "source": "Ateliers & Saveurs",
-   "title": "Chef, Tu M'Inspires: Baklawa à la pistache, miel parfumé à la fleur d'oranger",
-   "start": "2027-01-02T11:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/23402/un-midi-parfait-60-min-de-cours-de-cuisine-60-min-de-degustation-2h-de-plaisir/63553",
-   "end": "2027-01-02T13:00:00-05:00",
-   "location": "Ateliers & Saveurs Plateau Mont-Royal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$80",
-   "price_lo": 80.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/382f12c4858b8dfd.webp",
-   "lat": 45.52163,
-   "lng": -73.59011,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "classes",
-   "id": "7b3b5224dc41b37f61be",
-   "about": "Régalez-vous avec notre cours de cuisine chef, tu m'inspires le 02 janvier 11:00 à 13:00.",
-   "added": "2026-12-19"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Les Fameux Tapas Chics: Brownies moelleux au chocolat noir, crème montée légère au chocolat",
-   "start": "2027-01-02T14:00:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/19808/1-verre-de-bulles-a-votre-arrivee/63555",
-   "end": "2027-01-02T17:00:00-05:00",
-   "location": "Ateliers & Saveurs Plateau Mont-Royal",
-   "kind": "Cooking class",
-   "free": false,
-   "price": "$110",
-   "price_lo": 110.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/29b58241ae890a97.webp",
-   "lat": 45.52163,
-   "lng": -73.59011,
-   "hood": "Mile End",
-   "all_day": false,
-   "tab": "classes",
-   "id": "c0e87b217d594d554fff",
-   "about": "Régalez-vous avec notre cours de cuisine les fameux tapas chics le 02 janvier 14:00 à 17:00.",
-   "added": "2026-12-19"
-  },
-  {
    "source": "Les Affûtés",
    "title": "Building a gypsum wall",
    "start": "2027-01-02T14:00:00-05:00",
@@ -40736,31 +40662,6 @@
    "tab": "classes",
    "id": "a2b6a04b1a9a361c4edb",
    "about": "Cooking",
-   "added": "2026-12-19"
-  },
-  {
-   "source": "Ateliers & Saveurs",
-   "title": "Samedi Daiquiri !!: El Jalapeno",
-   "start": "2027-01-02T15:30:00-05:00",
-   "url": "https://www.ateliersetsaveurs.com/cours/detail/20934/le-samedi-cest-cocktail-party-au-rhum/63653",
-   "end": "2027-01-02T17:00:00-05:00",
-   "location": "Ateliers & Saveurs Time Out Market",
-   "kind": "Cocktail class",
-   "free": false,
-   "price": "$55",
-   "price_lo": 55.0,
-   "genres": [
-    "Art & Workshops",
-    "Food & Drink"
-   ],
-   "image": "img/9f00f68576e586c8.webp",
-   "lat": 45.503,
-   "lng": -73.57128,
-   "hood": "Downtown",
-   "all_day": false,
-   "tab": "classes",
-   "id": "0e6d4f2fe9eef6b69d85",
-   "about": "Régalez-vous avec notre cours de cocktail samedi daiquiri !! le 02 janvier 15:30 à 17:00.",
    "added": "2026-12-19"
   },
   {
