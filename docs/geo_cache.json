@@ -1,11 +1,27 @@
 {
 "1 Hotel Toronto": "2026-12-02",
 "100Lux": "2026-11-27",
+"11926 Rue Notre Dame E, 11926 Rue Notre-Dame Est": [
+45.63849,
+-73.49053
+],
+"11926 rue Notre-Dame Est": [
+45.63849,
+-73.49053
+],
 "1245 Rue Saint-André": [
 45.51603,
 -73.55707
 ],
-"15 Ontario Street East": "2026-11-27",
+"1350 Rue Mazurette, 1350 Rue Mazurette": [
+45.5328,
+-73.65921
+],
+"15 Ontario Street East": "2027-01-01",
+"180g Café - Disquaire, 5866 Av. De Lorimier": [
+45.54249,
+-73.58848
+],
 "2000 Av. Northcliffe, Montréal, QC H4A 3K5, Canada": [
 45.47345,
 -73.60572
@@ -18,6 +34,14 @@
 45.51339,
 -73.57103
 ],
+"3655 Boul. Saint-Laurent": [
+45.51465,
+-73.57345
+],
+"372 Rue Sainte-Catherine Ouest suite 118 studio 3, 372 Rue Sainte-Catherine Ouest": [
+45.50557,
+-73.56716
+],
 "3817 R. Saint-Denis": [
 45.51955,
 -73.57286
@@ -29,6 +53,14 @@
 "4 Origines (Pointe-St-Charles), 1304 Saint-Patrick St. Montreal QC": [
 45.48824,
 -73.55796
+],
+"ALŪR, 3426 rue Notre-Dame Ouest": [
+45.48041,
+-73.57914
+],
+"Amiens – Salles de Réception, 8700 boulevard Langelier": [
+45.59914,
+-73.59283
 ],
 "Aréna Camillien-Houde": [
 45.51961,
@@ -104,9 +136,17 @@
 45.52265,
 -73.55208
 ],
+"Bar L’Idéal, 151 Ontario E": [
+45.51303,
+-73.56639
+],
 "Bar Social Verdun, 3819 Rue Wellington Montreal QC": [
 45.46558,
 -73.5669
+],
+"Bar Tayrona, 2051 Rue Saint-Denis": [
+45.51642,
+-73.56609
 ],
 "Bar Waverly, 5550 Boul. Saint-Laurent Montreal QC": [
 45.52575,
@@ -119,6 +159,10 @@
 "Barbossa": [
 45.51664,
 -73.579
+],
+"Barfly": [
+45.51705,
+-73.57994
 ],
 "Barfly, 4062 Boul. Saint-Laurent Montreal QC": [
 45.51705,
@@ -329,6 +373,10 @@
 45.52389,
 -73.55093
 ],
+"Caché, 3614 Boulevard Saint-Laurent": [
+45.51389,
+-73.573
+],
 "Cafe Campus, 57 Rue Prince Arthur E Montreal QC": [
 45.51454,
 -73.57218
@@ -350,6 +398,10 @@
 45.53283,
 -73.55297
 ],
+"Café Roxane, 248 Rue Villeneuve Ouest": [
+45.51894,
+-73.59151
+],
 "Café Social B Hive": "2026-11-26",
 "Café Viger": [
 45.51181,
@@ -365,6 +417,10 @@
 "Casa Obscura, 4381 Papineau": [
 45.5324,
 -73.5728
+],
+"Cavally’s, 1449 rue Crescent": [
+45.49783,
+-73.57663
 ],
 "Cegep du Vieux Montréal, 255 Ontario St E": [
 45.51454,
@@ -440,6 +496,10 @@
 45.51913,
 -73.58458
 ],
+"Club Electric Avenue, 1476 Crescent St": [
+45.49783,
+-73.57746
+],
 "Club Soda": [
 45.50979,
 -73.56333
@@ -451,6 +511,10 @@
 "Ctrllab, 3634 St Laurent": [
 45.50888,
 -73.68752
+],
+"D'Truth Resto Lounge, 230 rue Notre-Dame Ouest": [
+45.50337,
+-73.55763
 ],
 "DARE-DARE": "2026-12-26",
 "Datcha": "2026-12-04",
@@ -558,10 +622,27 @@
 45.51694,
 -73.5569
 ],
+"L'Olympia, 1004 St-Catherine Est": [
+45.55756,
+-73.53308
+],
 "L'Olympia, 1004 St-Catherine Est T:": "2026-12-15",
+"L'idéal bar & contenus, 151 rue ontario E": [
+45.51292,
+-73.56638
+],
+"LANJEU — Lounge & Spectacle, 1300 Boulevard Saint-Jean-Baptiste": [
+45.64181,
+-73.5036
+],
+"LOFT 14": "2027-01-01",
 "LOFT 14, 1439 ST-ANDRÉ": [
 45.51671,
 -73.55854
+],
+"La Brassée, 2522 rue Beaubien Est": [
+45.5492,
+-73.59117
 ],
 "La Cale - pub zero dechet, 6839 Rue Saint-Hubert Montreal QC": [
 45.53868,
@@ -591,6 +672,10 @@
 45.52102,
 -73.58796
 ],
+"Le Billy, 4019 Rue Wellington": [
+45.46355,
+-73.56708
+],
 "Le Billy, 4019 Rue Wellington, Verdun, QC H4G 1V6, Canada": [
 45.46355,
 -73.56708
@@ -618,6 +703,10 @@
 "Le Mic Karaoke Lounge, 1695 Boulevard De Maisonneuve Ouest Montreal QC": [
 45.49474,
 -73.58057
+],
+"Le Ministère": [
+45.52045,
+-73.58682
 ],
 "Le Ministère, 4521 St Laurent Blvd": [
 45.52045,
@@ -656,11 +745,15 @@
 45.55016,
 -73.57346
 ],
+"Livart, 3980 Saint-Denis": [
+45.52026,
+-73.57525
+],
 "Lobeva, 12020 Rue Notre-Dame Est Montreal QC": [
 45.63967,
 -73.49009
 ],
-"Location TBA": "2026-11-27",
+"Location TBA": "2027-01-01",
 "Lord William Pub": [
 45.48691,
 -73.56703
@@ -673,6 +766,7 @@
 45.43491,
 -73.67096
 ],
+"Ludger-Duvernay Theatre": "2027-01-01",
 "Ludger-Duvernay Theatre, 1182 Saint-Laurent Boulevard": [
 45.50912,
 -73.56253
@@ -798,6 +892,10 @@
 -73.8182
 ],
 "Mini-bibliothèque de Chameran": "2026-11-26",
+"Mkali Moments Events, 7012 chemin de la Côte-de-Liesse": [
+45.4799,
+-73.69748
+],
 "Musée d'art contemporain de Montréal": [
 45.50785,
 -73.56684
@@ -805,6 +903,10 @@
 "Musée des Hospitalières de l'Hôtel-Dieu de Montréal": [
 45.51326,
 -73.57698
+],
+"Muzique, 3781 Boulevard Saint Laurent": [
+45.51542,
+-73.57565
 ],
 "N sur Mackay, 1244 Rue Mackay Montreal QC": [
 45.49525,
@@ -834,6 +936,10 @@
 "Origine Brass (4 Origines, Dorval), 2220 Boul Hymus Dorval QC": [
 45.47803,
 -73.78587
+],
+"Oscar Peterson Concert Hall, 7141 Rue Sherbrooke Ouest": [
+45.45809,
+-73.63975
 ],
 "Outremont": [
 45.51862,
@@ -905,6 +1011,10 @@
 45.56064,
 -73.55054
 ],
+"Plaza Centre-Ville, 777 boulevard Robert-Bourassa": [
+45.49992,
+-73.56245
+],
 "Pointe-à-callière, Montreal archaeology and history complex": [
 45.5026,
 -73.55418
@@ -935,13 +1045,25 @@
 45.45352,
 -73.5651
 ],
+"Radio-Canada, 1000 Avenue Papineau": [
+45.51998,
+-73.54923
+],
 "Redpath museum": [
 45.50447,
 -73.57751
 ],
+"Robins Des Bois, 3933, avenue du Parc La Fontaine": [
+45.46257,
+-73.8665
+],
 "Rocket Science Room, 170 Rue Jean-Talon O #204": [
 45.53259,
 -73.61992
+],
+"Rodeo Montréal, 690 rue Notre-Dame Ouest": [
+45.50011,
+-73.55981
 ],
 "STUDIO CAGIBI, 3675 Rue Saint-Dominique Montreal QC": [
 45.51504,
@@ -956,6 +1078,14 @@
 "Salle Émile-Legault": [
 45.51165,
 -73.67135
+],
+"Salon Urbain": [
+45.51679,
+-73.58305
+],
+"Salon Urbain, 1600 Saint-Urbain Street": [
+45.50932,
+-73.56682
 ],
 "Savoir Faire": [
 45.53427,
@@ -977,15 +1107,31 @@
 45.52319,
 -73.5928
 ],
+"Société des arts technologiques": [
+45.50966,
+-73.56258
+],
 "Soft Studio Days, 2000 av. Northcliffe #216": [
 45.47345,
 -73.60572
+],
+"Soubois, 1106 Maisonneuve Blvd W": [
+45.47462,
+-73.60331
 ],
 "Star Bar, 4671 Boulevard Saint-Laurent Montreal QC": [
 45.52148,
 -73.58906
 ],
 "Stewart Hall art gallery": "2026-12-26",
+"Studio Michel, 2865 rue fleury est": [
+45.57876,
+-73.64506
+],
+"Studio Notre-Dame": [
+45.53636,
+-73.54235
+],
 "TOHU": [
 45.55855,
 -73.61611
@@ -1068,6 +1214,10 @@
 45.49732,
 -73.57351
 ],
+"Yer'Mad": [
+45.51723,
+-73.55955
+],
 "Zoe Fondues Karaoke & Cocktails, 3296 Rue Jean-Talon E Montreal QC": [
 45.55955,
 -73.59738
@@ -1083,6 +1233,10 @@
 "carrefour angrignon": [
 45.44722,
 -73.61848
+],
+"le dragon, 1088 rue Clark": [
+45.5078,
+-73.56089
 ],
 "soft studio days, 2000 Av. Northcliffe #216, Montréal, QC H4A 3K5, Canada": [
 45.47345,
